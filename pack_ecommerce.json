@@ -1,9 +1,9 @@
 {
   "id": "pack_ecommerce",
   "category": "Chuyên ngành",
-  "title": "Tiếng Trung TMĐT & Nhập hàng Taobao / 1688",
-  "subtitle": "Hỏi giá sỉ, kiểm tra hàng tồn, vận chuyển nội địa, đổi trả & đánh giá shop",
-  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)",
+  "title": "Tiếng Trung TMĐT, Bán hàng & Marketing",
+  "subtitle": "Nhập hàng Taobao/1688, livestream, quảng cáo, thương hiệu & chăm sóc khách hàng",
+  "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)",
   "items": [
     {
       "title": "包邮",
@@ -64,6 +64,2466 @@
       "reading": "hǎopíng",
       "subtitle": "Đánh giá tốt (5 sao)",
       "detail": "收到货很满意，一定会给五星好评！(Nhận hàng rất ưng ý, chắc chắn sẽ đánh giá 5 sao!)"
+    },
+    {
+      "title": "上市",
+      "reading": "shàng shì",
+      "subtitle": "ra mắt thị trường (sản phẩm mới); niêm yết (công ty trên thị trường chứng khoán)",
+      "detail": "Hán-Việt: THƯỢNG THỊ • Cấp độ: HSK6 • Ví dụ: 你们中的许多人对下一代平板电脑上市感到兴奋。 (Nǐ men zhōng de xǔ duō rén duì xià yí dài píng bǎn diàn nǎo shàng shì gǎn dào xīng fèn.) — Và nhiều người đang rất háo hức đón chờ máy tính bảng thế hệ tiếp theo được tung ra thị trường."
+    },
+    {
+      "title": "乳制品",
+      "reading": "rǔ zhì pǐn",
+      "subtitle": "sản phẩm từ sữa",
+      "detail": "Hán-Việt: NHŨ CHẾ PHẨM • Cấp độ: HSK6 • Ví dụ: 乳糖主要存在鲜乳和乳制品中。 (Rǔ táng zhǔ yào cún zài xiān rǔ hé rǔ zhì pǐn zhōng.) — Trong tự nhiên, lactose được tìm thấy chủ yếu trong sữa và các sản phẩm từ sữa."
+    },
+    {
+      "title": "估计",
+      "reading": "gū jì",
+      "subtitle": "ước tính; đánh giá; tính toán; (khẩu ngữ) đoán; nghĩ (rằng ...)",
+      "detail": "Hán-Việt: CỔ KẾ • Cấp độ: HSK4 • Ví dụ: 像他这么多情的男人，估计已经绝种了。 (Xiàng tā zhè me duō qíng de nán rén, gū jì yǐ jīng jué zhǒng le.) — Đàn ông đa tình như anh ấy, trên đời này đã tuyệt chủng rồi."
+    },
+    {
+      "title": "促销",
+      "reading": "cù xiāo",
+      "subtitle": "thúc đẩy bán hàng",
+      "detail": "Hán-Việt: XÚC TIÊU • Cấp độ: HSK4 • Ví dụ: 不，它不贵。正在以20美元的价格促销。 (Bù, tā bù guì. zhèng zài yǐ 20 měi yuán de jià gé cù xiāo.) — Không, nó không đắt. Nó giảm giá chỉ còn 20 đô."
+    },
+    {
+      "title": "传单",
+      "reading": "chuán dān",
+      "subtitle": "tờ rơi; tờ quảng cáo; tờ gấp",
+      "detail": "Hán-Việt: TRUYỀN ĐƠN • Cấp độ: HSK6 • Ví dụ: 我需要一个用波兰语写传单的人。 (Wǒ xū yào yí gè yòng bō lán yǔ xiě chuán dān de rén.) — Tôi cần một người viết truyền đơn bằng tiếng Ba Lan."
+    },
+    {
+      "title": "传媒",
+      "reading": "chuán méi",
+      "subtitle": "truyền thông",
+      "detail": "Hán-Việt: TRUYỀN MÔI • Cấp độ: HSK6 • Ví dụ: 越南将人权教育纳入课程内容、传媒和社区活动中。 (Yuè nán jiāng rén quán jiào yù nà rù kè chéng nèi róng, chuán méi hé shè qū huó dòng zhōng.) — Việt Nam đã lồng ghép giáo dục về quyền con người vào chương trình học cũng như các kênh truyền thông và hoạt động cộng đồng."
+    },
+    {
+      "title": "价钱",
+      "reading": "jià qian",
+      "subtitle": "giá cả",
+      "detail": "Hán-Việt: GIÁ TIỀN • Cấp độ: HSK3 • Ví dụ: 价钱虽然高一点，可是质量确实很好。 (Jià qián suī rán gāo yì diǎn, kě shì zhì liàng què shí hěn hǎo.) — Giá cả tuy rằng cao hơn một chút, nhưng chất lượng thật sự rất tốt."
+    },
+    {
+      "title": "两手",
+      "reading": "liǎng shǒu",
+      "subtitle": "hai tay của một người; hai hướng (của một chiến lược); cả hai khía cạnh, tình huống,...",
+      "detail": "Hán-Việt: LƯỠNG THỦ • Cấp độ: HSK6 • Ví dụ: 守门员可以在他的五米线内用两手接球。 (Shǒu mén yuán kě yǐ zài tā de wǔ mǐ xiàn nèi yòng liǎng shǒu jiē qiú.) — Người chơi có thể lấy thẻ nằm ở cả hai bên."
+    },
+    {
+      "title": "冻结",
+      "reading": "dòng jié",
+      "subtitle": "đóng băng (nước, v.v.); (nghĩa bóng) đóng băng (tài sản, giá cả, v.v.)",
+      "detail": "Hán-Việt: ĐỐNG KẾT • Cấp độ: HSK6 • Ví dụ: 人们冻结和逃避，因为我们正在使用恐惧。 (Rén men dòng jié hé táo bì, yīn wèi wǒ men zhèng zài shǐ yòng kǒng jù.) — Mọi người đang thấy sợ và sắp bỏ chạy bởi vì chúng ta đang dùng sự sợ hãi."
+    },
+    {
+      "title": "出息",
+      "reading": "chū xi",
+      "subtitle": "triển vọng tương lai; lợi nhuận; trưởng thành",
+      "detail": "Hán-Việt: XUẤT TỨC • Cấp độ: HSK6 • Ví dụ: 师傅见他有出息，愿意特别拉扯他一把。 (Shī fù jiàn tā yǒu chū xī, yuàn yì tè bié lā chě tā yī bǎ.) — sư phụ thấy anh ấy có triển vọng, nên đã đặc biệt nâng đỡ anh ta."
+    },
+    {
+      "title": "出路",
+      "reading": "chū lù",
+      "subtitle": "lối thoát (nghĩa đen và bóng); cơ hội thăng tiến; một con đường phía trước; lối ra (cho sản phẩm)",
+      "detail": "Hán-Việt: XUẤT LỘ • Cấp độ: HSK6 • Ví dụ: 在大森林里迷失方向，很难找到出路。 (Zài dà sēn lín lǐ mí shī fāng xiàng, hěn nán zhǎo dào chū lù.) — giữa chốn rừng sâu mà lạc mất phương hướng thì khó tìm được đường ra."
+    },
+    {
+      "title": "利润",
+      "reading": "lì rùn",
+      "subtitle": "lợi nhuận",
+      "detail": "Hán-Việt: LỢI NHUẬN • Cấp độ: HSK5 • Ví dụ: 实现产值、利润和财政收入同步增长。 (Shí xiàn chǎn zhí, lì rùn hé cái zhèng shōu rù tóng bù zēng zhǎng.) — thực hiện tăng giá trị sản lượng, lợi nhuận và thu nhập phải đồng bộ."
+    },
+    {
+      "title": "名牌",
+      "reading": "míng pái",
+      "subtitle": "thương hiệu nổi tiếng; bảng tên; thẻ tên",
+      "detail": "Hán-Việt: DANH BÀI • Cấp độ: HSK5 • Ví dụ: 当时，消费者常用高价国际名牌矿泉水。 (Dāng shí, xiāo fèi zhě cháng yòng gāo jià guó jì míng pái kuàng quán shuǐ.) — Trong khi đó, người tiêu dùng thường phải sử dụng các loại nước khoáng nhập khẩu có giá thành rất cao."
+    },
+    {
+      "title": "品",
+      "reading": "pǐn",
+      "subtitle": "(hình thức kết hợp) hàng hóa; sản phẩm; hàng; (hình thức kết hợp) cấp; hạng; loại; kiểu; dạng",
+      "detail": "Hán-Việt: PHẨM • Cấp độ: HSK5 • Ví dụ: 我认为这部电影是那个演员最好的作品。 (Wǒ rèn wéi zhè bù diàn yǐng shì nà ge yǎn yuán zuì hǎo de zuò pǐn.) — Tôi thấy bộ phim này là bộ phim hay nhất của diễn viên đó."
+    },
+    {
+      "title": "品牌",
+      "reading": "pǐn pái",
+      "subtitle": "tên thương hiệu; nhãn hiệu",
+      "detail": "Hán-Việt: PHẨM BÀI • Cấp độ: HSK6 • Ví dụ: 宜山水泥品牌连续多年荣获“金龙”奖。 (Yí shān shuǐ ní pǐn pái lián xù duō nián róng huò“ jīn lóng” jiǎng.) — \"Xi măng Nghi Sơn nhiều năm liền được trao giải thưởng \"\"Rồng Vàng\"\"\""
+    },
+    {
+      "title": "品质",
+      "reading": "pǐn zhì",
+      "subtitle": "tính cách; chất lượng vốn có (của một người); chất lượng (của sản phẩm hoặc dịch vụ, hoặc như trong \"chất lượn…",
+      "detail": "Hán-Việt: PHẨM CHẤT • Cấp độ: HSK6 • Ví dụ: 但是,国内企业则难以满足产品质量标准。 (Dàn shì, guó nèi qǐ yè zé nán yǐ mǎn zú chǎn pǐn zhì liàng biāo zhǔn.) — Tuy nhiên, các doanh nghiệp nội địa lại rất khó đáp ứng được các tiêu chuẩn, quy chuẩn chất lượng sản phẩm."
+    },
+    {
+      "title": "售货员",
+      "reading": "shòu huò yuán",
+      "subtitle": "nhân viên bán hàng",
+      "detail": "Hán-Việt: THỤ HÓA VIÊN • Cấp độ: HSK4 • Ví dụ: 售货员：我看啊，还是唐装穿的机会多。 (Shòu huò yuán: wǒ kàn a, hái shì táng zhuāng chuān de jī huì duō.) — Nhân viên bán hàng: Theo tôi thấy, vẫn là Đường trang mặc được thường hơn."
+    },
+    {
+      "title": "商品",
+      "reading": "shāng pǐn",
+      "subtitle": "hàng hóa; sản phẩm; thương phẩm",
+      "detail": "Hán-Việt: THƯƠNG PHẨM • Cấp độ: HSK5 • Ví dụ: 展销会上的商品林林总总，不下数万种。 (Zhǎn xiāo huì shàng de shāng pǐn lín lín zǒng zǒng, bù xià shù wàn zhǒng.) — sản phẩm bày bán ở hội triển lãm nhiều vô số, không dưới mười ngàn loại."
+    },
+    {
+      "title": "商城",
+      "reading": "shāng chéng",
+      "subtitle": "trung tâm mua sắm; cửa hàng bách hóa",
+      "detail": "Hán-Việt: THƯƠNG THÀNH • Cấp độ: HSK6 • Ví dụ: 收费制度为免费（有商城系统，参见网络游戏免费模式）。 (Shōu fèi zhì dù wèi miǎn fèi( yǒu shāng chéng xì tǒng, cān jiàn wǎng luò yóu xì miǎn fèi mó shì).) — Việc phân phối lại cũng miễn phí (tất nhiên là tuân theo điều khoản phân phối của giấy phép GPL)."
+    },
+    {
+      "title": "商场",
+      "reading": "shāng chǎng",
+      "subtitle": "trung tâm mua sắm; trung tâm thương mại; cửa hàng bách hóa",
+      "detail": "Hán-Việt: THƯƠNG TRƯỜNG • Cấp độ: HSK1 • Ví dụ: 购物商场肯定很挤。你应该在网上购物。 (Gòu wù shāng chǎng kěn dìng hěn jǐ. nǐ yīng gāi zài wǎng shàng gòu wù.) — Tại khu mua sắm sẽ đông người lắm. Bạn nên mua sắm trên mạng."
+    },
+    {
+      "title": "商店",
+      "reading": "shāng diàn",
+      "subtitle": "cửa hàng; tiệm",
+      "detail": "Hán-Việt: THƯƠNG ĐIẾM • Cấp độ: HSK1 • Ví dụ: 小明：我想想啊，我们去商店转转好吗？ (Xiǎo míng: wǒ xiǎng xiǎng a, wǒ men qù shāng diàn zhuǎn zhuǎn hǎo ma?) — Tiểu Minh: Mình suy nghĩ thử, chúng ta đi dạo cửa hàng được không?"
+    },
+    {
+      "title": "嗯",
+      "reading": "en",
+      "subtitle": "thán từ biểu thị sự tán thành, đánh giá cao hoặc đồng ý",
+      "detail": "Hán-Việt: ÂN • Cấp độ: HSK6 • Ví dụ: 嗯，首先，我责怪女王，因为它很有趣。 (Ń, shǒu xiān, wǒ zé guài nǚ wáng, yīn wèi tā hěn yǒu qù.) — Ừm, đầu tiên, tôi trách Nữ hoàng vì điều đó thật buồn cười."
+    },
+    {
+      "title": "型号",
+      "reading": "xíng hào",
+      "subtitle": "mẫu (phiên bản cụ thể của một sản phẩm sản xuất); loại (quy cách sản phẩm về màu sắc, kích thước v.v.)",
+      "detail": "Hán-Việt: HÌNH HÀO • Cấp độ: HSK4 • Ví dụ: 历史的丰碑这种型号的战斗机已经退役了。 (Lì shǐ de fēng bēi zhè zhǒng xíng hào de zhàn dòu jī yǐ jīng tuì yì le.) — tấm bia lịch sử to lớn máy bay chiến đấu loại này đã không sử dụng từ lâu rồi."
+    },
+    {
+      "title": "套餐",
+      "reading": "tào cān",
+      "subtitle": "bữa ăn set; (ví von) gói sản phẩm hoặc dịch vụ (ví dụ: cho gói cước điện thoại)",
+      "detail": "Hán-Việt: SÁO XAN • Cấp độ: HSK4"
+    },
+    {
+      "title": "好处",
+      "reading": "hǎo chu",
+      "subtitle": "lợi ích; ưu điểm; công dụng; lợi nhuận; lợi ích; cũng đọc là hǎo chù",
+      "detail": "Hán-Việt: HẢO XỨ • Cấp độ: HSK4 • Ví dụ: 我给你带了多一点鸟鸣，这对你很有好处。 (Wǒ gěi nǐ dài le duō yì diǎn niǎo míng, zhè duì nǐ hěn yǒu hǎo chù.) — Tôi gửi đến các bạn một đoạn tiếng chim hót, sẽ rất tốt cho bạn."
+    },
+    {
+      "title": "媒体",
+      "reading": "méi tǐ",
+      "subtitle": "truyền thông, đặc biệt là truyền thông tin tức",
+      "detail": "Hán-Việt: MÔI THỂ • Cấp độ: HSK6 • Ví dụ: 我们邀请了所有人而且没有媒体来报道。 (Wǒ men yāo qǐng le suǒ yǒu rén ér qiě méi yǒu méi tǐ lái bào dào.) — và chúng tôi đã mời mọi người, và không có ai đến từ phía nhà báo."
+    },
+    {
+      "title": "宣传",
+      "reading": "xuān chuán",
+      "subtitle": "truyền bá; quảng cáo; tuyên truyền",
+      "detail": "Hán-Việt: TUYÊN TRUYỀN • Cấp độ: HSK5 • Ví dụ: 本版诗文，照片均由运动会宣传组供稿。 (Běn bǎn shī wén, zhào piān jūn yóu yùn dòng huì xuān chuán zǔ gōng gǎo.) — bản in thơ, ảnh đều do tổ tuyên truyền hội thể thao đưa bản thảo."
+    },
+    {
+      "title": "工艺品",
+      "reading": "gōng yì pǐn",
+      "subtitle": "đồ thủ công; sản phẩm thủ công",
+      "detail": "Hán-Việt: CÔNG NGHỆ PHẨM • Cấp độ: HSK6 • Ví dụ: 今天已经着重生产各种各样出口工艺品。 (Jīn tiān yǐ jīng zhuó zhòng shēng chǎn gè zhǒng gè yàng chū kǒu gōng yì pǐn.) — \"Nay chúng tôi hướng đến xuất khẩu các mặt hàng thủ công mỹ nghệ. \"\"\""
+    },
+    {
+      "title": "平面",
+      "reading": "píng miàn",
+      "subtitle": "mặt phẳng (bề mặt phẳng); phương tiện truyền thông in ấn",
+      "detail": "Hán-Việt: BÌNH DIỆN • Cấp độ: HSK6 • Ví dụ: 当冰雪融化时，海平面上升了六米。 (Dāng bīng xuě róng huà shí, hǎi píng miàn shàng shēng le liù mǐ.) — Khi tảng băng đó tan chảy, mực nước biển dâng lên khoảng sáu mét"
+    },
+    {
+      "title": "店",
+      "reading": "diàn",
+      "subtitle": "quán trọ; khách sạn kiểu cũ (LT:家 (jiā)); (hình thức kết hợp) cửa hàng; tiệm",
+      "detail": "Hán-Việt: ĐIẾM • Cấp độ: HSK2 • Ví dụ: 像你在你的牢房里经营一家理发店一样。 (Xiàng nǐ zài nǐ de láo fáng lǐ jīng yíng yī jiā lǐ fà diàn yī yàng.) — Cũng có những cách làm ra tiền hơi bất hợp pháp, như là việc bạn mở một tiệm hớt tóc ở ngoài phòng giam."
+    },
+    {
+      "title": "广告",
+      "reading": "guǎng gào",
+      "subtitle": "quảng cáo; mục quảng cáo",
+      "detail": "Hán-Việt: QUẢNG CÁO • Cấp độ: HSK4 • Ví dụ: 广告越来越多了，电视台就是想多赚钱。 (Guǎng gào yuè lái yuè duō le, diàn shì tái jiù shì xiǎng duō zhuàn qián.) — Quảng cáo ngày càng nhiều, đài truyền hình luôn muốn kiếm nhiều tiền mà."
+    },
+    {
+      "title": "快递",
+      "reading": "kuài dì",
+      "subtitle": "chuyển phát nhanh",
+      "detail": "Hán-Việt: KHOÁI ĐỆ • Cấp độ: HSK4 • Ví dụ: 这些可能是快递服务或有线电视人员，只是看看是否的提交是否已经到位。 (Zhè xiē kě néng shì kuài dì fú wù huò yǒu xiàn diàn shì rén yuán, zhǐ shì kàn kàn shì fǒu de tí jiāo shì fǒu yǐ jīng dào wèi.) — Các công ty này có thể là dịch vụ chuyển phát nhanh hay dịch vụ cáp điện thoại chẳng hạn, chỉ để chắc rằng những thiết bị AED được gửi thông tin về vẫn còn ở chỗ đó."
+    },
+    {
+      "title": "应聘",
+      "reading": "yìng pìn",
+      "subtitle": "chấp nhận lời mời làm việc; ứng tuyển vào vị trí đã quảng cáo",
+      "detail": "Hán-Việt: ỨNG SÍNH • Cấp độ: HSK5 • Ví dụ: 于是，第二天男人去应聘，结果被顺利录取。 (Yú shì, dì èr tiān nán rén qù yìng pìn, jié guǒ bèi shùn lì lù qǔ.) — Vì thế, hôm sau chàng trai đi nộp đơn, kết quả được tuyển."
+    },
+    {
+      "title": "成品",
+      "reading": "chéng pǐn",
+      "subtitle": "hàng hoá hoàn chỉnh; sản phẩm hoàn chỉnh",
+      "detail": "Hán-Việt: THÀNH PHẨM • Cấp độ: HSK6 • Ví dụ: 成品在变压器实验室通过先进设备测试鉴定。 (Chéng pǐn zài biàn yā qì shí yàn shì tōng guò xiān jìn shè bèi cè shì jiàn dìng.) — Các sản phẩm được kiểm tra và đánh giá chất lượng trong phòng thử nghiệm máy biến áp trên các thiết bị tiên tiến."
+    },
+    {
+      "title": "战略",
+      "reading": "zhàn lüè",
+      "subtitle": "chiến lược",
+      "detail": "Hán-Việt: CHIẾN LƯỢC • Cấp độ: HSK6 • Ví dụ: 裴洪福说：“国家正面临两大战略任务。 (Péi hóng fú shuō:“ guó jiā zhèng miàn lín liǎng dà zhàn lüè rèn wù.) — \"Đại sứ cho biết:\"\"Đất nước đang đứng trước 2 nhiệm vụ rất lớn, mang tính chiến lược.\""
+    },
+    {
+      "title": "打折",
+      "reading": "dǎ zhé",
+      "subtitle": "giảm giá",
+      "detail": "Hán-Việt: ĐẢ CHIẾT • Cấp độ: HSK4 • Ví dụ: 售货员:这条裤子是特价的，不能再打折了。 (Shòu huò yuán: zhè tiáo kù zi shì tè jià de, bù néng zài dǎ zhé le.) — Nhân viên bán hàng: Cái quần là giá đặc biệt rồi, không thể giảm giá nữa đâu."
+    },
+    {
+      "title": "打量",
+      "reading": "dǎ liang",
+      "subtitle": "đánh giá ai đó; nhìn ai đó từ trên xuống dưới; đo lường",
+      "detail": "Hán-Việt: ĐẢ LƯỢNG • Cấp độ: HSK6 • Ví dụ: 门卫上下打量着那个陌生人。 (Mén wèi shàng xià dǎ liàng zhe nà ge mò shēng rén.) — Người gác cổng quan sát người lạ mặt kia từ trên xuống dưới."
+    },
+    {
+      "title": "拳头",
+      "reading": "quán tou",
+      "subtitle": "nắm đấm; bàn tay siết chặt; sản phẩm cạnh tranh",
+      "detail": "Hán-Việt: QUYỀN ĐẦU • Cấp độ: HSK6 • Ví dụ: 管不住自己的舌头，就容易挨他人的拳头。 (Guǎn bú zhù zì jǐ de shé tou, jiù róng yì āi tā rén de quán tou.) — Quản không được cái lưỡi của mình, thì dễ lĩnh quả đấm (đòn) của người khác."
+    },
+    {
+      "title": "采购",
+      "reading": "cǎi gòu",
+      "subtitle": "mua sắm (cho doanh nghiệp, v.v.); mua hàng",
+      "detail": "Hán-Việt: THÁI CẤU • Cấp độ: HSK6 • Ví dụ: 这也是政府介入多方采购游戏的一个很好的例子。 (Zhè yě shì zhèng fǔ jiè rù duō fāng cǎi gòu yóu xì de yí gè hěn hǎo de lì zi.) — Đây cũng là một ví dụ điển hình khác về việc chính phủ triển khai trò chơi cộng đồng."
+    },
+    {
+      "title": "推销",
+      "reading": "tuī xiāo",
+      "subtitle": "tiếp thị; bán",
+      "detail": "Hán-Việt: THÔI TIÊU • Cấp độ: HSK6 • Ví dụ: 他们试图推销肥皂一样健康。没人买。 (Tā men shì tú tuī xiāo féi zào yī yàng jiàn kāng. méi rén mǎi.) — Họ cố rao bán xà phòng trên phương diện sức khoẻ. Chẳng ai mua."
+    },
+    {
+      "title": "收益",
+      "reading": "shōu yì",
+      "subtitle": "thu nhập; lợi nhuận",
+      "detail": "Hán-Việt: THU ÍCH • Cấp độ: HSK6 • Ví dụ: 如果应用科学技术，收益会大得多。 (Rú guǒ yìng yòng kē xué jì shù, shōu yì huì dà dé duō.) — Nếu được đầu tư công nghệ đúng hướng, nghề chăn nuôi chắc chắn sẽ mang lại hiệu quả kinh tế cao hơn rất nhiều"
+    },
+    {
+      "title": "救济",
+      "reading": "jiù jì",
+      "subtitle": "cứu trợ khẩn cấp; giúp đỡ người túng thiếu bằng tiền hoặc hàng hóa",
+      "detail": "Hán-Việt: CỨU TỂ • Cấp độ: HSK6 • Ví dụ: 在如此高压之下，不少学生只能选择靠救济粮生活。 (Zài rú cǐ gāo yā zhī xià, bù shǎo xué shēng zhǐ néng xuǎn zé kào jiù jì liáng shēng huó.) — Dưới áp lực như vậy, không ít sinh viên chỉ có thể lựa chọn sống nhờ vào nguồn lương thực cứu trợ."
+    },
+    {
+      "title": "曝光",
+      "reading": "bào guāng",
+      "subtitle": "phơi sáng (nhiếp ảnh); (bóng) phơi bày (một vụ bê bối); (quảng cáo) sự xuất hiện",
+      "detail": "Hán-Việt: BỘC QUANG • Cấp độ: HSK6 • Ví dụ: 许多大的贪污案件被曝光、调查和起诉。 (Xǔ duō dà de tān wū àn jiàn bèi bào guāng, diào chá hé qǐ sù.) — Điển hình là vụ tiêu cực tại PMU 18, vụ chia chác đất đai cho quan chức ở Đồ Sơn và nhiều địa phương khác."
+    },
+    {
+      "title": "柜台",
+      "reading": "guì tái",
+      "subtitle": "quầy bán hàng; quầy lễ tân; quầy bar",
+      "detail": "Hán-Việt: QUỸ ĐÀI • Cấp độ: HSK5 • Ví dụ: 他们从柜台后面走出来，他们没有穿裤子。 (Tā men cóng guì tái hòu miàn zǒu chū lái, tā men méi yǒu chuān kù zi.) — và anh ta ra khỏi quầy mà không có quần dài trên người."
+    },
+    {
+      "title": "次品",
+      "reading": "cì pǐn",
+      "subtitle": "sản phẩm kém chất lượng; lỗi; hàng loại hai",
+      "detail": "Hán-Việt: THỨ PHẨM • Cấp độ: HSK6 • Ví dụ: 他们也会在每次品尝美食的时候拍摄诱人的照片，发到社交网上和朋友分享。 (Tā men yě huì zài měi cì pǐn cháng měi shí de shí hòu pāi shè yòu rén de zhào piān, fā dào shè jiāo wǎng shàng hé péng yǒu fēn xiǎng.) — Khi mỗi lần thưởng thức món ngon, họ chụp hình khiêu khích, đăng lên mạng xã hội và chia sẻ cùng bạn bè."
+    },
+    {
+      "title": "水产品",
+      "reading": "shuǐ chǎn pǐn",
+      "subtitle": "sản phẩm thủy sản (bao gồm cá, cua, rong biển v.v.)",
+      "detail": "Hán-Việt: THỦY SẢN PHẨM • Cấp độ: HSK5 • Ví dụ: 所以去完角质以后一定要马上使用补水产品。 (Suǒ yǐ qù wán jiǎo zhì yǐ hòu yí dìng yào mǎ shàng shǐ yòng bǔ shuǐ chǎn pǐn.) — do đó, sau khi tẩy tế bào chết phải dùng sản phẩm bổ sung nước."
+    },
+    {
+      "title": "决策",
+      "reading": "jué cè",
+      "subtitle": "quyết định chiến lược; ra quyết sách; quyết định chính sách",
+      "detail": "Hán-Việt: QUYẾT SÁCH • Cấp độ: HSK6 • Ví dụ: 这实际上是我们决策过程的很大一部分。 (Zhè shí jì shàng shì wǒ men jué cè guò chéng de hěn dà yī bù fèn.) — Điều này thực sự hình thành nên một phần lớn trong quá trình chúng ta đưa ra quyết định."
+    },
+    {
+      "title": "海报",
+      "reading": "hǎi bào",
+      "subtitle": "áp phích; tờ quảng cáo; thông báo",
+      "detail": "Hán-Việt: HẢI BÁO • Cấp độ: HSK6 • Ví dụ: 第二天，伊朗人开始对自己的海报作出反应。 (Dì èr tiān, yī lǎng rén kāi shǐ duì zì jǐ de hǎi bào zuò chū fǎn yìng.) — Ngày tiếp theo, người Iran bắt đầu hồi âm với áp phích của chính họ."
+    },
+    {
+      "title": "消费",
+      "reading": "xiāo fèi",
+      "subtitle": "tiêu thụ (hàng hóa và dịch vụ, tài nguyên, v.v.)",
+      "detail": "Hán-Việt: TIÊU PHÍ • Cấp độ: HSK5 • Ví dụ: 当时，消费者常用高价国际名牌矿泉水。 (Dāng shí, xiāo fèi zhě cháng yòng gāo jià guó jì míng pái kuàng quán shuǐ.) — Trong khi đó, người tiêu dùng thường phải sử dụng các loại nước khoáng nhập khẩu có giá thành rất cao."
+    },
+    {
+      "title": "消费者",
+      "reading": "xiāo fèi zhě",
+      "subtitle": "người tiêu dùng",
+      "detail": "Hán-Việt: TIÊU PHÍ GIẢ • Cấp độ: HSK5 • Ví dụ: 当时，消费者常用高价国际名牌矿泉水。 (Dāng shí, xiāo fèi zhě cháng yòng gāo jià guó jì míng pái kuàng quán shuǐ.) — Trong khi đó, người tiêu dùng thường phải sử dụng các loại nước khoáng nhập khẩu có giá thành rất cao."
+    },
+    {
+      "title": "渗透",
+      "reading": "shèn tòu",
+      "subtitle": "(nghĩa đen và bóng) thẩm thấu; thấm vào; (sản phẩm, ý tưởng, v.v.) xâm nhập (vào một cộng đồng)",
+      "detail": "Hán-Việt: SẤM THẤU • Cấp độ: HSK6 • Ví dụ: 要警惕超级大国的经济渗透和军事渗透。 (Yào jǐng tì chāo jí dà guó de jīng jì shèn tòu hé jūn shì shèn tòu.) — phải cảnh giác với sự thâm nhập kinh tế và quân sự của các nước siêu cường."
+    },
+    {
+      "title": "涨",
+      "reading": "zhǎng",
+      "subtitle": "tăng (giá cả, sông ngòi)",
+      "detail": "Hán-Việt: TRƯỚNG • Cấp độ: HSK5 • Ví dụ: 因为你的工资涨了，你就把养老金你了。 (Yīn wèi nǐ de gōng zī zhǎng le, nǐ jiù bǎ yǎng lǎo jīn nǐ le.) — Bạn phải trả nhiều hơn để còn nộp vào quỹ lương hưu."
+    },
+    {
+      "title": "潜水",
+      "reading": "qián shuǐ",
+      "subtitle": "lặn; xuống nước; (trong diễn đàn trực tuyến) ẩn mình",
+      "detail": "Hán-Việt: TIỀM THỦY • Cấp độ: HSK6 • Ví dụ: 我忘不了我第一次戴着呼吸器潜水的经历。 (Wǒ wàng bù liǎo wǒ dì yī cì dài zhe hū xī qì qián shuǐ de jīng lì.) — tôi không thể quên lần lặn đầu tiên có mang bình khí nén."
+    },
+    {
+      "title": "炒作",
+      "reading": "chǎo zuò",
+      "subtitle": "quảng cáo rầm rộ; quảng bá (trên truyền thông)",
+      "detail": "Hán-Việt: SAO TÁC • Cấp độ: HSK6 • Ví dụ: 该事件被视为“肮脏”的炒作，旨在打击传统鱼露生产业。 (Gāi shì jiàn bèi shì wéi“ āng zāng” de chǎo zuò, zhǐ zài dǎ jī chuán tǒng yú lù shēng chǎn yè.) — Vụ việc được coi là một “chiến dịch truyền thông “bẩn” nhằm đẩy ngành sản xuất nước mắm truyền thống vào thế khốn khó."
+    },
+    {
+      "title": "牌子",
+      "reading": "pái zi",
+      "subtitle": "biển hiệu; thương hiệu; nhãn hiệu",
+      "detail": "Hán-Việt: BÀI TỬ • Cấp độ: HSK3 • Ví dụ: 他们已经卖完了我喜欢的那个牌子。 (Tā men yǐ jīng mài wán le wǒ xǐ huān de nà ge pái zi.) — Họ đã bán hết nhãn hiệu mà tôi thích."
+    },
+    {
+      "title": "物价",
+      "reading": "wù jià",
+      "subtitle": "giá cả (hàng hóa)",
+      "detail": "Hán-Việt: VẬT GIÁ • Cấp độ: HSK5 • Ví dụ: 调整物价是关乎人民生活的一件大事。 (Tiáo zhěng wù jià shì guān hū rén mín shēng huó de yī jiàn dà shì.) — điều chỉnh vật giá là việc quan trọng có liên quan đến cuộc sống của người dân."
+    },
+    {
+      "title": "物品",
+      "reading": "wù pǐn",
+      "subtitle": "hàng hóa; hàng",
+      "detail": "Hán-Việt: VẬT PHẨM • Cấp độ: HSK6 • Ví dụ: 调度大厅内严禁带入手机或其它娱乐物品。 (Diào dù dà tīng nèi yán jìn dài rù shǒu jī huò qí tā yú lè wù pǐn.) — Cấm mang điện thoại và các thiết bị giải trí vào trong sảnh điều độ."
+    },
+    {
+      "title": "物资",
+      "reading": "wù zī",
+      "subtitle": "hàng hóa; nguồn cung",
+      "detail": "Hán-Việt: VẬT TƯ • Cấp độ: HSK6 • Ví dụ: u.n。想把人和物资运送到这个地区。 (U. n. xiǎng bǎ rén hé wù zī yùn sòng dào zhè ge dì qū.) — Liên Hiệp Quốc muốn nhanh chóng đưa người và hàng hoá tới vùng bị nạn."
+    },
+    {
+      "title": "产品",
+      "reading": "chǎn pǐn",
+      "subtitle": "hàng hóa; sản phẩm; hàng",
+      "detail": "Hán-Việt: SẢN PHẨM • Cấp độ: HSK5 • Ví dụ: 这项新产品为我国工业填补了一项空白。 (Zhè xiàng xīn chǎn pǐn wèi wǒ guó gōng yè tián bǔ le yī xiàng kòng bái.) — những sản phẩm mới này đã bù vào chỗ trống cho nền công nghiệp nước ta."
+    },
+    {
+      "title": "用品",
+      "reading": "yòng pǐn",
+      "subtitle": "đồ dùng; sản phẩm; hàng hóa",
+      "detail": "Hán-Việt: DỤNG PHẨM • Cấp độ: HSK6 • Ví dụ: 御寒用品电话铃声截断了他的话。暑天。 (Yù hán yòng pǐn diàn huà líng shēng jié duàn le tā de huà. shǔ tiān.) — vật dụng chống rét chuông điện thoại đã cắt đứt lời nói chuyện của anh ấy. trời nóng."
+    },
+    {
+      "title": "百货",
+      "reading": "bǎi huò",
+      "subtitle": "hàng hóa tổng hợp",
+      "detail": "Hán-Việt: BÁCH HÓA • Cấp độ: HSK4 • Ví dụ: 林老板用甩卖小百货的方法来兜揽顾客。 (Lín lǎo bǎn yòng shuǎi mài xiǎo bǎi huò de fāng fǎ lái dōu lǎn gù kè.) — ông Lâm bán giảm giá đồ dùng hàng ngày để câu khách."
+    },
+    {
+      "title": "盈利",
+      "reading": "yíng lì",
+      "subtitle": "lợi nhuận; lợi ích; kiếm lời",
+      "detail": "Hán-Việt: DOANH LỢI • Cấp độ: HSK6 • Ví dụ: 对老板而言，盈利是最终目标。 (Duì lǎo bǎn ér yán, yíng lì shì zuì zhōng mù biāo.) — Đối với ông chủ mà nói, lợi nhuận là mục đích cuối cùng."
+    },
+    {
+      "title": "看得起",
+      "reading": "kàn de qǐ",
+      "subtitle": "thể hiện sự tôn trọng; đánh giá cao",
+      "detail": "Hán-Việt: KHÁN ĐẮC KHỞI • Cấp độ: HSK6 • Ví dụ: 当你越来越有能力时，自然会有人看得起你。 (Dāng nǐ yuè lái yuè yǒu néng lì shí, zì rán huì yǒu rén kàn de qǐ nǐ.) — Khi bạn ngày càng có năng lực, tự nhiên sẽ có người tôn trọng bạn."
+    },
+    {
+      "title": "策略",
+      "reading": "cè lüè",
+      "subtitle": "chiến lược; sách lược; khéo léo; tài tình",
+      "detail": "Hán-Việt: SÁCH LƯỢC • Cấp độ: HSK6 • Ví dụ: 因此，我们制定了一些策略和策略来掩盖。 (Yīn cǐ, wǒ men zhì dìng le yī xiē cè lüè hé cè lüè lái yǎn gài.) — Vì vậy, chúng ta đã phát triển một số chiến thuật và chiến lược để che đậy."
+    },
+    {
+      "title": "精品",
+      "reading": "jīng pǐn",
+      "subtitle": "hàng chất lượng; sản phẩm cao cấp; tác phẩm nghệ thuật tinh xảo",
+      "detail": "Hán-Việt: TINH PHẨM • Cấp độ: HSK6 • Ví dụ: 虽然他的作品并不多，但是，每一部都是精品。 (Suī rán tā de zuò pǐn bìng bù duō, dàn shì, měi yī bù dōu shì jīng pǐn.) — Tuy tác phẩm của ông không nhiều, nhưng mỗi bộ phim đều là tác phẩm có giá trị."
+    },
+    {
+      "title": "网上",
+      "reading": "wǎng shàng",
+      "subtitle": "trực tuyến",
+      "detail": "Hán-Việt: VÕNG THƯỢNG • Cấp độ: HSK1 • Ví dụ: 因此，网上犯罪产生的数额是有意义的。 (Yīn cǐ, wǎng shàng fàn zuì chǎn shēng de shù é shì yǒu yì yì de.) — Số lượng tội phạm tiền trực tuyến tạo ra là rất đáng kể."
+    },
+    {
+      "title": "考核",
+      "reading": "kǎo hé",
+      "subtitle": "kiểm tra; kiểm duyệt; đánh giá",
+      "detail": "Hán-Việt: KHẢO HẠCH • Cấp độ: HSK6 • Ví dụ: 教师要进行严格的考核，绝对不允许“滥竽充数”。 (Jiào shī yào jìn xíng yán gé de kǎo hé, jué duì bù yǔn xǔ“ làn yú chōng shù”.) — Giáo viên sắp tiến hành kiểm tra đánh giá nghiêm khắc, tuyệt đối không chấp nhận “lập lờ đánh lận con đen ”."
+    },
+    {
+      "title": "铺",
+      "reading": "pù",
+      "subtitle": "giường ván; nơi để ngủ; cửa hàng",
+      "detail": "Hán-Việt: PHỐ • Cấp độ: HSK6 • Ví dụ: 当我这是卖破旧电视假手表的杂货铺呢？ (Dāng wǒ zhè shì mài pò jiù diàn shì jiǎ shǒu biǎo de zá huò pù ne?) — Anh nghĩ chỗ này là nơi bán TV và đồng hồ giả sao?"
+    },
+    {
+      "title": "制成",
+      "reading": "zhì chéng",
+      "subtitle": "sản xuất; chế tạo (một sản phẩm)",
+      "detail": "Hán-Việt: CHẾ THÀNH • Cấp độ: HSK5 • Ví dụ: 羽叶福禄桐根制成的活血养脑胶囊。 (Yǔ yè fú lù tóng gēn zhì chéng de huó xuè yǎng nǎo jiāo náng.) — Quy trình ép vỉ viên nhộng hoạt huyết dưỡng não được chiết xuất từ củ đinh lăng."
+    },
+    {
+      "title": "规定",
+      "reading": "guī dìng",
+      "subtitle": "quy định; chỉ định; kê đơn; ấn định (giá cả); đặt (chỉ tiêu); quy tắc; quy định; điều khoản; sự quy định",
+      "detail": "Hán-Việt: QUY ĐỊNH • Cấp độ: HSK4 • Ví dụ: h)依本法及公司章程规定之其他权益。 (H) yī běn fǎ jí gōng sī zhāng chéng guī dìng zhī qí tā quán益.) — h) Các quyền khác theo quy định của Luật này và Điều lệ công ty."
+    },
+    {
+      "title": "评估",
+      "reading": "píng gū",
+      "subtitle": "đánh giá; sự đánh giá; ước lượng",
+      "detail": "Hán-Việt: BÌNH CỔ • Cấp độ: HSK6 • Ví dụ: 在开发过程中，评估项目在项目的最后。 (Zài kāi fā guò chéng zhōng, píng gū xiàng mù zài xiàng mù dì zuì hòu.) — Trong phát triển, người ta thẩm định ở các bước cuối của dự án."
+    },
+    {
+      "title": "评价",
+      "reading": "píng jià",
+      "subtitle": "đánh giá",
+      "detail": "Hán-Việt: BÌNH GIÁ • Cấp độ: HSK5 • Ví dụ: 丹麦驻越大使劳尔森对此予以高度评价。 (Dān mài zhù yuè dà shǐ láo ěr sēn duì cǐ yǔ yǐ gāo dù píng jià.) — Đại sứ Đan Mạch tại Việt Nam, bà Charlotte Laursen, đánh giá cao sự chủ động hội nhập quốc tế của Việt Nam."
+    },
+    {
+      "title": "赞赏",
+      "reading": "zàn shǎng",
+      "subtitle": "ngưỡng mộ; khen ngợi; đánh giá cao",
+      "detail": "Hán-Việt: TÁN THƯỞNG • Cấp độ: HSK4 • Ví dụ: 首先我赞赏你的模型知识。印象深刻。 (Shǒu xiān wǒ zàn shǎng nǐ de mó xíng zhī shí. yìn xiàng shēn kè.) — Tôi muốn khen ngợi sự am hiểu về người mẫu của các bạn. Rất là ấn tượng."
+    },
+    {
+      "title": "豆制品",
+      "reading": "dòu zhì pǐn",
+      "subtitle": "sản phẩm làm từ đậu; sản phẩm đậu nành",
+      "detail": "Hán-Việt: ĐẬU CHẾ PHẨM • Cấp độ: HSK5"
+    },
+    {
+      "title": "货",
+      "reading": "huò",
+      "subtitle": "hàng hóa; tiền bạc",
+      "detail": "Hán-Việt: HÓA • Cấp độ: HSK4 • Ví dụ: 他不禁自言自语说：“此奇货可居也”。 (Tā bù jīn zì yán zì yǔ shuō:“ cǐ qí huò kě jū yě”.) — Ông ta không nén nổi lẩm bẩm: “Thử ký hoá khả cư dã ”."
+    },
+    {
+      "title": "账户",
+      "reading": "zhàng hù",
+      "subtitle": "tài khoản ngân hàng; tài khoản trực tuyến",
+      "detail": "Hán-Việt: TRƯỚNG HỘ • Cấp độ: HSK5 • Ví dụ: 您确定要删除账户 “% 1” 吗 ？ (Nín què dìng yào shān chú zhàng hù“% 1” ma?) — Bạn có chắc muốn xoá tài khoản «% 1 » không?"
+    },
+    {
+      "title": "购物",
+      "reading": "gòu wù",
+      "subtitle": "mua sắm",
+      "detail": "Hán-Việt: CẤU VẬT • Cấp độ: HSK4 • Ví dụ: 什么意思？你不是说我们一起去购物吗？ (Shén me yì si? nǐ bú shì shuō wǒ men yì qǐ qù gòu wù ma?) — Bạn muốn nói gì? Tôi nghĩ là bạn đã nói chúng ta sẽ đi mua sắm."
+    },
+    {
+      "title": "走漏",
+      "reading": "zǒu lòu",
+      "subtitle": "rò rỉ (thông tin, bí mật,...); buôn lậu và trốn thuế; bị tổn thất (mất mát hàng hóa do trộm cắp,...)",
+      "detail": "Hán-Việt: TẨU LẬU • Cấp độ: HSK6"
+    },
+    {
+      "title": "超市",
+      "reading": "chāo shì",
+      "subtitle": "siêu thị (viết tắt của 超级市场 (chāo jí shì chǎng))",
+      "detail": "Hán-Việt: SIÊU THỊ • Cấp độ: HSK3 • Ví dụ: 杰夫，我要去超市，你想和我一起去吗？ (Jié fū, wǒ yào qù chāo shì, nǐ xiǎng hé wǒ yì qǐ qù ma?) — Jeff, tôi sắp đi siêu thị. Bạn muốn đi với tôi không?"
+    },
+    {
+      "title": "通信",
+      "reading": "tōng xìn",
+      "subtitle": "trao đổi thư từ; giao tiếp; truyền thông",
+      "detail": "Hán-Việt: THÔNG TÍN • Cấp độ: HSK3 • Ví dụ: 无线通信已经成为电力和水的实用工具。 (Wú xiàn tōng xìn yǐ jīng chéng wéi diàn lì hé shuǐ de shí yòng gōng jù.) — Và giao tiếp không dây trở thành một công cụ như điện và nước vậy."
+    },
+    {
+      "title": "通讯",
+      "reading": "tōng xùn",
+      "subtitle": "truyền thông; tin tức; phóng sự",
+      "detail": "Hán-Việt: THÔNG TẤN • Cấp độ: HSK5 • Ví dụ: 这篇通讯写得很乏味，吸引不了读者。 (Zhè piān tōng xùn xiě dé hěn fá wèi, xī yǐn bù liǎo dú zhě.) — Thông tin này viết nhạt nhẽo quá, chẳng hấp dẫn được người đọc."
+    },
+    {
+      "title": "通货",
+      "reading": "tōng huò",
+      "subtitle": "tiền tệ; (cũ) trao đổi hàng hóa",
+      "detail": "Hán-Việt: THÔNG HÓA • Cấp độ: HSK6 • Ví dụ: 宏观经济稳定，通货膨胀抑制在低水平。 (Hóng guān jīng jì wěn dìng, tōng huò péng zhàng yì zhì zài dī shuǐ píng.) — Kinh tế vĩ mô ổn định, lạm phát được kiểm soát ở mức thấp."
+    },
+    {
+      "title": "通道",
+      "reading": "tōng dào",
+      "subtitle": "kênh (truyền thông); đường thông; hành lang",
+      "detail": "Hán-Việt: THÔNG ĐẠO • Cấp độ: HSK6 • Ví dụ: 这是从原始图像选中通道的直方图绘图 。 (Zhè shì cóng yuán shǐ tú xiàng xuǎn zhōng tōng dào de zhí fāng tú huì tú.) — Đây là bản vẽ biểu đồ tần xuất của kênh được chọn từ ảnh gốc"
+    },
+    {
+      "title": "连锁",
+      "reading": "lián suǒ",
+      "subtitle": "liên kết; được kết nối; chuỗi (cửa hàng v.v.)",
+      "detail": "Hán-Việt: LIÊN TỎA • Cấp độ: HSK6 • Ví dụ: 当然，我们可以找到快餐连锁店。 (Dāng rán, wǒ men kě yǐ zhǎo dào kuài cān lián suǒ diàn.) — Và chắc chắn rằng chúng ta có thể tìm thấy chuỗi cửa hàng thức ăn nhanh."
+    },
+    {
+      "title": "游客",
+      "reading": "yóu kè",
+      "subtitle": "khách du lịch; du khách; (trò chơi trực tuyến) người chơi khách",
+      "detail": "Hán-Việt: DU KHÁCH • Cấp độ: HSK2 • Ví dụ: 事实上，他们中的大多数是随机的游客。 (Shì shí shàng, tā men zhōng de dà duō shù shì suí jī de yóu kè.) — Thực ra, hầu hết chúng đều được chụp bởi những du khách tình cờ đi ngang qua"
+    },
+    {
+      "title": "重视",
+      "reading": "zhòng shì",
+      "subtitle": "coi trọng; đánh giá cao",
+      "detail": "Hán-Việt: TRỌNG THỊ • Cấp độ: HSK4 • Ví dụ: 但他们看重的是乐趣。他们重视创造力。 (Dàn tā men kàn zhòng de shì lè qù. tā men zhòng shì chuàng zào lì.) — Nhưng họ đánh giá cao những cái giống như là niềm vui. Và họ đánh giá cao sự sáng tạo."
+    },
+    {
+      "title": "销售",
+      "reading": "xiāo shòu",
+      "subtitle": "bán; tiếp thị; bán hàng (đại diện, hợp đồng v.v.)",
+      "detail": "Hán-Việt: TIÊU THỤ • Cấp độ: HSK5 • Ví dụ: 他们扮演的角色是真正伟大的销售人员。 (Tā men bàn yǎn de jué sè shì zhēn zhèng wěi dà de xiāo shòu rén yuán.) — Và minh hoạ những hình mẫu chính là những nhà bán hàng vĩ đại."
+    },
+    {
+      "title": "鉴定",
+      "reading": "jiàn dìng",
+      "subtitle": "giám định; nhận dạng; đánh giá",
+      "detail": "Hán-Việt: GIÁM ĐỊNH • Cấp độ: HSK6 • Ví dụ: 成品在变压器实验室通过先进设备测试鉴定。 (Chéng pǐn zài biàn yā qì shí yàn shì tōng guò xiān jìn shè bèi cè shì jiàn dìng.) — Các sản phẩm được kiểm tra và đánh giá chất lượng trong phòng thử nghiệm máy biến áp trên các thiết bị tiên tiến."
+    },
+    {
+      "title": "开设",
+      "reading": "kāi shè",
+      "subtitle": "cung cấp (hàng hóa hoặc dịch vụ); mở (kinh doanh, v.v.)",
+      "detail": "Hán-Việt: KHAI THIẾT • Cấp độ: HSK6 • Ví dụ: 学校开设了学生食堂，以方便学生就餐。 (Xué xiào kāi shè le xué shēng shí táng, yǐ fāng biàn xué shēng jiù cān.) — trường học mở căn tin để tiện cho học sinh ăn uống."
+    },
+    {
+      "title": "关闭",
+      "reading": "guān bì",
+      "subtitle": "đóng; khép (cửa sổ, v.v.); (cửa hàng, trường học, v.v.) đóng cửa",
+      "detail": "Hán-Việt: QUAN BẾ • Cấp độ: HSK5 • Ví dụ: 电极现在关闭了，你可以看到她有震颤。 (Diàn jí xiàn zài guān bì le, nǐ kě yǐ kàn dào tā yǒu zhèn chàn.) — Bây giờ điện đã được tắt, chúng ta có thể thấy bà run rẩy."
+    },
+    {
+      "title": "降价",
+      "reading": "jiàng jià",
+      "subtitle": "giảm giá; làm giảm giá; trở nên rẻ hơn",
+      "detail": "Hán-Việt: GIÁNG GIÁ • Cấp độ: HSK4 • Ví dụ: 于是，壁纸也要跟着降价。 (Yú shì, bì zhǐ yě yào gēn zhe jiàng jià.) — Tín dụng thứ cấp cũng giảm lãi suất theo."
+    },
+    {
+      "title": "颗粒",
+      "reading": "kē lì",
+      "subtitle": "nhân; hạt nhỏ; dạng hạt (đường, sản phẩm hoá học)",
+      "detail": "Hán-Việt: KHỎA LẠP • Cấp độ: HSK6 • Ví dụ: 黄豆则是熟了以后颗粒小，微呈黄色的品种。 (Huáng dòu zé shì shú le yǐ hòu kē lì xiǎo, wēi chéng huáng sè de pǐn zhǒng.) — Đậu tương cũng phải là đậu tương leo, khi chín hạt vẫn nhỏ và có màu vàng nhạt."
+    },
+    {
+      "title": "3C",
+      "reading": "sān C",
+      "subtitle": "máy tính, truyền thông và điện tử tiêu dùng",
+      "detail": "máy tính, truyền thông và điện tử tiêu dùng; Chứng nhận Bắt buộc của Trung Quốc (CCC)"
+    },
+    {
+      "title": "BM",
+      "reading": "B M",
+      "subtitle": "Brandy Melville, thương hiệu thời trang nổi tiếng với quần áo nhắm tới phụ nữ trẻ rất gầy",
+      "detail": "Brandy Melville, thương hiệu thời trang nổi tiếng với quần áo nhắm tới phụ nữ trẻ rất gầy; (sử dụng chung) thời trang cho phụ nữ trẻ nhỏ nhắn"
+    },
+    {
+      "title": "IP",
+      "reading": "I P",
+      "subtitle": "sở hữu trí tuệ (ở Trung Quốc, đặc biệt từ 2015, thường dùng trong ngành công nghiệp giải t",
+      "detail": "sở hữu trí tuệ (ở Trung Quốc, đặc biệt từ 2015, thường dùng trong ngành công nghiệp giải trí cho tác phẩm sáng tạo được sử dụng làm cơ sở cho sản phẩm mới, như manga được chuyển thể thành phim truyền hình, hoặc hình ảnh nhân vật hoạt hình x"
+    },
+    {
+      "title": "IP剧",
+      "reading": "I P jù",
+      "subtitle": "chuyển thể màn ảnh (phim truyền hình hoặc điện ảnh dựa trên tiểu thuyết trực tuyến hoặc tr",
+      "detail": "chuyển thể màn ảnh (phim truyền hình hoặc điện ảnh dựa trên tiểu thuyết trực tuyến hoặc trò chơi điện tử, v.v.)"
+    },
+    {
+      "title": "PO",
+      "reading": "pō",
+      "subtitle": "(Đài Loan) (thông tục) đăng (trực tuyến)",
+      "detail": "(Đài Loan) (thông tục) đăng (trực tuyến); cũng đọc là pōu"
+    },
+    {
+      "title": "U盾",
+      "reading": "U dùn",
+      "subtitle": "khóa USB dùng làm mã bảo mật trong ngân hàng trực tuyến Trung Quốc",
+      "detail": "khóa USB dùng làm mã bảo mật trong ngân hàng trực tuyến Trung Quốc"
+    },
+    {
+      "title": "一本万利",
+      "reading": "yī běn wàn lì",
+      "subtitle": "vốn nhỏ, lợi nhuận khổng lồ (thành ngữ)",
+      "detail": "vốn nhỏ, lợi nhuận khổng lồ (thành ngữ); đầu tư ít nhưng thu về nhiều"
+    },
+    {
+      "title": "一杯羹",
+      "reading": "yī bēi gēng",
+      "subtitle": "nghĩa đen: một chén canh",
+      "detail": "nghĩa đen: một chén canh; nghĩa bóng: được chia phần lợi nhuận; phần của ai đó trong cuộc chơi"
+    },
+    {
+      "title": "一次性",
+      "reading": "yī cì xìng",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; một lần; một lần duy nhất; sử dụng một lần; dùng một lần (hàng hóa)"
+    },
+    {
+      "title": "一站式",
+      "reading": "yī zhàn shì",
+      "subtitle": "một cửa (dịch vụ, cửa hàng, v.v.)",
+      "detail": "một cửa (dịch vụ, cửa hàng, v.v.)"
+    },
+    {
+      "title": "一言堂",
+      "reading": "yī yán táng",
+      "subtitle": "(biển treo trong cửa hàng) giá cố định – không mặc cả (xưa)",
+      "detail": "(biển treo trong cửa hàng) giá cố định – không mặc cả (xưa); mọi việc do một cá nhân quyết định; cai trị độc đoán; (đối lập với 群言堂 (qún yán táng))"
+    },
+    {
+      "title": "一门式",
+      "reading": "yī mén shì",
+      "subtitle": "một cửa (dịch vụ, cửa hàng, v.v.)",
+      "detail": "một cửa (dịch vụ, cửa hàng, v.v.)"
+    },
+    {
+      "title": "三包",
+      "reading": "sān bāo",
+      "subtitle": "\"dịch vụ ba đảm bảo\": sửa chữa, đổi trả, hoàn tiền",
+      "detail": "\"dịch vụ ba đảm bảo\": sửa chữa, đổi trả, hoàn tiền"
+    },
+    {
+      "title": "三十六计",
+      "reading": "sān shí liù jì",
+      "subtitle": "Ba Mươi Sáu Kế, một tiểu luận Trung Quốc dùng để minh họa một loạt kế sách sử dụng trong c",
+      "detail": "Ba Mươi Sáu Kế, một tiểu luận Trung Quốc dùng để minh họa một loạt kế sách sử dụng trong chính trị, chiến tranh, và trong giao tiếp dân sự; tất cả mưu kế và chiến lược có thể có"
+    },
+    {
+      "title": "三无产品",
+      "reading": "sān wú chǎn pǐn",
+      "subtitle": "sản phẩm thiếu một hoặc nhiều trong ba yêu cầu như giấy phép sản xuất, giấy chứng nhận kiể",
+      "detail": "sản phẩm thiếu một hoặc nhiều trong ba yêu cầu như giấy phép sản xuất, giấy chứng nhận kiểm định, và tên cùng địa chỉ nhà sản xuất"
+    },
+    {
+      "title": "三鹿",
+      "reading": "Sān lù",
+      "subtitle": "Sanlu (thương hiệu)",
+      "detail": "Sanlu (thương hiệu)"
+    },
+    {
+      "title": "三鹿集团",
+      "reading": "Sān lù Jí tuán",
+      "subtitle": "Tập đoàn Sanlu, công ty quốc doanh Trung Quốc về sản phẩm sữa liên quan đến vụ bê bối nhiễ",
+      "detail": "Tập đoàn Sanlu, công ty quốc doanh Trung Quốc về sản phẩm sữa liên quan đến vụ bê bối nhiễm melamine năm 2008"
+    },
+    {
+      "title": "上扬",
+      "reading": "shàng yáng",
+      "subtitle": "(giá cả v.v.) tăng lên",
+      "detail": "(giá cả v.v.) tăng lên"
+    },
+    {
+      "title": "上架",
+      "reading": "shàng jià",
+      "subtitle": "đưa hàng lên kệ",
+      "detail": "đưa hàng lên kệ; (sản phẩm) có sẵn để bán"
+    },
+    {
+      "title": "上缴",
+      "reading": "shàng jiǎo",
+      "subtitle": "chuyển giao (thu nhập, lợi nhuận, v.v.) cho cấp trên",
+      "detail": "chuyển giao (thu nhập, lợi nhuận, v.v.) cho cấp trên"
+    },
+    {
+      "title": "上街",
+      "reading": "shàng jiē",
+      "subtitle": "đi ra đường",
+      "detail": "đi ra đường; đi mua sắm"
+    },
+    {
+      "title": "上镜",
+      "reading": "shàng jìng",
+      "subtitle": "ăn ảnh",
+      "detail": "ăn ảnh; xuất hiện trên phim hoặc trên truyền thông"
+    },
+    {
+      "title": "上门",
+      "reading": "shàng mén",
+      "subtitle": "[HSK4]",
+      "detail": "[HSK4]; ghé thăm; thăm viếng; khóa cửa; (cửa hàng) đóng cửa; đến ở rể, trở thành thành viên của gia đình vợ"
+    },
+    {
+      "title": "上门客",
+      "reading": "shàng mén kè",
+      "subtitle": "khách tại cửa hàng",
+      "detail": "khách tại cửa hàng; khách vãng lai"
+    },
+    {
+      "title": "下单",
+      "reading": "xià dān",
+      "subtitle": "đặt hàng",
+      "detail": "đặt hàng; gọi món; một đơn hàng (hàng hóa)"
+    },
+    {
+      "title": "下挫",
+      "reading": "xià cuò",
+      "subtitle": "(về doanh số, giá cả, v.v.) giảm",
+      "detail": "(về doanh số, giá cả, v.v.) giảm; rớt; suy giảm; sụt giảm"
+    },
+    {
+      "title": "下架",
+      "reading": "xià jià",
+      "subtitle": "gỡ xuống khỏi kệ (ví dụ: sản phẩm bị nhiễm bẩn)",
+      "detail": "gỡ xuống khỏi kệ (ví dụ: sản phẩm bị nhiễm bẩn)"
+    },
+    {
+      "title": "下浮",
+      "reading": "xià fú",
+      "subtitle": "biến động giảm (về giá cả, v.v.)",
+      "detail": "biến động giảm (về giá cả, v.v.)"
+    },
+    {
+      "title": "下线",
+      "reading": "xià xiàn",
+      "subtitle": "rời mạng",
+      "detail": "rời mạng; (sản phẩm) rời dây chuyền sản xuất; tuyến dưới (người cấp dưới trong mô hình kim tự tháp)"
+    },
+    {
+      "title": "下线仪式",
+      "reading": "xià xiàn yí shì",
+      "subtitle": "lễ ra mắt sản phẩm",
+      "detail": "lễ ra mắt sản phẩm"
+    },
+    {
+      "title": "下调",
+      "reading": "xià tiáo",
+      "subtitle": "điều chỉnh giảm",
+      "detail": "điều chỉnh giảm; giảm xuống (giá cả, lương bổng, v.v.)"
+    },
+    {
+      "title": "不以人废言",
+      "reading": "bù yǐ rén fèi yán",
+      "subtitle": "không bỏ lời nói vì người nói (thành ngữ, từ Luận Ngữ)",
+      "detail": "không bỏ lời nói vì người nói (thành ngữ, từ Luận Ngữ); đánh giá dựa trên sự việc thay vì thiên vị giữa các cố vấn"
+    },
+    {
+      "title": "不温不火",
+      "reading": "bù wēn bù huǒ",
+      "subtitle": "(về bán hàng, rating chương trình TV, v.v.) không nóng cũng không lạnh",
+      "detail": "(về bán hàng, rating chương trình TV, v.v.) không nóng cũng không lạnh; vừa phải; bình thường; (về người) điềm tĩnh; không nao núng"
+    },
+    {
+      "title": "不知天高地厚",
+      "reading": "bù zhī tiān gāo dì hòu",
+      "subtitle": "không biết trời cao đất dày",
+      "detail": "không biết trời cao đất dày; đánh giá quá cao khả năng của bản thân"
+    },
+    {
+      "title": "不知轻重",
+      "reading": "bù zhī qīng zhòng",
+      "subtitle": "nghĩa đen: không biết cái gì quan trọng (thành ngữ)",
+      "detail": "nghĩa đen: không biết cái gì quan trọng (thành ngữ); không đánh giá được tầm quan trọng; ngây thơ; không biết ai với ai; không có thứ tự ưu tiên"
+    },
+    {
+      "title": "不自量",
+      "reading": "bù zì liàng",
+      "subtitle": "không tự đánh giá đúng bản thân",
+      "detail": "không tự đánh giá đúng bản thân; đánh giá quá cao khả năng của mình"
+    },
+    {
+      "title": "不自量力",
+      "reading": "bù zì liàng lì",
+      "subtitle": "(thành ngữ) đánh giá quá cao năng lực của mình",
+      "detail": "(thành ngữ) đánh giá quá cao năng lực của mình"
+    },
+    {
+      "title": "不识抬举",
+      "reading": "bù shí tái jǔ",
+      "subtitle": "không biết trân trọng lòng tốt của người khác",
+      "detail": "không biết trân trọng lòng tốt của người khác; không biết cách đánh giá cao sự giúp đỡ"
+    },
+    {
+      "title": "中国传媒大学",
+      "reading": "Zhōng guó Chuán méi Dà xué",
+      "subtitle": "Đại học Truyền thông Trung Quốc (CUC), học viện cao nhất về giáo dục phát thanh, điện ảnh ",
+      "detail": "Đại học Truyền thông Trung Quốc (CUC), học viện cao nhất về giáo dục phát thanh, điện ảnh và truyền hình ở Trung Quốc"
+    },
+    {
+      "title": "中国消费者协会",
+      "reading": "Zhōng guó Xiāo fèi zhě Xié huì",
+      "subtitle": "Hiệp hội Người tiêu dùng Trung Quốc (CCA)",
+      "detail": "Hiệp hội Người tiêu dùng Trung Quốc (CCA)"
+    },
+    {
+      "title": "中国制造2025",
+      "reading": "Zhōng guó Zhì zào èr líng èr wǔ",
+      "subtitle": "Made in China 2025, kế hoạch chiến lược nâng cấp ngành công nghiệp Trung Quốc, đặc biệt tr",
+      "detail": "Made in China 2025, kế hoạch chiến lược nâng cấp ngành công nghiệp Trung Quốc, đặc biệt trong các lĩnh vực công nghệ cao, được Quốc vụ viện Trung Quốc phê duyệt năm 2015"
+    },
+    {
+      "title": "中档",
+      "reading": "zhōng dàng",
+      "subtitle": "phân khúc trung bình (về chất lượng và giá cả)",
+      "detail": "phân khúc trung bình (về chất lượng và giá cả)"
+    },
+    {
+      "title": "中试",
+      "reading": "zhōng shì",
+      "subtitle": "thử nghiệm thí điểm (trong phát triển sản phẩm, v.v.)",
+      "detail": "thử nghiệm thí điểm (trong phát triển sản phẩm, v.v.)"
+    },
+    {
+      "title": "中超",
+      "reading": "zhōng chāo",
+      "subtitle": "siêu thị Trung Quốc",
+      "detail": "siêu thị Trung Quốc"
+    },
+    {
+      "title": "中关村",
+      "reading": "Zhōng guān cūn",
+      "subtitle": "khu Zhongguancun ở Bắc Kinh, nơi có Đại học Bắc Kinh, nổi tiếng với các cửa hàng điện tử v",
+      "detail": "khu Zhongguancun ở Bắc Kinh, nơi có Đại học Bắc Kinh, nổi tiếng với các cửa hàng điện tử và hiệu sách"
+    },
+    {
+      "title": "串流",
+      "reading": "chuàn liú",
+      "subtitle": "phát trực tuyến (online)",
+      "detail": "phát trực tuyến (online)"
+    },
+    {
+      "title": "主品牌",
+      "reading": "zhǔ pǐn pái",
+      "subtitle": "thương hiệu ô (tiếp thị)",
+      "detail": "thương hiệu ô (tiếp thị)"
+    },
+    {
+      "title": "主打",
+      "reading": "zhǔ dǎ",
+      "subtitle": "chính",
+      "detail": "chính; chủ yếu; sản phẩm chủ lực; bài hát chủ đề; chuyên về; ưu tiên; tập trung chủ yếu vào"
+    },
+    {
+      "title": "主打品牌",
+      "reading": "zhǔ dǎ pǐn pái",
+      "subtitle": "thương hiệu chủ lực",
+      "detail": "thương hiệu chủ lực"
+    },
+    {
+      "title": "主播",
+      "reading": "zhǔ bō",
+      "subtitle": "người dẫn tin tức",
+      "detail": "người dẫn tin tức; dẫn chương trình; phát trực tuyến (Internet)"
+    },
+    {
+      "title": "主销",
+      "reading": "zhǔ xiāo",
+      "subtitle": "trục chính (bộ phận xe cộ)",
+      "detail": "trục chính (bộ phận xe cộ); tập trung nỗ lực tiếp thị vào (một khu vực, sản phẩm, v.v.)"
+    },
+    {
+      "title": "乳品",
+      "reading": "rǔ pǐn",
+      "subtitle": "sản phẩm từ sữa",
+      "detail": "sản phẩm từ sữa"
+    },
+    {
+      "title": "五金店",
+      "reading": "wǔ jīn diàn",
+      "subtitle": "cửa hàng dụng cụ kim loại",
+      "detail": "cửa hàng dụng cụ kim loại; cửa hàng dụng cụ sắt"
+    },
+    {
+      "title": "五金店铺",
+      "reading": "wǔ jīn diàn pù",
+      "subtitle": "cửa hàng kim khí",
+      "detail": "cửa hàng kim khí"
+    },
+    {
+      "title": "亚瑟士",
+      "reading": "Yà sè shì",
+      "subtitle": "ASICS (thương hiệu giày của Nhật)",
+      "detail": "ASICS (thương hiệu giày của Nhật)"
+    },
+    {
+      "title": "交通",
+      "reading": "jiāo tōng",
+      "subtitle": "[HSK4]",
+      "detail": "[HSK4]; kết nối; giao thông; vận tải; truyền thông; liên lạc"
+    },
+    {
+      "title": "亮相",
+      "reading": "liàng xiàng",
+      "subtitle": "tạo dáng (kinh kịch Trung Quốc)",
+      "detail": "tạo dáng (kinh kịch Trung Quốc); (nghĩa bóng) xuất hiện trước công chúng; ra mắt công chúng (bộc lộ tính cách, quan điểm thật sự v.v.); (sản phẩm) xuất hiện trên thị trường hoặc tại hội chợ thương mại v.v."
+    },
+    {
+      "title": "人不可貌相",
+      "reading": "rén bù kě mào xiàng",
+      "subtitle": "không thể đánh giá một người qua bề ngoài (thành ngữ)",
+      "detail": "không thể đánh giá một người qua bề ngoài (thành ngữ); không thể trông mặt mà bắt hình dong; thường kết hợp với 人不可貌相，海水不可斗量 (rén bù kě mào xiàng , hǎi shuǐ bù kě dǒu liáng)"
+    },
+    {
+      "title": "人性化",
+      "reading": "rén xìng huà",
+      "subtitle": "(hệ thống hoặc sản phẩm, v.v.) được điều chỉnh theo nhu cầu của con người",
+      "detail": "(hệ thống hoặc sản phẩm, v.v.) được điều chỉnh theo nhu cầu của con người; hướng đến con người; thân thiện với người dùng"
+    },
+    {
+      "title": "人民战争",
+      "reading": "rén mín zhàn zhēng",
+      "subtitle": "chiến tranh nhân dân, chiến lược quân sự do Mao Trạch Đông đề xướng, trong đó nhiều người ",
+      "detail": "chiến tranh nhân dân, chiến lược quân sự do Mao Trạch Đông đề xướng, trong đó nhiều người dân thường tham gia hỗ trợ chiến dịch"
+    },
+    {
+      "title": "人民网",
+      "reading": "Rén mín wǎng",
+      "subtitle": "phiên bản trực tuyến của Nhân Dân Nhật Báo, 人民日报 (Rén mín Rì bào)",
+      "detail": "phiên bản trực tuyến của Nhân Dân Nhật Báo, 人民日报 (Rén mín Rì bào)"
+    },
+    {
+      "title": "人相学",
+      "reading": "rén xiàng xué",
+      "subtitle": "thuật xem tướng (đánh giá số phận, tính cách của một người dựa trên nét mặt)",
+      "detail": "thuật xem tướng (đánh giá số phận, tính cách của một người dựa trên nét mặt)"
+    },
+    {
+      "title": "代言",
+      "reading": "dài yán",
+      "subtitle": "làm người phát ngôn",
+      "detail": "làm người phát ngôn; làm đại sứ (thương hiệu); đại diện quảng bá"
+    },
+    {
+      "title": "代销店",
+      "reading": "dài xiāo diàn",
+      "subtitle": "cửa hàng đại lý",
+      "detail": "cửa hàng đại lý; cửa hàng ký gửi; đại lý"
+    },
+    {
+      "title": "以人废言",
+      "reading": "yǐ rén fèi yán",
+      "subtitle": "bác bỏ lời nói vì người nói (thành ngữ, từ Luận Ngữ)",
+      "detail": "bác bỏ lời nói vì người nói (thành ngữ, từ Luận Ngữ); đánh giá dựa trên sở thích giữa những người tư vấn hơn là dựa trên giá trị của vấn đề"
+    },
+    {
+      "title": "以物易物",
+      "reading": "yǐ wù yì wù",
+      "subtitle": "trao đổi hàng hóa",
+      "detail": "trao đổi hàng hóa; trao đổi"
+    },
+    {
+      "title": "以貌取人",
+      "reading": "yǐ mào qǔ rén",
+      "subtitle": "đánh giá người qua vẻ bề ngoài (thành ngữ)",
+      "detail": "đánh giá người qua vẻ bề ngoài (thành ngữ)"
+    },
+    {
+      "title": "企稳",
+      "reading": "qǐ wěn",
+      "subtitle": "(về kinh tế, giá cả, v.v.) ổn định",
+      "detail": "(về kinh tế, giá cả, v.v.) ổn định"
+    },
+    {
+      "title": "伊势丹",
+      "reading": "Yī shì dān",
+      "subtitle": "Isetan, cửa hàng bách hóa Nhật Bản",
+      "detail": "Isetan, cửa hàng bách hóa Nhật Bản"
+    },
+    {
+      "title": "伊藤",
+      "reading": "Yī téng",
+      "subtitle": "Itō hoặc Itoh, họ của Nhật Bản",
+      "detail": "Itō hoặc Itoh, họ của Nhật Bản; Ito-Yokado (siêu thị) (viết tắt của 伊藤洋华堂 (Yi1teng2 Yang2hua2tang2))"
+    },
+    {
+      "title": "伙计",
+      "reading": "huǒ ji",
+      "subtitle": "đối tác",
+      "detail": "đối tác; người đồng hành; bạn; phục vụ; người hầu; nhân viên bán hàng"
+    },
+    {
+      "title": "伯乐",
+      "reading": "Bó lè",
+      "subtitle": "Bá Nhạc (người giỏi xem ngựa thời Xuân Thu)",
+      "detail": "Bá Nhạc (người giỏi xem ngựa thời Xuân Thu); một người giỏi đánh giá tài năng; người tìm kiếm tài năng"
+    },
+    {
+      "title": "伯里克利",
+      "reading": "Bó lǐ kè lì",
+      "subtitle": "Pericles (khoảng 495-429 TCN), chiến lược gia và chính trị gia Athens trước và đầu cuộc ch",
+      "detail": "Pericles (khoảng 495-429 TCN), chiến lược gia và chính trị gia Athens trước và đầu cuộc chiến Peloponnesian"
+    },
+    {
+      "title": "估堆儿",
+      "reading": "gū duī r",
+      "subtitle": "đánh giá toàn bộ lô hàng",
+      "detail": "đánh giá toàn bộ lô hàng"
+    },
+    {
+      "title": "估定",
+      "reading": "gū dìng",
+      "subtitle": "đánh giá",
+      "detail": "đánh giá; ước tính giá trị"
+    },
+    {
+      "title": "估产",
+      "reading": "gū chǎn",
+      "subtitle": "đánh giá",
+      "detail": "đánh giá; ước tính (giá trị tài sản, sản lượng thu hoạch, v.v.)"
+    },
+    {
+      "title": "估算",
+      "reading": "gū suàn",
+      "subtitle": "sự đánh giá",
+      "detail": "sự đánh giá; sự ước lượng"
+    },
+    {
+      "title": "估量",
+      "reading": "gū liang",
+      "subtitle": "ước lượng",
+      "detail": "ước lượng; đánh giá"
+    },
+    {
+      "title": "伴手礼",
+      "reading": "bàn shǒu lǐ",
+      "subtitle": "quà tặng khi thăm ai đó (đặc biệt là đặc sản địa phương mang về từ chuyến du lịch, hoặc sả",
+      "detail": "quà tặng khi thăm ai đó (đặc biệt là đặc sản địa phương mang về từ chuyến du lịch, hoặc sản phẩm đặc biệt của quốc gia mình mang ra nước ngoài) (Đài Loan)"
+    },
+    {
+      "title": "低估",
+      "reading": "dī gū",
+      "subtitle": "đánh giá thấp",
+      "detail": "đánh giá thấp; coi nhẹ"
+    },
+    {
+      "title": "佐丹奴",
+      "reading": "Zuǒ dān nú",
+      "subtitle": "Giordano (thương hiệu)",
+      "detail": "Giordano (thương hiệu)"
+    },
+    {
+      "title": "佳世客",
+      "reading": "Jiā shì kè",
+      "subtitle": "JUSCO, chuỗi đại siêu thị của Nhật Bản",
+      "detail": "JUSCO, chuỗi đại siêu thị của Nhật Bản"
+    },
+    {
+      "title": "佳得乐",
+      "reading": "Jiā dé lè",
+      "subtitle": "thương hiệu Gatorade",
+      "detail": "thương hiệu Gatorade"
+    },
+    {
+      "title": "佳洁士",
+      "reading": "Jiā jié shì",
+      "subtitle": "Crest (thương hiệu)",
+      "detail": "Crest (thương hiệu)"
+    },
+    {
+      "title": "侃价",
+      "reading": "kǎn jià",
+      "subtitle": "mặc cả",
+      "detail": "mặc cả; trả giá với người bán hàng rong"
+    },
+    {
+      "title": "供货",
+      "reading": "gōng huò",
+      "subtitle": "cung cấp hàng hóa",
+      "detail": "cung cấp hàng hóa"
+    },
+    {
+      "title": "供销",
+      "reading": "gōng xiāo",
+      "subtitle": "cung ứng và tiếp thị",
+      "detail": "cung ứng và tiếp thị; phân phối; cung cấp và bán hàng"
+    },
+    {
+      "title": "便利商店",
+      "reading": "biàn lì shāng diàn",
+      "subtitle": "cửa hàng tiện lợi (Đài Loan)",
+      "detail": "cửa hàng tiện lợi (Đài Loan)"
+    },
+    {
+      "title": "便利店",
+      "reading": "biàn lì diàn",
+      "subtitle": "cửa hàng tiện lợi",
+      "detail": "cửa hàng tiện lợi"
+    },
+    {
+      "title": "俏货",
+      "reading": "qiào huò",
+      "subtitle": "hàng hóa bán chạy",
+      "detail": "hàng hóa bán chạy"
+    },
+    {
+      "title": "保修",
+      "reading": "bǎo xiū",
+      "subtitle": "bảo đảm giữ đối tượng trong tình trạng tốt",
+      "detail": "bảo đảm giữ đối tượng trong tình trạng tốt; bảo hành; bảo đảm"
+    },
+    {
+      "title": "保修期",
+      "reading": "bǎo xiū qī",
+      "subtitle": "thời hạn bảo hành",
+      "detail": "thời hạn bảo hành; thời kỳ bảo hành"
+    },
+    {
+      "title": "保固",
+      "reading": "bǎo gù",
+      "subtitle": "cam kết khắc phục mọi thiếu sót về chất lượng của công trình, sản phẩm hoặc dịch vụ",
+      "detail": "cam kết khắc phục mọi thiếu sót về chất lượng của công trình, sản phẩm hoặc dịch vụ; bảo hành; đảm bảo"
+    },
+    {
+      "title": "保税",
+      "reading": "bǎo shuì",
+      "subtitle": "hàng hóa, nhà máy, v.v. thuộc diện bảo thuế",
+      "detail": "hàng hóa, nhà máy, v.v. thuộc diện bảo thuế"
+    },
+    {
+      "title": "保养品",
+      "reading": "bǎo yǎng pǐn",
+      "subtitle": "(Đài Loan) sản phẩm làm đẹp",
+      "detail": "(Đài Loan) sản phẩm làm đẹp; sản phẩm chăm sóc da"
+    },
+    {
+      "title": "信使",
+      "reading": "xìn shǐ",
+      "subtitle": "người đưa tin",
+      "detail": "người đưa tin; chuyển phát"
+    },
+    {
+      "title": "信息与通讯技术",
+      "reading": "xìn xī yǔ tōng xùn jì shù",
+      "subtitle": "công nghệ thông tin và truyền thông, ICT",
+      "detail": "công nghệ thông tin và truyền thông, ICT"
+    },
+    {
+      "title": "修理厂",
+      "reading": "xiū lǐ chǎng",
+      "subtitle": "cửa hàng sửa chữa",
+      "detail": "cửa hàng sửa chữa"
+    },
+    {
+      "title": "仓位",
+      "reading": "cāng wèi",
+      "subtitle": "(logistics) vị trí lưu trữ",
+      "detail": "(logistics) vị trí lưu trữ; nơi lưu trữ hàng hóa; (tài chính) vị thế"
+    },
+    {
+      "title": "倒手",
+      "reading": "dǎo shǒu",
+      "subtitle": "chuyển từ tay này sang tay kia",
+      "detail": "chuyển từ tay này sang tay kia; thay đổi chủ sở hữu (hàng hóa)"
+    },
+    {
+      "title": "倒挂",
+      "reading": "dào guà",
+      "subtitle": "nghĩa đen: treo ngược",
+      "detail": "nghĩa đen: treo ngược; nghĩa bóng: lộn xộn và không công bằng, ví dụ: chi phí sản xuất và thương mại vượt quá giá bán (một số hàng hóa); nợ nhiều hơn khả năng trả"
+    },
+    {
+      "title": "倩碧",
+      "reading": "Qiàn bì",
+      "subtitle": "Clinique (thương hiệu)",
+      "detail": "Clinique (thương hiệu)"
+    },
+    {
+      "title": "假一赔十",
+      "reading": "jiǎ yī péi shí",
+      "subtitle": "nghĩa đen: nếu một cái là giả, tôi sẽ bồi thường bạn mười cái",
+      "detail": "nghĩa đen: nếu một cái là giả, tôi sẽ bồi thường bạn mười cái; nghĩa bóng: (hàng hóa) đảm bảo chính hãng 100%"
+    },
+    {
+      "title": "假冒伪劣",
+      "reading": "jiǎ mào wěi liè",
+      "subtitle": "hàng giả chất lượng kém",
+      "detail": "hàng giả chất lượng kém; hàng hóa kém chất lượng"
+    },
+    {
+      "title": "假想敌",
+      "reading": "jiǎ xiǎng dí",
+      "subtitle": "lực lượng đối kháng (trong trò chơi chiến tranh)",
+      "detail": "lực lượng đối kháng (trong trò chơi chiến tranh); kẻ thù giả định (trong nghiên cứu chiến lược)"
+    },
+    {
+      "title": "杰士派",
+      "reading": "Jié shì pài",
+      "subtitle": "Gatsby, thương hiệu mỹ phẩm Nhật Bản",
+      "detail": "Gatsby, thương hiệu mỹ phẩm Nhật Bản"
+    },
+    {
+      "title": "备抵",
+      "reading": "bèi dǐ",
+      "subtitle": "một khoản dự phòng",
+      "detail": "một khoản dự phòng; dự phòng (sự giảm giá trị) (kế toán)"
+    },
+    {
+      "title": "备选",
+      "reading": "bèi xuǎn",
+      "subtitle": "phương án thay thế (kế hoạch, sắp xếp, chiến lược, v.v.)",
+      "detail": "phương án thay thế (kế hoạch, sắp xếp, chiến lược, v.v.)"
+    },
+    {
+      "title": "传销",
+      "reading": "chuán xiāo",
+      "subtitle": "tiếp thị đa cấp",
+      "detail": "tiếp thị đa cấp"
+    },
+    {
+      "title": "伤耗",
+      "reading": "shāng hào",
+      "subtitle": "hư hại (ví dụ: hàng hóa trong quá trình vận chuyển)",
+      "detail": "hư hại (ví dụ: hàng hóa trong quá trình vận chuyển)"
+    },
+    {
+      "title": "倾销",
+      "reading": "qīng xiāo",
+      "subtitle": "bán phá giá (hàng hóa, sản phẩm)",
+      "detail": "bán phá giá (hàng hóa, sản phẩm)"
+    },
+    {
+      "title": "价值量",
+      "reading": "jià zhí liàng",
+      "subtitle": "đại lượng giá trị",
+      "detail": "đại lượng giá trị; giá trị lao động (trong kinh tế, lao động vốn có trong một hàng hóa)"
+    },
+    {
+      "title": "优待券",
+      "reading": "yōu dài quàn",
+      "subtitle": "phiếu giảm giá",
+      "detail": "phiếu giảm giá; vé mời"
+    },
+    {
+      "title": "优待票",
+      "reading": "yōu dài piào",
+      "subtitle": "vé giảm giá (ví dụ: cho sinh viên)",
+      "detail": "vé giảm giá (ví dụ: cho sinh viên)"
+    },
+    {
+      "title": "优惠券",
+      "reading": "yōu huì quàn",
+      "subtitle": "phiếu giảm giá",
+      "detail": "phiếu giảm giá"
+    },
+    {
+      "title": "优衣库",
+      "reading": "Yōu yī kù",
+      "subtitle": "Uniqlo, thương hiệu quần áo Nhật Bản",
+      "detail": "Uniqlo, thương hiệu quần áo Nhật Bản"
+    },
+    {
+      "title": "充分考虑",
+      "reading": "chōng fèn kǎo lǜ",
+      "subtitle": "đánh giá đầy đủ",
+      "detail": "đánh giá đầy đủ"
+    },
+    {
+      "title": "光棍节",
+      "reading": "Guāng gùn jié",
+      "subtitle": "Ngày Lễ Độc Thân (11 tháng 11), ban đầu là ngày cho người độc thân, nhưng nay cũng là ngày",
+      "detail": "Ngày Lễ Độc Thân (11 tháng 11), ban đầu là ngày cho người độc thân, nhưng nay cũng là ngày mua sắm lớn nhất thế giới hằng năm"
+    },
+    {
+      "title": "免单",
+      "reading": "miǎn dān",
+      "subtitle": "cho khách hàng miễn phí (sản phẩm hoặc dịch vụ)",
+      "detail": "cho khách hàng miễn phí (sản phẩm hoặc dịch vụ); miễn thanh toán"
+    },
+    {
+      "title": "免税",
+      "reading": "miǎn shuì",
+      "subtitle": "không chịu thuế (của chùa, hoàng gia, v.v.)",
+      "detail": "không chịu thuế (của chùa, hoàng gia, v.v.); miễn thuế; cửa hàng miễn thuế"
+    },
+    {
+      "title": "兜揽",
+      "reading": "dōu lǎn",
+      "subtitle": "chào mời (khách hàng)",
+      "detail": "chào mời (khách hàng); thu hút; quảng cáo; kêu gọi; chào hàng; đảm nhận (một nhiệm vụ)"
+    },
+    {
+      "title": "兜卖",
+      "reading": "dōu mài",
+      "subtitle": "bán rong",
+      "detail": "bán rong; bán hàng lậu"
+    },
+    {
+      "title": "内积",
+      "reading": "nèi jī",
+      "subtitle": "tích trong",
+      "detail": "tích trong; sản phẩm vô hướng của hai vectơ"
+    },
+    {
+      "title": "全家",
+      "reading": "Quán jiā",
+      "subtitle": "FamilyMart (chuỗi cửa hàng tiện lợi)",
+      "detail": "FamilyMart (chuỗi cửa hàng tiện lợi)"
+    },
+    {
+      "title": "全联",
+      "reading": "Quán lián",
+      "subtitle": "PX Mart (chuỗi siêu thị ở Đài Loan)",
+      "detail": "PX Mart (chuỗi siêu thị ở Đài Loan)"
+    },
+    {
+      "title": "两岸三地",
+      "reading": "liǎng àn sān dì",
+      "subtitle": "Trung Quốc, Đài Loan, Hồng Kông và Ma Cao (thuật ngữ truyền thông dùng đặc biệt từ 1997)",
+      "detail": "Trung Quốc, Đài Loan, Hồng Kông và Ma Cao (thuật ngữ truyền thông dùng đặc biệt từ 1997)"
+    },
+    {
+      "title": "两手策略",
+      "reading": "liǎng shǒu cè lüè",
+      "subtitle": "chiến lược hai hướng",
+      "detail": "chiến lược hai hướng"
+    },
+    {
+      "title": "公仔面",
+      "reading": "gōng zǎi miàn",
+      "subtitle": "thương hiệu mì ăn liền Hồng Kông",
+      "detail": "thương hiệu mì ăn liền Hồng Kông; cũng được dùng để chỉ mì ăn liền nói chung"
+    },
+    {
+      "title": "公买公卖",
+      "reading": "gōng mǎi gōng mài",
+      "subtitle": "mua bán với giá cả công bằng",
+      "detail": "mua bán với giá cả công bằng"
+    },
+    {
+      "title": "兵家",
+      "reading": "bīng jiā",
+      "subtitle": "nhà chiến lược quân sự ở Trung Quốc cổ đại",
+      "detail": "nhà chiến lược quân sự ở Trung Quốc cổ đại; chỉ huy quân sự; người lính"
+    },
+    {
+      "title": "兵法",
+      "reading": "bīng fǎ",
+      "subtitle": "nghệ thuật chiến tranh",
+      "detail": "nghệ thuật chiến tranh; chiến lược và chiến thuật quân sự"
+    },
+    {
+      "title": "冒牌",
+      "reading": "mào pái",
+      "subtitle": "giả mạo",
+      "detail": "giả mạo; kẻ mạo danh; lang băm; thương hiệu nhái"
+    },
+    {
+      "title": "冰雪皇后",
+      "reading": "Bīng xuě Huáng hòu",
+      "subtitle": "Dairy Queen (thương hiệu)",
+      "detail": "Dairy Queen (thương hiệu)"
+    },
+    {
+      "title": "冶天",
+      "reading": "Yě tiān",
+      "subtitle": "ATI, tên thương hiệu của card đồ họa AMD",
+      "detail": "ATI, tên thương hiệu của card đồ họa AMD"
+    },
+    {
+      "title": "冷静期",
+      "reading": "lěng jìng qī",
+      "subtitle": "giai đoạn tĩnh tâm (ly hôn, mua sắm, phẫu thuật)",
+      "detail": "giai đoạn tĩnh tâm (ly hôn, mua sắm, phẫu thuật)"
+    },
+    {
+      "title": "冻品",
+      "reading": "dòng pǐn",
+      "subtitle": "hàng đông lạnh",
+      "detail": "hàng đông lạnh; sản phẩm đông lạnh"
+    },
+    {
+      "title": "冻涨",
+      "reading": "dòng zhǎng",
+      "subtitle": "đóng băng (giá cả, phí,...) (Đài Loan)",
+      "detail": "đóng băng (giá cả, phí,...) (Đài Loan)"
+    },
+    {
+      "title": "凡赛斯",
+      "reading": "Fán sài sī",
+      "subtitle": "Versace (thương hiệu thời trang) (Đài Loan)",
+      "detail": "Versace (thương hiệu thời trang) (Đài Loan)"
+    },
+    {
+      "title": "凯悦",
+      "reading": "Kǎi yuè",
+      "subtitle": "Hyatt (tập đoàn khách sạn)",
+      "detail": "Hyatt (tập đoàn khách sạn); Hyatt Regency (thương hiệu khách sạn)"
+    },
+    {
+      "title": "出口商品",
+      "reading": "chū kǒu shāng pǐn",
+      "subtitle": "sản phẩm xuất khẩu",
+      "detail": "sản phẩm xuất khẩu; hàng hóa xuất khẩu"
+    },
+    {
+      "title": "出场",
+      "reading": "chū chǎng",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; (biểu diễn viên) ra sân khấu biểu diễn; (vận động viên) vào sân thi đấu; (nghĩa bóng) xuất hiện trên thị trường (ví dụ: sản phẩm mới); (thí sinh, v.v.) rời khỏi địa điểm"
+    },
+    {
+      "title": "出厂",
+      "reading": "chū chǎng",
+      "subtitle": "rời khỏi nhà máy (của hàng hóa hoàn thành)",
+      "detail": "rời khỏi nhà máy (của hàng hóa hoàn thành)"
+    },
+    {
+      "title": "出活",
+      "reading": "chū huó",
+      "subtitle": "hoàn thành công việc đúng hạn",
+      "detail": "hoàn thành công việc đúng hạn; sản xuất hàng hóa"
+    },
+    {
+      "title": "出产",
+      "reading": "chū chǎn",
+      "subtitle": "sản xuất (do tăng trưởng tự nhiên, hoặc do chế tạo, khai thác, v.v.)",
+      "detail": "sản xuất (do tăng trưởng tự nhiên, hoặc do chế tạo, khai thác, v.v.); sinh ra; cho ra; sản lượng; sản phẩm"
+    },
+    {
+      "title": "出笼",
+      "reading": "chū lóng",
+      "subtitle": "(thức ăn) được lấy ra khỏi nồi hấp",
+      "detail": "(thức ăn) được lấy ra khỏi nồi hấp; (bóng) (thường dùng với 纷纷 (fēn fēn)) (sản phẩm, thông tin, v.v.) xuất hiện; nổi lên; ra mắt; (bóng) bán phá giá; tràn ngập thị trường"
+    },
+    {
+      "title": "出号",
+      "reading": "chū hào",
+      "subtitle": "cỡ lớn (quần áo, giày dép)",
+      "detail": "cỡ lớn (quần áo, giày dép); (cũ) ra lệnh; (cũ) nghỉ việc ở cửa hàng"
+    },
+    {
+      "title": "函谷关",
+      "reading": "Hán gǔ Guān",
+      "subtitle": "Ải Hangu ở tỉnh Hà Nam hiện nay, cửa ải chiến lược là cửa ngõ phía đông của nước Tần thời ",
+      "detail": "Ải Hangu ở tỉnh Hà Nam hiện nay, cửa ải chiến lược là cửa ngõ phía đông của nước Tần thời Chiến Quốc (770-221 tr.CN)"
+    },
+    {
+      "title": "分店",
+      "reading": "fēn diàn",
+      "subtitle": "chi nhánh (của một chuỗi cửa hàng)",
+      "detail": "chi nhánh (của một chuỗi cửa hàng); phần mở rộng; chi nhánh; phụ"
+    },
+    {
+      "title": "分行",
+      "reading": "fēn háng",
+      "subtitle": "chi nhánh ngân hàng hoặc cửa hàng",
+      "detail": "chi nhánh ngân hàng hoặc cửa hàng; ngân hàng chi nhánh"
+    },
+    {
+      "title": "分账",
+      "reading": "fēn zhàng",
+      "subtitle": "chia sẻ lợi nhuận (hoặc nợ)",
+      "detail": "chia sẻ lợi nhuận (hoặc nợ)"
+    },
+    {
+      "title": "分销",
+      "reading": "fēn xiāo",
+      "subtitle": "phân phối",
+      "detail": "phân phối; cửa hàng bán lẻ"
+    },
+    {
+      "title": "分销店",
+      "reading": "fēn xiāo diàn",
+      "subtitle": "cửa hàng bán lẻ",
+      "detail": "cửa hàng bán lẻ"
+    },
+    {
+      "title": "利他林",
+      "reading": "Lì tā lín",
+      "subtitle": "Ritalin (tên thương hiệu)",
+      "detail": "Ritalin (tên thương hiệu); methylphenidate (thuốc kích thích dùng để điều trị ADHD)"
+    },
+    {
+      "title": "利他能",
+      "reading": "Lì tā néng",
+      "subtitle": "Ritalin (tên thương hiệu)",
+      "detail": "Ritalin (tên thương hiệu); methylphenidate (thuốc kích thích dùng để điều trị ADHD); cũng viết là 利他林 (Lì tā lín)"
+    },
+    {
+      "title": "利他灵",
+      "reading": "Lì tā líng",
+      "subtitle": "Ritalin (tên thương hiệu)",
+      "detail": "Ritalin (tên thương hiệu); methylphenidate (thuốc kích thích dùng để điều trị ADHD); cũng viết là 利他林 (Lì tā lín)"
+    },
+    {
+      "title": "利市",
+      "reading": "lì shì",
+      "subtitle": "lợi nhuận kinh doanh",
+      "detail": "lợi nhuận kinh doanh; cát tường; may mắn; một khoản tiền nhỏ mừng ngày lễ"
+    },
+    {
+      "title": "利得",
+      "reading": "lì dé",
+      "subtitle": "lợi nhuận",
+      "detail": "lợi nhuận; kiếm được"
+    },
+    {
+      "title": "利得税",
+      "reading": "lì dé shuì",
+      "subtitle": "thuế lợi nhuận",
+      "detail": "thuế lợi nhuận"
+    },
+    {
+      "title": "利润率",
+      "reading": "lì rùn lǜ",
+      "subtitle": "tỷ suất lợi nhuận",
+      "detail": "tỷ suất lợi nhuận"
+    },
+    {
+      "title": "刷单",
+      "reading": "shuā dān",
+      "subtitle": "tạo giao dịch giả để lừa một nền tảng trực tuyến thương mại (nền tảng thưởng cho người dùn",
+      "detail": "tạo giao dịch giả để lừa một nền tảng trực tuyến thương mại (nền tảng thưởng cho người dùng thực hiện nhiều giao dịch)"
+    },
+    {
+      "title": "剁手节",
+      "reading": "duò shǒu jié",
+      "subtitle": "(hài hước) ngày mua sắm trực tuyến điên cuồng, như ngày Lễ Độc thân",
+      "detail": "(hài hước) ngày mua sắm trực tuyến điên cuồng, như ngày Lễ Độc thân"
+    },
+    {
+      "title": "剁手党",
+      "reading": "duò shǒu dǎng",
+      "subtitle": "người nghiện mua sắm trực tuyến",
+      "detail": "người nghiện mua sắm trực tuyến"
+    },
+    {
+      "title": "削价",
+      "reading": "xuē jià",
+      "subtitle": "giảm giá",
+      "detail": "giảm giá"
+    },
+    {
+      "title": "副品",
+      "reading": "fù pǐn",
+      "subtitle": "sản phẩm kém chất lượng",
+      "detail": "sản phẩm kém chất lượng"
+    },
+    {
+      "title": "副本",
+      "reading": "fù běn",
+      "subtitle": "bản sao",
+      "detail": "bản sao; bản trùng; bản chép lại; (trong trò chơi trực tuyến) phó bản"
+    },
+    {
+      "title": "副产品",
+      "reading": "fù chǎn pǐn",
+      "subtitle": "sản phẩm phụ",
+      "detail": "sản phẩm phụ"
+    },
+    {
+      "title": "副产物",
+      "reading": "fù chǎn wù",
+      "subtitle": "sản phẩm phụ (nghĩa đen và bóng)",
+      "detail": "sản phẩm phụ (nghĩa đen và bóng)"
+    },
+    {
+      "title": "创利",
+      "reading": "chuàng lì",
+      "subtitle": "tạo lợi nhuận",
+      "detail": "tạo lợi nhuận"
+    },
+    {
+      "title": "创牌子",
+      "reading": "chuàng pái zi",
+      "subtitle": "(của công ty) tạo dựng thương hiệu",
+      "detail": "(của công ty) tạo dựng thương hiệu"
+    },
+    {
+      "title": "力波",
+      "reading": "Lì bō",
+      "subtitle": "Reeb, một thương hiệu bia",
+      "detail": "Reeb, một thương hiệu bia"
+    },
+    {
+      "title": "加德士",
+      "reading": "Jiā dé shì",
+      "subtitle": "Caltex (tên thương hiệu xăng dầu)",
+      "detail": "Caltex (tên thương hiệu xăng dầu)"
+    },
+    {
+      "title": "加急",
+      "reading": "jiā jí",
+      "subtitle": "giục làm gấp",
+      "detail": "giục làm gấp; (về giao hàng, v.v.) giao gấp; chuyển phát nhanh; khẩn cấp"
+    },
+    {
+      "title": "加盟店",
+      "reading": "jiā méng diàn",
+      "subtitle": "cửa hàng nhượng quyền",
+      "detail": "cửa hàng nhượng quyền"
+    },
+    {
+      "title": "加载",
+      "reading": "jiā zài",
+      "subtitle": "tải (hàng hóa)",
+      "detail": "tải (hàng hóa); (máy tính) tải (nội dung)"
+    },
+    {
+      "title": "勃朗宁",
+      "reading": "Bó lǎng níng",
+      "subtitle": "Browning, thương hiệu vũ khí của Mỹ",
+      "detail": "Browning, thương hiệu vũ khí của Mỹ"
+    },
+    {
+      "title": "动物性饲料",
+      "reading": "dòng wù xìng sì liào",
+      "subtitle": "thức ăn làm từ sản phẩm động vật",
+      "detail": "thức ăn làm từ sản phẩm động vật"
+    },
+    {
+      "title": "劳力士",
+      "reading": "Láo lì shì",
+      "subtitle": "Rolex (thương hiệu đồng hồ đeo tay của Thụy Sĩ)",
+      "detail": "Rolex (thương hiệu đồng hồ đeo tay của Thụy Sĩ)"
+    },
+    {
+      "title": "劳务",
+      "reading": "láo wù",
+      "subtitle": "dịch vụ (công việc làm để kiếm tiền)",
+      "detail": "dịch vụ (công việc làm để kiếm tiền); dịch vụ (như trong \"hàng hóa và dịch vụ\")"
+    },
+    {
+      "title": "包子有肉不在褶上",
+      "reading": "bāo zi yǒu ròu bù zài zhě shàng",
+      "subtitle": "đừng đánh giá cuốn sách qua bìa của nó (thành ngữ)",
+      "detail": "đừng đánh giá cuốn sách qua bìa của nó (thành ngữ)"
+    },
+    {
+      "title": "包换",
+      "reading": "bāo huàn",
+      "subtitle": "bảo đảm thay thế (hàng hóa bị lỗi)",
+      "detail": "bảo đảm thay thế (hàng hóa bị lỗi); bảo hành"
+    },
+    {
+      "title": "包退",
+      "reading": "bāo tuì",
+      "subtitle": "bảo đảm hoàn tiền (cho hàng hóa bị lỗi hoặc không đạt yêu cầu)",
+      "detail": "bảo đảm hoàn tiền (cho hàng hóa bị lỗi hoặc không đạt yêu cầu)"
+    },
+    {
+      "title": "包退换",
+      "reading": "bāo tuì huàn",
+      "subtitle": "bảo đảm hoàn tiền hoặc thay thế (hàng hóa bị lỗi hoặc không đạt yêu cầu)",
+      "detail": "bảo đảm hoàn tiền hoặc thay thế (hàng hóa bị lỗi hoặc không đạt yêu cầu)"
+    },
+    {
+      "title": "化妆品",
+      "reading": "huà zhuāng pǐn",
+      "subtitle": "mỹ phẩm",
+      "detail": "mỹ phẩm; sản phẩm trang điểm"
+    },
+    {
+      "title": "北京广播学院",
+      "reading": "Běi jīng Guǎng bō Xué yuàn",
+      "subtitle": "Học viện Phát thanh Bắc Kinh, tên cũ của Đại học Truyền thông Trung Quốc 中国传媒大学 (Zhōng guó",
+      "detail": "Học viện Phát thanh Bắc Kinh, tên cũ của Đại học Truyền thông Trung Quốc 中国传媒大学 (Zhōng guó Chuán méi Dà xué)"
+    },
+    {
+      "title": "匹克",
+      "reading": "Pǐ kè",
+      "subtitle": "Công ty TNHH Sản phẩm Thể thao Peak, công ty đồ thể thao Trung Quốc",
+      "detail": "Công ty TNHH Sản phẩm Thể thao Peak, công ty đồ thể thao Trung Quốc"
+    },
+    {
+      "title": "半成品",
+      "reading": "bàn chéng pǐn",
+      "subtitle": "hàng hoá bán thành phẩm",
+      "detail": "hàng hoá bán thành phẩm; bài viết bán thành phẩm; sản phẩm bán thành phẩm"
+    },
+    {
+      "title": "卡地亚",
+      "reading": "Kǎ dì yà",
+      "subtitle": "Cartier (thương hiệu)",
+      "detail": "Cartier (thương hiệu)"
+    },
+    {
+      "title": "卡巴斯基",
+      "reading": "Kǎ bā sī jī",
+      "subtitle": "Kaspersky (thương hiệu sản phẩm an ninh máy tính)",
+      "detail": "Kaspersky (thương hiệu sản phẩm an ninh máy tính)"
+    },
+    {
+      "title": "卡尔文克莱因",
+      "reading": "Kǎ ěr wén Kè lái yīn",
+      "subtitle": "Calvin Klein CK (thương hiệu)",
+      "detail": "Calvin Klein CK (thương hiệu)"
+    },
+    {
+      "title": "印刷品",
+      "reading": "yìn shuā pǐn",
+      "subtitle": "sản phẩm in ấn",
+      "detail": "sản phẩm in ấn"
+    },
+    {
+      "title": "危害评价",
+      "reading": "wēi hài píng jià",
+      "subtitle": "đánh giá mối nguy",
+      "detail": "đánh giá mối nguy"
+    },
+    {
+      "title": "即期品",
+      "reading": "jí qī pǐn",
+      "subtitle": "sản phẩm sắp hết hạn (Đài Loan)",
+      "detail": "sản phẩm sắp hết hạn (Đài Loan)"
+    },
+    {
+      "title": "卸货",
+      "reading": "xiè huò",
+      "subtitle": "dỡ hàng",
+      "detail": "dỡ hàng; bốc dỡ hàng hóa"
+    },
+    {
+      "title": "原地",
+      "reading": "yuán dì",
+      "subtitle": "(ở) nơi ban đầu",
+      "detail": "(ở) nơi ban đầu; nơi hiện tại; nơi xuất xứ; sản phẩm địa phương"
+    },
+    {
+      "title": "友谊商店",
+      "reading": "Yǒu yì Shāng diàn",
+      "subtitle": "Cửa hàng Hữu Nghị, cửa hàng quốc doanh của Trung Quốc ban đầu dành cho người nước ngoài, n",
+      "detail": "Cửa hàng Hữu Nghị, cửa hàng quốc doanh của Trung Quốc ban đầu dành cho người nước ngoài, nhà ngoại giao, v.v., chuyên bán hàng nhập khẩu phương Tây và thủ công mỹ nghệ chất lượng của Trung Quốc"
+    },
+    {
+      "title": "反思",
+      "reading": "fǎn sī",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; suy nghĩ lại; xem xét lại; nhìn lại; đánh giá lại; phản tỉnh"
+    },
+    {
+      "title": "口播",
+      "reading": "kǒu bō",
+      "subtitle": "(phát thanh) nói chuyện với khán giả",
+      "detail": "(phát thanh) nói chuyện với khán giả; quảng cáo sản phẩm bằng cách nói trực tiếp với khán giả; sự chứng thực (bởi người nổi tiếng cho sản phẩm, thực hiện bằng lời nói)"
+    },
+    {
+      "title": "口袋妖怪",
+      "reading": "Kǒu dài Yāo guài",
+      "subtitle": "Pokémon (nhượng quyền truyền thông Nhật Bản)",
+      "detail": "Pokémon (nhượng quyền truyền thông Nhật Bản)"
+    },
+    {
+      "title": "古奇",
+      "reading": "Gǔ qí",
+      "subtitle": "Gucci (thương hiệu)",
+      "detail": "Gucci (thương hiệu)"
+    },
+    {
+      "title": "古玩店",
+      "reading": "gǔ wán diàn",
+      "subtitle": "cửa hàng đồ cổ",
+      "detail": "cửa hàng đồ cổ"
+    },
+    {
+      "title": "古驰",
+      "reading": "Gǔ chí",
+      "subtitle": "Gucci (thương hiệu)",
+      "detail": "Gucci (thương hiệu)"
+    },
+    {
+      "title": "叫卖",
+      "reading": "jiào mài",
+      "subtitle": "rao bán (hàng hóa)",
+      "detail": "rao bán (hàng hóa); bán dạo"
+    },
+    {
+      "title": "召回",
+      "reading": "zhào huí",
+      "subtitle": "thu hồi (sản phẩm, đại sứ, v.v.)",
+      "detail": "thu hồi (sản phẩm, đại sứ, v.v.)"
+    },
+    {
+      "title": "史泰博",
+      "reading": "Shǐ tài bó",
+      "subtitle": "Staples Inc., cửa hàng văn phòng phẩm Mỹ",
+      "detail": "Staples Inc., cửa hàng văn phòng phẩm Mỹ"
+    },
+    {
+      "title": "司马穰苴",
+      "reading": "Sī mǎ Ráng jū",
+      "subtitle": "Tư Mã Nhương Cư (khoảng năm 800 TCN, không rõ năm sinh và mất), chiến lược gia quân sự nướ",
+      "detail": "Tư Mã Nhương Cư (khoảng năm 800 TCN, không rõ năm sinh và mất), chiến lược gia quân sự nước Tề 齐国 (Qí guó) và là tác giả của \"Tư Mã pháp\" 司马法 (Sī mǎ Fǎ), một trong bảy cuốn binh thư kinh điển của Trung Quốc cổ đại 武经七书 (Wǔ jīng Qī shū)"
+    },
+    {
+      "title": "吃土",
+      "reading": "chī tǔ",
+      "subtitle": "(từ mới khoảng năm 2015) (tiếng lóng) (nói đùa) ăn đất (thường vì đã tiêu hết tiền vào mua",
+      "detail": "(từ mới khoảng năm 2015) (tiếng lóng) (nói đùa) ăn đất (thường vì đã tiêu hết tiền vào mua sắm)"
+    },
+    {
+      "title": "吃播",
+      "reading": "chī bō",
+      "subtitle": "mukbang, thể loại phát sóng trực tuyến mà người dẫn vừa ăn vừa tương tác với khán giả",
+      "detail": "mukbang, thể loại phát sóng trực tuyến mà người dẫn vừa ăn vừa tương tác với khán giả"
+    },
+    {
+      "title": "吃瓜群众",
+      "reading": "chī guā qún zhòng",
+      "subtitle": "nhóm người ngoài cuộc (đặc biệt trong diễn đàn trực tuyến)",
+      "detail": "nhóm người ngoài cuộc (đặc biệt trong diễn đàn trực tuyến); người xem hứng thú với sự việc nhưng không có hiểu biết gì để nói về nó; (từ mới khoảng năm 2016)"
+    },
+    {
+      "title": "吃香",
+      "reading": "chī xiāng",
+      "subtitle": "được ưa chuộng",
+      "detail": "được ưa chuộng; được săn đón; được đánh giá cao"
+    },
+    {
+      "title": "吆喝",
+      "reading": "yāo he",
+      "subtitle": "hét",
+      "detail": "hét; lèo nhèo; la lớn (để thúc động vật); rao bán (hàng hóa); lên án ầm ĩ; hô khẩu hiệu"
+    },
+    {
+      "title": "合吃族",
+      "reading": "hé chī zú",
+      "subtitle": "nghĩa đen: người ăn chung",
+      "detail": "nghĩa đen: người ăn chung; một buổi tụ họp ăn uống, đặc biệt tổ chức trực tuyến giữa những người lạ"
+    },
+    {
+      "title": "合纵连横",
+      "reading": "Hé zòng Lián héng",
+      "subtitle": "Liên minh Dọc và Ngang, chiến lược đối lập do Trường phái Ngoại giao 纵横家 (Zòng héng jiā) đ",
+      "detail": "Liên minh Dọc và Ngang, chiến lược đối lập do Trường phái Ngoại giao 纵横家 (Zòng héng jiā) đề ra trong thời Chiến Quốc (425-221 TCN)"
+    },
+    {
+      "title": "吉之岛",
+      "reading": "Jí zhī dǎo",
+      "subtitle": "JUSCO, chuỗi đại siêu thị của Nhật Bản",
+      "detail": "JUSCO, chuỗi đại siêu thị của Nhật Bản"
+    },
+    {
+      "title": "吉列",
+      "reading": "Jí liè",
+      "subtitle": "Gillette (thương hiệu)",
+      "detail": "Gillette (thương hiệu)"
+    },
+    {
+      "title": "吉普",
+      "reading": "Jí pǔ",
+      "subtitle": "thương hiệu xe Jeep",
+      "detail": "thương hiệu xe Jeep"
+    },
+    {
+      "title": "吉百利",
+      "reading": "Jí bǎi lì",
+      "subtitle": "Cadbury (tên)",
+      "detail": "Cadbury (tên); Cadbury (thương hiệu)"
+    },
+    {
+      "title": "同侪审查",
+      "reading": "tóng chái shěn chá",
+      "subtitle": "đánh giá đồng cấp",
+      "detail": "đánh giá đồng cấp"
+    },
+    {
+      "title": "同款",
+      "reading": "tóng kuǎn",
+      "subtitle": "tương tự (mẫu mã)",
+      "detail": "tương tự (mẫu mã); hàng hóa tương tự như của người nổi tiếng sử dụng, v.v."
+    },
+    {
+      "title": "名优",
+      "reading": "míng yōu",
+      "subtitle": "chất lượng tuyệt vời",
+      "detail": "chất lượng tuyệt vời; sản phẩm xuất sắc; viết tắt của 名牌优质; (cũ) diễn viên nổi tiếng"
+    },
+    {
+      "title": "名产",
+      "reading": "míng chǎn",
+      "subtitle": "sản phẩm chủ lực",
+      "detail": "sản phẩm chủ lực; sản phẩm thương hiệu"
+    },
+    {
+      "title": "名称权",
+      "reading": "míng chēng quán",
+      "subtitle": "bản quyền",
+      "detail": "bản quyền; quyền đối với thương hiệu"
+    },
+    {
+      "title": "名表",
+      "reading": "míng biǎo",
+      "subtitle": "đồng hồ nổi tiếng (tức thương hiệu đồng hồ đắt tiền)",
+      "detail": "đồng hồ nổi tiếng (tức thương hiệu đồng hồ đắt tiền)"
+    },
+    {
+      "title": "君悦",
+      "reading": "Jūn yuè",
+      "subtitle": "Grand Hyatt (thương hiệu khách sạn)",
+      "detail": "Grand Hyatt (thương hiệu khách sạn)"
+    },
+    {
+      "title": "吴下阿蒙",
+      "reading": "Wú xià ā Méng",
+      "subtitle": "Tướng Lữ Mông 吕蒙 của nước Ngô phía nam (thành ngữ)",
+      "detail": "Tướng Lữ Mông 吕蒙 của nước Ngô phía nam (thành ngữ); tấm gương tự cải thiện bản thân nhờ học hành chăm chỉ (từ người lính thất học trở thành chiến lược gia hàng đầu của nước Ngô)"
+    },
+    {
+      "title": "周边",
+      "reading": "zhōu biān",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; ngoại vi; rìa; môi trường xung quanh; tất cả xung quanh; chu vi; thiết bị ngoại vi (máy tính); sản phẩm phái sinh"
+    },
+    {
+      "title": "周边商品",
+      "reading": "zhōu biān shāng pǐn",
+      "subtitle": "hàng hóa phái sinh",
+      "detail": "hàng hóa phái sinh"
+    },
+    {
+      "title": "咖啡店",
+      "reading": "kā fēi diàn",
+      "subtitle": "quán cà phê",
+      "detail": "quán cà phê; cửa hàng cà phê"
+    },
+    {
+      "title": "品名",
+      "reading": "pǐn míng",
+      "subtitle": "tên sản phẩm",
+      "detail": "tên sản phẩm; tên thương hiệu"
+    },
+    {
+      "title": "品客",
+      "reading": "Pǐn kè",
+      "subtitle": "Pringles (thương hiệu đồ ăn nhẹ)",
+      "detail": "Pringles (thương hiệu đồ ăn nhẹ)"
+    },
+    {
+      "title": "品等",
+      "reading": "pǐn děng",
+      "subtitle": "bậc (chất lượng sản phẩm)",
+      "detail": "bậc (chất lượng sản phẩm)"
+    },
+    {
+      "title": "品评",
+      "reading": "pǐn píng",
+      "subtitle": "đánh giá",
+      "detail": "đánh giá; thẩm định"
+    },
+    {
+      "title": "品议",
+      "reading": "pǐn yì",
+      "subtitle": "đánh giá",
+      "detail": "đánh giá"
+    },
+    {
+      "title": "品鉴",
+      "reading": "pǐn jiàn",
+      "subtitle": "đánh giá",
+      "detail": "đánh giá; kiểm tra; thẩm định"
+    },
+    {
+      "title": "品头论足",
+      "reading": "pǐn tóu lùn zú",
+      "subtitle": "nghĩa đen: đánh giá đầu và bàn luận chân (thành ngữ)",
+      "detail": "nghĩa đen: đánh giá đầu và bàn luận chân (thành ngữ); phê bình tỉ mỉ về ngoại hình của phụ nữ; bóng gió: bới móc chi tiết nhỏ; soi mói; quá khắt khe"
+    },
+    {
+      "title": "品题",
+      "reading": "pǐn tí",
+      "subtitle": "đánh giá (một cá nhân)",
+      "detail": "đánh giá (một cá nhân); thẩm định"
+    },
+    {
+      "title": "唐楼",
+      "reading": "táng lóu",
+      "subtitle": "tòa nhà chung cư, thường có 2-4 tầng, với cửa hàng ở tầng trệt và các tầng trên dùng để ở ",
+      "detail": "tòa nhà chung cư, thường có 2-4 tầng, với cửa hàng ở tầng trệt và các tầng trên dùng để ở (đặc biệt ở miền nam Trung Quốc)"
+    },
+    {
+      "title": "售后服务",
+      "reading": "shòu hòu fú wù",
+      "subtitle": "dịch vụ sau bán hàng",
+      "detail": "dịch vụ sau bán hàng"
+    },
+    {
+      "title": "售货",
+      "reading": "shòu huò",
+      "subtitle": "bán hàng",
+      "detail": "bán hàng"
+    },
+    {
+      "title": "售货台",
+      "reading": "shòu huò tái",
+      "subtitle": "quầy bán hàng",
+      "detail": "quầy bán hàng"
+    },
+    {
+      "title": "唯利是图",
+      "reading": "wéi lì shì tú",
+      "subtitle": "(thành ngữ) chỉ mưu cầu lợi lộc",
+      "detail": "(thành ngữ) chỉ mưu cầu lợi lộc; đặt lợi nhuận lên trên hết"
+    },
+    {
+      "title": "唯心主义",
+      "reading": "wéi xīn zhǔ yì",
+      "subtitle": "triết học duy tâm, học thuyết cho rằng thực tại khách quan là sản phẩm của ý thức",
+      "detail": "triết học duy tâm, học thuyết cho rằng thực tại khách quan là sản phẩm của ý thức"
+    },
+    {
+      "title": "唯心论",
+      "reading": "wéi xīn lùn",
+      "subtitle": "triết học duy tâm, học thuyết cho rằng thực tại khách quan là sản phẩm của ý thức",
+      "detail": "triết học duy tâm, học thuyết cho rằng thực tại khách quan là sản phẩm của ý thức"
+    },
+    {
+      "title": "商品价值",
+      "reading": "shāng pǐn jià zhí",
+      "subtitle": "giá trị hàng hóa",
+      "detail": "giá trị hàng hóa"
+    },
+    {
+      "title": "商品粮",
+      "reading": "shāng pǐn liáng",
+      "subtitle": "lương thực hàng hóa (ngũ cốc được sản xuất như hàng hóa thay vì tự cung tự cấp)",
+      "detail": "lương thực hàng hóa (ngũ cốc được sản xuất như hàng hóa thay vì tự cung tự cấp)"
+    },
+    {
+      "title": "商品经济",
+      "reading": "shāng pǐn jīng jì",
+      "subtitle": "nền kinh tế hàng hóa",
+      "detail": "nền kinh tế hàng hóa"
+    },
+    {
+      "title": "商展",
+      "reading": "shāng zhǎn",
+      "subtitle": "hội chợ thương mại",
+      "detail": "hội chợ thương mại; triển lãm hàng hóa"
+    },
+    {
+      "title": "商检",
+      "reading": "shāng jiǎn",
+      "subtitle": "kiểm tra hàng hóa",
+      "detail": "kiểm tra hàng hóa"
+    },
+    {
+      "title": "商号",
+      "reading": "shāng hào",
+      "subtitle": "cửa hàng",
+      "detail": "cửa hàng; một doanh nghiệp"
+    },
+    {
+      "title": "商贩",
+      "reading": "shāng fàn",
+      "subtitle": "thương nhân",
+      "detail": "thương nhân; người bán hàng rong"
+    },
+    {
+      "title": "商铺",
+      "reading": "shāng pù",
+      "subtitle": "cửa hàng",
+      "detail": "cửa hàng; tiệm"
+    },
+    {
+      "title": "启运",
+      "reading": "qǐ yùn",
+      "subtitle": "vận chuyển (hàng hóa)",
+      "detail": "vận chuyển (hàng hóa)"
+    },
+    {
+      "title": "善存",
+      "reading": "Shàn cún",
+      "subtitle": "Centrum (thương hiệu)",
+      "detail": "Centrum (thương hiệu)"
+    },
+    {
+      "title": "唤头",
+      "reading": "huàn tou",
+      "subtitle": "nhạc cụ gõ dùng bởi người bán hàng rong, thợ cắt tóc v.v. để thu hút sự chú ý",
+      "detail": "nhạc cụ gõ dùng bởi người bán hàng rong, thợ cắt tóc v.v. để thu hút sự chú ý"
+    },
+    {
+      "title": "器重",
+      "reading": "qì zhòng",
+      "subtitle": "coi trọng",
+      "detail": "coi trọng; đánh giá cao (một người trẻ, cấp dưới, v.v.)"
+    },
+    {
+      "title": "噶玛兰",
+      "reading": "Gá mǎ lán",
+      "subtitle": "Kavalan, một trong những dân tộc bản địa của Đài Loan",
+      "detail": "Kavalan, một trong những dân tộc bản địa của Đài Loan; tên cũ của huyện Nghi Lan 宜兰 (Yí lán), Đài Loan; Kavalan, một thương hiệu rượu whisky single malt từ Đài Loan"
+    },
+    {
+      "title": "回佣",
+      "reading": "huí yòng",
+      "subtitle": "hoa hồng",
+      "detail": "hoa hồng; doanh số"
+    },
+    {
+      "title": "回吐",
+      "reading": "huí tǔ",
+      "subtitle": "nôn ra",
+      "detail": "nôn ra; (ví von) (thị trường chứng khoán) mất đi (lợi nhuận)"
+    },
+    {
+      "title": "回收",
+      "reading": "huí shōu",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; tái chế; phục hồi; lấy lại; thu hồi; thu hồi (sản phẩm bị lỗi)"
+    },
+    {
+      "title": "回空",
+      "reading": "huí kōng",
+      "subtitle": "quay về không (tức là lái xe về mà không có hành khách hoặc hàng hóa)",
+      "detail": "quay về không (tức là lái xe về mà không có hành khách hoặc hàng hóa)"
+    },
+    {
+      "title": "回落",
+      "reading": "huí luò",
+      "subtitle": "rơi xuống",
+      "detail": "rơi xuống; trở về mức thấp sau khi tăng (mực nước, giá cả, v.v.)"
+    },
+    {
+      "title": "囤货",
+      "reading": "tún huò",
+      "subtitle": "tích trữ",
+      "detail": "tích trữ; dự trữ hàng hóa"
+    },
+    {
+      "title": "国内生产总值",
+      "reading": "guó nèi shēng chǎn zǒng zhí",
+      "subtitle": "tổng sản phẩm quốc nội (GDP)",
+      "detail": "tổng sản phẩm quốc nội (GDP)"
+    },
+    {
+      "title": "国家军品贸易局",
+      "reading": "Guó jiā Jūn pǐn Mào yì jú",
+      "subtitle": "Cục Thương mại Sản phẩm Quân sự Quốc gia",
+      "detail": "Cục Thương mại Sản phẩm Quân sự Quốc gia"
+    },
+    {
+      "title": "国民生产总值",
+      "reading": "guó mín shēng chǎn zǒng zhí",
+      "subtitle": "tổng sản phẩm quốc dân (GNP)",
+      "detail": "tổng sản phẩm quốc dân (GNP)"
+    },
+    {
+      "title": "国美",
+      "reading": "Guó měi",
+      "subtitle": "GOME, chuỗi cửa hàng điện tử thành lập ở Bắc Kinh năm 1987",
+      "detail": "GOME, chuỗi cửa hàng điện tử thành lập ở Bắc Kinh năm 1987"
+    },
+    {
+      "title": "国货",
+      "reading": "guó huò",
+      "subtitle": "hàng hóa sản xuất trong nước",
+      "detail": "hàng hóa sản xuất trong nước"
+    },
+    {
+      "title": "国际媒体",
+      "reading": "guó jì méi tǐ",
+      "subtitle": "truyền thông quốc tế",
+      "detail": "truyền thông quốc tế"
+    },
+    {
+      "title": "围城打援",
+      "reading": "wéi chéng dǎ yuán",
+      "subtitle": "vây thành đánh viện (thành ngữ)",
+      "detail": "vây thành đánh viện (thành ngữ); chiến lược bao vây một đơn vị để dụ địch tiếp viện, sau đó tấn công quân mới"
+    },
+    {
+      "title": "土产",
+      "reading": "tǔ chǎn",
+      "subtitle": "sản xuất tại địa phương",
+      "detail": "sản xuất tại địa phương; sản phẩm địa phương (có đặc trưng nổi bật của vùng)"
+    },
+    {
+      "title": "在线",
+      "reading": "zài xiàn",
+      "subtitle": "trực tuyến",
+      "detail": "trực tuyến"
+    },
+    {
+      "title": "在途",
+      "reading": "zài tú",
+      "subtitle": "đang vận chuyển (hành khách, hàng hóa, v.v.)",
+      "detail": "đang vận chuyển (hành khách, hàng hóa, v.v.)"
+    },
+    {
+      "title": "地摊",
+      "reading": "dì tān",
+      "subtitle": "sạp hàng trên đường với hàng hóa bày trên mặt đất",
+      "detail": "sạp hàng trên đường với hàng hóa bày trên mặt đất"
+    },
+    {
+      "title": "地缘战略",
+      "reading": "dì yuán zhàn lüè",
+      "subtitle": "chiến lược địa chính trị",
+      "detail": "chiến lược địa chính trị"
+    },
+    {
+      "title": "均沾",
+      "reading": "jūn zhān",
+      "subtitle": "chia sẻ (lợi nhuận)",
+      "detail": "chia sẻ (lợi nhuận)"
+    },
+    {
+      "title": "坐商",
+      "reading": "zuò shāng",
+      "subtitle": "thương nhân",
+      "detail": "thương nhân; chủ cửa hàng"
+    },
+    {
+      "title": "坯子",
+      "reading": "pī zi",
+      "subtitle": "nền tảng",
+      "detail": "nền tảng; sản phẩm bán thành phẩm; (ví von) tố chất của (một diễn viên tài năng, v.v.)"
+    },
+    {
+      "title": "型录",
+      "reading": "xíng lù",
+      "subtitle": "catalog sản phẩm",
+      "detail": "catalog sản phẩm"
+    },
+    {
+      "title": "报导",
+      "reading": "bào dǎo",
+      "subtitle": "đưa tin (trên truyền thông)",
+      "detail": "đưa tin (trên truyền thông); bản tin (thời sự)"
+    },
+    {
+      "title": "压价",
+      "reading": "yā jià",
+      "subtitle": "làm giảm giá",
+      "detail": "làm giảm giá"
+    },
+    {
+      "title": "士多",
+      "reading": "shì duō",
+      "subtitle": "(phương ngữ) cửa hàng (từ mượn)",
+      "detail": "(phương ngữ) cửa hàng (từ mượn)"
+    },
+    {
+      "title": "夏利",
+      "reading": "Xià lì",
+      "subtitle": "Xiali, thương hiệu xe của Công ty TNHH Ô tô Tianjin FAW Xiali",
+      "detail": "Xiali, thương hiệu xe của Công ty TNHH Ô tô Tianjin FAW Xiali"
+    },
+    {
+      "title": "夏士莲",
+      "reading": "Xià shì lián",
+      "subtitle": "Hazeline, dòng sản phẩm chăm sóc da của Unilever",
+      "detail": "Hazeline, dòng sản phẩm chăm sóc da của Unilever"
+    },
+    {
+      "title": "外来货",
+      "reading": "wài lái huò",
+      "subtitle": "sản phẩm nhập khẩu",
+      "detail": "sản phẩm nhập khẩu"
+    },
+    {
+      "title": "外协",
+      "reading": "wài xié",
+      "subtitle": "thuê ngoài",
+      "detail": "thuê ngoài; người đánh giá người khác qua ngoại hình (viết tắt của 外貌协会 (wài mào xié huì))"
+    },
+    {
+      "title": "外媒",
+      "reading": "wài méi",
+      "subtitle": "truyền thông nước ngoài",
+      "detail": "truyền thông nước ngoài; viết tắt của 外国媒体"
+    },
+    {
+      "title": "外挂",
+      "reading": "wài guà",
+      "subtitle": "gắn bên ngoài (ví dụ: thùng nhiên liệu)",
+      "detail": "gắn bên ngoài (ví dụ: thùng nhiên liệu); plug-in; bổ sung; phần mềm đặc biệt dùng để gian lận trong trò chơi trực tuyến"
+    },
+    {
+      "title": "外观设计",
+      "reading": "wài guān shè jì",
+      "subtitle": "hình dáng",
+      "detail": "hình dáng; diện mạo bên ngoài; thiết kế; tổng thể thương hiệu hoặc logo có thể được cấp bằng sáng chế"
+    },
+    {
+      "title": "多力多滋",
+      "reading": "Duō lì duō zī",
+      "subtitle": "Doritos (thương hiệu bánh tortilla chips)",
+      "detail": "Doritos (thương hiệu bánh tortilla chips)"
+    },
+    {
+      "title": "多芬",
+      "reading": "Duō fēn",
+      "subtitle": "Dove (thương hiệu)",
+      "detail": "Dove (thương hiệu)"
+    },
+    {
+      "title": "大智如愚",
+      "reading": "dà zhì rú yú",
+      "subtitle": "đại trí như ngu (thành ngữ)",
+      "detail": "đại trí như ngu (thành ngữ); thiên tài không được đánh giá cao trong thời đại của mình"
+    },
+    {
+      "title": "大润发",
+      "reading": "Dà rùn fā",
+      "subtitle": "RT Mart (chuỗi siêu thị)",
+      "detail": "RT Mart (chuỗi siêu thị)"
+    },
+    {
+      "title": "大众传播",
+      "reading": "dà zhòng chuán bō",
+      "subtitle": "truyền thông đại chúng",
+      "detail": "truyền thông đại chúng"
+    },
+    {
+      "title": "大卖场",
+      "reading": "dà mài chǎng",
+      "subtitle": "siêu thị",
+      "detail": "siêu thị; hypermarket kiểu nhà kho lớn tự phục vụ"
+    },
+    {
+      "title": "大贱卖",
+      "reading": "dà jiàn mài",
+      "subtitle": "bán giảm giá lớn",
+      "detail": "bán giảm giá lớn"
+    },
+    {
+      "title": "大路货",
+      "reading": "dà lù huò",
+      "subtitle": "hàng hóa phổ thông",
+      "detail": "hàng hóa phổ thông"
+    },
+    {
+      "title": "大关",
+      "reading": "dà guān",
+      "subtitle": "ải chiến lược",
+      "detail": "ải chiến lược; cột mốc hoặc ngưỡng (tức một mức độ được coi là ấn tượng, thường là con số tròn như 10.000); dụng cụ tra tấn dùng để đánh gãy tay chân"
+    },
+    {
+      "title": "天珠",
+      "reading": "tiān zhū",
+      "subtitle": "hạt dzi, một loại hạt đá được đánh giá cao ở Tây Tạng trong nhiều thế kỷ, được cho là có s",
+      "detail": "hạt dzi, một loại hạt đá được đánh giá cao ở Tây Tạng trong nhiều thế kỷ, được cho là có sức mạnh siêu nhiên"
+    },
+    {
+      "title": "夫妻店",
+      "reading": "fū qī diàn",
+      "subtitle": "cửa hàng do vợ chồng cùng quản lý",
+      "detail": "cửa hàng do vợ chồng cùng quản lý"
+    },
+    {
+      "title": "失算",
+      "reading": "shī suàn",
+      "subtitle": "tính toán sai",
+      "detail": "tính toán sai; đánh giá sai"
+    },
+    {
+      "title": "奇文共赏",
+      "reading": "qí wén gòng shǎng",
+      "subtitle": "nghĩa đen: tác phẩm đặc sắc được mọi người đánh giá cao (thành ngữ)",
+      "detail": "nghĩa đen: tác phẩm đặc sắc được mọi người đánh giá cao (thành ngữ); được khen ngợi rộng rãi (nghĩa gốc); vô nghĩa không thể hiểu được; vô lý nhảm nhí"
+    },
+    {
+      "title": "奇羡",
+      "reading": "jī xiàn",
+      "subtitle": "thặng dư",
+      "detail": "thặng dư; lợi nhuận"
+    },
+    {
+      "title": "奥特莱斯",
+      "reading": "ào tè lái sī",
+      "subtitle": "cửa hàng outlet (từ mượn)",
+      "detail": "cửa hàng outlet (từ mượn); cửa hàng bán lẻ (ví dụ: chuyên về hàng hiệu tồn kho); cửa hàng bán lẻ tại xưởng"
+    },
+    {
+      "title": "女店员",
+      "reading": "nǚ diàn yuán",
+      "subtitle": "nữ nhân viên bán hàng",
+      "detail": "nữ nhân viên bán hàng; nữ trợ lý cửa hàng"
+    },
+    {
+      "title": "奶品",
+      "reading": "nǎi pǐn",
+      "subtitle": "sản phẩm từ sữa",
+      "detail": "sản phẩm từ sữa"
+    },
+    {
+      "title": "奶制品",
+      "reading": "nǎi zhì pǐn",
+      "subtitle": "sản phẩm từ sữa",
+      "detail": "sản phẩm từ sữa"
+    },
+    {
+      "title": "好又多",
+      "reading": "Hǎo yòu duō",
+      "subtitle": "Trust-Mart (chuỗi siêu thị)",
+      "detail": "Trust-Mart (chuỗi siêu thị)"
+    },
+    {
+      "title": "好市多",
+      "reading": "Hǎo shì duō",
+      "subtitle": "Costco (chuỗi cửa hàng kho)",
+      "detail": "Costco (chuỗi cửa hàng kho)"
+    },
+    {
+      "title": "好时",
+      "reading": "Hǎo shí",
+      "subtitle": "Hershey's (thương hiệu)",
+      "detail": "Hershey's (thương hiệu)"
+    },
+    {
+      "title": "好物",
+      "reading": "hǎo wù",
+      "subtitle": "hàng hóa tốt",
+      "detail": "hàng hóa tốt"
+    },
+    {
+      "title": "妄自菲薄",
+      "reading": "wàng zì fěi bó",
+      "subtitle": "quá khiêm tốn (thành ngữ)",
+      "detail": "quá khiêm tốn (thành ngữ); tự đánh giá thấp bản thân"
+    },
+    {
+      "title": "妮维娅",
+      "reading": "Nī wéi yà",
+      "subtitle": "Nivea, thương hiệu chăm sóc da và cơ thể",
+      "detail": "Nivea, thương hiệu chăm sóc da và cơ thể"
+    },
+    {
+      "title": "妮维雅",
+      "reading": "Nī wéi yǎ",
+      "subtitle": "Nivea, thương hiệu chăm sóc da và cơ thể",
+      "detail": "Nivea, thương hiệu chăm sóc da và cơ thể"
+    },
+    {
+      "title": "媒介",
+      "reading": "méi jiè",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; trung gian; phương tiện; vật chủ; môi trường; truyền thông"
+    },
+    {
+      "title": "媒体自由",
+      "reading": "méi tǐ zì yóu",
+      "subtitle": "tự do của truyền thông",
+      "detail": "tự do của truyền thông"
+    },
+    {
+      "title": "子虚乌有",
+      "reading": "zǐ xū wū yǒu",
+      "subtitle": "(thành ngữ) không có căn cứ thực tế",
+      "detail": "(thành ngữ) không có căn cứ thực tế; là sản phẩm của trí tưởng tượng"
+    },
+    {
+      "title": "孙子",
+      "reading": "Sūn zǐ",
+      "subtitle": "Tôn Tử, còn được biết đến là Tôn Vũ 孙武 (Sūn Wǔ) (khoảng năm 500 TCN, không rõ năm sinh và ",
+      "detail": "Tôn Tử, còn được biết đến là Tôn Vũ 孙武 (Sūn Wǔ) (khoảng năm 500 TCN, không rõ năm sinh và mất), tướng quân, chiến lược gia và triết gia thời Xuân Thu (770-476 TCN), được cho là tác giả của \"Binh pháp Tôn Tử\" 孙子兵法 (Sūn zǐ Bīng fǎ), một trong"
+    },
+    {
+      "title": "孙武",
+      "reading": "Sūn Wǔ",
+      "subtitle": "Tôn Vũ, còn được biết đến là Tôn Tử 孙子 (Sūn zǐ) (khoảng 500 TCN, không rõ năm sinh và mất)",
+      "detail": "Tôn Vũ, còn được biết đến là Tôn Tử 孙子 (Sūn zǐ) (khoảng 500 TCN, không rõ năm sinh và mất), tướng quân, nhà chiến lược và triết gia thời Xuân Thu (700-475 TCN), được cho là tác giả của \"Binh pháp Tôn Tử\" 孙子兵法 (Sūn zǐ Bīng fǎ), một trong bảy"
+    },
+    {
+      "title": "孙武子",
+      "reading": "Sūn Wǔ zǐ",
+      "subtitle": "Tôn Vũ, tướng nổi tiếng, nhà chiến lược và triết gia Pháp gia, cùng thời với Khổng Tử 孔子 (",
+      "detail": "Tôn Vũ, tướng nổi tiếng, nhà chiến lược và triết gia Pháp gia, cùng thời với Khổng Tử 孔子 (Kǒng zǐ) (551-479 TCN), tác giả \"Binh pháp Tôn Tử\" 孙子兵法 (Sūn zǐ Bīng fǎ), cũng được biết đến là Tôn Tử 孙子 (Sūn zǐ)"
     }
   ]
 }

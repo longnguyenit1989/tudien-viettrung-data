@@ -1,9 +1,9 @@
 {
   "id": "pack_hsk_practice",
   "category": "Đề luyện HSK",
-  "title": "Luyện đề trắc nghiệm HSK 1–5 có giải thích",
-  "subtitle": "Câu hỏi ngữ pháp & từ vựng HSK kèm phân tích đáp án chi tiết",
-  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)",
+  "title": "Luyện đề điền từ & trắc nghiệm HSK 1–6",
+  "subtitle": "Gần 400 câu hỏi điền từ ngữ cảnh chuẩn HSK 1–6 kèm đáp án & dịch nghĩa",
+  "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)",
   "items": [
     {
       "title": "今天 ___ 昨天冷得多。",
@@ -52,6 +52,2238 @@
       "reading": "Đáp án: 过 (guò)",
       "subtitle": "HSK 2 — Trợ từ động thái 过",
       "detail": "Giải thích: Động từ + 过 diễn tả trải nghiệm đã từng làm việc gì đó."
+    },
+    {
+      "title": " ___ ，很高兴认识你。",
+      "reading": "Đáp án: 你好 (nǐ hǎo)",
+      "subtitle": "HSK1 — Xin chào",
+      "detail": "Câu hoàn chỉnh: 你好，很高兴认识你。\nDịch nghĩa: Xin chào, rất vui được làm quen với bạn."
+    },
+    {
+      "title": "非常 ___ 你的帮助。",
+      "reading": "Đáp án: 谢谢 (xièxie)",
+      "subtitle": "HSK1 — Cảm ơn",
+      "detail": "Câu hoàn chỉnh: 非常谢谢你的帮助。\nDịch nghĩa: Rất cảm ơn sự giúp đỡ của bạn."
+    },
+    {
+      "title": " ___ ，这是我应该做的。",
+      "reading": "Đáp án: 不客气 (bú kèqi)",
+      "subtitle": "HSK1 — Không có gì / Đừng khách sáo",
+      "detail": "Câu hoàn chỉnh: 不客气，这是我应该做的。\nDịch nghĩa: Không có gì, đây là việc tôi nên làm."
+    },
+    {
+      "title": " ___ ，我来晚了。",
+      "reading": "Đáp án: 对不起 (duìbuqǐ)",
+      "subtitle": "HSK1 — Xin lỗi",
+      "detail": "Câu hoàn chỉnh: 对不起，我来晚了。\nDịch nghĩa: Xin lỗi, tôi đến muộn rồi."
+    },
+    {
+      "title": " ___ ，别放在心上。",
+      "reading": "Đáp án: 没关系 (méi guānxi)",
+      "subtitle": "HSK1 — Không sao đâu",
+      "detail": "Câu hoàn chỉnh: 没关系，别放在心上。\nDịch nghĩa: Không sao đâu, đừng để trong lòng."
+    },
+    {
+      "title": "明天见， ___ ！",
+      "reading": "Đáp án: 再见 (zàijiàn)",
+      "subtitle": "HSK1 — Tạm biệt",
+      "detail": "Câu hoàn chỉnh: 明天见，再见！\nDịch nghĩa: Hẹn gặp ngày mai, tạm biệt!"
+    },
+    {
+      "title": "我每天 ___ 汉语。",
+      "reading": "Đáp án: 学习 (xuéxí)",
+      "subtitle": "HSK1 — Học tập",
+      "detail": "Câu hoàn chỉnh: 我每天学习汉语。\nDịch nghĩa: Tôi học tiếng Trung mỗi ngày."
+    },
+    {
+      "title": " ___ 很有意思。",
+      "reading": "Đáp án: 汉语 (Hànyǔ)",
+      "subtitle": "HSK1 — Tiếng Hán / Tiếng Trung",
+      "detail": "Câu hoàn chỉnh: 汉语很有意思。\nDịch nghĩa: Tiếng Trung rất thú vị."
+    },
+    {
+      "title": "王 ___ 教我们中文。",
+      "reading": "Đáp án: 老师 (lǎoshī)",
+      "subtitle": "HSK1 — Giáo viên, thầy/cô giáo",
+      "detail": "Câu hoàn chỉnh: 王老师教我们中文。\nDịch nghĩa: Thầy Vương dạy chúng tôi tiếng Trung."
+    },
+    {
+      "title": "我是越南留 ___ 。",
+      "reading": "Đáp án: 学生 (xuésheng)",
+      "subtitle": "HSK1 — Học sinh, sinh viên",
+      "detail": "Câu hoàn chỉnh: 我是越南留学生。\nDịch nghĩa: Tôi là du học sinh Việt Nam."
+    },
+    {
+      "title": "他是我最好的 ___ 。",
+      "reading": "Đáp án: 朋友 (péngyou)",
+      "subtitle": "HSK1 — Bạn bè",
+      "detail": "Câu hoàn chỉnh: 他是我最好的朋友。\nDịch nghĩa: Anh ấy là người bạn tốt nhất của tôi."
+    },
+    {
+      "title": " ___ 离我家很近。",
+      "reading": "Đáp án: 学校 (xuéxiào)",
+      "subtitle": "HSK1 — Trường học",
+      "detail": "Câu hoàn chỉnh: 学校离我家很近。\nDịch nghĩa: Trường học rất gần nhà tôi."
+    },
+    {
+      "title": "他在一家大公司 ___ 。",
+      "reading": "Đáp án: 工作 (gōngzuò)",
+      "subtitle": "HSK1 — Công việc / Làm việc",
+      "detail": "Câu hoàn chỉnh: 他在一家大公司工作。\nDịch nghĩa: Anh ấy làm việc tại một công ty lớn."
+    },
+    {
+      "title": "我们一起去 ___ 吧。",
+      "reading": "Đáp án: 吃饭 (chīfàn)",
+      "subtitle": "HSK1 — Ăn cơm",
+      "detail": "Câu hoàn chỉnh: 我们一起去吃饭吧。\nDịch nghĩa: Chúng ta cùng đi ăn cơm nhé."
+    },
+    {
+      "title": "爸爸喜欢每天 ___ 。",
+      "reading": "Đáp án: 喝茶 (hē chá)",
+      "subtitle": "HSK1 — Uống trà",
+      "detail": "Câu hoàn chỉnh: 爸爸喜欢每天喝茶。\nDịch nghĩa: Bố thích uống trà mỗi ngày."
+    },
+    {
+      "title": "今天 ___ 非常好。",
+      "reading": "Đáp án: 天气 (tiānqì)",
+      "subtitle": "HSK1 — Thời tiết",
+      "detail": "Câu hoàn chỉnh: 今天天气非常好。\nDịch nghĩa: Thời tiết hôm nay rất đẹp."
+    },
+    {
+      "title": "认识你我很 ___ 。",
+      "reading": "Đáp án: 高兴 (gāoxìng)",
+      "subtitle": "HSK1 — Vui mừng, phấn khởi",
+      "detail": "Câu hoàn chỉnh: 认识你我很高兴。\nDịch nghĩa: Rất vui được quen biết bạn."
+    },
+    {
+      "title": "我 ___ 听音乐和看书。",
+      "reading": "Đáp án: 喜欢 (xǐhuan)",
+      "subtitle": "HSK1 — Thích",
+      "detail": "Câu hoàn chỉnh: 我喜欢听音乐和看书。\nDịch nghĩa: Tôi thích nghe nhạc và đọc sách."
+    },
+    {
+      "title": " ___ 是星期一。",
+      "reading": "Đáp án: 今天 (jīntiān)",
+      "subtitle": "HSK1 — Hôm nay",
+      "detail": "Câu hoàn chỉnh: 今天是星期一。\nDịch nghĩa: Hôm nay là thứ Hai."
+    },
+    {
+      "title": " ___ 我要去北京。",
+      "reading": "Đáp án: 明天 (míngtiān)",
+      "subtitle": "HSK1 — Ngày mai",
+      "detail": "Câu hoàn chỉnh: 明天我要去北京。\nDịch nghĩa: Ngày mai tôi sẽ đi Bắc Kinh."
+    },
+    {
+      "title": " ___ 我买了两本书。",
+      "reading": "Đáp án: 昨天 (zuótiān)",
+      "subtitle": "HSK1 — Hôm qua",
+      "detail": "Câu hoàn chỉnh: 昨天我买了两本书。\nDịch nghĩa: Hôm qua tôi đã mua hai quyển sách."
+    },
+    {
+      "title": "现在几点了？我没 ___ 了。",
+      "reading": "Đáp án: 时间 (shíjiān)",
+      "subtitle": "HSK1 — Thời gian",
+      "detail": "Câu hoàn chỉnh: 现在几点了？我没时间了。\nDịch nghĩa: Bây giờ mấy giờ rồi? Tôi hết thời gian rồi."
+    },
+    {
+      "title": " ___ 说我要多休息。",
+      "reading": "Đáp án: 医生 (yīshēng)",
+      "subtitle": "HSK1 — Bác sĩ",
+      "detail": "Câu hoàn chỉnh: 医生说我要多休息。\nDịch nghĩa: Bác sĩ nói tôi cần nghỉ ngơi nhiều hơn."
+    },
+    {
+      "title": "他生病了，去 ___ 了。",
+      "reading": "Đáp án: 医院 (yīyuàn)",
+      "subtitle": "HSK1 — Bệnh viện",
+      "detail": "Câu hoàn chỉnh: 他生病了，去医院了。\nDịch nghĩa: Anh ấy bị ốm, đã đi bệnh viện rồi."
+    },
+    {
+      "title": "你的 ___ 号码是多少？",
+      "reading": "Đáp án: 电话 (diànhuà)",
+      "subtitle": "HSK1 — Điện thoại",
+      "detail": "Câu hoàn chỉnh: 你的电话号码是多少？\nDịch nghĩa: Số điện thoại của bạn là bao nhiêu?"
+    },
+    {
+      "title": "我已经 ___ 好了。",
+      "reading": "Đáp án: 准备 (zhǔnbèi)",
+      "subtitle": "HSK2 — Chuẩn bị",
+      "detail": "Câu hoàn chỉnh: 我已经准备好了。\nDịch nghĩa: Tôi đã chuẩn bị xong rồi."
+    },
+    {
+      "title": "请 ___ 一下你自己。",
+      "reading": "Đáp án: 介绍 (jièshào)",
+      "subtitle": "HSK2 — Giới thiệu",
+      "detail": "Câu hoàn chỉnh: 请介绍一下你自己。\nDịch nghĩa: Xin hãy giới thiệu một chút về bản thân bạn."
+    },
+    {
+      "title": "谢谢你一直 ___ 我。",
+      "reading": "Đáp án: 帮助 (bāngzhù)",
+      "subtitle": "HSK2 — Giúp đỡ",
+      "detail": "Câu hoàn chỉnh: 谢谢你一直帮助我。\nDịch nghĩa: Cảm ơn bạn đã luôn giúp đỡ tôi."
+    },
+    {
+      "title": "今年夏天我想去云南 ___ 。",
+      "reading": "Đáp án: 旅游 (lǚyóu)",
+      "subtitle": "HSK2 — Du lịch",
+      "detail": "Câu hoàn chỉnh: 今年夏天我想去云南旅游。\nDịch nghĩa: Mùa hè năm nay tôi muốn đi Vân Nam du lịch."
+    },
+    {
+      "title": "你有什么 ___ 吗？",
+      "reading": "Đáp án: 问题 (wèntí)",
+      "subtitle": "HSK2 — Câu hỏi, vấn đề",
+      "detail": "Câu hoàn chỉnh: 你有什么问题吗？\nDịch nghĩa: Bạn có câu hỏi nào không?"
+    },
+    {
+      "title": "我 ___ 早日通过HSK考试。",
+      "reading": "Đáp án: 希望 (xīwàng)",
+      "subtitle": "HSK2 — Hy vọng",
+      "detail": "Câu hoàn chỉnh: 我希望早日通过HSK考试。\nDịch nghĩa: Tôi hy vọng sớm vượt qua kỳ thi HSK."
+    },
+    {
+      "title": "下个月有汉语 ___ 。",
+      "reading": "Đáp án: 考试 (kǎoshì)",
+      "subtitle": "HSK2 — Thi cử, kỳ thi",
+      "detail": "Câu hoàn chỉnh: 下个月有汉语考试。\nDịch nghĩa: Tháng sau có kỳ thi tiếng Trung."
+    },
+    {
+      "title": "我们 ___ 在市中心。",
+      "reading": "Đáp án: 公司 (gōngsī)",
+      "subtitle": "HSK2 — Công ty",
+      "detail": "Câu hoàn chỉnh: 我们公司在市中心。\nDịch nghĩa: Công ty chúng tôi ở trung tâm thành phố."
+    },
+    {
+      "title": "工作太累了， ___ 一会儿吧。",
+      "reading": "Đáp án: 休息 (xiūxi)",
+      "subtitle": "HSK2 — Nghỉ ngơi",
+      "detail": "Câu hoàn chỉnh: 工作太累了，休息一会儿吧。\nDịch nghĩa: Làm việc mệt quá rồi, nghỉ ngơi một lát đi."
+    },
+    {
+      "title": "这家店的水果很 ___ 。",
+      "reading": "Đáp án: 便宜 (piányi)",
+      "subtitle": "HSK2 — Rẻ",
+      "detail": "Câu hoàn chỉnh: 这家店的水果很便宜。\nDịch nghĩa: Hoa quả ở cửa hàng này rất rẻ."
+    },
+    {
+      "title": "今天我 ___ 开心。",
+      "reading": "Đáp án: 非常 (fēicháng)",
+      "subtitle": "HSK2 — Vô cùng, rất",
+      "detail": "Câu hoàn chỉnh: 今天我非常开心。\nDịch nghĩa: Hôm nay tôi vô cùng vui vẻ."
+    },
+    {
+      "title": "会议九点准时 ___ 。",
+      "reading": "Đáp án: 开始 (kāishǐ)",
+      "subtitle": "HSK2 — Bắt đầu",
+      "detail": "Câu hoàn chỉnh: 会议九点准时开始。\nDịch nghĩa: Cuộc họp bắt đầu đúng 9 giờ."
+    },
+    {
+      "title": "我 ___ 去火车站的路。",
+      "reading": "Đáp án: 知道 (zhīdào)",
+      "subtitle": "HSK2 — Biết",
+      "detail": "Câu hoàn chỉnh: 我知道去火车站的路。\nDịch nghĩa: Tôi biết đường đi đến ga tàu hỏa."
+    },
+    {
+      "title": "每天 ___ 对身体很好。",
+      "reading": "Đáp án: 运动 (yùndòng)",
+      "subtitle": "HSK2 — Vận động, thể thao",
+      "detail": "Câu hoàn chỉnh: 每天运动对身体很好。\nDịch nghĩa: Tập thể dục mỗi ngày rất tốt cho sức khỏe."
+    },
+    {
+      "title": "他 ___ 回国了。",
+      "reading": "Đáp án: 已经 (yǐjīng)",
+      "subtitle": "HSK2 — Đã",
+      "detail": "Câu hoàn chỉnh: 他已经回国了。\nDịch nghĩa: Anh ấy đã về nước rồi."
+    },
+    {
+      "title": " ___ 下雨，所以我们没出门。",
+      "reading": "Đáp án: 因为 (yīnwèi)",
+      "subtitle": "HSK2 — Bởi vì",
+      "detail": "Câu hoàn chỉnh: 因为下雨，所以我们没出门。\nDịch nghĩa: Vì trời mưa nên chúng tôi không ra ngoài."
+    },
+    {
+      "title": "他很努力， ___ 成绩很好。",
+      "reading": "Đáp án: 所以 (suǒyǐ)",
+      "subtitle": "HSK2 — Cho nên, vì vậy",
+      "detail": "Câu hoàn chỉnh: 他很努力，所以成绩很好。\nDịch nghĩa: Anh ấy rất chăm chỉ nên thành tích rất tốt."
+    },
+    {
+      "title": " ___ 有点难，但是我不会放弃。",
+      "reading": "Đáp án: 虽然 (suīrán)",
+      "subtitle": "HSK2 — Mặc dù",
+      "detail": "Câu hoàn chỉnh: 虽然有点难，但是我不会放弃。\nDịch nghĩa: Mặc dù hơi khó nhưng tôi sẽ không bỏ cuộc."
+    },
+    {
+      "title": "我想去， ___ 没有时间。",
+      "reading": "Đáp án: 但是 (dànshì)",
+      "subtitle": "HSK2 — Nhưng mà",
+      "detail": "Câu hoàn chỉnh: 我想去，但是没有时间。\nDịch nghĩa: Tôi muốn đi nhưng không có thời gian."
+    },
+    {
+      "title": "你 ___ 我的意思吗？",
+      "reading": "Đáp án: 明白 (míngbai)",
+      "subtitle": "HSK2 — Hiểu rõ, rõ ràng",
+      "detail": "Câu hoàn chỉnh: 你明白我的意思吗？\nDịch nghĩa: Bạn có hiểu ý của tôi không?"
+    },
+    {
+      "title": "我 ___ 明年去上海工作。",
+      "reading": "Đáp án: 决定 (juédìng)",
+      "subtitle": "HSK3 — Quyết định",
+      "detail": "Câu hoàn chỉnh: 我决定明年去上海工作。\nDịch nghĩa: Tôi quyết định năm sau đi Thượng Hải làm việc."
+    },
+    {
+      "title": "我们要保护自然 ___ 。",
+      "reading": "Đáp án: 环境 (huánjìng)",
+      "subtitle": "HSK3 — Môi trường, hoàn cảnh",
+      "detail": "Câu hoàn chỉnh: 我们要保护自然环境。\nDịch nghĩa: Chúng ta cần bảo vệ môi trường tự nhiên."
+    },
+    {
+      "title": "我对中国历史和 ___ 很感兴趣。",
+      "reading": "Đáp án: 文化 (wénhuà)",
+      "subtitle": "HSK3 — Văn hóa",
+      "detail": "Câu hoàn chỉnh: 我对中国历史和文化很感兴趣。\nDịch nghĩa: Tôi rất hứng thú với lịch sử và văn hóa Trung Quốc."
+    },
+    {
+      "title": "熬夜会 ___ 身体健康。",
+      "reading": "Đáp án: 影响 (yǐngxiǎng)",
+      "subtitle": "HSK3 — Ảnh hưởng",
+      "detail": "Câu hoàn chỉnh: 熬夜会影响身体健康。\nDịch nghĩa: Thức khuya sẽ ảnh hưởng đến sức khỏe."
+    },
+    {
+      "title": "我们一定能 ___ 这个问题。",
+      "reading": "Đáp án: 解决 (jiějué)",
+      "subtitle": "HSK3 — Giải quyết",
+      "detail": "Câu hoàn chỉnh: 我们一定能解决这个问题。\nDịch nghĩa: Chúng ta nhất định có thể giải quyết vấn đề này."
+    },
+    {
+      "title": "多练习口语能很快 ___ 水平。",
+      "reading": "Đáp án: 提高 (tígāo)",
+      "subtitle": "HSK3 — Nâng cao, cải thiện",
+      "detail": "Câu hoàn chỉnh: 多练习口语能很快提高水平。\nDịch nghĩa: Luyện nói nhiều có thể nhanh chóng nâng cao trình độ."
+    },
+    {
+      "title": "我打算 ___ 下周的汉语比赛。",
+      "reading": "Đáp án: 参加 (cānjiā)",
+      "subtitle": "HSK3 — Tham gia",
+      "detail": "Câu hoàn chỉnh: 我打算参加下周的汉语比赛。\nDịch nghĩa: Tôi dự định tham gia cuộc thi tiếng Trung tuần sau."
+    },
+    {
+      "title": "父母总是非常 ___ 孩子。",
+      "reading": "Đáp án: 关心 (guānxīn)",
+      "subtitle": "HSK3 — Quan tâm",
+      "detail": "Câu hoàn chỉnh: 父母总是非常关心孩子。\nDịch nghĩa: Cha mẹ luôn vô cùng quan tâm đến con cái."
+    },
+    {
+      "title": "我已经 ___ 了早起。",
+      "reading": "Đáp án: 习惯 (xíguàn)",
+      "subtitle": "HSK3 — Thói quen / Quen với",
+      "detail": "Câu hoàn chỉnh: 我已经习惯了早起。\nDịch nghĩa: Tôi đã quen với việc dậy sớm rồi."
+    },
+    {
+      "title": "这是你自己的 ___ 。",
+      "reading": "Đáp án: 选择 (xuǎnzé)",
+      "subtitle": "HSK3 — Lựa chọn",
+      "detail": "Câu hoàn chỉnh: 这是你自己的选择。\nDịch nghĩa: Đây là lựa chọn của chính bạn."
+    },
+    {
+      "title": "我 ___ 你一定能成功。",
+      "reading": "Đáp án: 相信 (xiāngxìn)",
+      "subtitle": "HSK3 — Tin tưởng",
+      "detail": "Câu hoàn chỉnh: 我相信你一定能成功。\nDịch nghĩa: Tôi tin rằng bạn nhất định sẽ thành công."
+    },
+    {
+      "title": "他做事非常 ___ 负责。",
+      "reading": "Đáp án: 认真 (rènzhēn)",
+      "subtitle": "HSK3 — Nghiêm túc, chăm chỉ",
+      "detail": "Câu hoàn chỉnh: 他做事非常认真负责。\nDịch nghĩa: Anh ấy làm việc vô cùng nghiêm túc và có trách nhiệm."
+    },
+    {
+      "title": "祝你身体 ___ ，万事如意。",
+      "reading": "Đáp án: 健康 (jiànkāng)",
+      "subtitle": "HSK3 — Khỏe mạnh, sức khỏe",
+      "detail": "Câu hoàn chỉnh: 祝你身体健康，万事如意。\nDịch nghĩa: Chúc bạn sức khỏe dồi dào, vạn sự như ý."
+    },
+    {
+      "title": "这几年河内的 ___ 真大。",
+      "reading": "Đáp án: 变化 (biànhuà)",
+      "subtitle": "HSK3 — Thay đổi, biến đổi",
+      "detail": "Câu hoàn chỉnh: 这几年河内的变化真大。\nDịch nghĩa: Mấy năm nay Hà Nội thay đổi thật lớn."
+    },
+    {
+      "title": "坐地铁上班非常 ___ 。",
+      "reading": "Đáp án: 方便 (fāngbiàn)",
+      "subtitle": "HSK3 — Thuận tiện, tiện lợi",
+      "detail": "Câu hoàn chỉnh: 坐地铁上班非常方便。\nDịch nghĩa: Đi làm bằng tàu điện ngầm vô cùng thuận tiện."
+    },
+    {
+      "title": "他有五年软件开发 ___ 。",
+      "reading": "Đáp án: 经验 (jīngyàn)",
+      "subtitle": "HSK4 — Kinh nghiệm",
+      "detail": "Câu hoàn chỉnh: 他有五年软件开发经验。\nDịch nghĩa: Anh ấy có năm năm kinh nghiệm phát triển phần mềm."
+    },
+    {
+      "title": "每个人都有保护环境的 ___ 。",
+      "reading": "Đáp án: 责任 (zérèn)",
+      "subtitle": "HSK4 — Trách nhiệm",
+      "detail": "Câu hoàn chỉnh: 每个人都有保护环境的责任。\nDịch nghĩa: Mỗi người đều có trách nhiệm bảo vệ môi trường."
+    },
+    {
+      "title": "只要 ___ 不懈，就能实现梦想。",
+      "reading": "Đáp án: 坚持 (jiānchí)",
+      "subtitle": "HSK4 — Kiên trì",
+      "detail": "Câu hoàn chỉnh: 只要坚持不懈，就能实现梦想。\nDịch nghĩa: Chỉ cần kiên trì không ngừng nghỉ thì sẽ thực hiện được ước mơ."
+    },
+    {
+      "title": "科技 ___ 改变了人们的生活方式。",
+      "reading": "Đáp án: 发展 (fāzhǎn)",
+      "subtitle": "HSK4 — Phát triển",
+      "detail": "Câu hoàn chỉnh: 科技发展改变了人们的生活方式。\nDịch nghĩa: Sự phát triển của công nghệ đã thay đổi lối sống con người."
+    },
+    {
+      "title": "通过 ___ ，我们增进了彼此的了解。",
+      "reading": "Đáp án: 交流 (jiāoliú)",
+      "subtitle": "HSK4 — Giao lưu, trao đổi",
+      "detail": "Câu hoàn chỉnh: 通过交流，我们增进了彼此的了解。\nDịch nghĩa: Thông qua giao lưu, chúng tôi đã tăng cường sự hiểu biết lẫn nhau."
+    },
+    {
+      "title": "合理的计划可以提高工作 ___ 。",
+      "reading": "Đáp án: 效率 (xiàolǜ)",
+      "subtitle": "HSK4 — Hiệu suất, hiệu quả",
+      "detail": "Câu hoàn chỉnh: 合理的计划可以提高工作效率。\nDịch nghĩa: Kế hoạch hợp lý có thể nâng cao hiệu suất công việc."
+    },
+    {
+      "title": "他很快就 ___ 了新环境。",
+      "reading": "Đáp án: 适应 (shìyìng)",
+      "subtitle": "HSK4 — Thích nghi, thích ứng",
+      "detail": "Câu hoàn chỉnh: 他很快就适应了新环境。\nDịch nghĩa: Anh ấy rất nhanh đã thích nghi với môi trường mới."
+    },
+    {
+      "title": "我们应该 ___ 不同的文化习俗。",
+      "reading": "Đáp án: 尊重 (zūnzhòng)",
+      "subtitle": "HSK4 — Tôn trọng",
+      "detail": "Câu hoàn chỉnh: 我们应该尊重不同的文化习俗。\nDịch nghĩa: Chúng ta nên tôn trọng các phong tục văn hóa khác nhau."
+    },
+    {
+      "title": "老师的 ___ 让我更有信心。",
+      "reading": "Đáp án: 鼓励 (gǔlì)",
+      "subtitle": "HSK4 — Khích lệ, động viên",
+      "detail": "Câu hoàn chỉnh: 老师的鼓励让我更有信心。\nDịch nghĩa: Sự động viên của thầy cô giúp tôi tự tin hơn."
+    },
+    {
+      "title": "这座城市给我留下了深刻的 ___ 。",
+      "reading": "Đáp án: 印象 (yìnxiàng)",
+      "subtitle": "HSK4 — Ấn tượng",
+      "detail": "Câu hoàn chỉnh: 这座城市给我留下了深刻的印象。\nDịch nghĩa: Thành phố này để lại cho tôi ấn tượng sâu sắc."
+    },
+    {
+      "title": "市场 ___ 越来越激烈。",
+      "reading": "Đáp án: 竞争 (jìngzhēng)",
+      "subtitle": "HSK4 — Cạnh tranh",
+      "detail": "Câu hoàn chỉnh: 市场竞争越来越激烈。\nDịch nghĩa: Cạnh tranh thị trường ngày càng gay gắt."
+    },
+    {
+      "title": "学外语需要时间和 ___ 。",
+      "reading": "Đáp án: 耐心 (nàixīn)",
+      "subtitle": "HSK4 — Kiên nhẫn",
+      "detail": "Câu hoàn chỉnh: 学外语需要时间和耐心。\nDịch nghĩa: Học ngoại ngữ cần thời gian và sự kiên nhẫn."
+    },
+    {
+      "title": "人工智能是未来发展的重要 ___ 。",
+      "reading": "Đáp án: 趋势 (qūshì)",
+      "subtitle": "HSK5 — Xu thế, xu hướng",
+      "detail": "Câu hoàn chỉnh: 人工智能是未来发展的重要趋势。\nDịch nghĩa: Trí tuệ nhân tạo là xu hướng phát triển quan trọng của tương lai."
+    },
+    {
+      "title": "我们需要节约水 ___ 。",
+      "reading": "Đáp án: 资源 (zīyuán)",
+      "subtitle": "HSK5 — Tài nguyên, nguồn lực",
+      "detail": "Câu hoàn chỉnh: 我们需要节约水资源。\nDịch nghĩa: Chúng ta cần tiết kiệm tài nguyên nước."
+    },
+    {
+      "title": "企业必须不断 ___ 才能保持优势。",
+      "reading": "Đáp án: 创新 (chuàngxīn)",
+      "subtitle": "HSK5 — Đổi mới, sáng tạo",
+      "detail": "Câu hoàn chỉnh: 企业必须不断创新才能保持优势。\nDịch nghĩa: Doanh nghiệp phải không ngừng đổi mới mới giữ được lợi thế."
+    },
+    {
+      "title": "保持工作与生活的 ___ 很重要。",
+      "reading": "Đáp án: 平衡 (pínghéng)",
+      "subtitle": "HSK5 — Cân bằng",
+      "detail": "Câu hoàn chỉnh: 保持工作与生活的平衡很重要。\nDịch nghĩa: Giữ cân bằng giữa công việc và cuộc sống rất quan trọng."
+    },
+    {
+      "title": "团队合作离不开有效的 ___ 。",
+      "reading": "Đáp án: 沟通 (gōutōng)",
+      "subtitle": "HSK5 — Giao tiếp, trao đổi thông suốt",
+      "detail": "Câu hoàn chỉnh: 团队合作离不开有效的沟通。\nDịch nghĩa: Làm việc nhóm không thể thiếu sự giao tiếp hiệu quả."
+    },
+    {
+      "title": "他主动 ___ 了这个项目的核心任务。",
+      "reading": "Đáp án: 承担 (chéngdān)",
+      "subtitle": "HSK5 — Gánh vác, đảm nhận",
+      "detail": "Câu hoàn chỉnh: 他主动承担了这个项目的核心任务。\nDịch nghĩa: Anh ấy chủ động đảm nhận nhiệm vụ cốt lõi của dự án này."
+    },
+    {
+      "title": "这项政策 ___ 了两国贸易合作。",
+      "reading": "Đáp án: 促进 (cùjìn)",
+      "subtitle": "HSK5 — Thúc đẩy, xúc tiến",
+      "detail": "Câu hoàn chỉnh: 这项政策促进了两国贸易合作。\nDịch nghĩa: Chính sách này đã thúc đẩy hợp tác thương mại hai nước."
+    },
+    {
+      "title": "用户体验是产品的 ___ 价值。",
+      "reading": "Đáp án: 核心 (héxīn)",
+      "subtitle": "HSK5 — Cốt lõi, trọng tâm",
+      "detail": "Câu hoàn chỉnh: 用户体验是产品的核心价值。\nDịch nghĩa: Trải nghiệm người dùng là giá trị cốt lõi của sản phẩm."
+    },
+    {
+      "title": "这部作品 ___ 了团队多年的心血。",
+      "reading": "Đáp án: 凝聚 (níngjù)",
+      "subtitle": "HSK6 — Ngưng tụ, gắn kết",
+      "detail": "Câu hoàn chỉnh: 这部作品凝聚了团队多年的心血。\nDịch nghĩa: Tác phẩm này kết tinh tâm huyết nhiều năm của cả đội ngũ."
+    },
+    {
+      "title": "做决定前需要仔细 ___ 利弊。",
+      "reading": "Đáp án: 权衡 (quánhéng)",
+      "subtitle": "HSK6 — Cân nhắc, đong đếm thiệt hơn",
+      "detail": "Câu hoàn chỉnh: 做决定前需要仔细权衡利弊。\nDịch nghĩa: Trước khi quyết định cần cân nhắc kỹ lợi hại."
+    },
+    {
+      "title": "文章深刻 ___ 了当前的经济现象。",
+      "reading": "Đáp án: 剖析 (pōuxī)",
+      "subtitle": "HSK6 — Phân tích sâu sắc, mổ xẻ",
+      "detail": "Câu hoàn chỉnh: 文章深刻剖析了当前的经济现象。\nDịch nghĩa: Bài viết phân tích sâu sắc hiện tượng kinh tế hiện nay."
+    },
+    {
+      "title": "新系统完全 ___ 旧版本的数据。",
+      "reading": "Đáp án: 兼容 (jiānróng)",
+      "subtitle": "HSK6 — Tương thích, dung hòa",
+      "detail": "Câu hoàn chỉnh: 新系统完全兼容旧版本的数据。\nDịch nghĩa: Hệ thống mới hoàn toàn tương thích với dữ liệu phiên bản cũ."
+    },
+    {
+      "title": "我们在挑战中不断 ___ 前行。",
+      "reading": "Đáp án: 砥砺 (dǐlì)",
+      "subtitle": "HSK6 — Rèn giũa, nỗ lực tiến bước",
+      "detail": "Câu hoàn chỉnh: 我们在挑战中不断砥砺前行。\nDịch nghĩa: Chúng ta không ngừng rèn giũa và tiến bước trong thử thách."
+    },
+    {
+      "title": "数字经济正在 ___ 发展。",
+      "reading": "Đáp án: 蓬勃 (péngbó)",
+      "subtitle": "HSK6 — Hưng thịnh, phát triển mạnh mẽ",
+      "detail": "Câu hoàn chỉnh: 数字经济正在蓬勃发展。\nDịch nghĩa: Kinh tế số đang phát triển mạnh mẽ."
+    },
+    {
+      "title": "老师：谁能解释 ___ 这首诗的意思？",
+      "reading": "Đáp án: 一下儿 (yī xià r)",
+      "subtitle": "HSK1 — erhua form of 一下 (yī xià)",
+      "detail": "Câu hoàn chỉnh: 老师：谁能解释一下儿这首诗的意思？\nDịch nghĩa: Giáo viên: Ai có thể giải thích về ý nghĩa của bài thơ này?"
+    },
+    {
+      "title": "他恨不得长出翅膀来 ___ 飞到北京去。",
+      "reading": "Đáp án: 一下子 (yī xià zi)",
+      "subtitle": "HSK5 — trong chốc lát; tất cả cùng một lúc; đột nhiên",
+      "detail": "Câu hoàn chỉnh: 他恨不得长出翅膀来一下子飞到北京去。\nDịch nghĩa: anh ấy hận không thể mọc thêm đôi cánh để bay đến Bắc Kinh."
+    },
+    {
+      "title": "然后我们用 ___ 基本设备处理这些外壳。",
+      "reading": "Đáp án: 一些 (yī xiē)",
+      "subtitle": "HSK1 — một số; một vài; một ít",
+      "detail": "Câu hoàn chỉnh: 然后我们用一些基本设备处理这些外壳。\nDịch nghĩa: Chúng ta sẽ chế biến đống này thành những trang thiết bị cơ bản."
+    },
+    {
+      "title": "在这 ___ 人的过程中，以色列完全改变了。",
+      "reading": "Đáp án: 一代 (yī dài)",
+      "subtitle": "HSK6 — thế hệ",
+      "detail": "Câu hoàn chỉnh: 在这一代人的过程中，以色列完全改变了。\nDịch nghĩa: Và chỉ trong vòng 1 thế hệ Israel đã hoàn toàn thay đổi"
+    },
+    {
+      "title": "救护队。这个集子里 ___ 有二十篇小说。",
+      "reading": "Đáp án: 一共 (yī gòng)",
+      "subtitle": "HSK3 — tổng cộng",
+      "detail": "Câu hoàn chỉnh: 救护队。这个集子里一共有二十篇小说。\nDịch nghĩa: đội cứu hộ. trong tập sách này cả thảy có hai mươi tiểu thuyết."
+    },
+    {
+      "title": "尽管我们 ___ 批评,他还是依然如故。",
+      "reading": "Đáp án: 一再 (yī zài)",
+      "subtitle": "HSK6 — lặp đi lặp lại",
+      "detail": "Câu hoàn chỉnh: 尽管我们一再批评,他还是依然如故。\nDịch nghĩa: Cho dù chúng tôi nhiều lần phê bình nhưng nó vẫn không thay đổi."
+    },
+    {
+      "title": "其他的故事是， ___ 都处于崩溃的边缘。",
+      "reading": "Đáp án: 一切 (yī qiè)",
+      "subtitle": "HSK4 — mọi thứ; mọi; tất cả",
+      "detail": "Câu hoàn chỉnh: 其他的故事是，一切都处于崩溃的边缘。\nDịch nghĩa: Còn có những chuyện khác thì chỉ mấp mé, chưa rõ ràng."
+    },
+    {
+      "title": "对于 ___ 的观众来说，这样做是科学的。",
+      "reading": "Đáp án: 一半 (yī bàn)",
+      "subtitle": "HSK1 — một nửa",
+      "detail": "Câu hoàn chỉnh: 对于一半的观众来说，这样做是科学的。\nDịch nghĩa: Và tôi đã từng như thế đối với một nửa khán giả là những nhà khoa học"
+    },
+    {
+      "title": "她觉得,他们会松了 ___ ,我是男的。",
+      "reading": "Đáp án: 一口气 (yī kǒu qì)",
+      "subtitle": "HSK5 — một hơi; liền một mạch; liên tục",
+      "detail": "Câu hoàn chỉnh: 她觉得,他们会松了一口气,我是男的。\nDịch nghĩa: cổ hình dung họ sẽ rất nhẹ nhõm khi tôi là một người đàn ông"
+    },
+    {
+      "title": "他困窘地站在那里， ___ 也说不出来。",
+      "reading": "Đáp án: 一句话 (yī jù huà)",
+      "subtitle": "HSK5 — nói một lời; nói ngắn gọn",
+      "detail": "Câu hoàn chỉnh: 他困窘地站在那里，一句话也说不出来。\nDịch nghĩa: anh ấy khó xử đứng ở đó, chẳng thèm nói câu nào."
+    },
+    {
+      "title": "有一天，河流都汇合起来， ___ 奔流到大海。",
+      "reading": "Đáp án: 一同 (yī tóng)",
+      "subtitle": "HSK6 — cùng nhau",
+      "detail": "Câu hoàn chỉnh: 有一天，河流都汇合起来，一同奔流到大海。\nDịch nghĩa: Một hôm, sông ngòi hợp lưu lại với nhau cùng đổ ra biển."
+    },
+    {
+      "title": "我贺英 ___ 光明磊落，不会做叛国之事！",
+      "reading": "Đáp án: 一向 (yī xiàng)",
+      "subtitle": "HSK6 — một khoảng thời gian trong quá khứ gần đây; (chỉ khoảng thời gian cho đến hiện tại) suốt từ đó đến giờ…",
+      "detail": "Câu hoàn chỉnh: 我贺英一向光明磊落，不会做叛国之事！\nDịch nghĩa: Cả đời Hạ Anh ta quang minh lỗi lạc, tuyệt đối không làm chuyện bán đứng nước nhà."
+    },
+    {
+      "title": "下午三时我们在大门口取齐， ___ 出发。",
+      "reading": "Đáp án: 一块儿 (yī kuài r)",
+      "subtitle": "HSK1 — erhua variant of 一块 (yī kuài)",
+      "detail": "Câu hoàn chỉnh: 下午三时我们在大门口取齐，一块儿出发。\nDịch nghĩa: ba giờ chiều, chúng ta tập họp ở trước cổng đề cùng xuất phát."
+    },
+    {
+      "title": "中国将 ___ ，坚持改革开放。",
+      "reading": "Đáp án: 一如既往 (yī rú jì wǎng)",
+      "subtitle": "HSK6 — (thành ngữ) giống như trước đây; như trước; tiếp tục như mọi khi",
+      "detail": "Câu hoàn chỉnh: 中国将一如既往，坚持改革开放。\nDịch nghĩa: Trung Quốc trước sau như một, kiên quyết cải cách mở cửa."
+    },
+    {
+      "title": "你 ___ 能行的，你一定能把我们带回家！",
+      "reading": "Đáp án: 一定 (yī dìng)",
+      "subtitle": "HSK3 — chắc chắn; nhất định; nhất thiết",
+      "detail": "Câu hoàn chỉnh: 你一定能行的，你一定能把我们带回家！\nDịch nghĩa: Anh có thể làm được điều này! Anh có thể đem chúng ta ra khỏi đây!"
+    },
+    {
+      "title": "你知道，他的生活可不是 ___ 的。",
+      "reading": "Đáp án: 一帆风顺 (yī fān fēng shùn)",
+      "subtitle": "HSK6 — thuận buồm xuôi gió (thành ngữ); thuận lợi; trôi chảy",
+      "detail": "Câu hoàn chỉnh: 你知道，他的生活可不是一帆风顺的。\nDịch nghĩa: Anh biết đó cuộc sống của anh ấy không thuận buồm xuôi gió."
+    },
+    {
+      "title": "这 ___ 是老根据地，群众基础非常深厚。",
+      "reading": "Đáp án: 一带 (yī dài)",
+      "subtitle": "HSK5 — khu vực",
+      "detail": "Câu hoàn chỉnh: 这一带是老根据地，群众基础非常深厚。\nDịch nghĩa: vùng này là căn cứ cũ, cơ sở quần chúng rất vững chắc."
+    },
+    {
+      "title": "这 ___ 曾是美加双方谈判中最大的障碍。",
+      "reading": "Đáp án: 一度 (yī dù)",
+      "subtitle": "HSK6 — một thời; một lần; đã từng",
+      "detail": "Câu hoàn chỉnh: 这一度曾是美加双方谈判中最大的障碍。\nDịch nghĩa: Đây từng là vấn đề khúc mắc nhất trong quá trình đàm phán giữa Washington và Ottowa."
+    },
+    {
+      "title": "写文章可以有各种风格，不必强求 ___ 。",
+      "reading": "Đáp án: 一律 (yī lǜ)",
+      "subtitle": "HSK6 — giống nhau; đồng loạt; tất cả",
+      "detail": "Câu hoàn chỉnh: 写文章可以有各种风格，不必强求一律。\nDịch nghĩa: viết văn có nhiều cách, không nhất thiết theo một khuôn mẫu nhất định."
+    },
+    {
+      "title": "另 ___ ，国内企业要提高自身能力。",
+      "reading": "Đáp án: 一方面 (yī fāng miàn)",
+      "subtitle": "HSK3 — một mặt",
+      "detail": "Câu hoàn chỉnh: 另一方面，国内企业要提高自身能力。\nDịch nghĩa: Một mặt doanh nghiệp trong nước phải nâng cao trình độ công nghệ và khả năng hấp thụ của mình nâng cao năng lực."
+    },
+    {
+      "title": " ___ 你做了它，安装和安装就很容易了。",
+      "reading": "Đáp án: 一旦 (yī dàn)",
+      "subtitle": "HSK5 — trong trường hợp (điều gì đó xảy ra); nếu; một khi (điều gì đó xảy ra, thì...)",
+      "detail": "Câu hoàn chỉnh: 一旦你做了它，安装和安装就很容易了。\nDịch nghĩa: Một khi bạn làm ra được nó, sự lắp ghép là khá dễ dàng."
+    },
+    {
+      "title": "她 ___ 答不上，急得满脸飞红。黑龙江。",
+      "reading": "Đáp án: 一时 (yī shí)",
+      "subtitle": "HSK6 — một khoảng thời gian; một lúc; trong một thời gian ngắn",
+      "detail": "Câu hoàn chỉnh: 她一时答不上，急得满脸飞红。黑龙江。\nDịch nghĩa: nhất thời trả lời không được, cô ấy đỏ cả mặt. Hắc Long Giang."
+    },
+    {
+      "title": "小明：妈妈，我去理发。 ___ 就回来。",
+      "reading": "Đáp án: 一会儿 (yī huì r)",
+      "subtitle": "HSK3 — một lúc; một thời gian; ngay lập tức",
+      "detail": "Câu hoàn chỉnh: 小明：妈妈，我去理发。一会儿就回来。\nDịch nghĩa: Tiểu Minh: Mẹ, con đi cắt tóc. Một chút là về."
+    },
+    {
+      "title": "数千个刀刃做出来要 ___ ，薄如纸，毫不弯曲。",
+      "reading": "Đáp án: 一模一样 (yī mú yī yàng)",
+      "subtitle": "HSK6 — hoàn toàn giống nhau (thành ngữ); bản sao y hệt; cũng đọc là yī mó yī yàng",
+      "detail": "Câu hoàn chỉnh: 数千个刀刃做出来要一模一样，薄如纸，毫不弯曲。\nDịch nghĩa: Làm lưỡi dao mà cả ngàn sản phẩm đều như nhau cả ngàn.Lưỡi dao làm mỏng như giấy, không hề cong vênh."
+    },
+    {
+      "title": "二十大几的人了，怎么还跟小孩子 ___ 。",
+      "reading": "Đáp án: 一样 (yī yàng)",
+      "subtitle": "HSK3 — giống; như; bằng",
+      "detail": "Câu hoàn chỉnh: 二十大几的人了，怎么还跟小孩子一样。\nDịch nghĩa: đã hơn hai mươi tuổi đầu rồi mà sao vẫn như con nít."
+    },
+    {
+      "title": "只要有可能，拒绝 ___ 使用和一次性塑料。",
+      "reading": "Đáp án: 一次性 (yī cì xìng)",
+      "subtitle": "HSK6 — một lần; một lần duy nhất; sử dụng một lần",
+      "detail": "Câu hoàn chỉnh: 只要有可能，拒绝一次性使用和一次性塑料。\nDịch nghĩa: Bất cứ khi nào có thể, hãy từ chối những đồ nhựa cá nhân và sản phẩm nhựa dùng một lần."
+    },
+    {
+      "title": "什么？ 你认为 ___ 的女孩能不能喝？",
+      "reading": "Đáp án: 一流 (yī liú)",
+      "subtitle": "HSK6 — chất lượng hàng đầu; hàng đầu",
+      "detail": "Câu hoàn chỉnh: 什么？ 你认为一流的女孩能不能喝？\nDịch nghĩa: Anh nghĩ rằng cô gái ở khoang hạng nhất thì không thể uống à?"
+    },
+    {
+      "title": "要选择行动的 ___ ，而不是炫耀的一生。",
+      "reading": "Đáp án: 一生 (yī shēng)",
+      "subtitle": "HSK2 — cả đời; suốt đời",
+      "detail": "Câu hoàn chỉnh: 要选择行动的一生，而不是炫耀的一生。\nDịch nghĩa: Phải lựa chọn một đời hành động, chứ không phải một đời khoe khoang."
+    },
+    {
+      "title": "标题要能简明地概括出写信的事由和写信人的态度，能使收信人对书信的内容 ___ 。",
+      "reading": "Đáp án: 一目了然 (yī mù liǎo rán)",
+      "subtitle": "HSK6 — rõ ràng ngay từ cái nhìn đầu tiên (thành ngữ)",
+      "detail": "Câu hoàn chỉnh: 标题要能简明地概括出写信的事由和写信人的态度，能使收信人对书信的内容一目了然。\nDịch nghĩa: Tiêu đề phải có thể khái quát một cách rõ ràng chủ đề của thư và thái độ của người viết thư."
+    },
+    {
+      "title": "据悉，这个揭秘组织 ___ 在协助斯诺登。",
+      "reading": "Đáp án: 一直 (yī zhí)",
+      "subtitle": "HSK3 — thẳng (theo đường thẳng); liên tục; luôn luôn; suốt",
+      "detail": "Câu hoàn chỉnh: 据悉，这个揭秘组织一直在协助斯诺登。\nDịch nghĩa: Được biết, tổ chức bí mật này luôn giúp đỡ Snowden."
+    },
+    {
+      "title": "但在小地方 ___ ，搞得复杂。",
+      "reading": "Đáp án: 一丝不苟 (yī sī bù gǒu)",
+      "subtitle": "HSK6 — không một sợi lỏng lẻo (thành ngữ); tuân thủ nghiêm ngặt; theo sát từng chi tiết; không một sợi tóc sai chỗ",
+      "detail": "Câu hoàn chỉnh: 但在小地方一丝不苟，搞得复杂。\nDịch nghĩa: Nếu làm thì chỉ ở những điểm nóng, phức tạp."
+    },
+    {
+      "title": "我们要做一个表里如一、言行 ___ 的人。",
+      "reading": "Đáp án: 一致 (yī zhì)",
+      "subtitle": "HSK5 — nhất quán; nhất trí; đồng thuận; cùng nhau; đồng loạt",
+      "detail": "Câu hoàn chỉnh: 我们要做一个表里如一、言行一致的人。\nDịch nghĩa: chúng ta phải là người trước sau như một."
+    },
+    {
+      "title": "刮了一夜的秋风，花木都显得憔悴了。 ___ 。",
+      "reading": "Đáp án: 一举两得 (yī jǔ liǎng dé)",
+      "subtitle": "HSK6 — một hành động, hai kết quả (thành ngữ); một mũi tên trúng hai đích",
+      "detail": "Câu hoàn chỉnh: 刮了一夜的秋风，花木都显得憔悴了。一举两得。\nDịch nghĩa: qua một đêm gió thu, hoa cỏ đều võ vàng. nhất cử lưỡng tiện."
+    },
+    {
+      "title": "“文青” ___ 都喜欢阅读，喜欢读小说。",
+      "reading": "Đáp án: 一般 (yī bān)",
+      "subtitle": "HSK3 — giống; bình thường; tàm tạm",
+      "detail": "Câu hoàn chỉnh: “文青”一般都喜欢阅读，喜欢读小说。\nDịch nghĩa: “Văn thanh ” thông thường đều yêu thích đọc sách, thích đọc tiểu thuyết."
+    },
+    {
+      "title": " ___ ，发现的过程受到自然的启发。",
+      "reading": "Đáp án: 一般来说 (yī bān lái shuō)",
+      "subtitle": "HSK4 — nói chung",
+      "detail": "Câu hoàn chỉnh: 一般来说，发现的过程受到自然的启发。\nDịch nghĩa: Quá trình khám phá, nói chung là, được truyền cảm hứng từ tự nhiên."
+    },
+    {
+      "title": "在右下角发函单位名称下 ___ 写上发文日期。",
+      "reading": "Đáp án: 一行 (yī xíng)",
+      "subtitle": "HSK6 — đảng; phái đoàn",
+      "detail": "Câu hoàn chỉnh: 在右下角发函单位名称下一行写上发文日期。\nDịch nghĩa: Viết ngày tháng gửi thư ở một dòng bên dưới tên của đơn vị gửi ở góc trái bên dưới."
+    },
+    {
+      "title": "对这种 ___ 做坏事的人，绝不能可怜他。",
+      "reading": "Đáp án: 一贯 (yī guàn)",
+      "subtitle": "HSK6 — nhất quán; luôn luôn; từ đầu đến cuối",
+      "detail": "Câu hoàn chỉnh: 对这种一贯做坏事的人，绝不能可怜他。\nDịch nghĩa: đối với những loại người chuyên làm những chuyện bại hoại, tuyệt đối không thương xót được."
+    },
+    {
+      "title": "我就是不喜欢你和那个人经常呆在 ___ 。",
+      "reading": "Đáp án: 一起 (yī qǐ)",
+      "subtitle": "HSK2 — ở cùng một nơi; cùng nhau; với",
+      "detail": "Câu hoàn chỉnh: 我就是不喜欢你和那个人经常呆在一起。\nDịch nghĩa: tôi thật không thích bạn qua lại với anh chàng đó."
+    },
+    {
+      "title": "甚至有一些民调显示，她打算 ___ 走去。",
+      "reading": "Đáp án: 一路 (yī lù)",
+      "subtitle": "HSK5 — cả chặng đường; suốt dọc đường; đi cùng đường",
+      "detail": "Câu hoàn chỉnh: 甚至有一些民调显示，她打算一路走去。\nDịch nghĩa: Và thậm chí một số người bỏ phiếu còn cho rằng bà ấy sẽ giành chiến thắng trên mọi mặt trận."
+    },
+    {
+      "title": " ___ 庄稼长势很好，一片丰收景象。",
+      "reading": "Đáp án: 一路上 (yī lù shàng)",
+      "subtitle": "HSK6 — trên đường đi; cả quãng đường; (ví von) suốt cả thời gian",
+      "detail": "Câu hoàn chỉnh: 一路上庄稼长势很好，一片丰收景象。\nDịch nghĩa: dọc hai bên đường hoa màu tươi tốt, nơi nơi đều là phong cảnh được mùa."
+    },
+    {
+      "title": "兰兰： ___ ，到了美国给我发邮件。",
+      "reading": "Đáp án: 一路平安 (yī lù píng ān)",
+      "subtitle": "HSK2 — có chuyến đi vui vẻ; Thượng lộ bình an!",
+      "detail": "Câu hoàn chỉnh: 兰兰：一路平安，到了美国给我发邮件。\nDịch nghĩa: Lan Lan: Đi đường bình an, đến Mỹ thì gửi thư cho mình."
+    },
+    {
+      "title": "跟他跑里跑外忙了半天，反落 ___ 不是。",
+      "reading": "Đáp án: 一身 (yī shēn)",
+      "subtitle": "HSK5 — toàn thân; từ đầu đến chân; một người",
+      "detail": "Câu hoàn chỉnh: 跟他跑里跑外忙了半天，反落一身不是。\nDịch nghĩa: đi với anh ấy chạy đôn chạy đáo cả ngày trời mà vẫn còn bị trách."
+    },
+    {
+      "title": "我的老北花了他 ___ 的时间寻找这个。",
+      "reading": "Đáp án: 一辈子 (yī bèi zi)",
+      "subtitle": "HSK5 — (trong) cả một đời",
+      "detail": "Câu hoàn chỉnh: 我的老北花了他一辈子的时间寻找这个。\nDịch nghĩa: Cha tôi đã dành cả đời để đi tìm thứ này."
+    },
+    {
+      "title": "我想尝尝法式浓汤，便向老板点了 ___ 。",
+      "reading": "Đáp án: 一道 (yī dào)",
+      "subtitle": "HSK6 — cùng nhau",
+      "detail": "Câu hoàn chỉnh: 我想尝尝法式浓汤，便向老板点了一道。\nDịch nghĩa: Tôi muốn thưởng thức món canh kiểu Pháp, mới gọi ông chủ."
+    },
+    {
+      "title": "他慢慢往前走， ___ 儿唱着歌儿。座次。",
+      "reading": "Đáp án: 一边 (yī biān)",
+      "subtitle": "HSK3 — một bên; mỗi bên; một mặt",
+      "detail": "Câu hoàn chỉnh: 他慢慢往前走，一边儿唱着歌儿。座次。\nDịch nghĩa: anh ấy chầm chậm đi về phía trước, vừa đi vừa hát. số ghế (thứ tự chỗ ngồi)."
+    },
+    {
+      "title": "通过学者，我接触到了我的 ___ 遗产。",
+      "reading": "Đáp án: 一部分 (yī bù fen)",
+      "subtitle": "HSK2 — phần; một phần; tập hợp con",
+      "detail": "Câu hoàn chỉnh: 通过学者，我接触到了我的一部分遗产。\nDịch nghĩa: Qua việc làm cung tôi có thể liên hệ với tổ tiên tôi."
+    },
+    {
+      "title": "我以为有多大呢，原来只有这么 ___ 。",
+      "reading": "Đáp án: 一点儿 (yī diǎn r)",
+      "subtitle": "HSK1 — erhua variant of 一点 (yī diǎn)",
+      "detail": "Câu hoàn chỉnh: 我以为有多大呢，原来只有这么一点儿。\nDịch nghĩa: tôi cứ tưởng có rất nhiều, thì ra chỉ có một ít như vậy."
+    },
+    {
+      "title": "好的，再要 ___ 就够啦，我真的很饱。",
+      "reading": "Đáp án: 一点点 (yī diǎn diǎn)",
+      "subtitle": "HSK2 — một chút",
+      "detail": "Câu hoàn chỉnh: 好的，再要一点点就够啦，我真的很饱。\nDịch nghĩa: Vâng, nhưng chỉ một ít thôi. Tôi thực sự no rồi."
+    },
+    {
+      "title": "系关于细路仔同佢地嘅父母 ___ 做嘅嘢。",
+      "reading": "Đáp án: 一齐 (yī qí)",
+      "subtitle": "HSK6 — cùng một lúc; đồng thời",
+      "detail": "Câu hoàn chỉnh: 系关于细路仔同佢地嘅父母一齐做嘅嘢。\nDịch nghĩa: Cuốn sách viết về những điều nho nhỏ trẻ em làm với cha mẹ."
+    },
+    {
+      "title": "她对那些杀死她 ___ 的人心中充满仇恨。",
+      "reading": "Đáp án: 丈夫 (zhàng fu)",
+      "subtitle": "HSK2 — chồng",
+      "detail": "Câu hoàn chỉnh: 她对那些杀死她丈夫的人心中充满仇恨。\nDịch nghĩa: trong lòng cô ấy thù hận đám người giết chết chồng mình."
+    },
+    {
+      "title": "你可以帮我去商店买一个火腿 ___ 吗？",
+      "reading": "Đáp án: 三明治 (sān míng zhì)",
+      "subtitle": "HSK6 — bánh sandwich (từ mượn)",
+      "detail": "Câu hoàn chỉnh: 你可以帮我去商店买一个火腿三明治吗？\nDịch nghĩa: Bạn có thể mua cho tôi ổ bánh mì xăng uých giăm bông ở cửa hàng được không?"
+    },
+    {
+      "title": "长江 ___ 洲沃野千里，是有名的鱼米之乡。",
+      "reading": "Đáp án: 三角 (sān jiǎo)",
+      "subtitle": "HSK6 — hình tam giác",
+      "detail": "Câu hoàn chỉnh: 长江三角洲沃野千里，是有名的鱼米之乡。\nDịch nghĩa: vùng châu thổ Trường Giang đất đai màu mỡ bạt ngàn, là vùng đất giàu lắm cá nhiều thóc nổi tiếng."
+    },
+    {
+      "title": "孩子成绩优异，全家上 ___ 下都很高兴。",
+      "reading": "Đáp án: 上下 (shàng xià)",
+      "subtitle": "HSK5 — lên xuống; trên dưới; già trẻ",
+      "detail": "Câu hoàn chỉnh: 孩子成绩优异，全家上上下下都很高兴。\nDịch nghĩa: thành tích của con cái rất tốt, cả nhà trên dưới đều rất vui mừng."
+    },
+    {
+      "title": "如果你能和历史 ___ 何女人上床，你会选谁？",
+      "reading": "Đáp án: 上任 (shàng rèn)",
+      "subtitle": "HSK6 — nhậm chức; trước đây (đương nhiệm); người tiền nhiệm",
+      "detail": "Câu hoàn chỉnh: 如果你能和历史上任何女人上床，你会选谁？\nDịch nghĩa: Nếu anh có thể đệt với một người đàn bà trong sử sách, người đó sẽ là ai?"
+    },
+    {
+      "title": "当她从水里爬 ___ 时，发现衣服不见了。",
+      "reading": "Đáp án: 上来 (shàng lái)",
+      "subtitle": "HSK3 — đi lên; tiếp cận; (bổ ngữ động từ chỉ sự thành công)",
+      "detail": "Câu hoàn chỉnh: 当她从水里爬上来时，发现衣服不见了。\nDịch nghĩa: Khi cô ngoi lên khỏi mặt nước, không thấy quần áo của mình đâu nữa."
+    },
+    {
+      "title": "丹，你拿到 ___ 我给你那瓶酒了吗？",
+      "reading": "Đáp án: 上个月 (shàng gè yuè)",
+      "subtitle": "HSK4 — tháng trước",
+      "detail": "Câu hoàn chỉnh: 丹，你拿到上个月我给你那瓶酒了吗？\nDịch nghĩa: Này, Don. Anh có nhận được chai rượu tôi gữi khoảng một tháng trước không? Tôi có."
+    },
+    {
+      "title": "太阳刚从海 ___ 起，渔港已经挤满了人。",
+      "reading": "Đáp án: 上升 (shàng shēng)",
+      "subtitle": "HSK3 — tăng lên; đi lên; thăng",
+      "detail": "Câu hoàn chỉnh: 太阳刚从海上升起，渔港已经挤满了人。\nDịch nghĩa: Mặt trời vừa nhú lên ửng hồng trên mặt biển, cảng cá đã đông người."
+    },
+    {
+      "title": "-啊，是啊! 她昨天 ___ 飞回的伦敦。",
+      "reading": "Đáp án: 上午 (shàng wǔ)",
+      "subtitle": "HSK1 — buổi sáng",
+      "detail": "Câu hoàn chỉnh: -啊，是啊! 她昨天上午飞回的伦敦。\nDịch nghĩa: Vậy là nó bay về Luân Đôn sáng hôm qua rồi."
+    },
+    {
+      "title": "狼窥见后，冲 ___ 袭击他，想把他吃掉。",
+      "reading": "Đáp án: 上去 (shàng qù)",
+      "subtitle": "HSK3 — đi lên",
+      "detail": "Câu hoàn chỉnh: 狼窥见后，冲上去袭击他，想把他吃掉。\nDịch nghĩa: Sau khi sói nhìn thấy, xông lên tấn công muốn ăn thịt chó."
+    },
+    {
+      "title": "你让我 ___ 表演，这不是要我的好看吗？",
+      "reading": "Đáp án: 上台 (shàng tái)",
+      "subtitle": "HSK6 — lên nắm quyền (trong chính trị); lên sân khấu (trong nhà hát)",
+      "detail": "Câu hoàn chỉnh: 你让我上台表演，这不是要我的好看吗？\nDịch nghĩa: anh bắt tôi lên sân khấu biểu diễn, đó là làm khổ tôi chứ còn gì ？"
+    },
+    {
+      "title": "第二次美朝首脑会晤 ___ 末在河内结束。",
+      "reading": "Đáp án: 上周 (shàng zhōu)",
+      "subtitle": "HSK2 — tuần trước",
+      "detail": "Câu hoàn chỉnh: 第二次美朝首脑会晤上周末在河内结束。\nDịch nghĩa: Cuộc gặp Thượng đỉnh Hoa Kỳ-Triều Tiên lần 2 vừa kết thúc cuối tuần qua tại Hà Nội."
+    },
+    {
+      "title": "自从我 ___ 以来，世界人口增加了一倍。",
+      "reading": "Đáp án: 上学 (shàng xué)",
+      "subtitle": "HSK1 — đi học; theo học",
+      "detail": "Câu hoàn chỉnh: 自从我上学以来，世界人口增加了一倍。\nDịch nghĩa: Dân số thế giới đã tăng lên gấp đôi kể từ khi tôi còn học ở trường."
+    },
+    {
+      "title": "你们中的许多人对下一代平板电脑 ___ 感到兴奋。",
+      "reading": "Đáp án: 上市 (shàng shì)",
+      "subtitle": "HSK6 — ra mắt thị trường (sản phẩm mới); niêm yết (công ty trên thị trường chứng khoán)",
+      "detail": "Câu hoàn chỉnh: 你们中的许多人对下一代平板电脑上市感到兴奋。\nDịch nghĩa: Và nhiều người đang rất háo hức đón chờ máy tính bảng thế hệ tiếp theo được tung ra thị trường."
+    },
+    {
+      "title": "我知道总有一天， ___ 会带我去找他们。",
+      "reading": "Đáp án: 上帝 (Shàng dì)",
+      "subtitle": "HSK6 — Thượng Đế",
+      "detail": "Câu hoàn chỉnh: 我知道总有一天，上帝会带我去找他们。\nDịch nghĩa: Nhưng tôi biết, rồi một ngày thần linh sẽ đưa tôi tới bọn chúng."
+    },
+    {
+      "title": "你干嘛不 ___ 去订一个会议室？",
+      "reading": "Đáp án: 上楼 (shàng lóu)",
+      "subtitle": "HSK4 — đi lên lầu",
+      "detail": "Câu hoàn chỉnh: 你干嘛不上楼去订一个会议室？\nDịch nghĩa: Sao ông không lên lầu và mở phòng hội nghị đi?"
+    },
+    {
+      "title": " ___ 透视发现肺部有阴影，今天去复查。",
+      "reading": "Đáp án: 上次 (shàng cì)",
+      "subtitle": "HSK1 — lần trước",
+      "detail": "Câu hoàn chỉnh: 上次透视发现肺部有阴影，今天去复查。\nDịch nghĩa: lần trước chụp X quang phát hiện phổi có vết nám, hôm nay đi kiểm tra lại."
+    },
+    {
+      "title": "他在每一条大道 ___ 泳，直到最后到达月台。",
+      "reading": "Đáp án: 上游 (shàng yóu)",
+      "subtitle": "HSK6 — thượng nguồn (của sông); cấp trên; tầng lớp trên",
+      "detail": "Câu hoàn chỉnh: 他在每一条大道上游泳，直到最后到达月台。\nDịch nghĩa: Nó bơi xuống từng cửa cho tới khi nó tìm đến được cái bệ."
+    },
+    {
+      "title": "影片一经 ___ ，观众动以万计。",
+      "reading": "Đáp án: 上演 (shàng yǎn)",
+      "subtitle": "HSK6 — chiếu (phim); diễn (vở kịch); một buổi chiếu",
+      "detail": "Câu hoàn chỉnh: 影片一经上演，观众动以万计。\nDịch nghĩa: bộ phim hễ đưa ra chiếu, khán giả thường có đến hàng vạn."
+    },
+    {
+      "title": "你知道目前国际市场价格是 ___ 很厉害的。",
+      "reading": "Đáp án: 上涨 (shàng zhǎng)",
+      "subtitle": "HSK5 — tăng lên; đi lên",
+      "detail": "Câu hoàn chỉnh: 你知道目前国际市场价格是上涨很厉害的。\nDịch nghĩa: Ông biết đấy, giá cả trên thị trường thế giới gần đây đang tăng vọt lên."
+    },
+    {
+      "title": "早晨街上尽是些急急忙忙赶着 ___ 的人。",
+      "reading": "Đáp án: 上班 (shàng bān)",
+      "subtitle": "HSK2 — đi làm; đi trực; bắt đầu làm việc",
+      "detail": "Câu hoàn chỉnh: 早晨街上尽是些急急忙忙赶着上班的人。\nDịch nghĩa: sáng sớm, trên đường toàn là những người vội vã cho kịp giờ làm."
+    },
+    {
+      "title": "许多 ___ 与学生迟到。",
+      "reading": "Đáp án: 上班族 (shàng bān zú)",
+      "subtitle": "HSK6 — nhân viên văn phòng (nhóm xã hội)",
+      "detail": "Câu hoàn chỉnh: 许多上班族与学生迟到。\nDịch nghĩa: Học trò của ông có rất nhiều người đỗ đạt."
+    },
+    {
+      "title": "妈妈：幸亏你是个行家，要不然就 ___ 了。",
+      "reading": "Đáp án: 上当 (shàng dàng)",
+      "subtitle": "HSK5 — bị lừa (bởi sự lừa dối của ai đó); bị lừa gạt; bị lừa",
+      "detail": "Câu hoàn chỉnh: 妈妈：幸亏你是个行家，要不然就上当了。\nDịch nghĩa: Mẹ: May mà chú là người trong nghề, nếu không thì mắc lừa rồi."
+    },
+    {
+      "title": "劝你一开始就不要玩,一玩你就 ___ 了。",
+      "reading": "Đáp án: 上瘾 (shàng yǐn)",
+      "subtitle": "HSK6 — bị nghiện; thành nghiện",
+      "detail": "Câu hoàn chỉnh: 劝你一开始就不要玩,一玩你就上瘾了。\nDịch nghĩa: đừng bao giờ rớ tới nó, bởi vì một khi cậu đụng tới, cậu sẽ không ngừng lại được"
+    },
+    {
+      "title": "计划已经呈报 ___ 了，等批示下来就动手。",
+      "reading": "Đáp án: 上级 (shàng jí)",
+      "subtitle": "HSK6 — cấp trên; cấp cao",
+      "detail": "Câu hoàn chỉnh: 计划已经呈报上级了，等批示下来就动手。\nDịch nghĩa: kết hoạch đã được trình báo lên cấp trên, chờ ý kiến cấp trên rồi sẽ tiến hành làm."
+    },
+    {
+      "title": "七成以 ___ 民每天手机阅读１—３小时。",
+      "reading": "Đáp án: 上网 (shàng wǎng)",
+      "subtitle": "HSK3 — lên mạng; kết nối Internet; (tài liệu,...) được tải lên Internet",
+      "detail": "Câu hoàn chỉnh: 七成以上网民每天手机阅读１—３小时。\nDịch nghĩa: Trên 70% cư dân mạng mỗi ngày đọc 1 - 3 tiếng đồng hồ qua điện thoại di động."
+    },
+    {
+      "title": "所以这件 ___ 的颜色纯粹来自绿茶。",
+      "reading": "Đáp án: 上衣 (shàng yī)",
+      "subtitle": "HSK3 — áo khoác; áo ngoài",
+      "detail": "Câu hoàn chỉnh: 所以这件上衣的颜色纯粹来自绿茶。\nDịch nghĩa: Màu của chiếc áo vét này có được hoàn toàn từ trà xanh."
+    },
+    {
+      "title": " ___ 了。当事人概述了事态的发展过程。",
+      "reading": "Đáp án: 上课 (shàng kè)",
+      "subtitle": "HSK1 — đi học; tham dự lớp; học hoặc dạy một lớp",
+      "detail": "Câu hoàn chỉnh: 上课了。当事人概述了事态的发展过程。\nDịch nghĩa: đến giờ lên lớp. người tham dự tường thuật vắn tắt quá trình phát triển của sự việc"
+    },
+    {
+      "title": "把手里的吸雷棒扔掉， ___ 来怎么样？",
+      "reading": "Đáp án: 上车 (shàng chē)",
+      "subtitle": "HSK1 — lên (xe buýt, tàu, ô tô, v.v.)",
+      "detail": "Câu hoàn chỉnh: 把手里的吸雷棒扔掉，上车来怎么样？\nDịch nghĩa: Vậy sao em không ném cái cột thu lôi đó đi?"
+    },
+    {
+      "title": "要和有自强意识，有 ___ 的朋友多交往。",
+      "reading": "Đáp án: 上进心 (shàng jìn xīn)",
+      "subtitle": "HSK6 — động lực; tham vọng",
+      "detail": "Câu hoàn chỉnh: 要和有自强意识，有上进心的朋友多交往。\nDịch nghĩa: Phải năng qua lại với bạn bè có chí cầu tiến, tự vươn lên."
+    },
+    {
+      "title": "这两个人一动不动站 ___ 干什么呀？",
+      "reading": "Đáp án: 上边 (shàng bian)",
+      "subtitle": "HSK1 — phía trên; bên trên; trên đầu",
+      "detail": "Câu hoàn chỉnh: 这两个人一动不动站上边干什么呀？\nDịch nghĩa: Hai người này không hề động đậy, đứng trên ấy làm gì thế?"
+    },
+    {
+      "title": "有一天，有两个传教士 ___ ，说要买只鸡。",
+      "reading": "Đáp án: 上门 (shàng mén)",
+      "subtitle": "HSK4 — ghé thăm; thăm viếng; khóa cửa",
+      "detail": "Câu hoàn chỉnh: 有一天，有两个传教士上门，说要买只鸡。\nDịch nghĩa: Một hôm có hai nhà truyền giáo đến nhà bảo muốn mua gà."
+    },
+    {
+      "title": "看看我们能不能把第三方应用到它 ___ 。",
+      "reading": "Đáp án: 上面 (shàng miàn)",
+      "subtitle": "HSK3 — bên trên; đã đề cập; cũng đọc là shàng mian",
+      "detail": "Câu hoàn chỉnh: 看看我们能不能把第三方应用到它上面。\nDịch nghĩa: Thử xem nếu chúng ta có thể áp dụng bên thứ ba vào."
+    },
+    {
+      "title": "接 ___ 会发生什么？我们从那里去哪里？",
+      "reading": "Đáp án: 下来 (xià lai)",
+      "subtitle": "HSK3 — đi xuống; (thành tố động tác hoàn thành); (sau động từ chỉ sự chuyển động xuống và hướng về phía chúng ta, cả…",
+      "detail": "Câu hoàn chỉnh: 接下来会发生什么？我们从那里去哪里？\nDịch nghĩa: Vì thế cái gì kế tiếp đây? Chúng ta sẽ đi đến đâu từ đây?"
+    },
+    {
+      "title": "你应该赶快做决定。选举在 ___ 。",
+      "reading": "Đáp án: 下个月 (xià gè yuè)",
+      "subtitle": "HSK4 — tháng sau",
+      "detail": "Câu hoàn chỉnh: 你应该赶快做决定。选举在下个月。\nDịch nghĩa: Bạn nên quyết định sớm. Cuộc bầu cử sẽ vào tháng tới."
+    },
+    {
+      "title": "每天 ___ 我都需要吃点东西来补充能量。",
+      "reading": "Đáp án: 下午 (xià wǔ)",
+      "subtitle": "HSK1 — buổi chiều; p.m.",
+      "detail": "Câu hoàn chỉnh: 每天下午我都需要吃点东西来补充能量。\nDịch nghĩa: Mỗi buổi chiều tôi đều phải ăn chút gì để bổ sung năng lượng."
+    },
+    {
+      "title": "他们的反对却增强了她坚持 ___ 的决心。",
+      "reading": "Đáp án: 下去 (xià qù)",
+      "subtitle": "HSK3 — đi xuống; tiếp tục; (của người hầu) lui ra",
+      "detail": "Câu hoàn chỉnh: 他们的反对却增强了她坚持下去的决心。\nDịch nghĩa: sự phản đối của bọn họ tăng cường lòng quyết tâm của cô ấy."
+    },
+    {
+      "title": "宗教组织 ___ 机构的分割、合并条件也放宽了”。",
+      "reading": "Đáp án: 下属 (xià shǔ)",
+      "subtitle": "HSK6 — cấp dưới; người dưới quyền",
+      "detail": "Câu hoàn chỉnh: 宗教组织下属机构的分割、合并条件也放宽了”。\nDịch nghĩa: \"Điều kiện chia tách, sáp nhập của các tổ chức tôn giáo trực thuộc cũng được thuận lợi hơn\"\".\""
+    },
+    {
+      "title": "上 ___ 梯可比什么健身器都要好。",
+      "reading": "Đáp án: 下楼 (xià lóu)",
+      "subtitle": "HSK4 — đi xuống lầu",
+      "detail": "Câu hoàn chỉnh: 上下楼梯可比什么健身器都要好。\nDịch nghĩa: Lên xuống cầu thang còn có tốt hơn dùng máy tập."
+    },
+    {
+      "title": "兰兰：说不准 ___ 考试你也能上90分。",
+      "reading": "Đáp án: 下次 (xià cì)",
+      "subtitle": "HSK1 — lần tới",
+      "detail": "Câu hoàn chỉnh: 兰兰：说不准下次考试你也能上90分。\nDịch nghĩa: Lan Lan: Nói không chừng lần sau thi bạn có thể thi được 90 điểm đó."
+    },
+    {
+      "title": "为了见到房东，小王提前 ___ 1小时。",
+      "reading": "Đáp án: 下班 (xià bān)",
+      "subtitle": "HSK1 — tan làm; tan ca",
+      "detail": "Câu hoàn chỉnh: 为了见到房东，小王提前下班1小时。\nDịch nghĩa: Để gặp được chủ nhà, Tiểu Vương đã rời công sở trước một tiếng đồng hồ."
+    },
+    {
+      "title": "今天 ___ 后，我感到很累,身心疲惫，一个人坐公车回。",
+      "reading": "Đáp án: 下课 (xià kè)",
+      "subtitle": "HSK1 — tan học; ra khỏi lớp; (nghĩa bóng) (đặc biệt là huấn luyện viên thể thao) bị sa thải",
+      "detail": "Câu hoàn chỉnh: 今天下课后，我感到很累,身心疲惫，一个人坐公车回。\nDịch nghĩa: Sau buổi học hôm nay, tôi cảm thấy mệt mỏi, cả thể chất lẫn tinh thần, đón xe buýt về nhà."
+    },
+    {
+      "title": "前方到站三元桥站， ___ 乘客请做好准备。",
+      "reading": "Đáp án: 下车 (xià chē)",
+      "subtitle": "HSK1 — xuống (xe buýt, tàu, ô tô,...)",
+      "detail": "Câu hoàn chỉnh: 前方到站三元桥站，下车乘客请做好准备。\nDịch nghĩa: Phía trước là đến trạm Tam Nguyên Kiều, quý khách xuống xe xin chuẩn bị."
+    },
+    {
+      "title": "启用此选项可在 ___ 过程中自定义图像文件名 。",
+      "reading": "Đáp án: 下载 (xià zǎi)",
+      "subtitle": "HSK5 — tải xuống; cũng đọc là xià zài",
+      "detail": "Câu hoàn chỉnh: 启用此选项可在下载过程中自定义图像文件名 。\nDịch nghĩa: Bật tùy chọn này để tùy chỉnh tên tập tin ảnh trong khi tải về."
+    },
+    {
+      "title": "我的买方将在纽约... 并使用 ___ 。",
+      "reading": "Đáp án: 下周 (xià zhōu)",
+      "subtitle": "HSK2 — tuần sau",
+      "detail": "Câu hoàn chỉnh: 我的买方将在纽约... 并使用下周。\nDịch nghĩa: Người mua của tôi sẽ bay đến Thành phố New York và dùng nó vào tuần sau."
+    },
+    {
+      "title": "在马鞍 ___ 刻有我的名字。",
+      "reading": "Đáp án: 下边 (xià bian)",
+      "subtitle": "HSK1 — ở dưới; mặt dưới; bên dưới",
+      "detail": "Câu hoàn chỉnh: 在马鞍下边刻有我的名字。\nDịch nghĩa: ở phía dưới yên ngựa tôi có khắc tên mình. hãy nhìn và ông sẽ thấy"
+    },
+    {
+      "title": "TPP协定签署后关税将逐渐 ___ 到零。",
+      "reading": "Đáp án: 下降 (xià jiàng)",
+      "subtitle": "HSK4 — giảm; sụt; rơi",
+      "detail": "Câu hoàn chỉnh: TPP协定签署后关税将逐渐下降到零。\nDịch nghĩa: khi TPP được ký kết thuế suất này sẽ giảm dần xuống 0%."
+    },
+    {
+      "title": "虽然外面在 ___ ，但是我还是会去学校。",
+      "reading": "Đáp án: 下雨 (xià yǔ)",
+      "subtitle": "HSK1 — trời mưa",
+      "detail": "Câu hoàn chỉnh: 虽然外面在下雨，但是我还是会去学校。\nDịch nghĩa: Tuy bên ngoài đang mưa, nhưng tôi vẫn đến trường."
+    },
+    {
+      "title": "我刚才看新闻，他们说明天可能还要 ___ 。",
+      "reading": "Đáp án: 下雪 (xià xuě)",
+      "subtitle": "HSK2 — tuyết rơi",
+      "detail": "Câu hoàn chỉnh: 我刚才看新闻，他们说明天可能还要下雪。\nDịch nghĩa: Tôi vừa mới xem tin tức. Họ nói trời có thể có tuyết ngày mai."
+    },
+    {
+      "title": "你跑 ___ 来干嘛，我不是让你去屋顶吗？",
+      "reading": "Đáp án: 下面 (xià miàn)",
+      "subtitle": "HSK3 — bên dưới; dưới; tiếp theo",
+      "detail": "Câu hoàn chỉnh: 你跑下面来干嘛，我不是让你去屋顶吗？\nDịch nghĩa: Sao anh lại xuống đây? Tôi bảo anh lên tầng thượng mà."
+    },
+    {
+      "title": "这些是 ___ 要经常与科学打交道的人。",
+      "reading": "Đáp án: 不一定 (bù yī dìng)",
+      "subtitle": "HSK2 — không nhất thiết; có thể",
+      "detail": "Câu hoàn chỉnh: 这些是不一定要经常与科学打交道的人。\nDịch nghĩa: Đây là những người không thường xuyên tiếp xúc với khoa học."
+    },
+    {
+      "title": " ___ 以后，他们认为，“这是历史性的。",
+      "reading": "Đáp án: 不久 (bù jiǔ)",
+      "subtitle": "HSK2 — không lâu (sau); chẳng bao lâu; sớm",
+      "detail": "Câu hoàn chỉnh: 不久以后，他们认为，“这是历史性的。\nDịch nghĩa: Và không lâu sau họ nghĩ là: Chà, điều này mang tính lịch sử đây."
+    },
+    {
+      "title": "这架机器 ___ 构造精密，外表也很美观。",
+      "reading": "Đáp án: 不但 (bù dàn)",
+      "subtitle": "HSK4 — không chỉ (... mà còn ...)",
+      "detail": "Câu hoàn chỉnh: 这架机器不但构造精密，外表也很美观。\nDịch nghĩa: cỗ máy này không những cấu tạo tinh vi mà hình thức bên ngoài cũng rất đẹp."
+    },
+    {
+      "title": "惯常出门的人，知道旅途上的许多 ___ 。",
+      "reading": "Đáp án: 不便 (bù biàn)",
+      "subtitle": "HSK6 — bất tiện; không thích hợp; không phù hợp",
+      "detail": "Câu hoàn chỉnh: 惯常出门的人，知道旅途上的许多不便。\nDịch nghĩa: những người hay đi ra ngoài, biết có rất nhiều bất tiện trên đường đi."
+    },
+    {
+      "title": "我觉得这件衣服太贵了， ___ 这么多钱。",
+      "reading": "Đáp án: 不值 (bù zhí)",
+      "subtitle": "HSK6 — không đáng",
+      "detail": "Câu hoàn chỉnh: 我觉得这件衣服太贵了，不值这么多钱。\nDịch nghĩa: Mình thấy bộ đồ này mắc quá, không đáng số tiền nhiều như vậy."
+    },
+    {
+      "title": "你 ___ 的妇女和儿童的安全，出来害人？",
+      "reading": "Đáp án: 不停 (bù tíng)",
+      "subtitle": "HSK5 — không ngừng",
+      "detail": "Câu hoàn chỉnh: 你不停的妇女和儿童的安全，出来害人？\nDịch nghĩa: Cô giữ phụ nữ và trẻ em an toàn tránh bị hại..."
+    },
+    {
+      "title": "穷人 ___ 是贫穷的人；他们仍然不健康。",
+      "reading": "Đáp án: 不仅 (bù jǐn)",
+      "subtitle": "HSK4 — không chỉ; không giới hạn ở; (như một liên từ tương quan) không những (..., mà còn ...)",
+      "detail": "Câu hoàn chỉnh: 穷人不仅是贫穷的人；他们仍然不健康。\nDịch nghĩa: Người nghèo giờ đây không chỉ nghèo mà còn có sức khoẻ kém."
+    },
+    {
+      "title": "现在他们的愿望 ___ 是拥有一辆汽车。",
+      "reading": "Đáp án: 不仅仅 (bù jǐn jǐn)",
+      "subtitle": "HSK6 — không chỉ; không chỉ là",
+      "detail": "Câu hoàn chỉnh: 现在他们的愿望不仅仅是拥有一辆汽车。\nDịch nghĩa: Giờ đây mong muốn của họ không chỉ là có một chiếc xe."
+    },
+    {
+      "title": "要老师上课迟到，那可真 ___ 了。",
+      "reading": "Đáp án: 不像话 (bù xiàng huà)",
+      "subtitle": "HSK6 — không hợp lý; sốc; kỳ cục",
+      "detail": "Câu hoàn chỉnh: 要老师上课迟到，那可真不像话了。\nDịch nghĩa: Một giáo viên tới lớp trễ thì không hay chút nào."
+    },
+    {
+      "title": "这 ___ 是因为我的年龄和我在学院的位置。",
+      "reading": "Đáp án: 不光 (bù guāng)",
+      "subtitle": "HSK3 — không phải duy nhất; không chỉ",
+      "detail": "Câu hoàn chỉnh: 这不光是因为我的年龄和我在学院的位置。\nDịch nghĩa: Tôi nhiều tuổi hơn em và vị trí ở học viện."
+    },
+    {
+      "title": "他想起自己从前的种种美梦， ___ 胆战心惊。",
+      "reading": "Đáp án: 不免 (bù miǎn)",
+      "subtitle": "HSK5 — không thể tránh khỏi",
+      "detail": "Câu hoàn chỉnh: 他想起自己从前的种种美梦，不免胆战心惊。\nDịch nghĩa: Anh ấy nghĩ đến những giấc mộng đẹp trước đây, không tránh khỏi kinh hoàng."
+    },
+    {
+      "title": "后来，小男孩长大了， ___ 天天来玩耍。",
+      "reading": "Đáp án: 不再 (bù zài)",
+      "subtitle": "HSK6 — không còn; không nữa",
+      "detail": "Câu hoàn chỉnh: 后来，小男孩长大了，不再天天来玩耍。\nDịch nghĩa: Thời gian trôi đi cậu bé lớn lên không còn ra chơi với cây táo hàng ngày nữa."
+    },
+    {
+      "title": "这是对企业 ___ 的贝勒手中失去客户。",
+      "reading": "Đáp án: 不利 (bù lì)",
+      "subtitle": "HSK5 — không thuận lợi; bất lợi; có hại",
+      "detail": "Câu hoàn chỉnh: 这是对企业不利的贝勒手中失去客户。\nDịch nghĩa: Đã có đủ tồi tệ cho kinh doanh rồi mất người dưới tay Baylor."
+    },
+    {
+      "title": "因此，我们得到了 ___ 的不可思议。",
+      "reading": "Đáp án: 不可思议 (bù kě sī yì)",
+      "subtitle": "HSK6 — không thể tưởng tượng được (thành ngữ); không thể hình dung; khó mà hiểu nổi",
+      "detail": "Câu hoàn chỉnh: 因此，我们得到了不可思议的不可思议。\nDịch nghĩa: Vì đó là sự phát triển thẳng đứng đáng kinh ngạc"
+    },
+    {
+      "title": "他们 ___ 意这样做。病人不同意这样做。",
+      "reading": "Đáp án: 不同 (bù tóng)",
+      "subtitle": "HSK2 — khác; riêng biệt; không giống",
+      "detail": "Câu hoàn chỉnh: 他们不同意这样做。病人不同意这样做。\nDịch nghĩa: Họ không được chấp nhận để làm điều này. Bệnh nhân không được chấp nhận để làm việc này."
+    },
+    {
+      "title": "通常，人们很擅长那些他们 ___ 的事情。",
+      "reading": "Đáp án: 不在乎 (bù zài hu)",
+      "subtitle": "HSK4 — không quan tâm",
+      "detail": "Câu hoàn chỉnh: 通常，人们很擅长那些他们不在乎的事情。\nDịch nghĩa: Người ta thường giỏi về những thứ họ không thực sự chú tâm đến."
+    },
+    {
+      "title": "小庙历经百余年的风雪剥蚀，已残破 ___ 。",
+      "reading": "Đáp án: 不堪 (bù kān)",
+      "subtitle": "HSK6 — không thể chịu nổi; không đứng vững; cực kỳ",
+      "detail": "Câu hoàn chỉnh: 小庙历经百余年的风雪剥蚀，已残破不堪。\nDịch nghĩa: ngôi miếu nhỏ đã trải qua hàng trăm năm phong ba bão táp, đã bị tàn phá."
+    },
+    {
+      "title": "人手 ___ ，如果再配搭上几个人就好了。",
+      "reading": "Đáp án: 不够 (bù gòu)",
+      "subtitle": "HSK2 — không đủ; không đủ mức; không thoả đáng",
+      "detail": "Câu hoàn chỉnh: 人手不够，如果再配搭上几个人就好了。\nDịch nghĩa: người ít quá, nếu bổ sung thêm vài người nữa thì hay lắm."
+    },
+    {
+      "title": "这人有些世故， ___ 愿意给人提意见。",
+      "reading": "Đáp án: 不大 (bù dà)",
+      "subtitle": "HSK1 — không quá; không nhiều; không thường",
+      "detail": "Câu hoàn chỉnh: 这人有些世故，不大愿意给人提意见。\nDịch nghĩa: con người này khôn khéo, không để cho người khác nhắc nhở mình."
+    },
+    {
+      "title": " ___ 让您久等了，请问还需要什么吗？",
+      "reading": "Đáp án: 不好意思 (bù hǎo yì si)",
+      "subtitle": "HSK5 — cảm thấy xấu hổ; thấy ngại; ngại quá (vì làm phiền ai đó)",
+      "detail": "Câu hoàn chỉnh: 不好意思让您久等了，请问还需要什么吗？\nDịch nghĩa: Xin lỗi vì để hai người chờ. Tôi có thể lấy cho ông bà thêm món nào khác không?"
+    },
+    {
+      "title": "我好羡慕她啊！为什么我就 ___ 人家呢？",
+      "reading": "Đáp án: 不如 (bù rú)",
+      "subtitle": "HSK5 — không bằng; không tốt bằng; kém hơn; sẽ tốt hơn nếu",
+      "detail": "Câu hoàn chỉnh: 我好羡慕她啊！为什么我就不如人家呢？\nDịch nghĩa: Em thật ngưỡng mộ cô ấy! Tại sao em lại không bằng người ta chứ?"
+    },
+    {
+      "title": "你们心里有什么说话， ___ 跟我直说吧？",
+      "reading": "Đáp án: 不妨 (bù fáng)",
+      "subtitle": "HSK6 — không có hại; có thể cứ",
+      "detail": "Câu hoàn chỉnh: 你们心里有什么说话，不妨跟我直说吧？\nDịch nghĩa: Các chị đang nói gì vậy Sao không nói thẳng ra đi"
+    },
+    {
+      "title": "许多校舍 ___ 全，有些简直是摇摇欲坠。",
+      "reading": "Đáp án: 不安 (bù ān)",
+      "subtitle": "HSK5 — không yên; bất ổn; bất an",
+      "detail": "Câu hoàn chỉnh: 许多校舍不安全，有些简直是摇摇欲坠。\nDịch nghĩa: nhiều trường học không an toàn, có trường dường như lung lay sắp đổ."
+    },
+    {
+      "title": "不认为在贫穷的世界里，事情是 ___ 的。",
+      "reading": "Đáp án: 不对 (bù duì)",
+      "subtitle": "HSK1 — không chính xác; sai; sai lầm",
+      "detail": "Câu hoàn chỉnh: 不认为在贫穷的世界里，事情是不对的。\nDịch nghĩa: Và đừng nghĩ rằng chỉ trong thế giới nghèo mà điều này là sai."
+    },
+    {
+      "title": "虽则多费了些工夫，但是长了 ___ 知识。",
+      "reading": "Đáp án: 不少 (bù shǎo)",
+      "subtitle": "HSK2 — nhiều; khá nhiều; không ít",
+      "detail": "Câu hoàn chỉnh: 虽则多费了些工夫，但是长了不少知识。\nDịch nghĩa: tuy tốn nhiều công sức nhưng đã thu thập thêm được nhiều kiến thức."
+    },
+    {
+      "title": "现在有些人，对过去 ___ 。",
+      "reading": "Đáp án: 不屑一顾 (bù xiè yī gù)",
+      "subtitle": "HSK6 — coi thường đến mức không đáng quan tâm (thành ngữ)",
+      "detail": "Câu hoàn chỉnh: 现在有些人，对过去不屑一顾。\nDịch nghĩa: Chúng ta biết chúng giờ chẳng quan tâm gì quá khứ đâu."
+    },
+    {
+      "title": " ___ 的是，他经常是一个见异思迁的人。",
+      "reading": "Đáp án: 不幸 (bù xìng)",
+      "subtitle": "HSK5 — bất hạnh; nghịch cảnh; không may",
+      "detail": "Câu hoàn chỉnh: 不幸的是，他经常是一个见异思迁的人。\nDịch nghĩa: Thật không may anh ta là người hay đứng núi này trông núi nọ."
+    },
+    {
+      "title": "现在我 ___ 说，我根本不明白这件事。",
+      "reading": "Đáp án: 不得不 (bù dé bù)",
+      "subtitle": "HSK4 — không có lựa chọn nào khác ngoài; phải; đành phải",
+      "detail": "Câu hoàn chỉnh: 现在我不得不说，我根本不明白这件事。\nDịch nghĩa: Đến đây tôi phải nói rằng tôi chẳng hiểu điều này chút nào."
+    },
+    {
+      "title": "然而走没两步，车子又在车阵中动弹 ___ 起来。",
+      "reading": "Đáp án: 不得了 (bù dé liǎo)",
+      "subtitle": "HSK5 — cực kỳ nghiêm trọng; thảm khốc; cực kỳ",
+      "detail": "Câu hoàn chỉnh: 然而走没两步，车子又在车阵中动弹不得了起来。\nDịch nghĩa: Nhưng mới chạy không được bao xa, chiếc Taxi của chúng tôi lại kẹt cứng trong dòng xe đông đúc."
+    },
+    {
+      "title": "A：我有时候是会撒谎，但那也是 ___ 嘛。",
+      "reading": "Đáp án: 不得已 (bù dé yǐ)",
+      "subtitle": "HSK6 — hành động trái với ý muốn; không có lựa chọn nào khác; đành phải",
+      "detail": "Câu hoàn chỉnh: A：我有时候是会撒谎，但那也是不得已嘛。\nDịch nghĩa: A: Mình có lúc cũng nói dối, nhưng mà đó cũng là bất đắc dĩ mà."
+    },
+    {
+      "title": "不找他他也会来的，你 ___ 多那个事了。",
+      "reading": "Đáp án: 不必 (bù bì)",
+      "subtitle": "HSK5 — không cần; không phải; cũng không nhất thiết",
+      "detail": "Câu hoàn chỉnh: 不找他他也会来的，你不必多那个事了。\nDịch nghĩa: không tìm nó nó cũng đến, anh không cần phải làm việc không cần thiết đó."
+    },
+    {
+      "title": "林娜：我觉得她 ___ 样，我对她没有好感。",
+      "reading": "Đáp án: 不怎么 (bù zěn me)",
+      "subtitle": "HSK6 — không quá; không đặc biệt",
+      "detail": "Câu hoàn chỉnh: 林娜：我觉得她不怎么样，我对她没有好感。\nDịch nghĩa: Lâm Na: Tôi cảm thấy cô ấy chẳng ra sao cả, tôi không có thiện cảm với cô ấy."
+    },
+    {
+      "title": "林娜：我觉得她 ___ ，我对她没有好感。",
+      "reading": "Đáp án: 不怎么样 (bù zěn me yàng)",
+      "subtitle": "HSK6 — không có gì đặc sắc; rất bình thường; không có gì tuyệt vời",
+      "detail": "Câu hoàn chỉnh: 林娜：我觉得她不怎么样，我对她没有好感。\nDịch nghĩa: Lâm Na: Tôi cảm thấy cô ấy chẳng ra sao cả, tôi không có thiện cảm với cô ấy."
+    },
+    {
+      "title": "外勤记者。 ___ 重资购买设备。",
+      "reading": "Đáp án: 不惜 (bù xī)",
+      "subtitle": "HSK6 — không tiếc; không nề hà; không do dự (làm gì đó)",
+      "detail": "Câu hoàn chỉnh: 外勤记者。不惜重资购买设备。\nDịch nghĩa: ký giả chạy công việc bên ngoài. không tiếc tiền vốn mua thiết bị."
+    },
+    {
+      "title": "这瓶茅台酒气味醇厚， ___ 为酒中上品。",
+      "reading": "Đáp án: 不愧 (bù kuì)",
+      "subtitle": "HSK6 — xứng đáng; đáng được gọi; chứng tỏ mình là",
+      "detail": "Câu hoàn chỉnh: 这瓶茅台酒气味醇厚，不愧为酒中上品。\nDịch nghĩa: Bình rượu Mao Đài này mùi vị đậm đà, không hổ danh là rượu cao cấp."
+    },
+    {
+      "title": "他还不来，莫非家里出了什么事 ___ ？",
+      "reading": "Đáp án: 不成 (bù chéng)",
+      "subtitle": "HSK6 — không được; không thể; (ở cuối câu hỏi tu từ) có thể thế sao?",
+      "detail": "Câu hoàn chỉnh: 他还不来，莫非家里出了什么事不成？\nDịch nghĩa: anh ta vẫn chưa đến, hay là ở nhà xảy ra việc gì rồi?"
+    },
+    {
+      "title": "工于心计，为家族利益 ___ 。",
+      "reading": "Đáp án: 不择手段 (bù zé shǒu duàn)",
+      "subtitle": "HSK6 — bằng mọi cách có thể; dù thủ đoạn gì; không từ thủ đoạn nào",
+      "detail": "Câu hoàn chỉnh: 工于心计，为家族利益不择手段。\nDịch nghĩa: Việc này chẳng lợi lộc gì mà làm hại gia đình."
+    },
+    {
+      "title": "你叫我师傅，我可担不起( ___ )。",
+      "reading": "Đáp án: 不敢当 (bù gǎn dāng)",
+      "subtitle": "HSK6 — nghĩa đen: tôi không dám (nhận vinh dự); nghĩa bóng: tôi không xứng với lời khen của bạn; bạn khen quá",
+      "detail": "Câu hoàn chỉnh: 你叫我师傅，我可担不起(不敢当)。\nDịch nghĩa: anh gọi tôi là sư phụ, tôi không dám nhận đâu."
+    },
+    {
+      "title": "海绵球拍今天本想出门， ___ 竟下起雨来。",
+      "reading": "Đáp án: 不料 (bù liào)",
+      "subtitle": "HSK6 — một cách bất ngờ; ngạc nhiên",
+      "detail": "Câu hoàn chỉnh: 海绵球拍今天本想出门，不料竟下起雨来。\nDịch nghĩa: vợt bóng bằng cao su xốp hôm nay vốn định đi ra ngoài, không ngờ trời lại mưa."
+    },
+    {
+      "title": "为了让孩子不哭，他 ___ 对孩子做鬼脸。",
+      "reading": "Đáp án: 不断 (bù duàn)",
+      "subtitle": "HSK5 — không ngừng; không gián đoạn; liên tục",
+      "detail": "Câu hoàn chỉnh: 为了让孩子不哭，他不断对孩子做鬼脸。\nDịch nghĩa: Để đứa con không khóc, anh ấy không ngừng nhăn mặt làm trò hề với nó."
+    },
+    {
+      "title": "因受风雨的剥蚀，石刻的文字已经 ___ 辨认。",
+      "reading": "Đáp án: 不易 (bù yì)",
+      "subtitle": "HSK5 — không dễ làm gì; khó khăn; không thay đổi",
+      "detail": "Câu hoàn chỉnh: 因受风雨的剥蚀，石刻的文字已经不易辨认。\nDịch nghĩa: do bị mưa gió bào mòn, khó mà nhìn ra mấy chữ khắc trên đá."
+    },
+    {
+      "title": "时 ___ 地，我承认我偶尔会打个电话。",
+      "reading": "Đáp án: 不时 (bù shí)",
+      "subtitle": "HSK6 — lúc này lúc khác; thỉnh thoảng; đôi khi",
+      "detail": "Câu hoàn chỉnh: 时不时地，我承认我偶尔会打个电话。\nDịch nghĩa: Thường xuyên tôi phải công nhận rằng tôi đã thực hiện các cuộc gọi bằng chiếc điện thoại này."
+    },
+    {
+      "title": "果子 ___ 成熟，他就急着摘下来了。",
+      "reading": "Đáp án: 不曾 (bù céng)",
+      "subtitle": "HSK5 — chưa từng; chưa bao giờ",
+      "detail": "Câu hoàn chỉnh: 果子不曾成熟，他就急着摘下来了。\nDịch nghĩa: Trái chưa chính mà anh ta đã vội hái xuống rồi."
+    },
+    {
+      "title": "但特雷莎·梅首相将面临的挑战 ___ 这些。",
+      "reading": "Đáp án: 不止 (bù zhǐ)",
+      "subtitle": "HSK6 — không ngừng; không dứt; nhiều hơn",
+      "detail": "Câu hoàn chỉnh: 但特雷莎·梅首相将面临的挑战不止这些。\nDịch nghĩa: Tuy nhiên, thách thức đối với Thủ tướng Anh Theresa May chưa dừng ở đây."
+    },
+    {
+      "title": " ___ 一年，他就出挑成师傅的得力助手。",
+      "reading": "Đáp án: 不满 (bù mǎn)",
+      "subtitle": "HSK2 — bực bội; không hài lòng; không thỏa mãn",
+      "detail": "Câu hoàn chỉnh: 不满一年，他就出挑成师傅的得力助手。\nDịch nghĩa: chưa đầy một năm mà anh ấy đã trở thành trợ thủ đắc lực của bác thợ cả."
+    },
+    {
+      "title": "所以呀，要 ___ 我怎么这么说呢!上缴。",
+      "reading": "Đáp án: 不然 (bù rán)",
+      "subtitle": "HSK5 — không phải vậy; không; hay là",
+      "detail": "Câu hoàn chỉnh: 所以呀，要不然我怎么这么说呢!上缴。\nDịch nghĩa: vì lẽ đó, nếu không thì tôi làm sao nói như thế được! nộp lên trên."
+    },
+    {
+      "title": "日志 ___ 于报告，而是供今后几年参考。",
+      "reading": "Đáp án: 不用 (bù yòng)",
+      "subtitle": "HSK1 — không cần",
+      "detail": "Câu hoàn chỉnh: 日志不用于报告，而是供今后几年参考。\nDịch nghĩa: Không phải ghi nhật ký để đi nộp mà còn để lưu cho những năm sau nữa."
+    },
+    {
+      "title": "想起过去的苦难， ___ 掉下眼泪来。",
+      "reading": "Đáp án: 不由得 (bù yóu de)",
+      "subtitle": "HSK6 — không thể không; không thể mà không",
+      "detail": "Câu hoàn chỉnh: 想起过去的苦难，不由得掉下眼泪来。\nDịch nghĩa: nhớ lại những khó khăn đã qua, tôi không cầm được nước mắt"
+    },
+    {
+      "title": "计票过程中，两党夺得的席位数 ___ 。",
+      "reading": "Đáp án: 不相上下 (bù xiāng shàng xià)",
+      "subtitle": "HSK6 — ngang sức; ngang nhau",
+      "detail": "Câu hoàn chỉnh: 计票过程中，两党夺得的席位数不相上下。\nDịch nghĩa: Trong suốt quá trình kiểm phiếu, số phiếu của 2 Đảng giành được ở cả Hạ viện và Thượng viện luôn bám sát nhau, đổi ngôi cho nhau."
+    },
+    {
+      "title": "他 ___ 自言自语说：“此奇货可居也”。",
+      "reading": "Đáp án: 不禁 (bù jīn)",
+      "subtitle": "HSK6 — không thể không (làm gì đó); không kiềm được",
+      "detail": "Câu hoàn chỉnh: 他不禁自言自语说：“此奇货可居也”。\nDịch nghĩa: Ông ta không nén nổi lẩm bẩm: “Thử ký hoá khả cư dã ”."
+    },
+    {
+      "title": "但我也想用好的棉花做卫生巾。 ___ 用。",
+      "reading": "Đáp án: 不管 (bù guǎn)",
+      "subtitle": "HSK4 — không quan tâm; bất kể; dù sao đi nữa",
+      "detail": "Câu hoàn chỉnh: 但我也想用好的棉花做卫生巾。不管用。\nDịch nghĩa: Nhưng khi tôi cố gắng làm ra băng vệ sinh cũng từ bông gòn loại tốt. Mọi việc lại không như mong đợi."
+    },
+    {
+      "title": "人家好声好气地劝他，他倒 ___ 起来。",
+      "reading": "Đáp án: 不耐烦 (bù nài fán)",
+      "subtitle": "HSK5 — mất kiên nhẫn; mất bình tĩnh",
+      "detail": "Câu hoàn chỉnh: 人家好声好气地劝他，他倒不耐烦起来。\nDịch nghĩa: mọi người nhẹ nhàng khuyên nó, nó lại mất bình tĩnh."
+    },
+    {
+      "title": "B：那当然啦，买房是大事， ___ 谨慎。",
+      "reading": "Đáp án: 不能不 (bù néng bù)",
+      "subtitle": "HSK5 — phải; không thể không",
+      "detail": "Câu hoàn chỉnh: B：那当然啦，买房是大事，不能不谨慎。\nDịch nghĩa: B: Đó là đương nhiên mà, mua nhà là chuyện lớn, không thể không thận trọng được."
+    },
+    {
+      "title": "谑而不虐(开玩笑而 ___ 使人难堪)。",
+      "reading": "Đáp án: 不至于 (bù zhì yú)",
+      "subtitle": "HSK6 — không đến mức; không tệ như",
+      "detail": "Câu hoàn chỉnh: 谑而不虐(开玩笑而不至于使人难堪)。\nDịch nghĩa: giỡn chơi thôi; nói đùa nhưng không đến mức làm người khác khó chịu."
+    },
+    {
+      "title": "这种 ___ 现象的出现，值得引起重视。",
+      "reading": "Đáp án: 不良 (bù liáng)",
+      "subtitle": "HSK5 — xấu; có hại; không lành mạnh",
+      "detail": "Câu hoàn chỉnh: 这种不良现象的出现，值得引起重视。\nDịch nghĩa: Hiện tượng xấu này xuất hiện đáng được quan tâm."
+    },
+    {
+      "title": "这样做既然 ___ ，那么你打算怎么办呢？",
+      "reading": "Đáp án: 不行 (bù xíng)",
+      "subtitle": "HSK2 — không được; không thể chấp nhận; không tốt",
+      "detail": "Câu hoàn chỉnh: 这样做既然不行，那么你打算怎么办呢？\nDịch nghĩa: làm như vầy đã không được rồi thì anh tính làm sao đây?"
+    },
+    {
+      "title": "这孩子学习很自觉，从 ___ 大人来督促。",
+      "reading": "Đáp án: 不要 (bù yào)",
+      "subtitle": "HSK2 — đừng!; không được",
+      "detail": "Câu hoàn chỉnh: 这孩子学习很自觉，从不要大人来督促。\nDịch nghĩa: Đứa bé này học hành tự giác, trước giờ không cần người lớn đôn đốc."
+    },
+    {
+      "title": "路远也 ___ ，我们派车送你回去。",
+      "reading": "Đáp án: 不要紧 (bù yào jǐn)",
+      "subtitle": "HSK5 — không quan trọng; không nghiêm trọng; không sao",
+      "detail": "Câu hoàn chỉnh: 路远也不要紧，我们派车送你回去。\nDịch nghĩa: đường xa cũng không sao cả, chúng tôi sẽ cho xe đưa anh về."
+    },
+    {
+      "title": "他从窗口探头看了一下，屋内 ___ 有人。",
+      "reading": "Đáp án: 不见 (bù jiàn)",
+      "subtitle": "HSK6 — không gặp; không thấy; đã biến mất",
+      "detail": "Câu hoàn chỉnh: 他从窗口探头看了一下，屋内不见有人。\nDịch nghĩa: anh ấy thò đầu vào cửa sổ nhìn, trong nhà không có ai cả."
+    },
+    {
+      "title": "小明：哼，说起来容易做起来难。Mike，你虽然打鸡蛋有架势，但 ___ 能做好饭。",
+      "reading": "Đáp án: 不见得 (bù jiàn de)",
+      "subtitle": "HSK5 — không nhất thiết; không có khả năng",
+      "detail": "Câu hoàn chỉnh: 小明：哼，说起来容易做起来难。Mike，你虽然打鸡蛋有架势，但不见得能做好饭。\nDịch nghĩa: Tiểu Minh: Hứ, nói thì dễ làm mới khó. Mike, bạn mặc dù đánh trứng cũng ra dáng, nhưng chưa chắc nấu ăn ngon."
+    },
+    {
+      "title": "现在，看这张照片， ___ ，我们看到现代农业，我也把它称为集约型农业。",
+      "reading": "Đáp án: 不言而喻 (bù yán ér yù)",
+      "subtitle": "HSK6 — không cần nói cũng hiểu; điều đó tự nhiên",
+      "detail": "Câu hoàn chỉnh: 现在，看这张照片，不言而喻，我们看到现代农业，我也把它称为集约型农业。\nDịch nghĩa: Và giờ, nhìn vào bức tranh này nói lên rằng chúng ta nhìn thấy nông nghiệp hiện đại, mà tôi coi như là thâm canh."
+    },
+    {
+      "title": "我们今晚读《黑美人》, ___ 谈论男人。",
+      "reading": "Đáp án: 不许 (bù xǔ)",
+      "subtitle": "HSK5 — không cho phép; không được; không thể",
+      "detail": "Câu hoàn chỉnh: 我们今晚读《黑美人》,不许谈论男人。\nDịch nghĩa: nhìn này chúng ta đang đọc black beauty và chúng ta không nói về đàn ông nữa"
+    },
+    {
+      "title": " ___ 有多少困难，都不能阻止我们前进。",
+      "reading": "Đáp án: 不论 (bù lùn)",
+      "subtitle": "HSK3 — bất kể; cho dù là (ai, như thế nào, v.v.); bất chấp",
+      "detail": "Câu hoàn chỉnh: 不论有多少困难，都不能阻止我们前进。\nDịch nghĩa: Bất luận có bao nhiêu khó khăn, cũng đều không thể ngăn cản bước tiến của chúng ta."
+    },
+    {
+      "title": "目前，越南经济和科技政策还存在 ___ 。",
+      "reading": "Đáp án: 不足 (bù zú)",
+      "subtitle": "HSK5 — không đủ; thiếu; thiếu sót",
+      "detail": "Câu hoàn chỉnh: 目前，越南经济和科技政策还存在不足。\nDịch nghĩa: Hiện chính sách về kinh tế, và các chính sách đối với khoa học công nghệ của Việt Nam còn nhiều bất cập."
+    },
+    {
+      "title": "小张手机换号了，怪不得我打 ___ 电话。",
+      "reading": "Đáp án: 不通 (bù tōng)",
+      "subtitle": "HSK6 — bị tắc; bị chặn; không thể đi qua",
+      "detail": "Câu hoàn chỉnh: 小张手机换号了，怪不得我打不通电话。\nDịch nghĩa: Điện thoại di động của Tiểu Trương đã đổi số, chả trách tôi gọi điện thoại không được."
+    },
+    {
+      "title": " ___ ，这种招术别轻易使用，有损阴德。",
+      "reading": "Đáp án: 不过 (bù guò)",
+      "subtitle": "HSK4 — chỉ; chỉ là; không nhiều hơn",
+      "detail": "Câu hoàn chỉnh: 不过，这种招术别轻易使用，有损阴德。\nDịch nghĩa: Nhưng xảo thuật này đừng tuỳ tiện sử dụng thất đức lắm."
+    },
+    {
+      "title": "听起来 ___ ，我不知道我能坚持做多久。",
+      "reading": "Đáp án: 不错 (bù cuò)",
+      "subtitle": "HSK2 — đúng; chính xác; không tồi",
+      "detail": "Câu hoàn chỉnh: 听起来不错，我不知道我能坚持做多久。\nDịch nghĩa: Nghe được đấy, nhưng tôi không biết tôi có thể theo được bao lâu."
+    },
+    {
+      "title": "资本家施行残酷的剥削， ___ 工人的死活。",
+      "reading": "Đáp án: 不顾 (bù gù)",
+      "subtitle": "HSK6 — bất chấp; không quan tâm",
+      "detail": "Câu hoàn chỉnh: 资本家施行残酷的剥削，不顾工人的死活。\nDịch nghĩa: bọn tư sản bóc lột tàn khốc, không đếm xỉa đến sự sống còn của người công nhân."
+    },
+    {
+      "title": "从此形成芽舍织绸业，保留并 ___ 传承。",
+      "reading": "Đáp án: 世代 (shì dài)",
+      "subtitle": "HSK6 — nhiều thế hệ; thế hệ; thời đại",
+      "detail": "Câu hoàn chỉnh: 从此形成芽舍织绸业，保留并世代传承。\nDịch nghĩa: Nghề dệt lụa của người Nha Xá cũng từ đó mà hình thành, gìn giữ và truyền cho con cháu đến tận ngày nay."
+    },
+    {
+      "title": "看，建立 ___ 变化的部落的人会这么做。",
+      "reading": "Đáp án: 世界 (shì jiè)",
+      "subtitle": "HSK3 — thế giới (LT:个 (gè))",
+      "detail": "Câu hoàn chỉnh: 看，建立世界变化的部落的人会这么做。\nDịch nghĩa: Nhìn mà xem, những người xây nên những bộ lạc làm thay đổi thế giới đã làm như vậy,."
+    },
+    {
+      "title": "除了提供啤酒以外，这里还能看 ___ 。",
+      "reading": "Đáp án: 世界杯 (Shì jiè bēi)",
+      "subtitle": "HSK3 — World Cup",
+      "detail": "Câu hoàn chỉnh: 除了提供啤酒以外，这里还能看世界杯。\nDịch nghĩa: Ngoài cung cấp bia ra, ở đây còn có thể xem giải Cúp bóng đá Thế giới."
+    },
+    {
+      "title": "理想问题，实质上是一个人的 ___ 的问题。",
+      "reading": "Đáp án: 世界观 (shì jiè guān)",
+      "subtitle": "HSK6 — thế giới quan; quan điểm thế giới; Weltanschauung",
+      "detail": "Câu hoàn chỉnh: 理想问题，实质上是一个人的世界观的问题。\nDịch nghĩa: Vấn đề lý tưởng thực chất là vấn đề thế giới quan của một cá nhân."
+    },
+    {
+      "title": "在上个 ___ 早期的矿工们在烛光下工作。",
+      "reading": "Đáp án: 世纪 (shì jì)",
+      "subtitle": "HSK4 — thế kỷ",
+      "detail": "Câu hoàn chỉnh: 在上个世纪早期的矿工们在烛光下工作。\nDịch nghĩa: Những người đào mỏ đầu thế kỷ trước làm việc, theo nghĩa đen, trong ánh nến."
+    },
+    {
+      "title": "在我的家乡福建，百分之八十都是 ___ 和山地。",
+      "reading": "Đáp án: 丘陵 (qiū líng)",
+      "subtitle": "HSK6 — đồi núi",
+      "detail": "Câu hoàn chỉnh: 在我的家乡福建，百分之八十都是丘陵和山地。\nDịch nghĩa: Ơ ̉ quê hương Phúc Kiến của tôi, 80% đều là đồi núi và ruộng đồi."
+    },
+    {
+      "title": "一辈子只爱一个人，并不 ___ 。",
+      "reading": "Đáp án: 丢人 (diū rén)",
+      "subtitle": "HSK6 — mất mặt",
+      "detail": "Câu hoàn chỉnh: 一辈子只爱一个人，并不丢人。\nDịch nghĩa: Cả đời chỉ yêu một người không hề mất mặt."
+    },
+    {
+      "title": "过去从未发生， ___ 你不是我以为的谁？",
+      "reading": "Đáp án: 并且 (bìng qiě)",
+      "subtitle": "HSK4 — và; bên cạnh đó; hơn nữa; ngoài ra; thêm vào đó",
+      "detail": "Câu hoàn chỉnh: 过去从未发生，并且你不是我以为的谁？\nDịch nghĩa: Quá khứ chưa từng xảy ra và anh không phải người tôi nghĩ sao?"
+    },
+    {
+      "title": "该观与句容茅山、苏州灵威观 ___ 为江苏三大道教圣迹。",
+      "reading": "Đáp án: 并列 (bìng liè)",
+      "subtitle": "HSK6 — đứng song song; được đặt cạnh nhau",
+      "detail": "Câu hoàn chỉnh: 该观与句容茅山、苏州灵威观并列为江苏三大道教圣迹。\nDịch nghĩa: Quán này cùng với Cú Dung Mao Sơn và Linh Uy Quán ở Tô Châu được liệt vào Tam đại đạo giáo thánh tích."
+    },
+    {
+      "title": "然而，与机会 ___ 的是不小的挑战。",
+      "reading": "Đáp án: 并存 (bìng cún)",
+      "subtitle": "HSK6 — tồn tại cùng lúc; cùng tồn tại",
+      "detail": "Câu hoàn chỉnh: 然而，与机会并存的是不小的挑战。\nDịch nghĩa: Tuy nhiên, đi cùng với những cơ hội sẽ là những thách thức không nhỏ."
+    },
+    {
+      "title": "加区宣布独立 ___ 当地大多数居民的意愿。",
+      "reading": "Đáp án: 并非 (bìng fēi)",
+      "subtitle": "HSK6 — thật sự không phải",
+      "detail": "Câu hoàn chỉnh: 加区宣布独立并非当地大多数居民的意愿。\nDịch nghĩa: Việc Catalonia tuyên bố độc lập không phải là ý chí của đa số người dân nơi đây."
+    },
+    {
+      "title": "2.政府规定 ___ 之成立条件、手续及运作事宜。",
+      "reading": "Đáp án: 中介 (zhōng jiè)",
+      "subtitle": "HSK5 — làm trung gian; kết nối; trung gian",
+      "detail": "Câu hoàn chỉnh: 2.政府规定中介之成立条件、手续及运作事宜。\nDịch nghĩa: 2 - Tổ chức dịch vụ việc làm được thu lệ phí, được Nhà nước xét giảm"
+    },
+    {
+      "title": "如果我去的话, ___ 会出现在你店外面。",
+      "reading": "Đáp án: 中午 (zhōng wǔ)",
+      "subtitle": "HSK1 — buổi trưa; trưa",
+      "detail": "Câu hoàn chỉnh: 如果我去的话,中午会出现在你店外面。\nDịch nghĩa: nếu em đi thì em sẽ ở trước quầy của anh vào buổi trưa"
+    },
+    {
+      "title": "就 ___ 现状来说，还应该以教育为根本。",
+      "reading": "Đáp án: 中国 (Zhōng guó)",
+      "subtitle": "HSK1 — Trung Quốc",
+      "detail": "Câu hoàn chỉnh: 就中国现状来说，还应该以教育为根本。\nDịch nghĩa: Về hiện trạng Trung Quốc mà nói, vẫn nên lấy giáo dục làm căn bản."
+    },
+    {
+      "title": "这是共同的道理，古今 ___ 概莫能外。",
+      "reading": "Đáp án: 中外 (zhōng wài)",
+      "subtitle": "HSK6 — Trung-Ngoại; Trung Quốc-nước ngoài; trong và ngoài nước",
+      "detail": "Câu hoàn chỉnh: 这是共同的道理，古今中外概莫能外。\nDịch nghĩa: đây là những đạo lý chung, xưa nay không có ngoại lệ."
+    },
+    {
+      "title": "其中，７０％的投资来自越南 ___ 财政。",
+      "reading": "Đáp án: 中央 (zhōng yāng)",
+      "subtitle": "HSK6 — trung ương; giữa; trung tâm",
+      "detail": "Câu hoàn chỉnh: 其中，７０％的投资来自越南中央财政。\nDịch nghĩa: Trong đó, 70% vốn đầu tư từ nguồn ngân sách Trung ương."
+    },
+    {
+      "title": "语文、数学、政治、外语是 ___ 的主课。",
+      "reading": "Đáp án: 中学 (zhōng xué)",
+      "subtitle": "HSK1 — trường trung học",
+      "detail": "Câu hoàn chỉnh: 语文、数学、政治、外语是中学的主课。\nDịch nghĩa: ngữ văn, toán, chính trị, ngoại ngữ đều là môn chính ở bậc trung học."
+    },
+    {
+      "title": "现在的 ___ 条件好多了，想必吃泡面的不多了。",
+      "reading": "Đáp án: 中学生 (zhōng xué shēng)",
+      "subtitle": "HSK1 — học sinh trung học; học sinh cấp ba",
+      "detail": "Câu hoàn chỉnh: 现在的中学生条件好多了，想必吃泡面的不多了。\nDịch nghĩa: Bây giờ điều kiện của học sinh trung học khá hơn, chắc hẳn ăn mì ăn liền không nhiều nữa."
+    },
+    {
+      "title": "有种房子叫“学区房”，这种房子附近通常有很好的 ___ 。",
+      "reading": "Đáp án: 中小学 (zhōng xiǎo xué)",
+      "subtitle": "HSK2 — trường trung học và tiểu học",
+      "detail": "Câu hoàn chỉnh: 有种房子叫“学区房”，这种房子附近通常有很好的中小学。\nDịch nghĩa: Có loại nhà gọi “nhà ở khu trường học ”, lân cận những nhà thế này thường có tiểu học và trung học rất tốt."
+    },
+    {
+      "title": "再说刘备， ___ 丧妻，他很烦恼悲哀。",
+      "reading": "Đáp án: 中年 (zhōng nián)",
+      "subtitle": "HSK2 — tuổi trung niên",
+      "detail": "Câu hoàn chỉnh: 再说刘备，中年丧妻，他很烦恼悲哀。\nDịch nghĩa: Lại nói về Lưu Bị, trung niên mất vợ, ông rất buồn phiền sầu não."
+    },
+    {
+      "title": "这里是呼叫 ___ 。注意它是如何装饰的。",
+      "reading": "Đáp án: 中心 (zhōng xīn)",
+      "subtitle": "HSK5 — trung tâm; trái tim; cốt lõi",
+      "detail": "Câu hoàn chỉnh: 这里是呼叫中心。注意它是如何装饰的。\nDịch nghĩa: Cái này được gọi là trung tâm nhận cuộc gọi. Chú ý nó được trang trí như thế nào."
+    },
+    {
+      "title": "小明：那当然了， ___ 是我们的母语啊！",
+      "reading": "Đáp án: 中文 (Zhōng wén)",
+      "subtitle": "HSK4 — ngôn ngữ Trung Quốc",
+      "detail": "Câu hoàn chỉnh: 小明：那当然了，中文是我们的母语啊！\nDịch nghĩa: Tiểu Minh: Thì đương nhiên rồi, tiếng Trung là tiếng mẹ đẻ của tụi mình mà!"
+    },
+    {
+      "title": "那场风暴刮倒了树木并导致电力供应 ___ 。",
+      "reading": "Đáp án: 中断 (zhōng duàn)",
+      "subtitle": "HSK6 — cắt ngắn; ngừng lại; gián đoạn",
+      "detail": "Câu hoàn chỉnh: 那场风暴刮倒了树木并导致电力供应中断。\nDịch nghĩa: Trận bão đó đã làm đổ nhiều cây cối đồng thời làm cho nguồn cung điện bị gián đoạn."
+    },
+    {
+      "title": "神舟十一号载人飞船计划于１０月 ___ 实施发射。",
+      "reading": "Đáp án: 中旬 (zhōng xún)",
+      "subtitle": "HSK5 — quãng giữa tháng",
+      "detail": "Câu hoàn chỉnh: 神舟十一号载人飞船计划于１０月中旬实施发射。\nDịch nghĩa: Tàu vũ trụ có người điều khiển Thần Châu - 11 dự định phóng vào trung tuần tháng 10."
+    },
+    {
+      "title": "邮票的雏形最早出现于17世纪 ___ 。",
+      "reading": "Đáp án: 中期 (zhōng qī)",
+      "subtitle": "HSK6 — giữa (một khoảng thời gian); trung hạn (kế hoạch, dự báo, v.v.)",
+      "detail": "Câu hoàn chỉnh: 邮票的雏形最早出现于17世纪中期。\nDịch nghĩa: Hình thức ban đầu của tem xuất hiện sớm nhất vào giữa thế kỷ 17."
+    },
+    {
+      "title": "如果你觉得你 ___ 了，咀嚼其中一片。",
+      "reading": "Đáp án: 中毒 (zhòng dú)",
+      "subtitle": "HSK5 — bị ngộ độc",
+      "detail": "Câu hoàn chỉnh: 如果你觉得你中毒了，咀嚼其中一片。\nDịch nghĩa: Nếu cô có cảm thấy mình bị đầu độc, hãy nhai một viên này."
+    },
+    {
+      "title": "幸亏老张没买彩票，要不也无缘 ___ 。",
+      "reading": "Đáp án: 中奖 (zhòng jiǎng)",
+      "subtitle": "HSK4 — trúng thưởng (trong xổ số, v.v.)",
+      "detail": "Câu hoàn chỉnh: 幸亏老张没买彩票，要不也无缘中奖。\nDịch nghĩa: May mà ông Trương không mua sổ xố, không thì cũng chẳng trúng thưởng."
+    },
+    {
+      "title": "从此， ___ 拜月的风俗在民间传开了。",
+      "reading": "Đáp án: 中秋节 (Zhōng qiū jié)",
+      "subtitle": "HSK5 — Tết Trung Thu vào ngày 15 tháng 8 âm lịch",
+      "detail": "Câu hoàn chỉnh: 从此，中秋节拜月的风俗在民间传开了。\nDịch nghĩa: Từ đó, phong tục cúng trăng vào tết trung thu được dân gian truyền đi."
+    },
+    {
+      "title": "他是个老战士，在枪林弹雨 ___ 过几次功。",
+      "reading": "Đáp án: 中立 (zhōng lì)",
+      "subtitle": "HSK6 — trung lập; tính trung lập",
+      "detail": "Câu hoàn chỉnh: 他是个老战士，在枪林弹雨中立过几次功。\nDịch nghĩa: ông ấy là một cựu chiến binh, trong mưa bom bão đạn đã mấy lần lập chiến công."
+    },
+    {
+      "title": "越南因此摆脱了经济社会危机，跻身 ___ 收入国家行列。",
+      "reading": "Đáp án: 中等 (zhōng děng)",
+      "subtitle": "HSK6 — trung bình",
+      "detail": "Câu hoàn chỉnh: 越南因此摆脱了经济社会危机，跻身中等收入国家行列。\nDịch nghĩa: Đó là: đất nước thoát khỏi khủng hoảng kinh tế-xã hội, bước vào nhóm nước có thu nhập trung bình."
+    },
+    {
+      "title": "当地政府一名官员星期五说，合肥 ___ 人民法院将于下星期一对谷开来案进行宣判。",
+      "reading": "Đáp án: 中级 (zhōng jí)",
+      "subtitle": "HSK2 — cấp trung (trong hệ thống phân cấp)",
+      "detail": "Câu hoàn chỉnh: 当地政府一名官员星期五说，合肥中级人民法院将于下星期一对谷开来案进行宣判。\nDịch nghĩa: Hôm thứ sáu, một quan chức của chính quyền địa phương cho biết, toà án nhân dân trung cấp Hợp Phì sẽ đưa ra phán quyết vào thứ hai tuần sau."
+    },
+    {
+      "title": " ___ 人民共和国的武装力量属于人民。",
+      "reading": "Đáp án: 中华 (Zhōng huá)",
+      "subtitle": "HSK6 — Trung Hoa (tên gọi trang trọng thay thế)",
+      "detail": "Câu hoàn chỉnh: 中华人民共和国的武装力量属于人民。\nDịch nghĩa: lực lượng vũ trang của nước cộng hoà nhân dân Trung Hoa thuộc về nhân dân."
+    },
+    {
+      "title": "举世无双的万里长城，是 ___ 勤劳与智慧的结晶。",
+      "reading": "Đáp án: 中华民族 (Zhōng huá mín zú)",
+      "subtitle": "HSK3 — dân tộc Trung Hoa; nhân dân Trung Hoa (cách gọi chung cho tất cả các nhóm dân tộc ở Trung Quốc)",
+      "detail": "Câu hoàn chỉnh: 举世无双的万里长城，是中华民族勤劳与智慧的结晶。\nDịch nghĩa: Vạn Lý Trường Thành độc nhất vô nhị, là kết tinh của trí tuệ và sự lao động cần cù của dân tộc Trung Hoa."
+    },
+    {
+      "title": "凌霄的花和根可以作为 ___ 。",
+      "reading": "Đáp án: 中药 (zhōng yào)",
+      "subtitle": "HSK5 — y học cổ truyền Trung Quốc",
+      "detail": "Câu hoàn chỉnh: 凌霄的花和根可以作为中药。\nDịch nghĩa: Hoa, rễ và lá có thể dùng làm thuốc."
+    },
+    {
+      "title": "但也有这个国家的一部分，在 ___ 地区。",
+      "reading": "Đáp án: 中部 (zhōng bù)",
+      "subtitle": "HSK3 — phần giữa; khu vực trung tâm",
+      "detail": "Câu hoàn chỉnh: 但也有这个国家的一部分，在中部地区。\nDịch nghĩa: Nhưng mà cũng còn phần này của đất nước, vùng ở giữa này."
+    },
+    {
+      "title": "他对于 ___ 的理论很有些新的见解。",
+      "reading": "Đáp án: 中医 (zhōng yī)",
+      "subtitle": "HSK2 — y học cổ truyền Trung Quốc; bác sĩ được đào tạo về y học cổ truyền",
+      "detail": "Câu hoàn chỉnh: 他对于中医的理论很有些新的见解。\nDịch nghĩa: cậu ta có nhiều cách nhìn mới về lí luận đông y."
+    },
+    {
+      "title": "我要把 ___ 的九点放在一个紫色的光下。",
+      "reading": "Đáp án: 中间 (zhōng jiān)",
+      "subtitle": "HSK3 — ở giữa; bên trong; ở giữa; trong; giữa; trong số; trong lúc; trong khi đó",
+      "detail": "Câu hoàn chỉnh: 我要把中间的九点放在一个紫色的光下。\nDịch nghĩa: Tôi sẽ đặt chín ô giữa dưới ánh đèn tím."
+    },
+    {
+      "title": "在餐饮气氛方面， ___ 热闹，西餐安静。",
+      "reading": "Đáp án: 中餐 (zhōng cān)",
+      "subtitle": "HSK2 — bữa trưa; món ăn Trung Quốc; đồ ăn Trung Quốc",
+      "detail": "Câu hoàn chỉnh: 在餐饮气氛方面，中餐热闹，西餐安静。\nDịch nghĩa: Về không khí khi ăn, bữa ăn Trung Quốc náo nhiệt, phương Tây yên lặng."
+    },
+    {
+      "title": "她知道这是她的 ___ 和他的第n个女人。",
+      "reading": "Đáp án: 主人 (zhǔ rén)",
+      "subtitle": "HSK5 — chủ; chủ nhà; người chủ",
+      "detail": "Câu hoàn chỉnh: 她知道这是她的主人和他的第n个女人。\nDịch nghĩa: Chị thừa hiểu rằng đó là chủ nhân của chị cùng với người đàn bà thứ n của cậu ấy."
+    },
+    {
+      "title": "车间 ___ 鼓励大家努力完成增产指标。",
+      "reading": "Đáp án: 主任 (zhǔ rèn)",
+      "subtitle": "HSK3 — giám đốc; trưởng",
+      "detail": "Câu hoàn chỉnh: 车间主任鼓励大家努力完成增产指标。\nDịch nghĩa: chủ nhiệm phân xưởng khuyến khích mọi người nỗ lực hoàn thành chỉ tiêu tăng gia sản xuất."
+    },
+    {
+      "title": "你无意出售房子，是他们 ___ 说要买的？",
+      "reading": "Đáp án: 主动 (zhǔ dòng)",
+      "subtitle": "HSK4 — chủ động; tự làm gì đó; tự giác",
+      "detail": "Câu hoàn chỉnh: 你无意出售房子，是他们主动说要买的？\nDịch nghĩa: Vậy chị không rao bán nhà. Họ đến gặp và hỏi mua?"
+    },
+    {
+      "title": "你盔甲的改装是AIM ___ 的，对吗？",
+      "reading": "Đáp án: 主导 (zhǔ dǎo)",
+      "subtitle": "HSK6 — dẫn dắt; vượt trội; thịnh hành",
+      "detail": "Câu hoàn chỉnh: 你盔甲的改装是AIM主导的，对吗？\nDịch nghĩa: Bản thiết kế lại của anh, nhãn hiệu mới, là AIM đúng không?"
+    },
+    {
+      "title": "这是习近平 ___ 第二次出席核安全峰会。",
+      "reading": "Đáp án: 主席 (zhǔ xí)",
+      "subtitle": "HSK5 — chủ tịch; thủ tướng; chủ tọa",
+      "detail": "Câu hoàn chỉnh: 这是习近平主席第二次出席核安全峰会。\nDịch nghĩa: Đây là lần thứ 2 Chủ tịch Tập Cận Bình tham dự Hội nghị Thượng đỉnh An ninh hạt nhân."
+    },
+    {
+      "title": "关于今后若干年如何继续落实这项 ___ 。",
+      "reading": "Đáp án: 主张 (zhǔ zhāng)",
+      "subtitle": "HSK5 — ủng hộ; tán thành; quan điểm",
+      "detail": "Câu hoàn chỉnh: 关于今后若干年如何继续落实这项主张。\nDịch nghĩa: Và chủ trương này sẽ tiếp tục được thực hiện trong những năm tới."
+    },
+    {
+      "title": "我知道。但是我改变 ___ 了，我太累啦。",
+      "reading": "Đáp án: 主意 (zhǔ yi)",
+      "subtitle": "HSK4 — kế hoạch; ý tưởng; quyết định",
+      "detail": "Câu hoàn chỉnh: 我知道。但是我改变主意了，我太累啦。\nDịch nghĩa: Tôi biết, nhưng tôi đổi ý rồi. Tôi mệt quá."
+    },
+    {
+      "title": "她第一次 ___ 班会，但一点儿也不发慌。",
+      "reading": "Đáp án: 主持 (zhǔ chí)",
+      "subtitle": "HSK5 — phụ trách; quản lý hoặc điều hành; chủ trì",
+      "detail": "Câu hoàn chỉnh: 她第一次主持班会，但一点儿也不发慌。\nDịch nghĩa: Lần đầu tiên cô ấy chủ trì cuộc họp nhưng không lo lắng chút nào."
+    },
+    {
+      "title": "i)会议 ___ 及秘书之姓名、签章。",
+      "reading": "Đáp án: 主持人 (zhǔ chí rén)",
+      "subtitle": "HSK6 — người dẫn chương trình truyền hình hoặc radio; dẫn chương trình; người dẫn",
+      "detail": "Câu hoàn chỉnh: i)会议主持人及秘书之姓名、签章。\nDịch nghĩa: k) Họ, tên, chữ ký của chủ toạ và thư ký."
+    },
+    {
+      "title": "所以实质上是有涉及到 ___ 的争端的”。",
+      "reading": "Đáp án: 主权 (zhǔ quán)",
+      "subtitle": "HSK6 — chủ quyền",
+      "detail": "Câu hoàn chỉnh: 所以实质上是有涉及到主权的争端的”。\nDịch nghĩa: \"Bởi vậy, về thực chất là tranh chấp có liên quan đến chủ quyền \"\"\""
+    },
+    {
+      "title": "我们必须分清 ___ 和支流，区别本质和现象。",
+      "reading": "Đáp án: 主流 (zhǔ liú)",
+      "subtitle": "HSK6 — dòng chính (của một con sông); nghĩa bóng: điểm cốt lõi; quan điểm chính của một vấn đề",
+      "detail": "Câu hoàn chỉnh: 我们必须分清主流和支流，区别本质和现象。\nDịch nghĩa: chúng ta phải phân định rõ ràng xu hướng chính và xu hướng phụ, phân biệt bản chất và hiện tượng."
+    },
+    {
+      "title": "上级 ___ 不会喜欢总要他把话说两遍的人。",
+      "reading": "Đáp án: 主管 (zhǔ guǎn)",
+      "subtitle": "HSK6 — phụ trách; chịu trách nhiệm; người phụ trách",
+      "detail": "Câu hoàn chỉnh: 上级主管不会喜欢总要他把话说两遍的人。\nDịch nghĩa: Chủ quản cấp trên sẽ không thích người muốn họ phải nói hai lần."
+    },
+    {
+      "title": "这是当今网络问题的 ___ 三个来源之一。",
+      "reading": "Đáp án: 主要 (zhǔ yào)",
+      "subtitle": "HSK3 — chính; chủ yếu; quan trọng; hàng đầu",
+      "detail": "Câu hoàn chỉnh: 这是当今网络问题的主要三个来源之一。\nDịch nghĩa: Và đây cũng chính là một trong ba nguồn gốc chính cho những vấn đề trên mạng hiện nay."
+    },
+    {
+      "title": "后来人们就用“失斧疑邻”形容 ___ 臆造、胡乱猜疑。",
+      "reading": "Đáp án: 主观 (zhǔ guān)",
+      "subtitle": "HSK5 — chủ quan",
+      "detail": "Câu hoàn chỉnh: 后来人们就用“失斧疑邻”形容主观臆造、胡乱猜疑。\nDịch nghĩa: Sau này người ta dùng thành ngữ “thất phủ nghi lân ” chỉ nghi ngờ bậy bạ, bịa đặt chủ quan."
+    },
+    {
+      "title": "小说的 ___ 影射作者的一个同学。",
+      "reading": "Đáp án: 主角 (zhǔ jué)",
+      "subtitle": "HSK6 — vai chính; vai trò lãnh đạo; nhân vật chính",
+      "detail": "Câu hoàn chỉnh: 小说的主角影射作者的一个同学。\nDịch nghĩa: nhân vật chính trong tiểu thuyết ám chỉ một người bạn của tác giả"
+    },
+    {
+      "title": "平福省人民委员会 ___ 。",
+      "reading": "Đáp án: 主办 (zhǔ bàn)",
+      "subtitle": "HSK6 — tổ chức; đăng cai (một hội nghị hoặc sự kiện thể thao)",
+      "detail": "Câu hoàn chỉnh: 平福省人民委员会主办。\nDịch nghĩa: UBND tỉnh Bình Phước là đơn vị đăng cai tổ chức Lễ hội."
+    },
+    {
+      "title": "今年论坛的 ___ 是“描绘增长新蓝图”。",
+      "reading": "Đáp án: 主题 (zhǔ tí)",
+      "subtitle": "HSK6 — chủ đề; đề tài",
+      "detail": "Câu hoàn chỉnh: 今年论坛的主题是“描绘增长新蓝图”。\nDịch nghĩa: \"Chủ đề của Diễn đàn năm nay là \"\"Bức tranh mới của tăng trưởng\"\".\""
+    },
+    {
+      "title": "目前，美济灯塔 ___ 建设已基本完成。",
+      "reading": "Đáp án: 主体 (zhǔ tǐ)",
+      "subtitle": "HSK5 — phần chính; phần lớn; cơ thể",
+      "detail": "Câu hoàn chỉnh: 目前，美济灯塔主体建设已基本完成。\nDịch nghĩa: Hiện nay, kết cấu chính của ngọn đăng Mỹ Tế đã cơ bản hoàn thành."
+    },
+    {
+      "title": "它是我所做过的最好的作品 ___ ，我想。",
+      "reading": "Đáp án: 之一 (zhī yī)",
+      "subtitle": "HSK4 — một trong (cái gì đó); một trong nhiều; một (phần ba, phần tư, phần trăm, v.v.)",
+      "detail": "Câu hoàn chỉnh: 它是我所做过的最好的作品之一，我想。\nDịch nghĩa: Theo tôi đó là 1 trong các sản phẩm đẹp nhất tôi từng thiết kế."
+    },
+    {
+      "title": "老马刚醒悟，已是含泪于九泉 ___ 了。",
+      "reading": "Đáp án: 之下 (zhī xià)",
+      "subtitle": "HSK5 — dưới; ở dưới; ít hơn",
+      "detail": "Câu hoàn chỉnh: 老马刚醒悟，已是含泪于九泉之下了。\nDịch nghĩa: Khi con ngựa già tỉnh ngộ ra thì đã ngậm ngùi nơi chín suối rồi."
+    },
+    {
+      "title": "是啊，你把每个人的生命处于危险 ___ 。",
+      "reading": "Đáp án: 之中 (zhī zhōng)",
+      "subtitle": "HSK5 — bên trong; giữa; đang trong lúc (làm gì đó)",
+      "detail": "Câu hoàn chỉnh: 是啊，你把每个人的生命处于危险之中。\nDịch nghĩa: Phải, anh đặt mạng sống của mọi người vào nguy hiểm."
+    },
+    {
+      "title": "两年 ___ 这条马路的面貌就会彻底改变。",
+      "reading": "Đáp án: 之内 (zhī nèi)",
+      "subtitle": "HSK5 — bên trong; trong vòng",
+      "detail": "Câu hoàn chỉnh: 两年之内这条马路的面貌就会彻底改变。\nDịch nghĩa: Diện mạo con đường này đã thay đổi triệt để trong vòng hai năm."
+    },
+    {
+      "title": "娜塔莎，你 ___ 告诉过我你叫这个名字？",
+      "reading": "Đáp án: 之前 (zhī qián)",
+      "subtitle": "HSK4 — trước; trước khi; cách đây",
+      "detail": "Câu hoàn chỉnh: 娜塔莎，你之前告诉过我你叫这个名字？\nDịch nghĩa: Natasha. Có phải lúc nãy cô đã nói cái tên đó?"
+    },
+    {
+      "title": "除此 ___ ，按照邮递条件还会另加邮资。",
+      "reading": "Đáp án: 之外 (zhī wài)",
+      "subtitle": "HSK5 — bên ngoài; ngoại trừ",
+      "detail": "Câu hoàn chỉnh: 除此之外，按照邮递条件还会另加邮资。\nDịch nghĩa: Ngoài ra, căn cứ vào tình trạng gửi thư còn phải trả thêm cước phí khác."
+    },
+    {
+      "title": "在整个欧洲文化 ___ 赛勒斯仍然是模特。",
+      "reading": "Đáp án: 之后 (zhī hòu)",
+      "subtitle": "HSK4 — sau; đằng sau; (ở đầu câu) sau đó; từ đó về sau",
+      "detail": "Câu hoàn chỉnh: 在整个欧洲文化之后赛勒斯仍然是模特。\nDịch nghĩa: Và xuyên suốt văn hoá châu Âu về sau, Cyrus tiếp tục là một hình mẫu."
+    },
+    {
+      "title": "茅津渡(黄河渡口，在山西河南 ___ )。",
+      "reading": "Đáp án: 之间 (zhī jiān)",
+      "subtitle": "HSK4 — (sau danh từ) giữa; trong số; giữa chừng; (dùng sau một số từ song âm để tạo thành biểu thức chỉ một khoảng th…",
+      "detail": "Câu hoàn chỉnh: 茅津渡(黄河渡口，在山西河南之间)。\nDịch nghĩa: bến đò Mao Tân (bến qua sông Hoàng Hà, giữa Sơn Tây và Hà Nam, Trung Quốc)."
+    },
+    {
+      "title": "- 你的意思是这样的床锅 ___ 的东西？",
+      "reading": "Đáp án: 之类 (zhī lèi)",
+      "subtitle": "HSK6 — vân vân; tương tự",
+      "detail": "Câu hoàn chỉnh: - 你的意思是这样的床锅之类的东西？\nDịch nghĩa: - Anh muốn nói là đổ bô hay gì gì đó hả?"
+    },
+    {
+      "title": "我们在工作时间之外常常打 ___ 。",
+      "reading": "Đáp án: 乒乓球 (pīng pāng qiú)",
+      "subtitle": "HSK4 — bóng bàn; ping-pong; quả bóng bàn",
+      "detail": "Câu hoàn chỉnh: 我们在工作时间之外常常打乒乓球。\nDịch nghĩa: chúng tôi thường đánh bóng bàn ngoài giờ làm việc."
+    },
+    {
+      "title": "一路上 ___ 对旅客照应的很好。",
+      "reading": "Đáp án: 乘务员 (chéng wù yuán)",
+      "subtitle": "HSK6 — nhân viên phục vụ trên máy bay, tàu hỏa, thuyền, v.v.",
+      "detail": "Câu hoàn chỉnh: 一路上乘务员对旅客照应的很好。\nDịch nghĩa: dọc đường đi, nhân viên phục vụ chăm sóc chúng tôi rất tốt."
+    },
+    {
+      "title": "受天气影响，你 ___ 的飞机将延迟起飞。",
+      "reading": "Đáp án: 乘坐 (chéng zuò)",
+      "subtitle": "HSK4 — đi (phương tiện giao thông)",
+      "detail": "Câu hoàn chỉnh: 受天气影响，你乘坐的飞机将延迟起飞。\nDịch nghĩa: Bị ảnh hưởng của thời tiết, chuyến bay của bạn sẽ cất cánh chậm."
+    },
+    {
+      "title": "2.末班车或 ___ 无返乘条件的列车时。",
+      "reading": "Đáp án: 乘客 (chéng kè)",
+      "subtitle": "HSK5 — hành khách",
+      "detail": "Câu hoàn chỉnh: 2.末班车或乘客无返乘条件的列车时。\nDịch nghĩa: Khi đoàn tàu cuối hoặc hành khách không có điều kiện đi ngược."
+    },
+    {
+      "title": " ___ 时，请将座位让给有需要的人，谢谢。",
+      "reading": "Đáp án: 乘车 (chéng chē)",
+      "subtitle": "HSK5 — đi (xe ô tô hoặc xe ngựa); lái xe; chạy xe",
+      "detail": "Câu hoàn chỉnh: 乘车时，请将座位让给有需要的人，谢谢。\nDịch nghĩa: Khi đi xe, xin hãy nhường ghế cho người có nhu cầu, cám ơn."
+    },
+    {
+      "title": "老六说：听了您的话，我做了一辈子的 ___ 。",
+      "reading": "Đáp án: 乞丐 (qǐ gài)",
+      "subtitle": "HSK6 — người ăn xin",
+      "detail": "Câu hoàn chỉnh: 老六说：听了您的话，我做了一辈子的乞丐。\nDịch nghĩa: Lão Lục nói: nghe lời ngài, cả đời tôi làm tên ăn mày."
+    },
+    {
+      "title": "是的，那样 ___ 。我5点去你家里接你。",
+      "reading": "Đáp án: 也好 (yě hǎo)",
+      "subtitle": "HSK5 — thế cũng được; cũng có thể; (lặp lại) bất kể liệu ... hay ...",
+      "detail": "Câu hoàn chỉnh: 是的，那样也好。我5点去你家里接你。\nDịch nghĩa: Được, như vậy tốt rồi. Tôi sẽ đón bạn ở nhà bạn lúc 5: 00 giờ chiều."
+    },
+    {
+      "title": " ___ 你正在谈论的是一天永远不会到来。",
+      "reading": "Đáp án: 也许 (yě xǔ)",
+      "subtitle": "HSK4 — có lẽ; có thể",
+      "detail": "Câu hoàn chỉnh: 也许你正在谈论的是一天永远不会到来。\nDịch nghĩa: Em đang nói về thời khắc có thể sẽ không bao giờ tới."
+    },
+    {
+      "title": "乳糖主要存在鲜乳和 ___ 中。",
+      "reading": "Đáp án: 乳制品 (rǔ zhì pǐn)",
+      "subtitle": "HSK6 — sản phẩm từ sữa",
+      "detail": "Câu hoàn chỉnh: 乳糖主要存在鲜乳和乳制品中。\nDịch nghĩa: Trong tự nhiên, lactose được tìm thấy chủ yếu trong sữa và các sản phẩm từ sữa."
+    },
+    {
+      "title": " ___ 和咸潮入侵的高峰期将是今后几个月。",
+      "reading": "Đáp án: 干旱 (gān hàn)",
+      "subtitle": "HSK6 — hạn hán; khô cằn; khô hạn",
+      "detail": "Câu hoàn chỉnh: 干旱和咸潮入侵的高峰期将是今后几个月。\nDịch nghĩa: Đỉnh điểm của hạn hán và xâm nhập mặn sẽ diễn ra trong những tháng tới."
+    },
+    {
+      "title": "爸爸：来来来，祝大家身体健康， ___ ！",
+      "reading": "Đáp án: 干杯 (gān bēi)",
+      "subtitle": "HSK4 — nâng ly chúc mừng; Cạn ly! (đề xuất nâng ly); Chúc mừng bạn!",
+      "detail": "Câu hoàn chỉnh: 爸爸：来来来，祝大家身体健康，干杯！\nDịch nghĩa: Ba: Nào nào, chúc sức khoẻ mọi người, cạn ly!"
+    },
+    {
+      "title": "小猪用清清的水洗呀洗，洗得干 ___ 净的。",
+      "reading": "Đáp án: 干净 (gān jìng)",
+      "subtitle": "HSK3 — sạch; gọn gàng",
+      "detail": "Câu hoàn chỉnh: 小猪用清清的水洗呀洗，洗得干干净净的。\nDịch nghĩa: Heo con tắm nước sạch, tắm vô cùng sạch sẽ."
+    },
+    {
+      "title": "再一次，你可以这样做，让它在空气中 ___ 。",
+      "reading": "Đáp án: 干燥 (gān zào)",
+      "subtitle": "HSK4 — (về thời tiết, khí hậu, đất đai, v.v.) khô; khô cằn; (về da, miệng, v.v.) khô; (nghĩa bóng) tẻ nhạt…",
+      "detail": "Câu hoàn chỉnh: 再一次，你可以这样做，让它在空气中干燥。\nDịch nghĩa: Một lần nữa, bạn có thể làm việc đó ngoài trời và để nó tự khô đi."
+    },
+    {
+      "title": "为什么不说大寒？ 或 ___ 说冷冰冰时代？",
+      "reading": "Đáp án: 干脆 (gān cuì)",
+      "subtitle": "HSK5 — thẳng thắn; đi thẳng vào vấn đề; đơn giản",
+      "detail": "Câu hoàn chỉnh: 为什么不说大寒？ 或干脆说冷冰冰时代？\nDịch nghĩa: Sao không gọi là xứ Lạnh Giá, hay xứ Lạnh Tê Buốt gì đấy?"
+    },
+    {
+      "title": "有时候失去你的女王是一件 ___ 的事。",
+      "reading": "Đáp án: 了不起 (liǎo bu qǐ)",
+      "subtitle": "HSK5 — kinh ngạc; tuyệt vời; phi thường",
+      "detail": "Câu hoàn chỉnh: 有时候失去你的女王是一件了不起的事。\nDịch nghĩa: Sẽ có lúc mà thí hậu là một nước cờ hay."
+    },
+    {
+      "title": "一些 ___ 这个项目的人会向其他人解释。",
+      "reading": "Đáp án: 了解 (liǎo jiě)",
+      "subtitle": "HSK3 — hiểu; nhận ra; tìm hiểu",
+      "detail": "Câu hoàn chỉnh: 一些了解这个项目的人会向其他人解释。\nDịch nghĩa: Một số người hiểu về dự án sẽ giải thích cho những người khác."
+    },
+    {
+      "title": "国际媒体对此高度关注并 ___ 充分报道。",
+      "reading": "Đáp án: 予以 (yǔ yǐ)",
+      "subtitle": "HSK6 — đưa ra; áp đặt; áp dụng",
+      "detail": "Câu hoàn chỉnh: 国际媒体对此高度关注并予以充分报道。\nDịch nghĩa: Phương tiện truyền thông nước ngoài dành sự quan tâm cao và đưa tin về hội nghị lần này."
+    },
+    {
+      "title": "把小的平民流氓 ___ 变成犯罪活动现场？",
+      "reading": "Đáp án: 事件 (shì jiàn)",
+      "subtitle": "HSK6 — sự kiện; sự việc; sự cố",
+      "detail": "Câu hoàn chỉnh: 把小的平民流氓事件变成犯罪活动现场？\nDịch nghĩa: Đưa tên thường dân đó vào một hiện trường vụ án?"
+    },
+    {
+      "title": "这是做简单重复的任务，她必须 ___ 做。",
+      "reading": "Đáp án: 事先 (shì xiān)",
+      "subtitle": "HSK5 — trước thời hạn; trước sự kiện; trước đó",
+      "detail": "Câu hoàn chỉnh: 这是做简单重复的任务，她必须事先做。\nDịch nghĩa: Và nó đã làm các công việc lặp đi lặp lại đơn giản mà cô đã phải làm trước đây."
+    },
+    {
+      "title": "加强在地区多边安全 ___ 中的沟通与协调。",
+      "reading": "Đáp án: 事务 (shì wù)",
+      "subtitle": "HSK6 — (chính trị, kinh tế, v.v.) công việc; công tác; giao dịch (trong cơ sở dữ liệu máy tính)",
+      "detail": "Câu hoàn chỉnh: 加强在地区多边安全事务中的沟通与协调。\nDịch nghĩa: Tăng cường trao đổi và điều phối trong các vấn đề an ninh đa phương khu vực."
+    },
+    {
+      "title": "它们是关于有意识的生物的幸福的 ___ 。",
+      "reading": "Đáp án: 事实 (shì shí)",
+      "subtitle": "HSK5 — sự thật",
+      "detail": "Câu hoàn chỉnh: 它们是关于有意识的生物的幸福的事实。\nDịch nghĩa: Chúng là các cơ sở thực tế của các loài vật có ý thức về sự hạnh phúc."
+    },
+    {
+      "title": "但 ___ ，它并不是我的错；是卫报的。",
+      "reading": "Đáp án: 事实上 (shì shí shàng)",
+      "subtitle": "HSK3 — thực tế; trong thực tế; thực ra",
+      "detail": "Câu hoàn chỉnh: 但事实上，它并不是我的错；是卫报的。\nDịch nghĩa: Nhưng thực ra, nó không phải là lỗi của tôi, slide này được lấy từ báo Guradian"
+    },
+    {
+      "title": "喜闻对方有了某种喜庆 ___ 自己的心情。",
+      "reading": "Đáp án: 事后 (shì hòu)",
+      "subtitle": "HSK6 — sau sự việc; nhìn lại; suy xét lại",
+      "detail": "Câu hoàn chỉnh: 喜闻对方有了某种喜庆事后自己的心情。\nDịch nghĩa: Tình cảm của bản thân sau khi nghe được tin vui nào đó từ phía đối tác."
+    },
+    {
+      "title": " ___ 来得这么突兀，使他简直不知所措。",
+      "reading": "Đáp án: 事情 (shì qing)",
+      "subtitle": "HSK2 — sự việc; vấn đề; điều; công việc",
+      "detail": "Câu hoàn chỉnh: 事情来得这么突兀，使他简直不知所措。\nDịch nghĩa: sự việc xảy ra quá bất ngờ như vậy, làm anh ấy lúng túng không biết giải quyết thế nào."
+    },
+    {
+      "title": "上课了。当事人概述了 ___ 的发展过程。",
+      "reading": "Đáp án: 事态 (shì tài)",
+      "subtitle": "HSK6 — tình hình; trạng thái hiện tại của sự việc",
+      "detail": "Câu hoàn chỉnh: 上课了。当事人概述了事态的发展过程。\nDịch nghĩa: đến giờ lên lớp. người tham dự tường thuật vắn tắt quá trình phát triển của sự việc"
+    },
+    {
+      "title": "人们在 ___ 现场、在医院和殡仪馆哭泣。",
+      "reading": "Đáp án: 事故 (shì gù)",
+      "subtitle": "HSK6 — tai nạn",
+      "detail": "Câu hoàn chỉnh: 人们在事故现场、在医院和殡仪馆哭泣。\nDịch nghĩa: Mọi người ở hiện trường xảy ra tai nạn, bệnh viện và nhà tang lễ khóc thương."
+    },
+    {
+      "title": "那就留下了问题，幸福的大 ___ 是什么？",
+      "reading": "Đáp án: 事业 (shì yè)",
+      "subtitle": "HSK6 — công việc; dự án; hoạt động",
+      "detail": "Câu hoàn chỉnh: 那就留下了问题，幸福的大事业是什么？\nDịch nghĩa: Nó khiến chúng ta đặt câu hỏi rằng, vậy thì cái gì mang đến hạnh phúc?"
+    },
+    {
+      "title": "穷源竟委(追究 ___ 的本源及其发展)。",
+      "reading": "Đáp án: 事物 (shì wù)",
+      "subtitle": "HSK5 — sự vật; đối tượng",
+      "detail": "Câu hoàn chỉnh: 穷源竟委(追究事物的本源及其发展)。\nDịch nghĩa: dò đến ngọn nguồn lạch sông; tìm đến đầu nguồn cuối lạch"
+    },
+    {
+      "title": "在这些英雄人物当中，他的 ___ 最感人。",
+      "reading": "Đáp án: 事迹 (shì jì)",
+      "subtitle": "HSK6 — hành động; thành tựu trong quá khứ; sự kiện quan trọng trong quá khứ",
+      "detail": "Câu hoàn chỉnh: 在这些英雄人物当中，他的事迹最感人。\nDịch nghĩa: trong các nhân vật anh hùng này, sự tích của anh ấy là xúc động lòng người nhất."
+    },
+    {
+      "title": "大会休会期间，一切 ___ 由常委会处决。",
+      "reading": "Đáp án: 事项 (shì xiàng)",
+      "subtitle": "HSK6 — sự việc; mục",
+      "detail": "Câu hoàn chỉnh: 大会休会期间，一切事项由常委会处决。\nDịch nghĩa: giữa hai kỳ đại hội, mọi việc do ban thường trực xử lý quyết định."
+    },
+    {
+      "title": "我看到轮椅像 ___ 车一样买卖。",
+      "reading": "Đáp án: 二手 (èr shǒu)",
+      "subtitle": "HSK4 — thu được gián tiếp; đã qua sử dụng (thông tin, thiết bị, v.v.); trợ lý",
+      "detail": "Câu hoàn chỉnh: 我看到轮椅像二手车一样买卖。\nDịch nghĩa: Tôi nhìn thấy xe lăn được mua bán giống như xe cũ vậy."
+    },
+    {
+      "title": "它被厚厚的 ___ 大气层保持着热度。",
+      "reading": "Đáp án: 二氧化碳 (èr yǎng huà tàn)",
+      "subtitle": "HSK6 — carbon điôxít CO2",
+      "detail": "Câu hoàn chỉnh: 它被厚厚的二氧化碳大气层保持着热度。\nDịch nghĩa: Và nó được giữ nóng bởi một luồng khí chứa nhiều CO2."
+    },
+    {
+      "title": "你刚刚看到了前两个我与博士的 ___ 。",
+      "reading": "Đáp án: 互动 (hù dòng)",
+      "subtitle": "HSK6 — tương tác; mang tính tương tác",
+      "detail": "Câu hoàn chỉnh: 你刚刚看到了前两个我与博士的互动。\nDịch nghĩa: Và bạn chỉ mới nhìn thấy một phần nhỏ của hai cái đầu tiên với sự tương tác của tôi với bác sỹ Batiuk."
+    },
+    {
+      "title": "两国在国际论坛上经常 ___ 配合与支持。",
+      "reading": "Đáp án: 互相 (hù xiāng)",
+      "subtitle": "HSK4 — lẫn nhau; tương hỗ",
+      "detail": "Câu hoàn chỉnh: 两国在国际论坛上经常互相配合与支持。\nDịch nghĩa: Hai nước thường xuyên phối hợp, ủng hộ lẫn nhau trên các diễn đàn quốc tế."
+    },
+    {
+      "title": "这说明我们可能有关于 ___ 错误的报道。",
+      "reading": "Đáp án: 互联网 (Hù lián wǎng)",
+      "subtitle": "HSK6 — Internet",
+      "detail": "Câu hoàn chỉnh: 这说明我们可能有关于互联网错误的报道。\nDịch nghĩa: Qua đó chúng ta có thể thấy rằng thực tế chúng ta có vấn đề với những sai lầm của Internet."
+    },
+    {
+      "title": "那些 ___ 的，开箱即用的思想家。",
+      "reading": "Đáp án: 五颜六色 (wǔ yán liù sè)",
+      "subtitle": "HSK4 — nhiều màu sắc; đủ mọi màu dưới ánh mặt trời",
+      "detail": "Câu hoàn chỉnh: 那些五颜六色的，开箱即用的思想家。\nDịch nghĩa: Những người có óc suy táo bạo và sáng tạo kia."
+    },
+    {
+      "title": "其中 ___ 被视为今后本集团发展的重点。",
+      "reading": "Đáp án: 亚洲 (Yà zhōu)",
+      "subtitle": "HSK4 — Châu Á (viết tắt của 亚细亚洲 (Yà xì yà Zhōu))",
+      "detail": "Câu hoàn chỉnh: 其中亚洲被视为今后本集团发展的重点。\nDịch nghĩa: Trong đó Châu Á được coi là tâm điểm trong sự phát triển của Tập đoàn trong những năm tới"
+    },
+    {
+      "title": "这起事件发生在美国和澳大利 ___ 方人员联合举行两年一次的训练的第二天。",
+      "reading": "Đáp án: 亚军 (yà jūn)",
+      "subtitle": "HSK6 — vị trí thứ hai (trong một cuộc thi thể thao); á quân",
+      "detail": "Câu hoàn chỉnh: 这起事件发生在美国和澳大利亚军方人员联合举行两年一次的训练的第二天。\nDịch nghĩa: Vụ việc này xảy ra vào ngày thứ hai của cuộc tập trận chung 2 năm một lần giữa thành viên quân đội Hoa Kỳ và U ́ c."
+    },
+    {
+      "title": "省人大常委会主任夏宝龙与国家体育总局局长刘鹏共同为第１９届 ___ 组委会揭牌。",
+      "reading": "Đáp án: 亚运会 (Yà yùn huì)",
+      "subtitle": "HSK4 — Đại hội Thể thao châu Á",
+      "detail": "Câu hoàn chỉnh: 省人大常委会主任夏宝龙与国家体育总局局长刘鹏共同为第１９届亚运会组委会揭牌。\nDịch nghĩa: Cục trưởng Tổng Cục Thể thao Lưu Bằng và Chủ tịch tỉnh Chiết Giang Lý Cường nhậm chức Chủ tịch Ban tổ chức."
+    },
+    {
+      "title": "他估计半夜才能回来， ___ 家里给他留门。",
+      "reading": "Đáp án: 交代 (jiāo dài)",
+      "subtitle": "HSK6 — bàn giao (nhiệm vụ cho người khác); dặn dò; bảo (ai làm gì); giải thích; báo cáo; tóm tắt",
+      "detail": "Câu hoàn chỉnh: 他估计半夜才能回来，交代家里给他留门。\nDịch nghĩa: anh ấy dự tính đến nửa đêm mới về đến nhà, dặn người nhà để cửa cho anh ấy."
+    },
+    {
+      "title": "机遇和挑战 ___ 并具有互相转化性质。",
+      "reading": "Đáp án: 交叉 (jiāo chā)",
+      "subtitle": "HSK6 — giao nhau; giao cắt; chồng chéo",
+      "detail": "Câu hoàn chỉnh: 机遇和挑战交叉并具有互相转化性质。\nDịch nghĩa: Thách thức và cơ hội luôn đan xen và có tính chuyển hóa lẫn nhau."
+    },
+    {
+      "title": "要和有自强意识，有上进心的朋友多 ___ 。",
+      "reading": "Đáp án: 交往 (jiāo wǎng)",
+      "subtitle": "HSK6 — giao thiệp (với); có liên hệ (với); đi chơi (với)",
+      "detail": "Câu hoàn chỉnh: 要和有自强意识，有上进心的朋友多交往。\nDịch nghĩa: Phải năng qua lại với bạn bè có chí cầu tiến, tự vươn lên."
+    },
+    {
+      "title": "我认为答案是交流， ___ 一件事的习惯。",
+      "reading": "Đáp án: 交换 (jiāo huàn)",
+      "subtitle": "HSK5 — trao đổi; hoán đổi; chuyển đổi (viễn thông)",
+      "detail": "Câu hoàn chỉnh: 我认为答案是交流，交换一件事的习惯。\nDịch nghĩa: Và tôi nghĩ câu trả lời là sự trao đổi, thói quen trao đổi cái này với cái khác."
+    },
+    {
+      "title": "在他20岁的时候，他是个期权 ___ 商。",
+      "reading": "Đáp án: 交易 (jiāo yì)",
+      "subtitle": "HSK6 — giao dịch; buôn bán; thực hiện giao dịch; giao dịch; thỏa thuận",
+      "detail": "Câu hoàn chỉnh: 在他20岁的时候，他是个期权交易商。\nDịch nghĩa: Tới 20 tuổi ông ấy đã là một nhà môi giới chứng khoán."
+    },
+    {
+      "title": "开朗的性格能使你广 ___ 。",
+      "reading": "Đáp án: 交朋友 (jiāo péng you)",
+      "subtitle": "HSK2 — kết bạn; (tiếng địa phương) bắt đầu mối quan hệ tình cảm với ai đó",
+      "detail": "Câu hoàn chỉnh: 开朗的性格能使你广交朋友。\nDịch nghĩa: anh có thể có nhiều bạn bè với tính tình cởi mở."
+    },
+    {
+      "title": "中方对此表示严重关切并提出严正 ___ 。",
+      "reading": "Đáp án: 交涉 (jiāo shè)",
+      "subtitle": "HSK6 — đàm phán (với); có quan hệ (với)",
+      "detail": "Câu hoàn chỉnh: 中方对此表示严重关切并提出严正交涉。\nDịch nghĩa: Trung Quốc bày tỏ quan ngại sâu sắc và đưa ra phản ứng nghiêm khắc về việc này."
+    },
+    {
+      "title": "这项新措施下一步将 ___ 参议院审议。",
+      "reading": "Đáp án: 交给 (jiāo gěi)",
+      "subtitle": "HSK2 — đưa; giao; chuyển giao",
+      "detail": "Câu hoàn chỉnh: 这项新措施下一步将交给参议院审议。\nDịch nghĩa: Các biện pháp này sẽ trình cho Thượng viện xem xét."
+    },
+    {
+      "title": "为了道路的通畅，请自觉遵守 ___ 法规。",
+      "reading": "Đáp án: 交通 (jiāo tōng)",
+      "subtitle": "HSK4 — kết nối; giao thông; vận tải",
+      "detail": "Câu hoàn chỉnh: 为了道路的通畅，请自觉遵守交通法规。\nDịch nghĩa: Để đường xá thông suốt, đề nghị tự giác chấp hành luật lệ giao thông."
+    },
+    {
+      "title": "旗袍甚至成了 ___ 场合和外交活动的礼服。",
+      "reading": "Đáp án: 交际 (jiāo jì)",
+      "subtitle": "HSK5 — giao tiếp; quan hệ xã hội",
+      "detail": "Câu hoàn chỉnh: 旗袍甚至成了交际场合和外交活动的礼服。\nDịch nghĩa: Thậm chí xường xám trở thành lễ phục ở nơi giao tiếp quốc tế và hoạt động ngoại giao."
+    },
+    {
+      "title": "当然， ___ 阳光可以有很多不同的方式。",
+      "reading": "Đáp án: 享受 (xiǎng shòu)",
+      "subtitle": "HSK5 — tận hưởng; sống xa hoa; niềm vui",
+      "detail": "Câu hoàn chỉnh: 当然，享受阳光可以有很多不同的方式。\nDịch nghĩa: Và bạn có thể tận hưởng ánh mặt trời bằng nhiều cách, tất nhiên rồi."
+    },
+    {
+      "title": "说起 ___ ，就会让人想到京剧演员的脸。",
+      "reading": "Đáp án: 京剧 (Jīng jù)",
+      "subtitle": "HSK4 — Kinh kịch",
+      "detail": "Câu hoàn chỉnh: 说起京剧，就会让人想到京剧演员的脸。\nDịch nghĩa: Nhắc đến Kinh kịch, sẽ khiến cho người ta nghĩ ngay đến gương mặt của diễn viên Kinh kịch."
+    },
+    {
+      "title": "水上有石桥和 ___ ，还有大大小小的游船。",
+      "reading": "Đáp án: 亭子 (tíng zi)",
+      "subtitle": "HSK6 — đình, tạ",
+      "detail": "Câu hoàn chỉnh: 水上有石桥和亭子，还有大大小小的游船。\nDịch nghĩa: Trong dòng nước có đình và cầu đá, còn có thuyền du lịch to nhỏ."
+    },
+    {
+      "title": "幸亏抢救及时，要不他肯定不省 ___ 了。",
+      "reading": "Đáp án: 人事 (rén shì)",
+      "subtitle": "HSK5 — nhân sự; nguồn nhân lực; sự vụ con người",
+      "detail": "Câu hoàn chỉnh: 幸亏抢救及时，要不他肯定不省人事了。\nDịch nghĩa: May mà cấp cứu kịp thời, nếu không anh ấy nhất định bất tỉnh nhân sự rồi."
+    },
+    {
+      "title": "这些远古的事，大都是后代 ___ 的推测。",
+      "reading": "Đáp án: 人们 (rén men)",
+      "subtitle": "HSK2 — mọi người",
+      "detail": "Câu hoàn chỉnh: 这些远古的事，大都是后代人们的推测。\nDịch nghĩa: những việc xa xưa đó, phần lớn do người đời sau suy đoán ra."
     }
   ]
 }

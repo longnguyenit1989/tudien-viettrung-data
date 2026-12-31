@@ -1,0 +1,2529 @@
+{
+  "id": "pack_law_admin",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Trung Pháp luật, Hợp đồng & Hành chính",
+  "subtitle": "Luật pháp, tòa án, tranh chấp, sở hữu trí tuệ, hồ sơ & thủ tục hành chính",
+  "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)",
+  "items": [
+    {
+      "title": "责任",
+      "reading": "zérèn",
+      "subtitle": "Trách nhiệm",
+      "detail": "Hán-Việt: TRÁCH NHIỆM • Cấp độ: HSK4 • Ví dụ: 每个人都有保护环境的责任。 (Měi ge rén dōu yǒu bǎohù huánjìng de zérèn.) — Mỗi người đều có trách nhiệm bảo vệ môi trường."
+    },
+    {
+      "title": "法",
+      "reading": "fǎ",
+      "subtitle": "pháp luật; phương pháp; cách",
+      "detail": "Hán-Việt: PHÁP • Cấp độ: HSK4"
+    },
+    {
+      "title": "主管",
+      "reading": "zhǔ guǎn",
+      "subtitle": "phụ trách; chịu trách nhiệm; người phụ trách",
+      "detail": "Hán-Việt: CHỦ QUẢN • Cấp độ: HSK6 • Ví dụ: 上级主管不会喜欢总要他把话说两遍的人。 (Shàng jí zhǔ guǎn bú huì xǐ huān zǒng yào tā bǎ huà shuō liǎng biàn de rén.) — Chủ quản cấp trên sẽ không thích người muốn họ phải nói hai lần."
+    },
+    {
+      "title": "主办",
+      "reading": "zhǔ bàn",
+      "subtitle": "tổ chức; đăng cai (một hội nghị hoặc sự kiện thể thao)",
+      "detail": "Hán-Việt: CHỦ BIỆN • Cấp độ: HSK6 • Ví dụ: 平福省人民委员会主办。 (Píng fú shěng rén mín wěi yuán huì zhǔ bàn.) — UBND tỉnh Bình Phước là đơn vị đăng cai tổ chức Lễ hội."
+    },
+    {
+      "title": "之",
+      "reading": "zhī",
+      "subtitle": "(trợ từ sở hữu, tương đương trong văn học của 的 (de)); anh; cô",
+      "detail": "Hán-Việt: CHI • Cấp độ: HSK4 • Ví dụ: c)公司组管理及调度业务之综合报告。 (C) gōng sī zǔ guǎn理 jí diào度 yè wù zhī zōng hé bào gào.) — c) Báo cáo tổng hợp công tác quản lý, điều hành của nhóm công ty."
+    },
+    {
+      "title": "事件",
+      "reading": "shì jiàn",
+      "subtitle": "sự kiện; sự việc; sự cố",
+      "detail": "Hán-Việt: SỰ KIỆN • Cấp độ: HSK6 • Ví dụ: 把小的平民流氓事件变成犯罪活动现场？ (Bǎ xiǎo de píng mín liú máng shì jiàn biàn chéng fàn zuì huó dòng xiàn chǎng?) — Đưa tên thường dân đó vào một hiện trường vụ án?"
+    },
+    {
+      "title": "事先",
+      "reading": "shì xiān",
+      "subtitle": "trước thời hạn; trước sự kiện; trước đó",
+      "detail": "Hán-Việt: SỰ TIÊN • Cấp độ: HSK5 • Ví dụ: 这是做简单重复的任务，她必须事先做。 (Zhè shì zuò jiǎn dān chóng fù de rèn wù, tā bì xū shì xiān zuò.) — Và nó đã làm các công việc lặp đi lặp lại đơn giản mà cô đã phải làm trước đây."
+    },
+    {
+      "title": "事迹",
+      "reading": "shì jì",
+      "subtitle": "hành động; thành tựu trong quá khứ; sự kiện quan trọng trong quá khứ",
+      "detail": "Hán-Việt: SỰ TÍCH • Cấp độ: HSK6 • Ví dụ: 在这些英雄人物当中，他的事迹最感人。 (Zài zhè xiē yīng xióng rén wù dāng zhōng, tā de shì jì zuì gǎn rén.) — trong các nhân vật anh hùng này, sự tích của anh ấy là xúc động lòng người nhất."
+    },
+    {
+      "title": "代理",
+      "reading": "dài lǐ",
+      "subtitle": "đại diện cho ai đó trong một vị trí trách nhiệm; làm đại diện hoặc ủy quyền; thay thế",
+      "detail": "Hán-Việt: ĐẠI LÝ • Cấp độ: HSK6 • Ví dụ: 你知道代理机器人的头会从内部爆炸吗？ (Nǐ zhī dào dài lǐ jī qì rén de tóu huì cóng nèi bù bào zhà ma?) — Anh có nghĩ gì về người máy đại diện bị nổ tung từ trong đầu?"
+    },
+    {
+      "title": "以来",
+      "reading": "yǐ lái",
+      "subtitle": "kể từ (một sự kiện trước)",
+      "detail": "Hán-Việt: DĨ LAI • Cấp độ: HSK5 • Ví dụ: 自从我上学以来，世界人口增加了一倍。 (Zì cóng wǒ shàng xué yǐ lái, shì jiè rén kǒu zēng jiā le yí bèi.) — Dân số thế giới đã tăng lên gấp đôi kể từ khi tôi còn học ở trường."
+    },
+    {
+      "title": "件",
+      "reading": "jiàn",
+      "subtitle": "món; thành phần; lượng từ cho sự kiện, đồ vật, quần áo, v.v.",
+      "detail": "Hán-Việt: KIỆN • Cấp độ: HSK2 • Ví dụ: 这件工作服还能凑合着穿些日子。络纱。 (Zhè jiàn gōng zuò fú hái néng còu hé zhe chuān xiē rì zi. luò shā.) — bộ quần áo công nhân này còn có thể mặc tạm trong một thời gian nữa. sợi rối."
+    },
+    {
+      "title": "任重道远",
+      "reading": "rèn zhòng dào yuǎn",
+      "subtitle": "gánh nặng lớn và đường dài; bóng gió mang trách nhiệm nặng nề trong cuộc đấu tranh dài (xem Luận Ngữ của Khổng…",
+      "detail": "Hán-Việt: NHIỆM TRỌNG ĐẠO VIỄN • Cấp độ: HSK6"
+    },
+    {
+      "title": "占有",
+      "reading": "zhàn yǒu",
+      "subtitle": "có; sở hữu; nắm giữ",
+      "detail": "Hán-Việt: CHIẾM HỮU • Cấp độ: HSK6 • Ví dụ: 这项协议必须是美国占有优势的协议。 (Zhè xiàng xié yì bì xū shì měi guó zhàn yǒu yōu shì de xié yì.) — Nó phải là một thỏa thuận với lợi thế nghiêng về phía Mỹ."
+    },
+    {
+      "title": "侵犯",
+      "reading": "qīn fàn",
+      "subtitle": "xâm phạm; xâm lấn; vi phạm",
+      "detail": "Hán-Việt: XÂM PHẠM • Cấp độ: HSK6 • Ví dụ: 南海诸岛是中国的神圣领土，不容侵犯。 (Nán hǎi zhū dǎo shì zhōng guó de shén shèng lǐng tǔ, bù róng qīn fàn.) — các hải đảo phía nam, là lãnh thổ thiêng liêng của Trung Quốc, không được xâm phạm."
+    },
+    {
+      "title": "便利",
+      "reading": "biàn lì",
+      "subtitle": "thuận tiện; dễ dàng; tạo điều kiện",
+      "detail": "Hán-Việt: TIỆN LỢI • Cấp độ: HSK6 • Ví dụ: 附近就有百货公司，买东西很便利。 (Fù jìn jiù yǒu bǎi huò gōng sī, mǎi dōng xī hěn biàn lì.) — gần đây có cửa hàng bách hoá, mua đồ rất thuận tiện."
+    },
+    {
+      "title": "保",
+      "reading": "bǎo",
+      "subtitle": "phòng thủ; bảo vệ; giữ; bảo đảm; đảm bảo; (cũ) đơn vị hành chính trong hệ thống bảo giáp 保甲 (bao3jia3)",
+      "detail": "Hán-Việt: BẢO • Cấp độ: HSK3 • Ví dụ: 这刚刚在d.c的一个保健会议上提出。 (Zhè gāng gāng zài d. c de yí gè bǎo jiàn huì yì shàng tí chū.) — Và nó được trình bày tại một hội nghị chăm sóc y tế ở D. C."
+    },
+    {
+      "title": "优惠",
+      "reading": "yōu huì",
+      "subtitle": "ưu đãi; điều kiện thuận lợi; đối xử ưu đãi",
+      "detail": "Hán-Việt: ƯU HUỆ • Cấp độ: HSK5 • Ví dụ: 如果你们价格优惠，我们马上就可以订货。 (Rú guǒ nǐ men jià gé yōu huì, wǒ men mǎ shàng jiù kě yǐ dìng huò.) — Nếu giá cả của các ông phải chăng, chúng tôi sẽ đặt hàng ngay."
+    },
+    {
+      "title": "元宵节",
+      "reading": "Yuán xiāo jié",
+      "subtitle": "Lễ Hội Đèn Lồng, sự kiện kết thúc Tết Xuân 春节, vào ngày 15 tháng Giêng âm lịch",
+      "detail": "Hán-Việt: NGUYÊN TIÊU TIẾT • Cấp độ: HSK6 • Ví dụ: 每年春节、元宵节、中秋节，唐人街都会有许多歌舞表演。 (Měi nián chūn jié, yuán xiāo jié, zhōng qiū jié, táng rén jiē dū huì yǒu xǔ duō gē wǔ biǎo yǎn.) — Mỗi độ xuân về, tết nguyên tiêu, tết trung thu, phố người Hoa đều có nhiều hoạt động ca múa biểu diễn."
+    },
+    {
+      "title": "公",
+      "reading": "gōng",
+      "subtitle": "công cộng; sở hữu tập thể; chung",
+      "detail": "Hán-Việt: CÔNG • Cấp độ: HSK6 • Ví dụ: 守法是每一个公民应尽的最基本的义务。 (Shǒu fǎ shì měi yí gè gōng mín yīng jǐn de zuì jī běn de yì wù.) — tuân thủ pháp luật là nghĩa vụ cơ bản nhất của mỗi công dân."
+    },
+    {
+      "title": "公安局",
+      "reading": "gōng ān jú",
+      "subtitle": "cục công an (cơ quan chính phủ có chức năng tương tự đồn cảnh sát)",
+      "detail": "Hán-Việt: CÔNG AN CỤC • Cấp độ: HSK6 • Ví dụ: 我陪他一起去公安局看鉴定结果。 (Wǒ péi tā yì qǐ qù gōng ān jú kàn jiàn dìng jié guǒ.) — Tôi cùng đi với anh đến Sở Công an để xem kết quả giám định."
+    },
+    {
+      "title": "公证",
+      "reading": "gōng zhèng",
+      "subtitle": "công chứng; được công chứng; xác nhận",
+      "detail": "Hán-Việt: CÔNG CHỨNG • Cấp độ: HSK6 • Ví dụ: 米尔博是公证人的孙子，医生的儿子。 (Mǐ ěr bó shì gōng zhèng rén de sūn zi, yī shēng de ér zi.) — A Quế là cháu nội của A Tư Cáp, là con của Đại học sĩ A Khắc Đôn."
+    },
+    {
+      "title": "具备",
+      "reading": "jù bèi",
+      "subtitle": "có; sở hữu; trang bị",
+      "detail": "Hán-Việt: CỤ BỊ • Cấp độ: HSK5 • Ví dụ: 要专业化，得到基本培训并具备技能。 (Yào zhuān yè huà, dé dào jī běn péi xùn bìng jù bèi jì néng.) — Đội ngũ phải chuyên nghiệp hơn, được đào tạo căn bản hơn, trang bị kỹ năng trong quá trình thực hiện."
+    },
+    {
+      "title": "具有",
+      "reading": "jù yǒu",
+      "subtitle": "có; sở hữu",
+      "detail": "Hán-Việt: CỤ HỮU • Cấp độ: HSK3 • Ví dụ: Rex酒店具有热情、周到的员工队伍。 (Rex jiǔ diàn jù yǒu rè qíng, zhōu dào de yuán gōng duì wǔ.) — Khách sạn Rex luôn có đội ngũ nhân viên phục vụ nhiệt tình, chu đáo."
+    },
+    {
+      "title": "判决",
+      "reading": "pàn jué",
+      "subtitle": "phán quyết (của tòa án); tuyên án; kết án",
+      "detail": "Hán-Việt: PHÁN QUYẾT • Cấp độ: HSK6 • Ví dụ: 国家支持用和解及判决方式解决劳动争执。 (Guó jiā zhī chí yòng hé jiě jí pàn jué fāng shì jiě jué láo dòng zhēng zhí.) — Nhà nước khuyến khích việc giải quyết các tranh chấp lao động bằng hoà giải và trọng tài."
+    },
+    {
+      "title": "利益",
+      "reading": "lì yì",
+      "subtitle": "lợi ích; quyền lợi",
+      "detail": "Hán-Việt: LỢI ÍCH • Cấp độ: HSK5 • Ví dụ: 事实上，一个专门关注公众利益的公司。 (Shì shí shàng, yí gè zhuān mén guān zhù gōng zhòng lì yì de gōng sī.) — Và không có một công ty cụ thể nào chú trọng vào sở thích của công chúng."
+    },
+    {
+      "title": "制度",
+      "reading": "zhì dù",
+      "subtitle": "hệ thống (ví dụ: chính trị, hành chính, v.v.); thiết chế",
+      "detail": "Hán-Việt: CHẾ ĐỘ • Cấp độ: HSK5 • Ví dụ: 保管的人和使用的人有明确的交接制度。 (Bǎo guǎn de rén hé shǐ yòng de rén yǒu míng què de jiāo jiē zhì dù.) — người bảo quản và người sử dụng có chế độ giao nhận rõ ràng."
+    },
+    {
+      "title": "制约",
+      "reading": "zhì yuē",
+      "subtitle": "hạn chế; điều kiện",
+      "detail": "Hán-Việt: CHẾ ƯỚC • Cấp độ: HSK6 • Ví dụ: 在国家机构中，立法、执法、司法权要受到良好制约”。 (Zài guó jiā jī gòu zhōng, lì fǎ, zhí fǎ, sī fǎ quán yào shòu dào liáng hǎo zhì yuē”.) — Ngay trong bộ máy Nhà nước thì quyền lập pháp, hành pháp, tư pháp phải kiểm soát quyền lực tốt”."
+    },
+    {
+      "title": "券",
+      "reading": "quàn",
+      "subtitle": "trái phiếu (đặc biệt là tài liệu chia làm hai, mỗi bên giữ một nửa); hợp đồng; văn tự (tức là giấy tờ sở hữu)",
+      "detail": "Hán-Việt: KHOÁN • Cấp độ: HSK6 • Ví dụ: 日本证券市场的所有指数均创多年新高。 (Rì běn zhèng quàn shì chǎng de suǒ yǒu zhǐ shù jūn chuàng duō nián xīn gāo.) — Các chỉ số trên thị trường chứng khoán Nhật đều ở mức cao nhất trong nhiều năm trở lại đây."
+    },
+    {
+      "title": "前提",
+      "reading": "qián tí",
+      "subtitle": "tiền đề; điều kiện tiên quyết",
+      "detail": "Hán-Việt: TIỀN ĐỀ • Cấp độ: HSK6 • Ví dụ: 这是松笃镇未来多方面发展的重要前提。 (Zhè shì sōng dǔ zhèn wèi lái duō fāng miàn fā zhǎn de zhòng yào qián tí.) — Đây chính là tiền đề quan trọng để thúc đẩy sự phát triển nhiều mặt của thị trấn Sông Đốc trong tương lai."
+    },
+    {
+      "title": "合格",
+      "reading": "hé gé",
+      "subtitle": "đáp ứng tiêu chuẩn yêu cầu; đủ tiêu chuẩn; đủ điều kiện (cử tri, v.v.)",
+      "detail": "Hán-Việt: HỢP CÁCH • Cấp độ: HSK4 • Ví dụ: 一切计量器都必需校对合格才可以发售。 (Yī qiè jì liàng qì dōu bì xū jiào duì hé gé cái kě yǐ fā shòu.) — tất cả các dụng cụ đo lường đều phải so đúng với tiêu chuẩn mới được đem ra bán."
+    },
+    {
+      "title": "和解",
+      "reading": "hé jiě",
+      "subtitle": "giải quyết (tranh chấp ngoài tòa); hòa giải; dàn xếp",
+      "detail": "Hán-Việt: HÒA GIẢI • Cấp độ: HSK6 • Ví dụ: 凝聚了共识和解决了利益问题才能团结。 (Níng jù le gòng shí hé jiě jué le lì yì wèn tí cái néng tuán jié.) — Vấn đề phải xử lý hài hòa lợi ích giữa các thành viên trong xã hội, giữa các dân tộc."
+    },
+    {
+      "title": "地区",
+      "reading": "dì qū",
+      "subtitle": "địa phương; khu vực; quận (không nhất thiết là đơn vị hành chính chính thức)",
+      "detail": "Hán-Việt: ĐỊA KHU • Cấp độ: HSK5 • Ví dụ: 在中国大部分地区，义务教育是免费的。 (Zài zhōng guó dà bù fèn dì qū, yì wù jiào yù shì miǎn fèi de.) — Trong phần lớn khu vực Trung Quốc, giáo dục nghĩa vụ được miễn phí."
+    },
+    {
+      "title": "执照",
+      "reading": "zhí zhào",
+      "subtitle": "giấy phép; giấy chứng nhận",
+      "detail": "Hán-Việt: CHẤP CHIẾU • Cấp độ: HSK5 • Ví dụ: 在慌忙中，他丢失了驾驶执照。 (Zài huāng máng zhōng, tā diū shī le jià shǐ zhí zhào.) — Trong lúc vội vàng anh ấy đã làm mất bằng lái xe."
+    },
+    {
+      "title": "场",
+      "reading": "cháng",
+      "subtitle": "sân phơi; lượng từ cho sự kiện và tình huống: lượt, tập, cơn",
+      "detail": "Hán-Việt: TRƯỜNG • Cấp độ: HSK4 • Ví dụ: 你跟我说的那场音乐会的票有没有买到？ (Nǐ gēn wǒ shuō de nà chǎng yīn yuè huì de piào yǒu méi yǒu mǎi dào?) — Bạn nói xem vé buổi hòa nhạc đó mua được chưa?"
+    },
+    {
+      "title": "大事",
+      "reading": "dà shì",
+      "subtitle": "sự kiện lớn; sự kiện chính trị lớn (chiến tranh hoặc thay đổi chế độ)…",
+      "detail": "Hán-Việt: ĐẠI SỰ • Cấp độ: HSK5 • Ví dụ: 那就留下了问题，幸福的大事业是什么？ (Nà jiù liú xià le wèn tí, xìng fú de dà shì yè shì shén me?) — Nó khiến chúng ta đặt câu hỏi rằng, vậy thì cái gì mang đến hạnh phúc?"
+    },
+    {
+      "title": "嫁",
+      "reading": "jià",
+      "subtitle": "(phụ nữ) kết hôn; gả con gái; chuyển giao (trách nhiệm, v.v.)",
+      "detail": "Hán-Việt: GIÁ • Cấp độ: HSK5 • Ví dụ: 问自己为什么嫁这个男人，也徒劳无益。 (Wèn zì jǐ wèi shén me jià zhè ge nán rén, yě tú láo wú yì.) — Tự hỏi tại sao lại lấy người đàn ông này cũng vô ích mà thôi."
+    },
+    {
+      "title": "官",
+      "reading": "guān",
+      "subtitle": "quan chức; thuộc chính phủ; chính thức",
+      "detail": "Hán-Việt: QUAN • Cấp độ: HSK5 • Ví dụ: 林警官，麻烦你那组人支援我们组好吗？ (Lín jǐng guān, má fán nǐ nà zǔ rén zhī yuán wǒ men zǔ hǎo ma?) — Cảnh sát Lâm, làm phiền đội của anh hỗ trợ cho chúng tôi được không"
+    },
+    {
+      "title": "官司",
+      "reading": "guān si",
+      "subtitle": "vụ kiện",
+      "detail": "Hán-Việt: QUAN TƯ • Cấp độ: HSK6 • Ví dụ: 凡是屋宅，井不可正对着正大门，主惹官司。 (Fán shì wū zhái, jǐng bù kě zhèng duì zhe zhèng dà mén, zhǔ rě guān sī.) — Giếng nước không được đối diện với cửa chính, vì sẽ gặp họa kiện tụng."
+    },
+    {
+      "title": "官方",
+      "reading": "guān fāng",
+      "subtitle": "chính phủ; chính thức (được phê duyệt hoặc ban hành bởi cơ quan có thẩm quyền)",
+      "detail": "Hán-Việt: QUAN PHƯƠNG • Cấp độ: HSK6 • Ví dụ: 你总是带着官方陪同人员吃晚餐的吗？ (Nǐ zǒng shì dài zhe guān fāng péi tóng rén yuán chī wǎn cān de ma?) — Lúc nào em cũng có người hộ tống khi đi ăn tối à?"
+    },
+    {
+      "title": "寺",
+      "reading": "sì",
+      "subtitle": "chùa Phật giáo; nhà thờ Hồi giáo; cơ quan chính phủ (cũ)",
+      "detail": "Hán-Việt: TỰ • Cấp độ: HSK6 • Ví dụ: 从山脚一直到山顶，有很多美丽的寺庙。 (Cóng shān jiǎo yì zhí dào shān dǐng, yǒu hěn duō měi lì de sì miào.) — Từ chân núi thẳng đến đỉnh núi, có rất nhiều chùa chiền rất đẹp."
+    },
+    {
+      "title": "专利",
+      "reading": "zhuān lì",
+      "subtitle": "bằng sáng chế; điều gì đó một nhóm người nhất định được hưởng (hoặc sở hữu, v.v.) một cách độc quyền…",
+      "detail": "Hán-Việt: CHUYÊN LỢI • Cấp độ: HSK6 • Ví dụ: 革新创新指数中的研发投资、专利数量不多。 (Gé xīn chuàng xīn zhǐ shù zhōng de yán fā tóu zī, zhuān lì shù liàng bù duō.) — Chỉ số đổi mới sáng tạo bao gồm các khoản đầu tư cho nghiên cứu phát triển (R&D), số lượng các bằng sáng chế được cấp chưa nhiều."
+    },
+    {
+      "title": "履行",
+      "reading": "lǚ xíng",
+      "subtitle": "thực hiện (nghĩa vụ của mình); tiến hành (một nhiệm vụ); thi hành (một thỏa thuận)",
+      "detail": "Hán-Việt: LÝ HÀNH • Cấp độ: HSK6 • Ví dụ: 作为欧盟成员国的英国有责任履行上述协议。 (Zuò wéi ōu méng chéng yuán guó de yīng guó yǒu zé rèn lǚ xíng shàng shù xié yì.) — Và với tư cách là thành viên, nước Anh có trách nhiệm thực thi các hiệp định này."
+    },
+    {
+      "title": "州",
+      "reading": "zhōu",
+      "subtitle": "châu; (cũ) tỉnh; (cũ) đơn vị hành chính",
+      "detail": "Hán-Việt: CHÂU • Cấp độ: HSK6 • Ví dụ: 我没告诉你吗？我们要搬到佛罗里达州。 (Wǒ méi gào sù nǐ ma? wǒ men yào bān dào fó luó lǐ dá zhōu.) — Tôi đã không nói với bạn hả? Chúng tôi chuyển đi Florida."
+    },
+    {
+      "title": "往事",
+      "reading": "wǎng shì",
+      "subtitle": "sự kiện trong quá khứ; chuyện đã qua",
+      "detail": "Hán-Việt: VÃNG SỰ • Cấp độ: HSK6 • Ví dụ: 看着这张照片，她陷入了对往事的回忆之中。 (Kàn zhe zhè zhāng zhào piān, tā xiàn rù le duì wǎng shì de huí yì zhī zhōng.) — Nhìn tấm hình này, cô ấy chìm vào ký ức ngày xưa."
+    },
+    {
+      "title": "律师",
+      "reading": "lǜ shī",
+      "subtitle": "luật sư",
+      "detail": "Hán-Việt: LUẬT SƯ • Cấp độ: HSK4 • Ví dụ: 别给他的流氓律师钻了空子，明不明白？ (Bié gěi tā de liú máng lǜ shī zuān le kòng zi, míng bù míng bái?) — Tôi không muốn tạo kẽ hở cho luật sư của bọn Mob lợi dụng, hiểu chứ?"
+    },
+    {
+      "title": "所有",
+      "reading": "suǒ yǒu",
+      "subtitle": "tất cả; có; sở hữu",
+      "detail": "Hán-Việt: SỞ HỮU • Cấp độ: HSK4 • Ví dụ: 所有这些力量聚集在一起，在普林斯顿。 (Suǒ yǒu zhè xiē lì liàng jù jí zài yì qǐ, zài pǔ lín sī dùn.) — Đội quân hùng hậu này tập hợp lại ở Princeton."
+    },
+    {
+      "title": "打官司",
+      "reading": "dǎ guān si",
+      "subtitle": "khởi kiện; kiện tụng; tranh chấp",
+      "detail": "Hán-Việt: ĐẢ QUAN TƯ • Cấp độ: HSK6 • Ví dụ: 不久人们都有了积蓄，犯罪和打官司的都没有了。 (Bù jiǔ rén men dōu yǒu le jī xù, fàn zuì hé dǎ guān sī de dōu méi yǒu le.) — Không lâu ai nấy cũng có tích góp, phạm tội và kiện tụng cũng không còn nữa."
+    },
+    {
+      "title": "抹杀",
+      "reading": "mǒ shā",
+      "subtitle": "xoá; xoá dấu vết; huỷ chứng cứ",
+      "detail": "Hán-Việt: MẠT SÁT • Cấp độ: HSK6 • Ví dụ: 但作为继任者，特朗普总统却予以全部抹杀。 (Dàn zuò wéi jì rèn zhě, tè lǎng pǔ zǒng tǒng què yǔ yǐ quán bù mǒ shā.) — Nhưng đến phiên người kế nhiệm, Tổng thống Donald Trump đã tìm mọi cách để gạt bỏ tất cả."
+    },
+    {
+      "title": "拥有",
+      "reading": "yōng yǒu",
+      "subtitle": "có; sở hữu",
+      "detail": "Hán-Việt: ỦNG HỮU • Cấp độ: HSK6 • Ví dụ: 我经常认为他们拥有世界上最好的一面。 (Wǒ jīng cháng rèn wéi tā men yōng yǒu shì jiè shàng zuì hǎo de yí miàn.) — Và tôi thường nghĩ họ có được những điều hay ho nhất của hai thế giới."
+    },
+    {
+      "title": "政府",
+      "reading": "zhèng fǔ",
+      "subtitle": "chính phủ",
+      "detail": "Hán-Việt: CHÍNH PHỦ • Cấp độ: HSK5 • Ví dụ: 这样做是为了政府能追踪到短信的来源。 (Zhè yàng zuò shì wèi le zhèng fǔ néng zhuī zōng dào duǎn xìn de lái yuán.) — Mục đích của việc này là để chính quyền có thể biết được nguồn gốc của những tài liệu đó"
+    },
+    {
+      "title": "有着",
+      "reading": "yǒu zhe",
+      "subtitle": "có; có sở hữu",
+      "detail": "Hán-Việt: HỮU TRỨ • Cấp độ: HSK5 • Ví dụ: 他离开故乡多年，然而仍有着眷恋之情。 (Tā lí kāi gù xiāng duō nián, rán ér réng yǒu zhe juàn liàn zhī qíng.) — Anh ấy xa quê hương nhiều năm, thế mà vẫn có tình cảm quyến luyến quê hương."
+    },
+    {
+      "title": "朝",
+      "reading": "cháo",
+      "subtitle": "triều đình hoặc hoàng gia; chính phủ; triều đại",
+      "detail": "Hán-Việt: TRIỀU • Cấp độ: HSK5 • Ví dụ: 学习语言是积累的，不是一朝一夕的事。 (Xué xí yǔ yán shì jī lěi de, bú shì yī zhāo yī xī de shì.) — học ngôn ngữ là tích lũy, không phải việc một sớm một chiều."
+    },
+    {
+      "title": "条件",
+      "reading": "tiáo jiàn",
+      "subtitle": "điều kiện; hoàn cảnh; điều khoản; yếu tố; yêu cầu; điều kiện tiên quyết; tiêu chuẩn; tình huống; trạng thái…",
+      "detail": "Hán-Việt: ĐIỀU KIỆN • Cấp độ: HSK4 • Ví dụ: 事实上，我们在有意义的条件下发现的。 (Shì shí shàng, wǒ men zài yǒu yì yì de tiáo jiàn xià fā xiàn de.) — Và đó thực sự là điều mà chúng tôi đã tìm thấy trong điều kiện có ý nghĩa."
+    },
+    {
+      "title": "条款",
+      "reading": "tiáo kuǎn",
+      "subtitle": "điều khoản (của hợp đồng hoặc luật)",
+      "detail": "Hán-Việt: ĐIỀU KHOẢN • Cấp độ: HSK6 • Ví dụ: 2.公司章程条款规定之其他前题条件者。 (2. gōng sī zhāng chéng tiáo kuǎn guī dìng zhī qí tā qián tí tiáo jiàn zhě.) — 2. Đối với công ty con của công ty có phần vốn góp"
+    },
+    {
+      "title": "档",
+      "reading": "dàng",
+      "subtitle": "(hình thức kết hợp) kệ (để hồ sơ); ngăn kéo; (hình thức kết hợp) hồ sơ; thanh ngang (của bàn v.v.)",
+      "detail": "Hán-Việt: ĐÁNG • Cấp độ: HSK6 • Ví dụ: 但医疗纪录为何会放在房地产档案里呢？ (Dàn yī liáo jì lù wèi hé huì fàng zài fáng dì chǎn dàng àn lǐ ne?) — Nhưng sao lại có cả bệnh án trong hồ sơ bất động sản?"
+    },
+    {
+      "title": "档案",
+      "reading": "dàng àn",
+      "subtitle": "hồ sơ; ghi chép; lưu trữ",
+      "detail": "Hán-Việt: ĐÁNG ÁN • Cấp độ: HSK6 • Ví dụ: 但医疗纪录为何会放在房地产档案里呢？ (Dàn yī liáo jì lù wèi hé huì fàng zài fáng dì chǎn dàng àn lǐ ne?) — Nhưng sao lại có cả bệnh án trong hồ sơ bất động sản?"
+    },
+    {
+      "title": "权利",
+      "reading": "quán lì",
+      "subtitle": "quyền lợi (tức là quyền được hưởng điều gì đó); (văn học cổ) quyền lực và sự giàu có",
+      "detail": "Hán-Việt: QUYỀN LỢI • Cấp độ: HSK5 • Ví dụ: 这只是意味着，那里有一种不同的权利。 (Zhè zhǐ shì yì wèi zhe, nà lǐ yǒu yī zhǒng bù tóng de quán lì.) — Nó chỉ có nghĩa là có một loại đúng khác mà thôi."
+    },
+    {
+      "title": "权益",
+      "reading": "quán yì",
+      "subtitle": "quyền lợi; lợi ích; quyền và lợi ích",
+      "detail": "Hán-Việt: QUYỀN ÍCH • Cấp độ: HSK6 • Ví dụ: 近期将会成立查鱼养殖者协会以支持和保护其权益。 (Jìn qī jiāng huì chéng lì chá yú yǎng zhí zhě xié huì yǐ zhī chí hé bǎo hù qí quán yì.) — Sắp tới, Hiệp hội những người nuôi cá tra sẽ được thành lập nhằm hỗ trợ và bảo vệ quyền lợi cho người nuôi cá."
+    },
+    {
+      "title": "殴打",
+      "reading": "ōu dǎ",
+      "subtitle": "đánh đập; ẩu đả; hành hung (pháp luật)",
+      "detail": "Hán-Việt: ẨU ĐẢ • Cấp độ: HSK6 • Ví dụ: 被人殴打。他一失足从土坡上滑了下来。 (Bèi rén ōu dǎ. tā yī shī zú cóng tǔ pō shàng huá le xià lái.) — bị người ta đánh. anh ấy trượt chân lăn từ trên đồi xuống."
+    },
+    {
+      "title": "气候",
+      "reading": "qì hòu",
+      "subtitle": "(khí tượng) khí hậu; (bóng) bầu không khí; điều kiện thịnh hành (trong các vấn đề nhân sự)",
+      "detail": "Hán-Việt: KHÍ HẬU • Cấp độ: HSK4 • Ví dụ: 四季如春的昆明，气候温和，风景宜人。 (Sì jì rú chūn de kūn míng, qì hòu wēn hé, fēng jǐng yí rén.) — Côn Minh bốn mùa đều như mùa xuân, thời tiết ôn hoà, cảnh đẹp mê hồn."
+    },
+    {
+      "title": "治安",
+      "reading": "zhì ān",
+      "subtitle": "trị an; pháp luật và trật tự; an ninh công cộng",
+      "detail": "Hán-Việt: TRỊ AN • Cấp độ: HSK6 • Ví dụ: 我刚刚在西方世界做了两个星期治安官！ (Wǒ gāng gāng zài xī fāng shì jiè zuò le liǎng gè xīng qī zhì ān guān!) — 2 tuần qua tôi là cảnh sát trưởng của thế giới miền Tây."
+    },
+    {
+      "title": "法制",
+      "reading": "fǎ zhì",
+      "subtitle": "hệ thống và thể chế pháp luật",
+      "detail": "Hán-Việt: PHÁP CHẾ • Cấp độ: HSK5 • Ví dụ: 汉宣帝时，渤海各郡收成不好，盗贼纷纷出现，官府无法制服。 (Hàn xuān dì shí, bó hǎi gè jùn shōu chéng bù hǎo, dào zéi fēn fēn chū xiàn, guān fǔ wú fǎ zhì fú.) — Thời Hán Tuyên Đế, các quận ở Bột Hải mất mùa, đạo tặc xuất hiện hoành hành, quan phủ không cách nào khống chế."
+    },
+    {
+      "title": "法官",
+      "reading": "fǎ guān",
+      "subtitle": "thẩm phán (trong tòa án)",
+      "detail": "Hán-Việt: PHÁP QUAN • Cấp độ: HSK4 • Ví dụ: 我不想离开它的法官， 所以看击倒他。 (Wǒ bù xiǎng lí kāi tā de fǎ guān, suǒ yǐ kàn jī dào tā.) — Tôi đã không muốn thắng bằng điểm số, vì thế tôi đã cố gắng hạ gục cậu ấy."
+    },
+    {
+      "title": "法庭",
+      "reading": "fǎ tíng",
+      "subtitle": "tòa án",
+      "detail": "Hán-Việt: PHÁP ĐÌNH • Cấp độ: HSK6 • Ví dụ: 这种说法暗示，裴俊浩将在法庭受审。 (Zhè zhǒng shuō fǎ àn shì, péi jùn hào jiāng zài fǎ tíng shòu shěn.) — Cách nói này ngụ ý Pea sẽ bị xử tại toà."
+    },
+    {
+      "title": "法律",
+      "reading": "fǎ lǜ",
+      "subtitle": "pháp luật",
+      "detail": "Hán-Việt: PHÁP LUẬT • Cấp độ: HSK4 • Ví dụ: 中国法律规定，每个人都要完成义务教育。 (Zhōng guó fǎ lǜ guī dìng, měi gè rén dōu yào wán chéng yì wù jiào yù.) — Quy định pháp luật Trung Quốc, mỗi người phải hoàn thành giáo dục nghĩa vụ."
+    },
+    {
+      "title": "法院",
+      "reading": "fǎ yuàn",
+      "subtitle": "tòa án; pháp đình",
+      "detail": "Hán-Việt: PHÁP VIỆN • Cấp độ: HSK5 • Ví dụ: 我终于从车里出来了，我开始走向法院。 (Wǒ zhōng yú cóng chē lǐ chū lái le, wǒ kāi shǐ zǒu xiàng fǎ yuàn.) — Và cuối cùng tôi cũng bước ra khỏi xe, tiến vào toà án"
+    },
+    {
+      "title": "争端",
+      "reading": "zhēng duān",
+      "subtitle": "tranh chấp; tranh cãi; xung đột",
+      "detail": "Hán-Việt: TRANH ĐOAN • Cấp độ: HSK6 • Ví dụ: 所以实质上是有涉及到主权的争端的”。 (Suǒ yǐ shí zhì shàng shì yǒu shè jí dào zhǔ quán de zhēng duān de”.) — \"Bởi vậy, về thực chất là tranh chấp có liên quan đến chủ quyền \"\"\""
+    },
+    {
+      "title": "争议",
+      "reading": "zhēng yì",
+      "subtitle": "tranh cãi; tranh chấp; tranh luận",
+      "detail": "Hán-Việt: TRANH NGHỊ • Cấp độ: HSK6 • Ví dụ: 龟壳的来源是一个争议很大的课题”。 (Guī ké de lái yuán shì yí gè zhēng yì hěn dà de kè tí”.) — Nguồn gốc của mai rùa là một vấn đề lớn gây tranh luận ”."
+    },
+    {
+      "title": "犯",
+      "reading": "fàn",
+      "subtitle": "vi phạm; xúc phạm; tấn công",
+      "detail": "Hán-Việt: PHẠM • Cấp độ: HSK6 • Ví dụ: 因此，网上犯罪产生的数额是有意义的。 (Yīn cǐ, wǎng shàng fàn zuì chǎn shēng de shù é shì yǒu yì yì de.) — Số lượng tội phạm tiền trực tuyến tạo ra là rất đáng kể."
+    },
+    {
+      "title": "犯罪",
+      "reading": "fàn zuì",
+      "subtitle": "phạm tội; tội phạm; hành vi phạm tội",
+      "detail": "Hán-Việt: PHẠM TỘI • Cấp độ: HSK6 • Ví dụ: 因此，网上犯罪产生的数额是有意义的。 (Yīn cǐ, wǎng shàng fàn zuì chǎn shēng de shù é shì yǒu yì yì de.) — Số lượng tội phạm tiền trực tuyến tạo ra là rất đáng kể."
+    },
+    {
+      "title": "犯规",
+      "reading": "fàn guī",
+      "subtitle": "phạm luật; phá vỡ quy tắc; một hành vi phạm pháp",
+      "detail": "Hán-Việt: PHẠM QUY • Cấp độ: HSK6 • Ví dụ: 在足球中以手触球就是犯规。 (Zài zú qiú zhōng yǐ shǒu chù qiú jiù shì fàn guī.) — Trong bóng đá, dùng tay chạm bóng là phạm luật."
+    },
+    {
+      "title": "的",
+      "reading": "de",
+      "subtitle": "của; ~(hậu tố sở hữu); (dùng sau định ngữ); (dùng để tạo thành cụm danh từ)",
+      "detail": "Hán-Việt: ĐÍCH • Cấp độ: HSK1"
+    },
+    {
+      "title": "的话",
+      "reading": "de huà",
+      "subtitle": "nếu (đứng sau mệnh đề điều kiện)",
+      "detail": "Hán-Việt: ĐÍCH THOẠI • Cấp độ: HSK2 • Ví dụ: 有机会的话，你一定要去看看他的电影！ (Yǒu jī huì de huà, nǐ yí dìng yào qù kàn kàn tā de diàn yǐng!) — Nếu có cơ hội, tôi nhất định phải xem phim của ông!"
+    },
+    {
+      "title": "称",
+      "reading": "chèn",
+      "subtitle": "vừa; hợp; thích hợp; (khẩu ngữ) có; sở hữu; phiên âm Đài Loan chèng",
+      "detail": "Hán-Việt: XỨNG • Cấp độ: HSK2 • Ví dụ: 你有没有想过为什么他们会被称为要求？ (Nǐ yǒu méi yǒu xiǎng guò wèi shén me tā men huì bèi chēng wéi yāo qiú?) — Đã bao giờ bạn tự hỏi tại sao lại gọi chúng là gạch đầu dòng chưa?"
+    },
+    {
+      "title": "空隙",
+      "reading": "kòng xì",
+      "subtitle": "vết nứt; khoảng trống giữa hai vật; khoảng thời gian giữa hai sự kiện",
+      "detail": "Hán-Việt: KHỐNG KHÍCH • Cấp độ: HSK6 • Ví dụ: 利用战斗空隙进行休整。 (Lì yòng zhàn dòu kòng xì jìn xíng xiū zhěng.) — lợi dụng khoảng trống giữa hai cuộc chiến để nghỉ ngơi chỉnh đốn"
+    },
+    {
+      "title": "章程",
+      "reading": "zhāng chéng",
+      "subtitle": "quy tắc; quy định; hiến chương",
+      "detail": "Hán-Việt: CHƯƠNG TRÌNH • Cấp độ: HSK6 • Ví dụ: h)依本法及公司章程规定之其他权益。 (H) yī běn fǎ jí gōng sī zhāng chéng guī dìng zhī qí tā quán益.) — h) Các quyền khác theo quy định của Luật này và Điều lệ công ty."
+    },
+    {
+      "title": "简历",
+      "reading": "jiǎn lì",
+      "subtitle": "sơ yếu lý lịch (CV); hồ sơ cá nhân; ghi chú tiểu sử",
+      "detail": "Hán-Việt: GIẢN LỊCH • Cấp độ: HSK5 • Ví dụ: A：你不是去了很多招聘会吗？投了多少简历？ (A: nǐ bú shì qù le hěn duō zhāo pìn huì ma? tóu le duō shǎo jiǎn lì?) — A: Không phải bạn đi rất nhiều ngày hội việc làm sao? Nộp bao nhiêu sơ yếu lí lịch rồi?"
+    },
+    {
+      "title": "纠纷",
+      "reading": "jiū fēn",
+      "subtitle": "tranh chấp",
+      "detail": "Hán-Việt: CỦ PHÂN • Cấp độ: HSK6 • Ví dụ: 该协定涉及知识产权、解决国际纠纷及国企作用等的跨国原则。 (Gāi xié dìng shè jí zhī shí chǎn quán, jiě jué guó jì jiū fēn jí guó qǐ zuò yòng děng de kuà guó yuán zé.) — Thỏa thuận bao gồm các nguyên tắc xuyên biên giới liên quan tới các vấn đề sở hữu trí tuệ, giải quyết tranh chấp quốc tế và vai trò của các doanh nghiệp nhà nước."
+    },
+    {
+      "title": "红包",
+      "reading": "hóng bāo",
+      "subtitle": "tiền mừng tuổi; bưu kiện thưởng; lại quả",
+      "detail": "Hán-Việt: HỒNG BAO • Cấp độ: HSK6 • Ví dụ: 奶奶：来来来，这是压岁钱，一人一个大红包！ (Nǎi nǎi: lái lái lái, zhè shì yā suì qián, yī rén yí gè dà hóng bāo!) — Bà nội: Nào nào, đây là tiền mừng tuổi, mỗi người một bao đỏ lớn nào!"
+    },
+    {
+      "title": "索赔",
+      "reading": "suǒ péi",
+      "subtitle": "yêu cầu bồi thường; đòi bồi thường; khởi kiện đòi bồi thường",
+      "detail": "Hán-Việt: TÁC BỒI • Cấp độ: HSK6 • Ví dụ: 没有健康索赔，至少没有被联邦政府批准的。 (Méi yǒu jiàn kāng suǒ péi, zhì shǎo méi yǒu bèi lián bāng zhèng fǔ pī zhǔn de.) — Chẳng cần cam kết về sức khoẻ, ít nhất là không có những loại kiểu liên bang phê chuẩn"
+    },
+    {
+      "title": "绝对",
+      "reading": "jué duì",
+      "subtitle": "tuyệt đối; vô điều kiện",
+      "detail": "Hán-Việt: TUYỆT ĐỐI • Cấp độ: HSK5 • Ví dụ: 所以，那是他们的问题，他们绝对责任。 (Suǒ yǐ, nà shì tā men de wèn tí, tā men jué duì zé rèn.) — Vậy nên đó là vấn đề của ông, trách nhiệm của ông, và thuộc kiểm soát của ông."
+    },
+    {
+      "title": "义务",
+      "reading": "yì wù",
+      "subtitle": "nhiệm vụ; nghĩa vụ (LT:项 (xiàng)); tình nguyện (công việc, v.v.)",
+      "detail": "Hán-Việt: NGHĨA VỤ • Cấp độ: HSK5 • Ví dụ: 守法是每一个公民应尽的最基本的义务。 (Shǒu fǎ shì měi yí gè gōng mín yīng jǐn de zuì jī běn de yì wù.) — tuân thủ pháp luật là nghĩa vụ cơ bản nhất của mỗi công dân."
+    },
+    {
+      "title": "聘请",
+      "reading": "pìn qǐng",
+      "subtitle": "mời thuê; thuê (luật sư, v.v.)",
+      "detail": "Hán-Việt: SÍNH THỈNH • Cấp độ: HSK6 • Ví dụ: 不会吧，你想不出一个理由让我聘请你？ (Bú huì ba, nǐ xiǎng bù chū yí gè lǐ yóu ràng wǒ pìn qǐng nǐ?) — Ừm... Thật sao? Cô không thể nghĩ ra một lí do tại sao tôi phải tuyển cô à?"
+    },
+    {
+      "title": "职责",
+      "reading": "zhí zé",
+      "subtitle": "nhiệm vụ; trách nhiệm; nghĩa vụ",
+      "detail": "Hán-Việt: CHỨC TRÁCH • Cấp độ: HSK6 • Ví dụ: 作为一名法官，我的职责就是守护公平秩序。 (Zuò wéi yī míng fǎ guān, wǒ de zhí zé jiù shì shǒu hù gōng píng zhì xù.) — Là một thẩm phán, trách nhiệm của tôi là giữ gìn trật tự công bằng."
+    },
+    {
+      "title": "股东",
+      "reading": "gǔ dōng",
+      "subtitle": "cổ đông; người sở hữu cổ phần",
+      "detail": "Hán-Việt: CỔ ĐÔNG • Cấp độ: HSK6 • Ví dụ: 前述资料须以挂号信寄至各股东之地址。 (Qián shù zī料 xū yǐ guà hào xìn jì zhì gè gǔ dōng zhī dì zhǐ.) — Phiếu lấy ý kiến kèm theo dự thảo quyết định và tài liệu giải trình phải được gửi bằng phương thức bảo đảm đến được địa chỉ thường trú của từng cổ đông;"
+    },
+    {
+      "title": "肩",
+      "reading": "jiān",
+      "subtitle": "vai; gánh vác (trách nhiệm, v.v.)",
+      "detail": "Hán-Việt: KIÊN • Cấp độ: HSK5 • Ví dụ: 这个战士宽肩膀，粗胳膊，身量很魁梧。 (Zhè ge zhàn shì kuān jiān bǎng, cū gē bó, shēn liàng hěn kuí wú.) — người chiến sĩ này, vai rộng, bắp thịt nở nang, thân thể rất cường tráng."
+    },
+    {
+      "title": "草案",
+      "reading": "cǎo àn",
+      "subtitle": "bản thảo (pháp luật, đề xuất,...)",
+      "detail": "Hán-Việt: THẢO ÁN • Cấp độ: HSK6 • Ví dụ: 本次会议的文件草案也强调了‘配套’。 (Běn cì huì yì de wén jiàn cǎo àn yě qiáng diào le‘ pèi tào’.) — Dự thảo văn kiện kỳ này cũng nhấn mạnh thêm “đồng bộ”."
+    },
+    {
+      "title": "草率",
+      "reading": "cǎo shuài",
+      "subtitle": "cẩu thả; thiếu trách nhiệm; qua loa",
+      "detail": "Hán-Việt: THẢO SUẤT • Cấp độ: HSK6 • Ví dụ: 你的报告写得过于草率，不能说明问题。 (Nǐ de bào gào xiě dé guò yú cǎo shuài, bù néng shuō míng wèn tí.) — Báo cáo của anh viết qua loa quá, không thể nói rõ được vấn đề."
+    },
+    {
+      "title": "处于",
+      "reading": "chǔ yú",
+      "subtitle": "ở trong (một trạng thái, vị trí, hoặc điều kiện nào đó)",
+      "detail": "Hán-Việt: XỬ Ư • Cấp độ: HSK4 • Ví dụ: 其他的故事是，一切都处于崩溃的边缘。 (Qí tā de gù shì shì, yī qiè dōu chǔ yú bēng kuì de biān yuán.) — Còn có những chuyện khác thì chỉ mấp mé, chưa rõ ràng."
+    },
+    {
+      "title": "行政",
+      "reading": "xíng zhèng",
+      "subtitle": "hành chính; (định ngữ) hành chính; điều hành",
+      "detail": "Hán-Việt: HÀNH CHÍNH • Cấp độ: HSK6 • Ví dụ: 这将有助于减少省以下直属行政单位。 (Zhè jiāng yǒu zhù yú jiǎn shǎo shěng yǐ xià zhí shǔ xíng zhèng dān wèi.) — Khi các huyện, xã đã hợp nhất lại thì đơn vị hành chính trực thuộc tỉnh sẽ ít đi."
+    },
+    {
+      "title": "裁判",
+      "reading": "cái pàn",
+      "subtitle": "(pháp luật) phán xét; xét xử; phán quyết; bản án; (thể thao) làm trọng tài; (thể thao) trọng tài; giám khảo…",
+      "detail": "Hán-Việt: TÀI PHÁN • Cấp độ: HSK6 • Ví dụ: 他提出质问，说裁判不公允。 (Tā tí chū zhì wèn, shuō cái pàn bù gōng yǔn.) — anh ấy chất vấn nói trọng tài không công bằng."
+    },
+    {
+      "title": "补偿",
+      "reading": "bǔ cháng",
+      "subtitle": "bồi thường; bù đắp",
+      "detail": "Hán-Việt: BỔ THƯỜNG • Cấp độ: HSK6 • Ví dụ: 安娜：那么，拆迁户会得到什么补偿呢？ (Ān nà: nà me, chāi qiān hù huì dé dào shén me bǔ cháng ne?) — Anna: Thế hộ bị giải toả sẽ được bồi thường những gì?"
+    },
+    {
+      "title": "规则",
+      "reading": "guī zé",
+      "subtitle": "quy tắc; quy định; quy tắc và quy định",
+      "detail": "Hán-Việt: QUY TẮC • Cấp độ: HSK5 • Ví dụ: 在所有这些规则之上，它们一直在变化。 (Zài suǒ yǒu zhè xiē guī zé zhī shàng, tā men yì zhí zài biàn huà.) — Và trên tất cả những quy tắc này chúng vẫn đang thay đổi"
+    },
+    {
+      "title": "规定",
+      "reading": "guī dìng",
+      "subtitle": "quy định; chỉ định; kê đơn; ấn định (giá cả); đặt (chỉ tiêu); quy tắc; quy định; điều khoản; sự quy định",
+      "detail": "Hán-Việt: QUY ĐỊNH • Cấp độ: HSK4 • Ví dụ: h)依本法及公司章程规定之其他权益。 (H) yī běn fǎ jí gōng sī zhāng chéng guī dìng zhī qí tā quán益.) — h) Các quyền khác theo quy định của Luật này và Điều lệ công ty."
+    },
+    {
+      "title": "规章",
+      "reading": "guī zhāng",
+      "subtitle": "quy tắc; quy định",
+      "detail": "Hán-Việt: QUY CHƯƠNG • Cấp độ: HSK6 • Ví dụ: 重新厘定规章制度。他确是这对夫妇的亲骨血。 (Chóng xīn lí dìng guī zhāng zhì dù. tā què shì zhè duì fū fù de qīn gǔ xuè.) — chỉnh lý lại các quy chế, chế độ. anh ấy là cốt nhục của đôi vợ chồng này."
+    },
+    {
+      "title": "触犯",
+      "reading": "chù fàn",
+      "subtitle": "vi phạm; xúc phạm",
+      "detail": "Hán-Việt: XÚC PHẠM • Cấp độ: HSK6 • Ví dụ: 你千万别触犯他的尊严，否则可不好办。 (Nǐ qiān wàn bié chù fàn tā de zūn yán, fǒu zé kě bù hǎo bàn.) — Bạn đừng bao giờ xúc phạm danh dự ông ấy, nếu không khó làm việc lắm."
+    },
+    {
+      "title": "诉讼",
+      "reading": "sù sòng",
+      "subtitle": "vụ kiện",
+      "detail": "Hán-Việt: TỐ TỤNG • Cấp độ: HSK6 • Ví dụ: 这个公司因受到诽谤而提起诉讼。 (Zhè ge gōng sī yīn shòu dào fěi bàng ér tí qǐ sù sòng.) — Công ty này đi kiện vì bị nói xấu."
+    },
+    {
+      "title": "证据",
+      "reading": "zhèng jù",
+      "subtitle": "bằng chứng; chứng cứ; lời khai",
+      "detail": "Hán-Việt: CHỨNG CỨ • Cấp độ: HSK5 • Ví dụ: 15年后，全球变暖的证据变得更加强烈。 (15 nián hòu, quán qiú biàn nuǎn de zhèng jù biàn dé gèng jiā qiáng liè.) — 15 năm sau, bằng chứng về trái đất nóng lên trở nên rõ ràng hơn nhiều."
+    },
+    {
+      "title": "变故",
+      "reading": "biàn gù",
+      "subtitle": "một sự kiện bất ngờ; tai nạn; điều không may",
+      "detail": "Hán-Việt: BIẾN CỐ • Cấp độ: HSK6 • Ví dụ: 否则的话，可能会生出变故。 (Fǒu zé de huà, kě néng huì shēng chū biàn gù.) — Ngoài ra, còn có thể tồn tại một số biến thể khác."
+    },
+    {
+      "title": "负担",
+      "reading": "fù dān",
+      "subtitle": "gánh chịu (chi phí, trách nhiệm,...); gánh nặng",
+      "detail": "Hán-Việt: PHỤ ĐẢM • Cấp độ: HSK6 • Ví dụ: 人民币贬值将增加偿还这些债务的负担。 (Rén mín bì biǎn zhí jiāng zēng jiā cháng huán zhè xiē zhài wù de fù dān.) — Đồng tệ yếu đi sẽ tăng gánh nặng trả các khoản nợ này."
+    },
+    {
+      "title": "负责",
+      "reading": "fù zé",
+      "subtitle": "chịu trách nhiệm về; phụ trách; gánh vác trách nhiệm; tận tâm",
+      "detail": "Hán-Việt: PHỤ TRÁCH • Cấp độ: HSK4 • Ví dụ: 目前还没有任何人声称对此次攻击负责。 (Mù qián hái méi yǒu rèn hé rén shēng chēng duì cǐ cì gōng jī fù zé.) — Hiện vẫn chưa có nhóm nào tuyên bố thực hiện vụ tấn công này."
+    },
+    {
+      "title": "赔",
+      "reading": "péi",
+      "subtitle": "bồi thường tổn thất; bồi thường; chịu tổn thất tài chính",
+      "detail": "Hán-Việt: BỒI • Cấp độ: HSK5 • Ví dụ: 他违反交通规则居然还有脸要求赔偿。 (Tā wéi fǎn jiāo tōng guī zé jū rán hái yǒu liǎn yāo qiú péi cháng.) — Anh ấy vi phạm luật giao thông lại còn dám yêu cầu bồi thường."
+    },
+    {
+      "title": "赔偿",
+      "reading": "péi cháng",
+      "subtitle": "bồi thường",
+      "detail": "Hán-Việt: BỒI THƯỜNG • Cấp độ: HSK5 • Ví dụ: 他违反交通规则居然还有脸要求赔偿。 (Tā wéi fǎn jiāo tōng guī zé jū rán hái yǒu liǎn yāo qiú péi cháng.) — Anh ấy vi phạm luật giao thông lại còn dám yêu cầu bồi thường."
+    },
+    {
+      "title": "起诉",
+      "reading": "qǐ sù",
+      "subtitle": "khởi kiện; đưa đơn kiện; truy tố",
+      "detail": "Hán-Việt: KHỞI TỐ • Cấp độ: HSK6 • Ví dụ: 你的“起诉书”中起诉的理由很不充分。 (Nǐ de“ qǐ sù shū” zhōng qǐ sù de lǐ yóu hěn bù chōng fèn.) — những lý do bạn nêu trong đơn khởi tố vẫn chưa đủ."
+    },
+    {
+      "title": "车主",
+      "reading": "chē zhǔ",
+      "subtitle": "chủ sở hữu xe",
+      "detail": "Hán-Việt: XA CHỦ • Cấp độ: HSK5 • Ví dụ: 这位车主对不良汽车条目有一个宠物。 (Zhè wèi chē zhǔ duì bù liáng qì chē tiáo mù yǒu yí gè chǒng wù.) — Người chủ này không thích những lối vào cho xe tồi."
+    },
+    {
+      "title": "转让",
+      "reading": "zhuǎn ràng",
+      "subtitle": "chuyển nhượng (quyền sở hữu, quyền lợi, v.v.)",
+      "detail": "Hán-Việt: CHUYỂN NHƯỢNG • Cấp độ: HSK6 • Ví dụ: 转让可以一般书面或股票转手方式來进行。 (Zhuǎn ràng kě yǐ yì bān shū miàn huò gǔ piào zhuǎn shǒu fāng shì來 jìn行.) — Việc chuyển nhượng được thực hiện bằng văn bản theo cách thông thường hoặc bằng cách trao tay cổ phiếu."
+    },
+    {
+      "title": "逢",
+      "reading": "féng",
+      "subtitle": "gặp tình cờ; tình cờ gặp; (sự kiện lịch) đến",
+      "detail": "Hán-Việt: PHÙNG • Cấp độ: HSK6 • Ví dụ: 后来，两名儿童与父亲重逢，喜极而泣。 (Hòu lái, liǎng míng ér tóng yǔ fù qīn chóng féng, xǐ jí ér qì.) — Sau đó, có hai đứa bé được đoàn tụ với cha mẹ, vui đến rơi nước mắt."
+    },
+    {
+      "title": "过失",
+      "reading": "guò shī",
+      "subtitle": "lỗi; sai sót; (pháp luật) sơ suất",
+      "detail": "Hán-Việt: QUÁ THẤT • Cấp độ: HSK6 • Ví dụ: 如果没有人爱你，那当然是你自己的过失。 (Rú guǒ méi yǒu rén ài nǐ, nà dāng rán shì nǐ zì jǐ de guò shī.) — Nếu không có ai yêu bạn, thì đương nhiên đó là sai lầm của chính bạn."
+    },
+    {
+      "title": "过后",
+      "reading": "guò hòu",
+      "subtitle": "sau sự kiện",
+      "detail": "Hán-Việt: QUÁ HẬU • Cấp độ: HSK6 • Ví dụ: 每年春天过后，满山遍野都长着野果。 (Měi nián chūn tiān guò hòu, mǎn shān biàn yě dōu zhǎng zhe yě guǒ.) — Mùa xuân qua đi, khắp ngọn núi đầy quả dại."
+    },
+    {
+      "title": "过时",
+      "reading": "guò shí",
+      "subtitle": "lỗi thời; lạc hậu; muộn hơn thời gian quy định hoặc đã thỏa thuận",
+      "detail": "Hán-Việt: QUÁ THỜI • Cấp độ: HSK6 • Ví dụ: 3.通过时刻，以列车最前部越过出站信号机时为准。 (3. tōng guò shí kè, yǐ liè chē zuì qián bù yuè guò chū zhàn xìn hào jī shí wèi zhǔn.) — Thông qua thời gian, căn cứ vào phần đầu tiên của đoàn tàu vượt qua cột tín hiệu để làm chuẩn."
+    },
+    {
+      "title": "过程",
+      "reading": "guò chéng",
+      "subtitle": "quá trình sự kiện; quá trình",
+      "detail": "Hán-Việt: QUÁ TRÌNH • Cấp độ: HSK4 • Ví dụ: 我们将制作一部关于这个过程的新电影。 (Wǒ men jiāng zhì zuò yī bù guān yú zhè ge guò chéng de xīn diàn yǐng.) — Chúng tôi sẽ làm một bộ phim mới về hành động này."
+    },
+    {
+      "title": "违反",
+      "reading": "wéi fǎn",
+      "subtitle": "vi phạm (pháp luật)",
+      "detail": "Hán-Việt: VI PHẢN • Cấp độ: HSK5 • Ví dụ: 4.审查劳动纪律违反行为须作记录。 (4. shěn chá láo dòng jì lǜ wéi fǎn xíng wéi xū zuò jì lù.) — 4 - Việc xem xét xử lý kỷ luật lao động phải được ghi thành biên bản."
+    },
+    {
+      "title": "违背",
+      "reading": "wéi bèi",
+      "subtitle": "đi ngược lại; trái với; vi phạm",
+      "detail": "Hán-Việt: VI BỐI • Cấp độ: HSK6 • Ví dụ: 这些言论违背了基本事实，是不负责任的。 (Zhè xiē yán lùn wéi bèi le jī běn shì shí, shì bù fù zé rèn de.) — Những phát biểu này đi ngược lại sự thật và vô trách nhiệm."
+    },
+    {
+      "title": "违规",
+      "reading": "wéi guī",
+      "subtitle": "vi phạm quy tắc",
+      "detail": "Hán-Việt: VI QUY • Cấp độ: HSK5 • Ví dụ: 不是严厉处理就行了，违规者也要认清错误。 (Bú shì yán lì chǔ lǐ jiù xíng le, wéi guī zhě yě yào rèn qīng cuò wù.) — Không phải cứ xử lý thật nặng mới tốt, mà chính là người vi phạm phải nhận ra sai lầm khuyết điểm của mình."
+    },
+    {
+      "title": "还原",
+      "reading": "huán yuán",
+      "subtitle": "khôi phục về trạng thái ban đầu; tái dựng (một sự kiện); phản ứng khử (hoá học)",
+      "detail": "Hán-Việt: HOÀN NGUYÊN • Cấp độ: HSK6 • Ví dụ: 无法从照片还原文本文件装入设置 。 (Wú fǎ cóng zhào piān huán yuán wén běn wén jiàn zhuāng rù shè zhì.) — Không thể tải thiết lập từ tập tin văn bản phục hồi lại ảnh chụp."
+    },
+    {
+      "title": "部长",
+      "reading": "bù zhǎng",
+      "subtitle": "người đứng đầu một bộ (chính phủ, v.v.); trưởng phòng; trưởng khoa",
+      "detail": "Hán-Việt: BỘ TRƯỞNG • Cấp độ: HSK3 • Ví dụ: 这部长篇小说已经有了一个大致的框架。 (Zhè bù zhǎng piān xiǎo shuō yǐ jīng yǒu le yí gè dà zhì de kuāng jià.) — bộ tiểu thuyết này có được một kết cấu tổng thể."
+    },
+    {
+      "title": "零件",
+      "reading": "líng jiàn",
+      "subtitle": "bộ phận; linh kiện",
+      "detail": "Hán-Việt: LINH KIỆN • Cấp độ: HSK5 • Ví dụ: 或者从废弃电器中寻找昂贵的零件？ (Huò zhě cóng fèi qì diàn qì zhōng xún zhǎo áng guì de líng jiàn?) — Hay tìm các linh kiện đắt tiền từ các thiết bị điện tử bỏ đi?"
+    },
+    {
+      "title": "项目",
+      "reading": "xiàng mù",
+      "subtitle": "mục; dự án; sự kiện (thể thao)",
+      "detail": "Hán-Việt: HẠNG MỤC • Cấp độ: HSK5 • Ví dụ: 一些了解这个项目的人会向其他人解释。 (Yī xiē liǎo jiě zhè ge xiàng mù dì rén huì xiàng qí tā rén jiě shì.) — Một số người hiểu về dự án sẽ giải thích cho những người khác."
+    },
+    {
+      "title": "风土人情",
+      "reading": "fēng tǔ rén qíng",
+      "subtitle": "điều kiện và phong tục địa phương (thành ngữ)",
+      "detail": "Hán-Việt: PHONG THỔ NHÂN TÌNH • Cấp độ: HSK6 • Ví dụ: 参加全球规模的组织对越南发展经济、推介风土人情极具意义。 (Cān jiā quán qiú guī mó de zǔ zhī duì yuè nán fā zhǎn jīng jì, tuī jiè fēng tǔ rén qíng jí jù yì yì.) — Những sáng kiến tham gia các tổ chức toàn cầu như thế này rất có ý nghĩa cho sự phát triển và quảng bá hình ảnh đất nước Việt Nam."
+    },
+    {
+      "title": "IP",
+      "reading": "I P",
+      "subtitle": "sở hữu trí tuệ (ở Trung Quốc, đặc biệt từ 2015, thường dùng trong ngành công nghiệp giải t",
+      "detail": "sở hữu trí tuệ (ở Trung Quốc, đặc biệt từ 2015, thường dùng trong ngành công nghiệp giải trí cho tác phẩm sáng tạo được sử dụng làm cơ sở cho sản phẩm mới, như manga được chuyển thể thành phim truyền hình, hoặc hình ảnh nhân vật hoạt hình x"
+    },
+    {
+      "title": "一二九运动",
+      "reading": "Yī èr jiǔ Yùn dòng",
+      "subtitle": "Phong trào 9 tháng 12 (1935), cuộc biểu tình do sinh viên lãnh đạo yêu cầu chính phủ Trung",
+      "detail": "Phong trào 9 tháng 12 (1935), cuộc biểu tình do sinh viên lãnh đạo yêu cầu chính phủ Trung Quốc kháng cự sự xâm lược của Nhật Bản"
+    },
+    {
+      "title": "一二八事变",
+      "reading": "Yī èr bā Shì biàn",
+      "subtitle": "Sự kiện Thượng Hải ngày 28 tháng 1 năm 1932, cuộc nổi dậy của Trung Quốc chống lại khu vực",
+      "detail": "Sự kiện Thượng Hải ngày 28 tháng 1 năm 1932, cuộc nổi dậy của Trung Quốc chống lại khu vực của Nhật Bản ở Thượng Hải"
+    },
+    {
+      "title": "一审",
+      "reading": "yī shěn",
+      "subtitle": "sơ thẩm (pháp luật)",
+      "detail": "sơ thẩm (pháp luật)"
+    },
+    {
+      "title": "一带一路",
+      "reading": "Yī dài Yī lù",
+      "subtitle": "Sáng kiến Vành đai và Con đường, kế hoạch của chính phủ Trung Quốc nhằm cung cấp tài chính",
+      "detail": "Sáng kiến Vành đai và Con đường, kế hoạch của chính phủ Trung Quốc nhằm cung cấp tài chính và chuyên môn kỹ thuật để xây dựng cơ sở hạ tầng khắp Âu-Á và đông bắc Phi, công bố năm 2013"
+    },
+    {
+      "title": "一推六二五",
+      "reading": "yī tuī liù èr wǔ",
+      "subtitle": "1 chia cho 16 bằng 0.0625 (quy tắc bàn tính)",
+      "detail": "1 chia cho 16 bằng 0.0625 (quy tắc bàn tính); (nghĩa bóng) chối bỏ trách nhiệm; đùn đẩy trách nhiệm"
+    },
+    {
+      "title": "一方",
+      "reading": "yī fāng",
+      "subtitle": "một bên (trong hợp đồng hoặc vụ kiện pháp lý)",
+      "detail": "một bên (trong hợp đồng hoặc vụ kiện pháp lý); một phía; khu vực; vùng"
+    },
+    {
+      "title": "一柱擎天",
+      "reading": "yī zhù qíng tiān",
+      "subtitle": "nghĩa đen: chống trời bằng một cột trụ (thành ngữ)",
+      "detail": "nghĩa đen: chống trời bằng một cột trụ (thành ngữ); nghĩa bóng: gánh vác trách nhiệm quan trọng"
+    },
+    {
+      "title": "一般规定",
+      "reading": "yī bān guī dìng",
+      "subtitle": "quy định thông thường (luật pháp)",
+      "detail": "quy định thông thường (luật pháp)"
+    },
+    {
+      "title": "一边倒",
+      "reading": "yī biān dǎo",
+      "subtitle": "có lợi thế áp đảo một bên",
+      "detail": "có lợi thế áp đảo một bên; hỗ trợ vô điều kiện"
+    },
+    {
+      "title": "七七事变",
+      "reading": "Qī Qī Shì biàn",
+      "subtitle": "Sự kiện cầu Marco Polo ngày 7 tháng 7 năm 1937, được coi là khởi đầu của Chiến tranh Trung",
+      "detail": "Sự kiện cầu Marco Polo ngày 7 tháng 7 năm 1937, được coi là khởi đầu của Chiến tranh Trung-Nhật lần thứ hai 抗日战争 (Kàng Rì Zhàn zhēng)"
+    },
+    {
+      "title": "三公经费",
+      "reading": "sān gōng jīng fèi",
+      "subtitle": "\"ba khoản chi công\" của chính phủ Trung Quốc, tức là di chuyển hàng không, chi phí ăn uống",
+      "detail": "\"ba khoản chi công\" của chính phủ Trung Quốc, tức là di chuyển hàng không, chi phí ăn uống và giải trí, và xe công"
+    },
+    {
+      "title": "三无人员",
+      "reading": "sān wú rén yuán",
+      "subtitle": "người không có giấy tờ tuỳ thân, giấy phép cư trú hợp lệ hoặc nguồn thu nhập",
+      "detail": "người không có giấy tờ tuỳ thân, giấy phép cư trú hợp lệ hoặc nguồn thu nhập"
+    },
+    {
+      "title": "三无产品",
+      "reading": "sān wú chǎn pǐn",
+      "subtitle": "sản phẩm thiếu một hoặc nhiều trong ba yêu cầu như giấy phép sản xuất, giấy chứng nhận kiể",
+      "detail": "sản phẩm thiếu một hoặc nhiều trong ba yêu cầu như giấy phép sản xuất, giấy chứng nhận kiểm định, và tên cùng địa chỉ nhà sản xuất"
+    },
+    {
+      "title": "三自爱国教会",
+      "reading": "Sān zì Ài guó Jiào huì",
+      "subtitle": "Phong trào Yêu nước Tam Tự, hội thánh Tin Lành được chính phủ Trung Quốc chấp thuận từ năm",
+      "detail": "Phong trào Yêu nước Tam Tự, hội thánh Tin Lành được chính phủ Trung Quốc chấp thuận từ năm 1949"
+    },
+    {
+      "title": "三自教会",
+      "reading": "Sān zì Jiào huì",
+      "subtitle": "Phong trào Yêu nước Tam Tự, hội thánh Tin Lành được chính phủ Trung Quốc chấp thuận từ năm",
+      "detail": "Phong trào Yêu nước Tam Tự, hội thánh Tin Lành được chính phủ Trung Quốc chấp thuận từ năm 1949"
+    },
+    {
+      "title": "三项",
+      "reading": "sān xiàng",
+      "subtitle": "ba mục",
+      "detail": "ba mục; ba sự kiện; ba hạng mục; tam-; đa thức ba hạng, hệ ba (toán học); ba môn phối hợp (viết tắt của 三项全能)"
+    },
+    {
+      "title": "上班时间",
+      "reading": "shàng bān shí jiān",
+      "subtitle": "giờ làm việc",
+      "detail": "giờ làm việc; giờ hành chính"
+    },
+    {
+      "title": "上行",
+      "reading": "shàng xíng",
+      "subtitle": "(tàu) hướng lên (tức là về hướng thủ đô)",
+      "detail": "(tàu) hướng lên (tức là về hướng thủ đô); (thuyền trên sông) đi ngược dòng; đệ trình (văn kiện) lên cấp trên"
+    },
+    {
+      "title": "上访",
+      "reading": "shàng fǎng",
+      "subtitle": "gặp cấp trên (đặc biệt là quan chức chính phủ) để thỉnh cầu việc gì đó",
+      "detail": "gặp cấp trên (đặc biệt là quan chức chính phủ) để thỉnh cầu việc gì đó"
+    },
+    {
+      "title": "上诉法院",
+      "reading": "shàng sù fǎ yuàn",
+      "subtitle": "tòa án phúc thẩm",
+      "detail": "tòa án phúc thẩm"
+    },
+    {
+      "title": "下台",
+      "reading": "xià tái",
+      "subtitle": "rời khỏi sân khấu",
+      "detail": "rời khỏi sân khấu; mất uy tín; từ chức (khỏi văn phòng, v.v.); thoát khỏi tình huống; thoát khỏi trách nhiệm"
+    },
+    {
+      "title": "下行",
+      "reading": "xià xíng",
+      "subtitle": "(của xe lửa) đi xuống (tức là rời thủ đô)",
+      "detail": "(của xe lửa) đi xuống (tức là rời thủ đô); (của thuyền trên sông) đi xuôi dòng; ban hành (văn bản) đến các cấp hành chính thấp hơn; (của chữ viết trên trang giấy) dọc, tiến từ trên xuống dưới"
+    },
+    {
+      "title": "不作为",
+      "reading": "bù zuò wéi",
+      "subtitle": "không thực hiện",
+      "detail": "không thực hiện; bỏ sót (pháp lý)"
+    },
+    {
+      "title": "不信任动议",
+      "reading": "bù xìn rèn dòng yì",
+      "subtitle": "nghị quyết bất tín nhiệm (đối với chính phủ, trong các cuộc tranh luận quốc hội)",
+      "detail": "nghị quyết bất tín nhiệm (đối với chính phủ, trong các cuộc tranh luận quốc hội)"
+    },
+    {
+      "title": "不偷不抢",
+      "reading": "bù tōu bù qiǎng",
+      "subtitle": "tuân thủ pháp luật (thành ngữ)",
+      "detail": "tuân thủ pháp luật (thành ngữ)"
+    },
+    {
+      "title": "不可抗力",
+      "reading": "bù kě kàng lì",
+      "subtitle": "bất khả kháng",
+      "detail": "bất khả kháng; sự kiện bất khả kháng"
+    },
+    {
+      "title": "不可抗拒",
+      "reading": "bù kě kàng jù",
+      "subtitle": "sự kiện bất khả kháng",
+      "detail": "sự kiện bất khả kháng; bất khả kháng (pháp luật); không thể cưỡng lại (thành ngữ)"
+    },
+    {
+      "title": "不平等条约",
+      "reading": "bù píng děng tiáo yuē",
+      "subtitle": "(thuật ngữ xuất hiện khoảng những năm 1920) hiệp ước bất bình đẳng – một hiệp ước giữa Tru",
+      "detail": "(thuật ngữ xuất hiện khoảng những năm 1920) hiệp ước bất bình đẳng – một hiệp ước giữa Trung Quốc và một hoặc nhiều quốc gia xâm lược (bao gồm Nga, Nhật Bản và các cường quốc phương Tây khác) áp đặt những điều kiện nhục nhã lên Trung Quốc ("
+    },
+    {
+      "title": "不法分子",
+      "reading": "bù fǎ fèn zǐ",
+      "subtitle": "kẻ phạm pháp",
+      "detail": "kẻ phạm pháp; kẻ ngoài vòng pháp luật"
+    },
+    {
+      "title": "不白之冤",
+      "reading": "bù bái zhī yuān",
+      "subtitle": "nỗi oan không được giải",
+      "detail": "nỗi oan không được giải; quyền lợi không được phục hồi; sự sai trái chưa được sửa chữa"
+    },
+    {
+      "title": "不知者不罪",
+      "reading": "bù zhī zhě bù zuì",
+      "subtitle": "Người không biết thì không có tội",
+      "detail": "Người không biết thì không có tội; Nếu không biết rõ, thì không thể bị trách nhiệm"
+    },
+    {
+      "title": "不良人",
+      "reading": "bù liáng rén",
+      "subtitle": "(thời nhà Đường) quan viên chịu trách nhiệm truy bắt và bắt giữ người phạm pháp",
+      "detail": "(thời nhà Đường) quan viên chịu trách nhiệm truy bắt và bắt giữ người phạm pháp"
+    },
+    {
+      "title": "世界知识产权组织",
+      "reading": "Shì jiè Zhī shí Chǎn quán Zǔ zhī",
+      "subtitle": "Tổ chức Sở hữu Trí tuệ Thế giới",
+      "detail": "Tổ chức Sở hữu Trí tuệ Thế giới"
+    },
+    {
+      "title": "世袭之争",
+      "reading": "shì xí zhī zhēng",
+      "subtitle": "tranh chấp kế thừa",
+      "detail": "tranh chấp kế thừa; tranh chấp thừa kế"
+    },
+    {
+      "title": "中俄伊犁条约",
+      "reading": "Zhōng É Yī lí Tiáo yuē",
+      "subtitle": "Hiệp ước Saint Petersburg năm 1881, theo đó Nga trả lại tỉnh Yili cho nhà Thanh Trung Quốc",
+      "detail": "Hiệp ước Saint Petersburg năm 1881, theo đó Nga trả lại tỉnh Yili cho nhà Thanh Trung Quốc để đổi lấy khoản bồi thường và các quyền theo hiệp ước bất bình đẳng"
+    },
+    {
+      "title": "中俄改订条约",
+      "reading": "Zhōng É Gǎi dìng Tiáo yuē",
+      "subtitle": "Hiệp ước Saint Petersburg năm 1881, theo đó Nga trả lại tỉnh Yili cho nhà Thanh Trung Quốc",
+      "detail": "Hiệp ước Saint Petersburg năm 1881, theo đó Nga trả lại tỉnh Yili cho nhà Thanh Trung Quốc để đổi lấy khoản bồi thường và các quyền theo hiệp ước bất bình đẳng"
+    },
+    {
+      "title": "中共中央办公厅",
+      "reading": "Zhōng gòng Zhōng yāng Bàn gōng tīng",
+      "subtitle": "Văn phòng Trung ương Đảng Cộng sản Trung Quốc, chịu trách nhiệm về các vấn đề kỹ thuật và ",
+      "detail": "Văn phòng Trung ương Đảng Cộng sản Trung Quốc, chịu trách nhiệm về các vấn đề kỹ thuật và hậu cần liên quan đến Trung ương Đảng; viết tắt 中办 (Zhōng Bàn)"
+    },
+    {
+      "title": "中国政法大学",
+      "reading": "Zhōng guó Zhèng fǎ Dà xué",
+      "subtitle": "Đại học Khoa học Chính trị và Pháp luật Trung Quốc, Bắc Kinh, với cơ sở đại học tại Xương ",
+      "detail": "Đại học Khoa học Chính trị và Pháp luật Trung Quốc, Bắc Kinh, với cơ sở đại học tại Xương Bình 昌平 (Chāng píng), và cơ sở sau đại học ở quận Hải Điến 海淀区 (Hǎi diàn Qū)"
+    },
+    {
+      "title": "中央政府",
+      "reading": "zhōng yāng zhèng fǔ",
+      "subtitle": "chính phủ trung ương",
+      "detail": "chính phủ trung ương"
+    },
+    {
+      "title": "中央直辖市",
+      "reading": "zhōng yāng zhí xiá shì",
+      "subtitle": "thành phố trực thuộc trung ương, cụ thể là: Bắc Kinh 北京, Thiên Tân 天津, Thượng Hải 上海 và Tr",
+      "detail": "thành phố trực thuộc trung ương, cụ thể là: Bắc Kinh 北京, Thiên Tân 天津, Thượng Hải 上海 và Trùng Khánh 重庆, đơn vị hành chính cấp một; thành phố cấp tỉnh; cũng gọi là thành phố trực thuộc"
+    },
+    {
+      "title": "中旅社",
+      "reading": "Zhōng lǚ shè",
+      "subtitle": "Công ty Du lịch Trung Quốc (CTS), công ty du lịch thuộc sở hữu nhà nước",
+      "detail": "Công ty Du lịch Trung Quốc (CTS), công ty du lịch thuộc sở hữu nhà nước"
+    },
+    {
+      "title": "中联办",
+      "reading": "Zhōng lián bàn",
+      "subtitle": "Văn phòng Liên lạc của Chính phủ Nhân dân Trung ương tại Khu Hành chính Đặc biệt Hồng Kông",
+      "detail": "Văn phòng Liên lạc của Chính phủ Nhân dân Trung ương tại Khu Hành chính Đặc biệt Hồng Kông (viết tắt của 中央人民政府驻香港特别行政区联络办公室 (Zhōng yāng Rén mín Zhèng fǔ Zhù Xiāng gǎng Tè bié Xíng zhèng qū Lián luò Bàn gōng shì)) hoặc văn phòng tương đương"
+    },
+    {
+      "title": "中华台北",
+      "reading": "Zhōng huá Tái běi",
+      "subtitle": "Đài Bắc Trung Hoa, tên gọi của Đài Loan mà Trung Quốc và Đài Loan đã đồng ý cho mục đích t",
+      "detail": "Đài Bắc Trung Hoa, tên gọi của Đài Loan mà Trung Quốc và Đài Loan đã đồng ý cho mục đích tham gia các sự kiện quốc tế"
+    },
+    {
+      "title": "主嫌",
+      "reading": "zhǔ xián",
+      "subtitle": "nghi phạm chính, chủ chốt hoặc quan trọng (pháp luật)",
+      "detail": "nghi phạm chính, chủ chốt hoặc quan trọng (pháp luật)"
+    },
+    {
+      "title": "主承销商",
+      "reading": "zhǔ chéng xiāo shāng",
+      "subtitle": "nhà bảo lãnh phát hành chính",
+      "detail": "nhà bảo lãnh phát hành chính"
+    },
+    {
+      "title": "主掌",
+      "reading": "zhǔ zhǎng",
+      "subtitle": "phụ trách (một vị trí, v.v.)",
+      "detail": "phụ trách (một vị trí, v.v.); người phụ trách; chịu trách nhiệm"
+    },
+    {
+      "title": "主管机关",
+      "reading": "zhǔ guǎn jī guān",
+      "subtitle": "cơ quan phụ trách (ví dụ: một chương trình)",
+      "detail": "cơ quan phụ trách (ví dụ: một chương trình); cơ quan chính phủ liên quan"
+    },
+    {
+      "title": "主诉",
+      "reading": "zhǔ sù",
+      "subtitle": "(y học) khai bệnh",
+      "detail": "(y học) khai bệnh; lời mô tả ngắn gọn của bệnh nhân về bệnh của mình; (pháp luật) vụ kiện chính; yêu cầu chính"
+    },
+    {
+      "title": "主队",
+      "reading": "zhǔ duì",
+      "subtitle": "đội chủ nhà (tại sự kiện thể thao)",
+      "detail": "đội chủ nhà (tại sự kiện thể thao); đội chủ sân"
+    },
+    {
+      "title": "乙方",
+      "reading": "yǐ fāng",
+      "subtitle": "bên thứ hai (pháp lý) (đối lập với 甲方 (jiǎ fāng))",
+      "detail": "bên thứ hai (pháp lý) (đối lập với 甲方 (jiǎ fāng))"
+    },
+    {
+      "title": "九一八事变",
+      "reading": "Jiǔ Yī bā Shì biàn",
+      "subtitle": "Sự kiện Đường sắt Phụng Thiên hoặc Mãn Châu ngày 18 tháng 9 năm 1931 được Nhật Bản sử dụng",
+      "detail": "Sự kiện Đường sắt Phụng Thiên hoặc Mãn Châu ngày 18 tháng 9 năm 1931 được Nhật Bản sử dụng làm cái cớ để thôn tính Mãn Châu; còn được gọi là sự kiện Liêu Điều Câu 柳条沟事变"
+    },
+    {
+      "title": "干儿",
+      "reading": "gān ér",
+      "subtitle": "con trai nuôi (nhận nuôi truyền thống, tức là không có hệ quả pháp lý)",
+      "detail": "con trai nuôi (nhận nuôi truyền thống, tức là không có hệ quả pháp lý)"
+    },
+    {
+      "title": "干儿子",
+      "reading": "gān ér zi",
+      "subtitle": "con nuôi (nhận nuôi truyền thống, tức là không có hệ quả pháp lý)",
+      "detail": "con nuôi (nhận nuôi truyền thống, tức là không có hệ quả pháp lý)"
+    },
+    {
+      "title": "干女儿",
+      "reading": "gān nǚ ér",
+      "subtitle": "con gái nuôi (nhận nuôi truyền thống, tức là không có hệ quả pháp lý)",
+      "detail": "con gái nuôi (nhận nuôi truyền thống, tức là không có hệ quả pháp lý)"
+    },
+    {
+      "title": "干娘",
+      "reading": "gān niáng",
+      "subtitle": "mẹ nuôi (nhận nuôi truyền thống, tức là không có hệ quả pháp lý)",
+      "detail": "mẹ nuôi (nhận nuôi truyền thống, tức là không có hệ quả pháp lý)"
+    },
+    {
+      "title": "干妈",
+      "reading": "gān mā",
+      "subtitle": "mẹ nuôi (nhận nuôi truyền thống, tức là không có hệ quả pháp lý)",
+      "detail": "mẹ nuôi (nhận nuôi truyền thống, tức là không có hệ quả pháp lý)"
+    },
+    {
+      "title": "干爹",
+      "reading": "gān diē",
+      "subtitle": "cha nuôi (nhận nuôi theo cách truyền thống, không có ràng buộc pháp lý)",
+      "detail": "cha nuôi (nhận nuôi theo cách truyền thống, không có ràng buộc pháp lý)"
+    },
+    {
+      "title": "乱伦",
+      "reading": "luàn lún",
+      "subtitle": "vi phạm nguyên tắc đạo đức",
+      "detail": "vi phạm nguyên tắc đạo đức; đồi bại; (đặc biệt) phạm tội loạn luân; loạn luân"
+    },
+    {
+      "title": "乱说",
+      "reading": "luàn shuō",
+      "subtitle": "nói nhảm",
+      "detail": "nói nhảm; đưa ra nhận xét vô trách nhiệm"
+    },
+    {
+      "title": "了断",
+      "reading": "liǎo duàn",
+      "subtitle": "đưa đến kết luận",
+      "detail": "đưa đến kết luận; giải quyết (tranh chấp); kết liễu (bản thân); cắt đứt (mối quan hệ); giải quyết (vấn đề)"
+    },
+    {
+      "title": "事主",
+      "reading": "shì zhǔ",
+      "subtitle": "nạn nhân (của một vụ án)",
+      "detail": "nạn nhân (của một vụ án); bên liên quan (trong tranh chấp v.v.); người chủ mưu chính"
+    },
+    {
+      "title": "事件相关电位",
+      "reading": "shì jiàn xiāng guān diàn wèi",
+      "subtitle": "(thần kinh học) điện thế liên quan đến sự kiện",
+      "detail": "(thần kinh học) điện thế liên quan đến sự kiện"
+    },
+    {
+      "title": "事前",
+      "reading": "shì qián",
+      "subtitle": "trước",
+      "detail": "trước; trước sự kiện"
+    },
+    {
+      "title": "事务律师",
+      "reading": "shì wù lǜ shī",
+      "subtitle": "luật sư tư vấn (luật)",
+      "detail": "luật sư tư vấn (luật)"
+    },
+    {
+      "title": "事权",
+      "reading": "shì quán",
+      "subtitle": "vị trí",
+      "detail": "vị trí; quyền hạn; trách nhiệm"
+    },
+    {
+      "title": "事界",
+      "reading": "shì jiè",
+      "subtitle": "chân trời sự kiện",
+      "detail": "chân trời sự kiện"
+    },
+    {
+      "title": "事变",
+      "reading": "shì biàn",
+      "subtitle": "sự cố",
+      "detail": "sự cố; sự kiện bất ngờ; các sự kiện (nói chung)"
+    },
+    {
+      "title": "二次革命",
+      "reading": "Èr cì Gé mìng",
+      "subtitle": "Cách mạng lần thứ hai, chiến dịch từ năm 1913 của chính phủ cách mạng lâm thời (dưới sự lã",
+      "detail": "Cách mạng lần thứ hai, chiến dịch từ năm 1913 của chính phủ cách mạng lâm thời (dưới sự lãnh đạo của Tôn Trung Sơn và Quốc dân đảng) chống lại Viên Thế Khải 袁世凯 (Yuán Shì kǎi) và các quân phiệt miền Bắc"
+    },
+    {
+      "title": "互相扯皮",
+      "reading": "hù xiāng chě pí",
+      "subtitle": "đổ trách nhiệm",
+      "detail": "đổ trách nhiệm; trốn tránh trách nhiệm"
+    },
+    {
+      "title": "互相推诿",
+      "reading": "hù xiāng tuī wěi",
+      "subtitle": "đùn đẩy trách nhiệm (thành ngữ)",
+      "detail": "đùn đẩy trách nhiệm (thành ngữ); mỗi bên đổ lỗi cho nhau; đẩy qua đẩy lại trách nhiệm; mỗi người đều cố gắng trốn tránh trách nhiệm"
+    },
+    {
+      "title": "五权宪法",
+      "reading": "wǔ quán xiàn fǎ",
+      "subtitle": "Hiến pháp năm quyền của Tôn Trung Sơn của Trung Hoa Dân Quốc, sau đó của Đài Loan",
+      "detail": "Hiến pháp năm quyền của Tôn Trung Sơn của Trung Hoa Dân Quốc, sau đó của Đài Loan; Năm viện hoặc 院 (yuàn) là 行政院 (xíng zhèng yuàn) Hành chính viện, 立法院 (lì fǎ yuàn) Lập pháp viện, 司法院 (sī fǎ yuàn) Tư pháp viện, 考试院 (kǎo shì yuàn) Khảo thí v"
+    },
+    {
+      "title": "五毛党",
+      "reading": "wǔ máo dǎng",
+      "subtitle": "đảng năm mươi xu (người được cho là truyền tải tuyên truyền của chính phủ trên các trang m",
+      "detail": "đảng năm mươi xu (người được cho là truyền tải tuyên truyền của chính phủ trên các trang mạng)"
+    },
+    {
+      "title": "五院",
+      "reading": "wǔ yuàn",
+      "subtitle": "năm viện (cơ quan hành chính) của Trung Hoa Dân Quốc theo hiến pháp Tôn Trung Sơn: 行政院 (Xí",
+      "detail": "năm viện (cơ quan hành chính) của Trung Hoa Dân Quốc theo hiến pháp Tôn Trung Sơn: 行政院 (Xíng zhèng yuàn) Viện Hành chính, 立法院 (Lì fǎ yuàn) Viện Lập pháp, 司法院 (Sī fǎ yuàn) Viện Tư pháp, 考试院 (Kǎo shì yuàn) Viện Khảo thí, 监察院 (Jiān chá yuàn) V"
+    },
+    {
+      "title": "亚罗号",
+      "reading": "Yà luó Hào",
+      "subtitle": "tàu Arrow (một con tàu đăng ký tại Hong Kong liên quan đến sự kiện lịch sử năm 1856 được d",
+      "detail": "tàu Arrow (một con tàu đăng ký tại Hong Kong liên quan đến sự kiện lịch sử năm 1856 được dùng làm cái cớ cho Chiến tranh Nha phiến lần thứ hai)"
+    },
+    {
+      "title": "亚罗号事件",
+      "reading": "Yà luó Hào Shì jiàn",
+      "subtitle": "Sự kiện tàu Arrow năm 1856 (được dùng làm cái cớ cho Chiến tranh Nha phiến thứ hai)",
+      "detail": "Sự kiện tàu Arrow năm 1856 (được dùng làm cái cớ cho Chiến tranh Nha phiến thứ hai)"
+    },
+    {
+      "title": "交售",
+      "reading": "jiāo shòu",
+      "subtitle": "(của nông dân) bán nông sản cho nhà nước theo chính sách của chính phủ",
+      "detail": "(của nông dân) bán nông sản cho nhà nước theo chính sách của chính phủ"
+    },
+    {
+      "title": "交由",
+      "reading": "jiāo yóu",
+      "subtitle": "giao phó (trách nhiệm cho ai đó)",
+      "detail": "giao phó (trách nhiệm cho ai đó); để người khác đảm nhận giai đoạn tiếp theo của quá trình"
+    },
+    {
+      "title": "享有",
+      "reading": "xiǎng yǒu",
+      "subtitle": "hưởng (quyền lợi, đặc quyền,...)",
+      "detail": "hưởng (quyền lợi, đặc quyền,...)"
+    },
+    {
+      "title": "京报",
+      "reading": "Jīng Bào",
+      "subtitle": "Kinh báo (công báo chính thức của chính phủ)",
+      "detail": "Kinh báo (công báo chính thức của chính phủ)"
+    },
+    {
+      "title": "人心涣散",
+      "reading": "rén xīn huàn sàn",
+      "subtitle": "(của một quốc gia, chính phủ, v.v.) suy sụp",
+      "detail": "(của một quốc gia, chính phủ, v.v.) suy sụp; tan rã"
+    },
+    {
+      "title": "人权观察",
+      "reading": "Rén quán Guān chá",
+      "subtitle": "Tổ chức Theo dõi Nhân quyền (HRW), tổ chức phi chính phủ có trụ sở tại New York",
+      "detail": "Tổ chức Theo dõi Nhân quyền (HRW), tổ chức phi chính phủ có trụ sở tại New York"
+    },
+    {
+      "title": "人民政府",
+      "reading": "rén mín zhèng fǔ",
+      "subtitle": "chính phủ nhân dân",
+      "detail": "chính phủ nhân dân"
+    },
+    {
+      "title": "人民法院",
+      "reading": "rén mín fǎ yuàn",
+      "subtitle": "tòa án nhân dân",
+      "detail": "tòa án nhân dân; tòa án"
+    },
+    {
+      "title": "人算不如天算",
+      "reading": "rén suàn bù rú tiān suàn",
+      "subtitle": "mưu sự tại nhân, thành sự tại thiên (thành ngữ)",
+      "detail": "mưu sự tại nhân, thành sự tại thiên (thành ngữ); kế hoạch của con người có thể bị cản trở bởi sự kiện không lường trước"
+    },
+    {
+      "title": "人肉搜索引擎",
+      "reading": "rén ròu sōu suǒ yǐn qíng",
+      "subtitle": "công cụ tìm kiếm thông tin con người",
+      "detail": "công cụ tìm kiếm thông tin con người; một nỗ lực tập thể quy mô lớn để tìm chi tiết về một người hoặc sự kiện (tiếng lóng Internet)"
+    },
+    {
+      "title": "仁至义尽",
+      "reading": "rén zhì yì jìn",
+      "subtitle": "nhân từ hết mực, tận nghĩa vụ (thành ngữ)",
+      "detail": "nhân từ hết mực, tận nghĩa vụ (thành ngữ); đức hạnh tỉ mỉ và chú trọng trách nhiệm"
+    },
+    {
+      "title": "仔肩",
+      "reading": "zī jiān",
+      "subtitle": "gánh vác trách nhiệm cho việc gì đó",
+      "detail": "gánh vác trách nhiệm cho việc gì đó"
+    },
+    {
+      "title": "他律",
+      "reading": "tā lǜ",
+      "subtitle": "quy định bên ngoài (ví dụ: bằng cơ quan quản lý, trái với tự quy 自律 (zì lǜ))",
+      "detail": "quy định bên ngoài (ví dụ: bằng cơ quan quản lý, trái với tự quy 自律 (zì lǜ)); (đạo đức) dị luật"
+    },
+    {
+      "title": "他杀",
+      "reading": "tā shā",
+      "subtitle": "giết người (pháp luật)",
+      "detail": "giết người (pháp luật)"
+    },
+    {
+      "title": "付款方式",
+      "reading": "fù kuǎn fāng shì",
+      "subtitle": "điều khoản thanh toán",
+      "detail": "điều khoản thanh toán; phương thức thanh toán"
+    },
+    {
+      "title": "付款条件",
+      "reading": "fù kuǎn tiáo jiàn",
+      "subtitle": "điều kiện thanh toán",
+      "detail": "điều kiện thanh toán"
+    },
+    {
+      "title": "代人受过",
+      "reading": "dài rén shòu guò",
+      "subtitle": "chịu trách nhiệm thay cho người khác",
+      "detail": "chịu trách nhiệm thay cho người khác; bị làm kẻ thế tội"
+    },
+    {
+      "title": "代偿",
+      "reading": "dài cháng",
+      "subtitle": "(y học) bù trừ",
+      "detail": "(y học) bù trừ; trả nợ hoặc nghĩa vụ thay cho người khác"
+    },
+    {
+      "title": "代书",
+      "reading": "dài shū",
+      "subtitle": "viết thay cho ai",
+      "detail": "viết thay cho ai; một người viết thuê (người viết tài liệu pháp lý hoặc thư từ cho người khác)"
+    },
+    {
+      "title": "代替父母",
+      "reading": "dài tì fù mǔ",
+      "subtitle": "thay cho cha mẹ",
+      "detail": "thay cho cha mẹ; in loco parentis (pháp lý)"
+    },
+    {
+      "title": "以权压法",
+      "reading": "yǐ quán yā fǎ",
+      "subtitle": "lạm quyền áp chế pháp luật",
+      "detail": "lạm quyền áp chế pháp luật"
+    },
+    {
+      "title": "以言代法",
+      "reading": "yǐ yán dài fǎ",
+      "subtitle": "lấy lời nói thay thế pháp luật (thành ngữ)",
+      "detail": "lấy lời nói thay thế pháp luật (thành ngữ); áp đặt mệnh lệnh của một người lên trên pháp luật"
+    },
+    {
+      "title": "以身试法",
+      "reading": "yǐ shēn shì fǎ",
+      "subtitle": "thách thức pháp luật (thành ngữ)",
+      "detail": "thách thức pháp luật (thành ngữ); cố tình vi phạm pháp luật"
+    },
+    {
+      "title": "仲裁",
+      "reading": "zhòng cái",
+      "subtitle": "trọng tài",
+      "detail": "trọng tài; giải quyết tranh chấp"
+    },
+    {
+      "title": "任咎",
+      "reading": "rèn jiù",
+      "subtitle": "chịu trách nhiệm",
+      "detail": "chịu trách nhiệm"
+    },
+    {
+      "title": "企业社会责任",
+      "reading": "qǐ yè shè huì zé rèn",
+      "subtitle": "trách nhiệm xã hội của doanh nghiệp (CSR)",
+      "detail": "trách nhiệm xã hội của doanh nghiệp (CSR)"
+    },
+    {
+      "title": "伍廷芳",
+      "reading": "Wǔ Tíng fāng",
+      "subtitle": "Ngô Đình Phương (1842-1922), nhà ngoại giao và luật sư",
+      "detail": "Ngô Đình Phương (1842-1922), nhà ngoại giao và luật sư"
+    },
+    {
+      "title": "休庭",
+      "reading": "xiū tíng",
+      "subtitle": "tạm dừng phiên tòa (pháp luật)",
+      "detail": "tạm dừng phiên tòa (pháp luật)"
+    },
+    {
+      "title": "但书",
+      "reading": "dàn shū",
+      "subtitle": "điều khoản dự phòng",
+      "detail": "điều khoản dự phòng; điều khoản bổ sung"
+    },
+    {
+      "title": "低龄犯罪",
+      "reading": "dī líng fàn zuì",
+      "subtitle": "tội phạm vị thành niên",
+      "detail": "tội phạm vị thành niên; hành vi phạm tội của thanh thiếu niên"
+    },
+    {
+      "title": "佐证",
+      "reading": "zuǒ zhèng",
+      "subtitle": "bằng chứng",
+      "detail": "bằng chứng; chứng cứ; xác nhận; chứng thực"
+    },
+    {
+      "title": "作出",
+      "reading": "zuò chū",
+      "subtitle": "[HSK4]",
+      "detail": "[HSK4]; đưa ra; nghĩ ra; thực hiện (lựa chọn, quyết định, đề xuất, phản hồi, bình luận v.v.); ban hành (giấy phép, tuyên bố, giải thích, xin lỗi, trấn an công chúng v.v.); rút ra (kết luận); đưa ra (bài phát biểu, phán quyết); nghĩ ra (giải"
+    },
+    {
+      "title": "作奸犯科",
+      "reading": "zuò jiān fàn kē",
+      "subtitle": "coi thường pháp luật",
+      "detail": "coi thường pháp luật"
+    },
+    {
+      "title": "作者权",
+      "reading": "zuò zhě quán",
+      "subtitle": "bản quyền",
+      "detail": "bản quyền"
+    },
+    {
+      "title": "佩带",
+      "reading": "pèi dài",
+      "subtitle": "đeo (phụ kiện)",
+      "detail": "đeo (phụ kiện); mang ở thắt lưng"
+    },
+    {
+      "title": "佩戴",
+      "reading": "pèi dài",
+      "subtitle": "đeo (phụ kiện)",
+      "detail": "đeo (phụ kiện)"
+    },
+    {
+      "title": "使然",
+      "reading": "shǐ rán",
+      "subtitle": "(văn học) làm cho là như vậy",
+      "detail": "(văn học) làm cho là như vậy; quy định"
+    },
+    {
+      "title": "使用条款",
+      "reading": "shǐ yòng tiáo kuǎn",
+      "subtitle": "điều khoản sử dụng",
+      "detail": "điều khoản sử dụng"
+    },
+    {
+      "title": "供称",
+      "reading": "gòng chēng",
+      "subtitle": "khai nhận (pháp luật)",
+      "detail": "khai nhận (pháp luật)"
+    },
+    {
+      "title": "依法治国",
+      "reading": "yī fǎ zhì guó",
+      "subtitle": "trị nước theo pháp luật",
+      "detail": "trị nước theo pháp luật"
+    },
+    {
+      "title": "侵害",
+      "reading": "qīn hài",
+      "subtitle": "xâm phạm",
+      "detail": "xâm phạm; vi phạm"
+    },
+    {
+      "title": "侵限",
+      "reading": "qīn xiàn",
+      "subtitle": "xâm nhập",
+      "detail": "xâm nhập; vi phạm chu vi; đặc biệt là (của người hoặc vật thể lạ) vi phạm khu vực xung quanh đường ray"
+    },
+    {
+      "title": "便捷化",
+      "reading": "biàn jié huà",
+      "subtitle": "tạo điều kiện thuận lợi",
+      "detail": "tạo điều kiện thuận lợi; đơn giản hóa; làm cho tiện lợi và nhanh chóng"
+    },
+    {
+      "title": "促成",
+      "reading": "cù chéng",
+      "subtitle": "tạo điều kiện",
+      "detail": "tạo điều kiện; giúp đạt được"
+    },
+    {
+      "title": "保呈",
+      "reading": "bǎo chéng",
+      "subtitle": "văn kiện bảo đảm lời nói hoặc hành động của bên thứ ba (cổ)",
+      "detail": "văn kiện bảo đảm lời nói hoặc hành động của bên thứ ba (cổ)"
+    },
+    {
+      "title": "保甲",
+      "reading": "bǎo jiǎ",
+      "subtitle": "hệ thống hành chính cộng đồng và tự vệ lịch sử được tạo ra trong thời Tống và phục hồi tro",
+      "detail": "hệ thống hành chính cộng đồng và tự vệ lịch sử được tạo ra trong thời Tống và phục hồi trong thời Dân Quốc, trong đó các hộ gia đình được nhóm thành 甲 (jiǎ) và 甲 được nhóm thành 保 (bǎo)"
+    },
+    {
+      "title": "信条",
+      "reading": "xìn tiáo",
+      "subtitle": "tín điều",
+      "detail": "tín điều; điều khoản đức tin"
+    },
+    {
+      "title": "俾利",
+      "reading": "bǐ lì",
+      "subtitle": "tạo điều kiện",
+      "detail": "tạo điều kiện; nhờ đó làm cho dễ dàng hơn"
+    },
+    {
+      "title": "倒手",
+      "reading": "dǎo shǒu",
+      "subtitle": "chuyển từ tay này sang tay kia",
+      "detail": "chuyển từ tay này sang tay kia; thay đổi chủ sở hữu (hàng hóa)"
+    },
+    {
+      "title": "倒换",
+      "reading": "dǎo huàn",
+      "subtitle": "thay phiên",
+      "detail": "thay phiên; luân phiên (trách nhiệm)"
+    },
+    {
+      "title": "倒替",
+      "reading": "dǎo tì",
+      "subtitle": "thay phiên (trách nhiệm)",
+      "detail": "thay phiên (trách nhiệm); thay thế"
+    },
+    {
+      "title": "假一赔十",
+      "reading": "jiǎ yī péi shí",
+      "subtitle": "nghĩa đen: nếu một cái là giả, tôi sẽ bồi thường bạn mười cái",
+      "detail": "nghĩa đen: nếu một cái là giả, tôi sẽ bồi thường bạn mười cái; nghĩa bóng: (hàng hóa) đảm bảo chính hãng 100%"
+    },
+    {
+      "title": "做官",
+      "reading": "zuò guān",
+      "subtitle": "nhậm chức trở thành quan chức",
+      "detail": "nhậm chức trở thành quan chức; trở thành nhân viên chính phủ"
+    },
+    {
+      "title": "侧写",
+      "reading": "cè xiě",
+      "subtitle": "lập hồ sơ",
+      "detail": "lập hồ sơ; phác họa; lập hồ sơ (tội phạm)"
+    },
+    {
+      "title": "偶然事件",
+      "reading": "ǒu rán shì jiàn",
+      "subtitle": "tai nạn ngẫu nhiên",
+      "detail": "tai nạn ngẫu nhiên; sự kiện tình cờ"
+    },
+    {
+      "title": "偶犯",
+      "reading": "ǒu fàn",
+      "subtitle": "người phạm tội không cố ý",
+      "detail": "người phạm tội không cố ý; hành vi phạm tội không cố ý"
+    },
+    {
+      "title": "偷安",
+      "reading": "tōu ān",
+      "subtitle": "trốn tránh trách nhiệm",
+      "detail": "trốn tránh trách nhiệm; tìm kiếm khoái lạc một cách vô tư"
+    },
+    {
+      "title": "偷跑",
+      "reading": "tōu pǎo",
+      "subtitle": "lẻn đi",
+      "detail": "lẻn đi; trốn đi; (thể thao) phạm quy xuất phát; xuất phát sai; (nghĩa bóng) cầm đèn chạy trước ô tô; bắt đầu làm gì đó trước khi được phép; (phim, trò chơi, v.v.) bị rò rỉ trước khi phát hành chính thức"
+    },
+    {
+      "title": "备案",
+      "reading": "bèi àn",
+      "subtitle": "đưa vào hồ sơ",
+      "detail": "đưa vào hồ sơ; nộp hồ sơ"
+    },
+    {
+      "title": "备办",
+      "reading": "bèi bàn",
+      "subtitle": "chuẩn bị (đồ cho sự kiện)",
+      "detail": "chuẩn bị (đồ cho sự kiện); phục vụ; lên kế hoạch"
+    },
+    {
+      "title": "传闻证据",
+      "reading": "chuán wén zhèng jù",
+      "subtitle": "chứng cứ gián tiếp (pháp luật)",
+      "detail": "chứng cứ gián tiếp (pháp luật)"
+    },
+    {
+      "title": "债务担保证券",
+      "reading": "zhài wù dān bǎo zhèng quàn",
+      "subtitle": "nghĩa vụ nợ được đảm bảo (CDO), một loại trái phiếu",
+      "detail": "nghĩa vụ nợ được đảm bảo (CDO), một loại trái phiếu"
+    },
+    {
+      "title": "侨务",
+      "reading": "qiáo wù",
+      "subtitle": "các vấn đề liên quan đến hoa kiều (như một mối quan tâm của chính phủ Trung Quốc)",
+      "detail": "các vấn đề liên quan đến hoa kiều (như một mối quan tâm của chính phủ Trung Quốc)"
+    },
+    {
+      "title": "僵住症",
+      "reading": "jiāng zhù zhèng",
+      "subtitle": "chứng cứng đờ",
+      "detail": "chứng cứng đờ"
+    },
+    {
+      "title": "元器件",
+      "reading": "yuán qì jiàn",
+      "subtitle": "linh kiện",
+      "detail": "linh kiện"
+    },
+    {
+      "title": "充要条件",
+      "reading": "chōng yào tiáo jiàn",
+      "subtitle": "điều kiện cần và đủ",
+      "detail": "điều kiện cần và đủ"
+    },
+    {
+      "title": "充足理由律",
+      "reading": "chōng zú lǐ yóu lǜ",
+      "subtitle": "đủ lý do (pháp luật)",
+      "detail": "đủ lý do (pháp luật)"
+    },
+    {
+      "title": "先决",
+      "reading": "xiān jué",
+      "subtitle": "điều kiện tiên quyết",
+      "detail": "điều kiện tiên quyết; cần thiết"
+    },
+    {
+      "title": "先决条件",
+      "reading": "xiān jué tiáo jiàn",
+      "subtitle": "một điều kiện tiên quyết",
+      "detail": "một điều kiện tiên quyết; một yêu cầu tiên quyết"
+    },
+    {
+      "title": "免责",
+      "reading": "miǎn zé",
+      "subtitle": "miễn trách nhiệm",
+      "detail": "miễn trách nhiệm"
+    },
+    {
+      "title": "免责条款",
+      "reading": "miǎn zé tiáo kuǎn",
+      "subtitle": "điều khoản miễn trách",
+      "detail": "điều khoản miễn trách"
+    },
+    {
+      "title": "免责声明",
+      "reading": "miǎn zé shēng míng",
+      "subtitle": "tuyên bố miễn trừ trách nhiệm",
+      "detail": "tuyên bố miễn trừ trách nhiệm"
+    },
+    {
+      "title": "免赔条款",
+      "reading": "miǎn péi tiáo kuǎn",
+      "subtitle": "điều khoản miễn bồi thường (bảo hiểm)",
+      "detail": "điều khoản miễn bồi thường (bảo hiểm)"
+    },
+    {
+      "title": "入户",
+      "reading": "rù hù",
+      "subtitle": "vào nhà ai đó",
+      "detail": "vào nhà ai đó; được cấp giấy phép cư trú"
+    },
+    {
+      "title": "入禀",
+      "reading": "rù bǐng",
+      "subtitle": "nộp đơn (pháp luật)",
+      "detail": "nộp đơn (pháp luật)"
+    },
+    {
+      "title": "内阁",
+      "reading": "nèi gé",
+      "subtitle": "(chính phủ) nội các",
+      "detail": "(chính phủ) nội các"
+    },
+    {
+      "title": "全责",
+      "reading": "quán zé",
+      "subtitle": "trách nhiệm đầy đủ",
+      "detail": "trách nhiệm đầy đủ"
+    },
+    {
+      "title": "全资附属公司",
+      "reading": "quán zī fù shǔ gōng sī",
+      "subtitle": "công ty con sở hữu hoàn toàn",
+      "detail": "công ty con sở hữu hoàn toàn"
+    },
+    {
+      "title": "全额",
+      "reading": "quán é",
+      "subtitle": "toàn bộ số tiền",
+      "detail": "toàn bộ số tiền; đầy đủ (bồi thường, học bổng, sản xuất, v.v.)"
+    },
+    {
+      "title": "两方",
+      "reading": "liǎng fāng",
+      "subtitle": "hai bên (trong hợp đồng)",
+      "detail": "hai bên (trong hợp đồng); hai bên đối lập (trong tranh chấp)"
+    },
+    {
+      "title": "两虎相斗",
+      "reading": "liǎng hǔ xiāng dòu",
+      "subtitle": "nghĩa đen: hai hổ đánh nhau (thành ngữ)",
+      "detail": "nghĩa đen: hai hổ đánh nhau (thành ngữ); nghĩa bóng: tranh chấp giữa hai đối thủ mạnh; trận chiến của những người khổng lồ"
+    },
+    {
+      "title": "两造",
+      "reading": "liǎng zào",
+      "subtitle": "hai bên (trong một vụ kiện)",
+      "detail": "hai bên (trong một vụ kiện); nguyên đơn và bị đơn"
+    },
+    {
+      "title": "公休",
+      "reading": "gōng xiū",
+      "subtitle": "có ngày nghỉ lễ",
+      "detail": "có ngày nghỉ lễ; có kỳ nghỉ chính thức; (Đài Loan) (cơ sở kinh doanh) đóng cửa định kỳ vào một số ngày nhất định, theo quy định của hiệp hội thương mại"
+    },
+    {
+      "title": "公债",
+      "reading": "gōng zhài",
+      "subtitle": "trái phiếu chính phủ",
+      "detail": "trái phiếu chính phủ"
+    },
+    {
+      "title": "公共行政",
+      "reading": "gōng gòng xíng zhèng",
+      "subtitle": "hành chính công",
+      "detail": "hành chính công"
+    },
+    {
+      "title": "公务人员",
+      "reading": "gōng wù rén yuán",
+      "subtitle": "nhân viên chính phủ",
+      "detail": "nhân viên chính phủ"
+    },
+    {
+      "title": "公堂",
+      "reading": "gōng táng",
+      "subtitle": "tòa án",
+      "detail": "tòa án; đại sảnh (trong lâu đài)"
+    },
+    {
+      "title": "公府",
+      "reading": "gōng fǔ",
+      "subtitle": "chức vụ chính phủ thời Hán",
+      "detail": "chức vụ chính phủ thời Hán"
+    },
+    {
+      "title": "公式化",
+      "reading": "gōng shì huà",
+      "subtitle": "công thức hóa",
+      "detail": "công thức hóa; chủ nghĩa hình thức trong nghệ thuật (đặc biệt như quy định ở Liên Xô và Trung Quốc)"
+    },
+    {
+      "title": "公断",
+      "reading": "gōng duàn",
+      "subtitle": "phân xử (pháp luật)",
+      "detail": "phân xử (pháp luật)"
+    },
+    {
+      "title": "公有",
+      "reading": "gōng yǒu",
+      "subtitle": "sở hữu công cộng",
+      "detail": "sở hữu công cộng; cộng đồng; nắm giữ chung"
+    },
+    {
+      "title": "公有制",
+      "reading": "gōng yǒu zhì",
+      "subtitle": "sở hữu công",
+      "detail": "sở hữu công"
+    },
+    {
+      "title": "公案",
+      "reading": "gōng àn",
+      "subtitle": "bàn của thẩm phán",
+      "detail": "bàn của thẩm phán; vụ án pháp lý phức tạp; vấn đề gây tranh cãi; công án (Thiền tông)"
+    },
+    {
+      "title": "公民义务",
+      "reading": "gōng mín yì wù",
+      "subtitle": "nghĩa vụ công dân",
+      "detail": "nghĩa vụ công dân; nhiệm vụ của công dân"
+    },
+    {
+      "title": "公派",
+      "reading": "gōng pài",
+      "subtitle": "cử đi nước ngoài bằng kinh phí của chính phủ",
+      "detail": "cử đi nước ngoài bằng kinh phí của chính phủ"
+    },
+    {
+      "title": "公营",
+      "reading": "gōng yíng",
+      "subtitle": "công cộng",
+      "detail": "công cộng; sở hữu công khai (sở hữu, tài trợ, vận hành, v.v.); vận hành bởi nhà nước"
+    },
+    {
+      "title": "公益活动",
+      "reading": "gōng yì huó dòng",
+      "subtitle": "sự kiện từ thiện",
+      "detail": "sự kiện từ thiện; hoạt động phục vụ công cộng"
+    },
+    {
+      "title": "公粮",
+      "reading": "gōng liáng",
+      "subtitle": "lương thực thu từ thuế của chính phủ",
+      "detail": "lương thực thu từ thuế của chính phủ"
+    },
+    {
+      "title": "公署",
+      "reading": "gōng shǔ",
+      "subtitle": "văn phòng chính phủ",
+      "detail": "văn phòng chính phủ"
+    },
+    {
+      "title": "公而忘私",
+      "reading": "gōng ér wàng sī",
+      "subtitle": "vì lợi ích chung mà quên đi quyền lợi cá nhân (thành ngữ)",
+      "detail": "vì lợi ích chung mà quên đi quyền lợi cá nhân (thành ngữ); hành động vị tha; quên mình"
+    },
+    {
+      "title": "公职",
+      "reading": "gōng zhí",
+      "subtitle": "công vụ",
+      "detail": "công vụ; chức vụ công; việc làm trong chính phủ"
+    },
+    {
+      "title": "公证人",
+      "reading": "gōng zhèng rén",
+      "subtitle": "công chứng viên",
+      "detail": "công chứng viên; nhân viên thẩm định"
+    },
+    {
+      "title": "公证处",
+      "reading": "gōng zhèng chù",
+      "subtitle": "văn phòng công chứng",
+      "detail": "văn phòng công chứng"
+    },
+    {
+      "title": "六四",
+      "reading": "Liù Sì",
+      "subtitle": "chỉ sự kiện Thiên An Môn ngày 4 tháng 6 năm 1989",
+      "detail": "chỉ sự kiện Thiên An Môn ngày 4 tháng 6 năm 1989"
+    },
+    {
+      "title": "六四事件",
+      "reading": "Liù Sì Shì jiàn",
+      "subtitle": "Sự kiện Thiên An Môn ngày 4 tháng 6 năm 1989",
+      "detail": "Sự kiện Thiên An Môn ngày 4 tháng 6 năm 1989"
+    },
+    {
+      "title": "共建房",
+      "reading": "gòng jiàn fáng",
+      "subtitle": "nhà sở hữu hợp tác",
+      "detail": "nhà sở hữu hợp tác"
+    },
+    {
+      "title": "共产",
+      "reading": "gòng chǎn",
+      "subtitle": "(tính từ) cộng sản",
+      "detail": "(tính từ) cộng sản; chủ nghĩa cộng sản; tập thể hóa sở hữu tài sản"
+    },
+    {
+      "title": "兵役",
+      "reading": "bīng yì",
+      "subtitle": "nghĩa vụ quân sự",
+      "detail": "nghĩa vụ quân sự"
+    },
+    {
+      "title": "兵源",
+      "reading": "bīng yuán",
+      "subtitle": "nguồn nhân lực (cho nghĩa vụ quân sự)",
+      "detail": "nguồn nhân lực (cho nghĩa vụ quân sự); nguồn binh sĩ"
+    },
+    {
+      "title": "其自身",
+      "reading": "qí zì shēn",
+      "subtitle": "tự mình (tương ứng)",
+      "detail": "tự mình (tương ứng); sở hữu"
+    },
+    {
+      "title": "冤假错案",
+      "reading": "yuān jiǎ cuò àn",
+      "subtitle": "cáo buộc oan, giả và sai (trong một vụ án pháp lý)",
+      "detail": "cáo buộc oan, giả và sai (trong một vụ án pháp lý)"
+    },
+    {
+      "title": "冤有头，债有主",
+      "reading": "yuān yǒu tóu , zhài yǒu zhǔ",
+      "subtitle": "mỗi nỗi oan có người chịu trách nhiệm, mỗi món nợ có người mắc (thành ngữ)",
+      "detail": "mỗi nỗi oan có người chịu trách nhiệm, mỗi món nợ có người mắc (thành ngữ); khi giải quyết tranh chấp không nên liên quan đến người thứ ba"
+    },
+    {
+      "title": "准生证",
+      "reading": "zhǔn shēng zhèng",
+      "subtitle": "giấy phép sinh",
+      "detail": "giấy phép sinh"
+    },
+    {
+      "title": "凯林赛",
+      "reading": "kǎi lín sài",
+      "subtitle": "đua xe đạp keirin (sự kiện trong sân vận động có dẫn tốc) (từ mượn tiếng Nhật 競輪 \"keirin\")",
+      "detail": "đua xe đạp keirin (sự kiện trong sân vận động có dẫn tốc) (từ mượn tiếng Nhật 競輪 \"keirin\")"
+    },
+    {
+      "title": "出名",
+      "reading": "chū míng",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; nổi tiếng vì điều gì; trở nên nổi tiếng; tạo dấu ấn; góp tên (vào sự kiện, nỗ lực,...)"
+    },
+    {
+      "title": "出山",
+      "reading": "chū shān",
+      "subtitle": "rời khỏi núi (của ẩn sĩ)",
+      "detail": "rời khỏi núi (của ẩn sĩ); ra khỏi ẩn dật để nhận chức vụ trong chính phủ; đảm nhận vị trí lãnh đạo"
+    },
+    {
+      "title": "出罪",
+      "reading": "chū zuì",
+      "subtitle": "(pháp luật) được miễn hình phạt",
+      "detail": "(pháp luật) được miễn hình phạt"
+    },
+    {
+      "title": "出让",
+      "reading": "chū ràng",
+      "subtitle": "chuyển nhượng (tài sản hoặc quyền lợi cho người khác)",
+      "detail": "chuyển nhượng (tài sản hoặc quyền lợi cho người khác)"
+    },
+    {
+      "title": "出赛",
+      "reading": "chū sài",
+      "subtitle": "thi đấu",
+      "detail": "thi đấu; tham gia (một sự kiện thể thao)"
+    },
+    {
+      "title": "函送法办",
+      "reading": "hán sòng fǎ bàn",
+      "subtitle": "đưa ra công lý",
+      "detail": "đưa ra công lý; chuyển giao cho pháp luật"
+    },
+    {
+      "title": "刀笔",
+      "reading": "dāo bǐ",
+      "subtitle": "soạn thảo văn bản hành chính hoặc tư pháp",
+      "detail": "soạn thảo văn bản hành chính hoặc tư pháp; xảo trá cãi lý"
+    },
+    {
+      "title": "分内",
+      "reading": "fèn nèi",
+      "subtitle": "trong phạm vi trách nhiệm của một người",
+      "detail": "trong phạm vi trách nhiệm của một người"
+    },
+    {
+      "title": "分则",
+      "reading": "fēn zé",
+      "subtitle": "các điều khoản cụ thể (dựa trên quy định chung)",
+      "detail": "các điều khoản cụ thể (dựa trên quy định chung)"
+    },
+    {
+      "title": "分外",
+      "reading": "fèn wài",
+      "subtitle": "cực kỳ",
+      "detail": "cực kỳ; không phải trách nhiệm hoặc công việc của mình"
+    },
+    {
+      "title": "分担",
+      "reading": "fēn dān",
+      "subtitle": "chia sẻ (gánh nặng, chi phí, trách nhiệm)",
+      "detail": "chia sẻ (gánh nặng, chi phí, trách nhiệm)"
+    },
+    {
+      "title": "分摊",
+      "reading": "fēn tān",
+      "subtitle": "chia sẻ (chi phí, trách nhiệm)",
+      "detail": "chia sẻ (chi phí, trách nhiệm); phân bổ"
+    },
+    {
+      "title": "分治",
+      "reading": "fēn zhì",
+      "subtitle": "chính phủ riêng biệt",
+      "detail": "chính phủ riêng biệt; chia cắt"
+    },
+    {
+      "title": "分争",
+      "reading": "fēn zhēng",
+      "subtitle": "tranh chấp",
+      "detail": "tranh chấp; đấu tranh giành quyền kiểm soát"
+    },
+    {
+      "title": "分管",
+      "reading": "fēn guǎn",
+      "subtitle": "phụ trách",
+      "detail": "phụ trách; chịu trách nhiệm; đoạn rẽ nhánh"
+    },
+    {
+      "title": "刑事审判庭",
+      "reading": "xíng shì shěn pàn tíng",
+      "subtitle": "tòa án hình sự",
+      "detail": "tòa án hình sự"
+    },
+    {
+      "title": "刑事法庭",
+      "reading": "xíng shì fǎ tíng",
+      "subtitle": "tòa án hình sự",
+      "detail": "tòa án hình sự"
+    },
+    {
+      "title": "刑事法院",
+      "reading": "xíng shì fǎ yuàn",
+      "subtitle": "tòa án hình sự",
+      "detail": "tòa án hình sự"
+    },
+    {
+      "title": "刑事犯罪",
+      "reading": "xíng shì fàn zuì",
+      "subtitle": "hành vi phạm tội hình sự",
+      "detail": "hành vi phạm tội hình sự"
+    },
+    {
+      "title": "刑庭",
+      "reading": "xíng tíng",
+      "subtitle": "tòa án hình sự (viết tắt của 刑事法庭 (xíng shì fǎ tíng))",
+      "detail": "tòa án hình sự (viết tắt của 刑事法庭 (xíng shì fǎ tíng))"
+    },
+    {
+      "title": "刑网",
+      "reading": "xíng wǎng",
+      "subtitle": "lưới pháp luật",
+      "detail": "lưới pháp luật; cánh tay dài của pháp luật"
+    },
+    {
+      "title": "初试",
+      "reading": "chū shì",
+      "subtitle": "kỳ thi sơ bộ",
+      "detail": "kỳ thi sơ bộ; thi đủ điều kiện; lần thử đầu tiên; kiểm tra sơ bộ"
+    },
+    {
+      "title": "判读",
+      "reading": "pàn dú",
+      "subtitle": "diễn giải (một tài liệu hình ảnh, một cuộc kiểm tra y tế, một sự kiện lịch sử, v.v.)",
+      "detail": "diễn giải (một tài liệu hình ảnh, một cuộc kiểm tra y tế, một sự kiện lịch sử, v.v.); phân tích dữ liệu (từ chip, hộp đen, v.v.)"
+    },
+    {
+      "title": "判赔",
+      "reading": "pàn péi",
+      "subtitle": "kết án (ai đó) bồi thường",
+      "detail": "kết án (ai đó) bồi thường"
+    },
+    {
+      "title": "别无长物",
+      "reading": "bié wú cháng wù",
+      "subtitle": "không sở hữu gì ngoài những thứ thiết yếu",
+      "detail": "không sở hữu gì ngoài những thứ thiết yếu; sống cuộc sống nghèo khó hoặc tằn tiện"
+    },
+    {
+      "title": "利权",
+      "reading": "lì quán",
+      "subtitle": "quyền lợi kinh tế (ví dụ: độc quyền nhà nước)",
+      "detail": "quyền lợi kinh tế (ví dụ: độc quyền nhà nước)"
+    },
+    {
+      "title": "到手",
+      "reading": "dào shǒu",
+      "subtitle": "sở hữu",
+      "detail": "sở hữu; nắm bắt được"
+    },
+    {
+      "title": "到货",
+      "reading": "dào huò",
+      "subtitle": "(đối với kiện hàng hoặc lô hàng) đã đến",
+      "detail": "(đối với kiện hàng hoặc lô hàng) đã đến"
+    },
+    {
+      "title": "制式",
+      "reading": "zhì shì",
+      "subtitle": "chuẩn hóa",
+      "detail": "chuẩn hóa; tiêu chuẩn (dịch vụ, phương pháp v.v.); quy định (trang phục v.v.); mang tính công thức; hệ thống (viễn thông v.v.); định dạng (ví dụ: hệ PAL hoặc NTSC cho tín hiệu TV)"
+    },
+    {
+      "title": "前一天",
+      "reading": "qián yī tiān",
+      "subtitle": "ngày trước đó (một sự kiện)",
+      "detail": "ngày trước đó (một sự kiện)"
+    },
+    {
+      "title": "前事",
+      "reading": "qián shì",
+      "subtitle": "sự kiện trong quá khứ",
+      "detail": "sự kiện trong quá khứ; tiền lệ; những gì đã xảy ra"
+    },
+    {
+      "title": "前提条件",
+      "reading": "qián tí tiáo jiàn",
+      "subtitle": "các điều kiện tiên quyết",
+      "detail": "các điều kiện tiên quyết"
+    },
+    {
+      "title": "前段",
+      "reading": "qián duàn",
+      "subtitle": "phần phía trước (của một vật)",
+      "detail": "phần phía trước (của một vật); phần đầu (của một sự kiện); đoạn trước"
+    },
+    {
+      "title": "前科",
+      "reading": "qián kē",
+      "subtitle": "hồ sơ tội phạm",
+      "detail": "hồ sơ tội phạm; tiền án"
+    },
+    {
+      "title": "副总理",
+      "reading": "fù zǒng lǐ",
+      "subtitle": "phó thủ tướng",
+      "detail": "phó thủ tướng; phó tổng lý; phó thủ tướng chính phủ"
+    },
+    {
+      "title": "创设",
+      "reading": "chuàng shè",
+      "subtitle": "thiết lập",
+      "detail": "thiết lập; thành lập; tạo ra (điều kiện thích hợp v.v.)"
+    },
+    {
+      "title": "刘师培",
+      "reading": "Liú Shī péi",
+      "subtitle": "Liu Shipei (1884-1919), nhà vô chính phủ và nhà hoạt động cách mạng Trung Quốc",
+      "detail": "Liu Shipei (1884-1919), nhà vô chính phủ và nhà hoạt động cách mạng Trung Quốc"
+    },
+    {
+      "title": "加委",
+      "reading": "jiā wěi",
+      "subtitle": "(cơ quan chính phủ) bổ nhiệm (người được đơn vị trực thuộc hoặc tổ chức phi chính phủ tiến",
+      "detail": "(cơ quan chính phủ) bổ nhiệm (người được đơn vị trực thuộc hoặc tổ chức phi chính phủ tiến cử)"
+    },
+    {
+      "title": "加官",
+      "reading": "jiā guān",
+      "subtitle": "được thăng chức",
+      "detail": "được thăng chức; chức vụ chính phủ bổ sung"
+    },
+    {
+      "title": "劣迹",
+      "reading": "liè jì",
+      "subtitle": "hồ sơ tồi (đặc biệt của quan chức)",
+      "detail": "hồ sơ tồi (đặc biệt của quan chức); lý lịch không tốt"
+    },
+    {
+      "title": "胜诉",
+      "reading": "shèng sù",
+      "subtitle": "thắng kiện",
+      "detail": "thắng kiện"
+    },
+    {
+      "title": "劳动合同",
+      "reading": "láo dòng hé tong",
+      "subtitle": "hợp đồng lao động",
+      "detail": "hợp đồng lao động; hợp đồng giữa người sử dụng lao động và người lao động quy định tiền lương và điều kiện"
+    },
+    {
+      "title": "劝架",
+      "reading": "quàn jià",
+      "subtitle": "hòa giải trong một cuộc cãi vã",
+      "detail": "hòa giải trong một cuộc cãi vã; can thiệp vào tranh chấp và cố gắng làm dịu tình hình"
+    },
+    {
+      "title": "勿忘国耻",
+      "reading": "wù wàng guó chǐ",
+      "subtitle": "Đừng bao giờ quên nỗi nhục quốc gia, chỉ sự kiện đường sắt Phụng Thiên ngày 18 tháng 9 năm",
+      "detail": "Đừng bao giờ quên nỗi nhục quốc gia, chỉ sự kiện đường sắt Phụng Thiên ngày 18 tháng 9 năm 1931 九一八事变 và việc Nhật Bản sáp nhập Mãn Châu sau đó"
+    },
+    {
+      "title": "包干",
+      "reading": "bāo gān",
+      "subtitle": "chịu trách nhiệm hoàn toàn về công việc",
+      "detail": "chịu trách nhiệm hoàn toàn về công việc; nhiệm vụ được giao"
+    },
+    {
+      "title": "包揽",
+      "reading": "bāo lǎn",
+      "subtitle": "độc quyền",
+      "detail": "độc quyền; đảm nhận mọi trách nhiệm; đảm đương toàn bộ công việc"
+    },
+    {
+      "title": "包揽词讼",
+      "reading": "bāo lǎn cí sòng",
+      "subtitle": "môi giới kiện tụng (thành ngữ)",
+      "detail": "môi giới kiện tụng (thành ngữ); thực hành xảo trá"
+    },
+    {
+      "title": "包裹",
+      "reading": "bāo guǒ",
+      "subtitle": "[HSK5]",
+      "detail": "[HSK5]; gói lại; băng lại; bọc; bưu kiện; kiện hàng"
+    },
+    {
+      "title": "包赔",
+      "reading": "bāo péi",
+      "subtitle": "bảo đảm bồi thường",
+      "detail": "bảo đảm bồi thường"
+    },
+    {
+      "title": "北京产权交易所",
+      "reading": "Běi jīng chǎn quán jiāo yì suǒ",
+      "subtitle": "Sở Giao dịch Quyền sở hữu Bắc Kinh, Trung Quốc (CBEX)",
+      "detail": "Sở Giao dịch Quyền sở hữu Bắc Kinh, Trung Quốc (CBEX)"
+    },
+    {
+      "title": "北洋政府",
+      "reading": "Běi yáng zhèng fǔ",
+      "subtitle": "chính phủ quân phiệt Bắc Dương ở miền Bắc Trung Quốc phát triển từ quân đội Bắc Dương triề",
+      "detail": "chính phủ quân phiệt Bắc Dương ở miền Bắc Trung Quốc phát triển từ quân đội Bắc Dương triều Thanh 北洋军阀 sau cách mạng Tân Hợi năm 1911"
+    },
+    {
+      "title": "北漂",
+      "reading": "běi piāo",
+      "subtitle": "di cư đến Bắc Kinh để tìm kiếm cơ hội việc làm tốt hơn",
+      "detail": "di cư đến Bắc Kinh để tìm kiếm cơ hội việc làm tốt hơn; lao động di cư sống và làm việc ở Bắc Kinh mà không có giấy phép cư trú"
+    },
+    {
+      "title": "区画",
+      "reading": "qū huà",
+      "subtitle": "sự phân chia hành chính (ví dụ: phân chia tỉnh thành huyện)",
+      "detail": "sự phân chia hành chính (ví dụ: phân chia tỉnh thành huyện)"
+    },
+    {
+      "title": "半自耕农",
+      "reading": "bàn zì gēng nóng",
+      "subtitle": "nông dân bán tá điền",
+      "detail": "nông dân bán tá điền; nông dân bán sở hữu"
+    },
+    {
+      "title": "南沙群岛",
+      "reading": "Nán shā Qún dǎo",
+      "subtitle": "Quần đảo Trường Sa, tranh chấp giữa Trung Quốc, Malaysia, Philippines, Đài Loan và Việt Na",
+      "detail": "Quần đảo Trường Sa, tranh chấp giữa Trung Quốc, Malaysia, Philippines, Đài Loan và Việt Nam"
+    },
+    {
+      "title": "印信",
+      "reading": "yìn xìn",
+      "subtitle": "con dấu chính thức",
+      "detail": "con dấu chính thức; con dấu có hiệu lực pháp lý"
+    },
+    {
+      "title": "印证",
+      "reading": "yìn zhèng",
+      "subtitle": "xác nhận",
+      "detail": "xác nhận; chứng thực; xác minh; bằng chứng; chứng cứ"
+    },
+    {
+      "title": "卷宗",
+      "reading": "juàn zōng",
+      "subtitle": "hồ sơ",
+      "detail": "hồ sơ; bìa tài liệu; tập hồ sơ"
+    },
+    {
+      "title": "卸责",
+      "reading": "xiè zé",
+      "subtitle": "tránh trách nhiệm",
+      "detail": "tránh trách nhiệm; đổ trách nhiệm cho người khác; (Đài) miễn trách nhiệm cho ai (ví dụ: khi nghỉ hưu)"
+    },
+    {
+      "title": "原被告",
+      "reading": "yuán bèi gào",
+      "subtitle": "nguyên đơn và bị đơn",
+      "detail": "nguyên đơn và bị đơn; bên nguyên và bên bị (luật sư)"
+    },
+    {
+      "title": "原装",
+      "reading": "yuán zhuāng",
+      "subtitle": "chính hãng",
+      "detail": "chính hãng; nguyên đai nguyên kiện (không lắp ráp và đóng gói tại địa phương)"
+    },
+    {
+      "title": "厌战",
+      "reading": "yàn zhàn",
+      "subtitle": "chán ghét chiến tranh",
+      "detail": "chán ghét chiến tranh; (nghĩa bóng) mất ý chí tiếp tục chiến đấu (trận đấu thể thao, trận chiến pháp lý, v.v.)"
+    },
+    {
+      "title": "反垄断法",
+      "reading": "fǎn lǒng duàn fǎ",
+      "subtitle": "pháp luật chống độc quyền",
+      "detail": "pháp luật chống độc quyền"
+    },
+    {
+      "title": "反政府",
+      "reading": "fǎn zhèng fǔ",
+      "subtitle": "chống chính phủ (biểu tình)",
+      "detail": "chống chính phủ (biểu tình)"
+    },
+    {
+      "title": "反渗透法",
+      "reading": "Fǎn shèn tòu fǎ",
+      "subtitle": "(Đài Loan) Luật Chống Thâm Nhập (2020), quy định ảnh hưởng của các thực thể bị coi là lực ",
+      "detail": "(Đài Loan) Luật Chống Thâm Nhập (2020), quy định ảnh hưởng của các thực thể bị coi là lực lượng thù địch nước ngoài"
+    },
+    {
+      "title": "反诉",
+      "reading": "fǎn sù",
+      "subtitle": "phản tố",
+      "detail": "phản tố; cáo buộc ngược lại (pháp luật)"
+    },
+    {
+      "title": "取保释放",
+      "reading": "qǔ bǎo shì fàng",
+      "subtitle": "được tại ngoại (pháp luật)",
+      "detail": "được tại ngoại (pháp luật)"
+    },
+    {
+      "title": "取证",
+      "reading": "qǔ zhèng",
+      "subtitle": "thu thập chứng cứ",
+      "detail": "thu thập chứng cứ"
+    },
+    {
+      "title": "受法律保护权",
+      "reading": "shòu fǎ lǜ bǎo hù quán",
+      "subtitle": "quyền được pháp luật bảo vệ (luật)",
+      "detail": "quyền được pháp luật bảo vệ (luật)"
+    },
+    {
+      "title": "受过",
+      "reading": "shòu guò",
+      "subtitle": "chịu trách nhiệm (thay cho người khác)",
+      "detail": "chịu trách nhiệm (thay cho người khác)"
+    },
+    {
+      "title": "口不择言",
+      "reading": "kǒu bù zé yán",
+      "subtitle": "nói không mạch lạc",
+      "detail": "nói không mạch lạc; lảm nhảm; nói năng không trách nhiệm"
+    },
+    {
+      "title": "口径",
+      "reading": "kǒu jìng",
+      "subtitle": "lỗ khoan",
+      "detail": "lỗ khoan; cỡ nòng; đường kính; khẩu độ; (nghĩa bóng) lập trường (về một vấn đề); phiên bản (của sự kiện); tường thuật; câu chuyện; đường lối"
+    },
+    {
+      "title": "口舌",
+      "reading": "kǒu shé",
+      "subtitle": "tranh chấp hoặc hiểu lầm do lời đồn",
+      "detail": "tranh chấp hoặc hiểu lầm do lời đồn; thuyết phục ai đó"
+    },
+    {
+      "title": "另案",
+      "reading": "lìng àn",
+      "subtitle": "vụ án khác (trong pháp luật)",
+      "detail": "vụ án khác (trong pháp luật); một vụ cần xử lý riêng"
+    },
+    {
+      "title": "台胞证",
+      "reading": "Tái bāo zhèng",
+      "subtitle": "Giấy thông hành dành cho cư dân Đài Loan",
+      "detail": "Giấy thông hành dành cho cư dân Đài Loan; Giấy phép nhập cảnh đồng bào Đài Loan; viết tắt của 台湾居民来往大陆通行证 (Tái wān Jū mín Lái wǎng Dà lù Tōng xíng zhèng)"
+    },
+    {
+      "title": "史实",
+      "reading": "shǐ shí",
+      "subtitle": "sự kiện lịch sử",
+      "detail": "sự kiện lịch sử"
+    },
+    {
+      "title": "史籍",
+      "reading": "shǐ jí",
+      "subtitle": "hồ sơ lịch sử",
+      "detail": "hồ sơ lịch sử"
+    },
+    {
+      "title": "史臣",
+      "reading": "shǐ chén",
+      "subtitle": "quan chức phụ trách hồ sơ công",
+      "detail": "quan chức phụ trách hồ sơ công"
+    },
+    {
+      "title": "司法官",
+      "reading": "sī fǎ guān",
+      "subtitle": "(Đài Loan) thẩm phán và công tố viên",
+      "detail": "(Đài Loan) thẩm phán và công tố viên"
+    },
+    {
+      "title": "司法院",
+      "reading": "Sī fǎ yuàn",
+      "subtitle": "Tư pháp viện, tòa án tối cao theo hiến pháp của Trung Hoa Dân Quốc, sau đó là Đài Loan",
+      "detail": "Tư pháp viện, tòa án tối cao theo hiến pháp của Trung Hoa Dân Quốc, sau đó là Đài Loan"
+    },
+    {
+      "title": "吃官司",
+      "reading": "chī guān sī",
+      "subtitle": "đối mặt kiện tụng",
+      "detail": "đối mặt kiện tụng; bị kiện"
+    },
+    {
+      "title": "吃皇粮",
+      "reading": "chī huáng liáng",
+      "subtitle": "nghĩa đen: ăn từ kho bạc nhà nước",
+      "detail": "nghĩa đen: ăn từ kho bạc nhà nước; làm nhân viên chính phủ; sống bằng tiền nhà nước"
+    },
+    {
+      "title": "各方",
+      "reading": "gè fāng",
+      "subtitle": "tất cả các bên (trong một tranh chấp, v.v.)",
+      "detail": "tất cả các bên (trong một tranh chấp, v.v.); mọi phía; mọi hướng"
+    },
+    {
+      "title": "合同各方",
+      "reading": "hé tong gè fāng",
+      "subtitle": "các bên trong hợp đồng (pháp luật)",
+      "detail": "các bên trong hợp đồng (pháp luật)"
+    },
+    {
+      "title": "合议庭",
+      "reading": "hé yì tíng",
+      "subtitle": "(luật) hội đồng xét xử",
+      "detail": "(luật) hội đồng xét xử; ban thẩm phán"
+    },
+    {
+      "title": "吉事",
+      "reading": "jí shì",
+      "subtitle": "sự kiện tốt lành",
+      "detail": "sự kiện tốt lành"
+    },
+    {
+      "title": "吉迪恩",
+      "reading": "Jí dí ēn",
+      "subtitle": "Gideon (tên, từ Sách Thẩm phán 6:11 trở đi)",
+      "detail": "Gideon (tên, từ Sách Thẩm phán 6:11 trở đi); cũng viết là 基甸"
+    },
+    {
+      "title": "吊卷",
+      "reading": "diào juàn",
+      "subtitle": "tra cứu hồ sơ lưu trữ",
+      "detail": "tra cứu hồ sơ lưu trữ"
+    },
+    {
+      "title": "吊扣",
+      "reading": "diào kòu",
+      "subtitle": "đình chỉ (giấy phép, v.v.)",
+      "detail": "đình chỉ (giấy phép, v.v.)"
+    },
+    {
+      "title": "名称权",
+      "reading": "míng chēng quán",
+      "subtitle": "bản quyền",
+      "detail": "bản quyền; quyền đối với thương hiệu"
+    },
+    {
+      "title": "吴仁宝",
+      "reading": "Wú Rén bǎo",
+      "subtitle": "Ngô Nhân Bảo (1928-2013), cựu bí thư ĐCSTQ của thôn Hoa Tây 华西村 (Huá xī Cūn), người chịu t",
+      "detail": "Ngô Nhân Bảo (1928-2013), cựu bí thư ĐCSTQ của thôn Hoa Tây 华西村 (Huá xī Cūn), người chịu trách nhiệm biến nơi này thành cộng đồng giàu có hiện đại"
+    },
+    {
+      "title": "吴市吹箫",
+      "reading": "wú shì chuī xiāo",
+      "subtitle": "hành khất thổi tiêu 箫 (xiāo) (một loại nhạc cụ)",
+      "detail": "hành khất thổi tiêu 箫 (xiāo) (một loại nhạc cụ); xem Ngô Tử Hư 伍子胥 (Wǔ Zǐ xū), người tị nạn nghèo từ Sở 楚 (Chǔ), từng diễn đường phố ở thành Ngô khoảng năm 520 TCN, sau trở thành chính trị gia quyền lực"
+    },
+    {
+      "title": "告状",
+      "reading": "gào zhuàng",
+      "subtitle": "mách",
+      "detail": "mách; phàn nàn (với giáo viên, cấp trên, v.v.); khởi kiện"
+    },
+    {
+      "title": "告发",
+      "reading": "gào fā",
+      "subtitle": "đệ đơn tố cáo",
+      "detail": "đệ đơn tố cáo; tố cáo (pháp luật)"
+    },
+    {
+      "title": "告诉",
+      "reading": "gào sù",
+      "subtitle": "khởi kiện",
+      "detail": "khởi kiện; nộp đơn khiếu nại"
+    },
+    {
+      "title": "和解费",
+      "reading": "hé jiě fèi",
+      "subtitle": "tiền dàn xếp (phạt hoặc trả để kết thúc tranh chấp pháp lý)",
+      "detail": "tiền dàn xếp (phạt hoặc trả để kết thúc tranh chấp pháp lý)"
+    },
+    {
+      "title": "咎由自取",
+      "reading": "jiù yóu zì qǔ",
+      "subtitle": "(thành ngữ) tự mình chuốc lấy trách nhiệm",
+      "detail": "(thành ngữ) tự mình chuốc lấy trách nhiệm; tự gây rắc rối bởi hành động của chính mình"
+    },
+    {
+      "title": "咨文",
+      "reading": "zī wén",
+      "subtitle": "công văn (giữa các cơ quan chính phủ cùng cấp)",
+      "detail": "công văn (giữa các cơ quan chính phủ cùng cấp); báo cáo của người đứng đầu chính phủ về quốc sự"
+    },
+    {
+      "title": "问罪",
+      "reading": "wèn zuì",
+      "subtitle": "lên án",
+      "detail": "lên án; kết tội; truy cứu trách nhiệm; trừng phạt"
+    },
+    {
+      "title": "问责",
+      "reading": "wèn zé",
+      "subtitle": "truy cứu trách nhiệm",
+      "detail": "truy cứu trách nhiệm; khiển trách; phê phán; quy trách nhiệm"
+    },
+    {
+      "title": "问责性",
+      "reading": "wèn zé xìng",
+      "subtitle": "trách nhiệm giải trình",
+      "detail": "trách nhiệm giải trình"
+    },
+    {
+      "title": "善后",
+      "reading": "shàn hòu",
+      "subtitle": "xử lý hậu quả (phát sinh từ một tai nạn)",
+      "detail": "xử lý hậu quả (phát sinh từ một tai nạn); sắp xếp tang lễ; bồi thường"
+    },
+    {
+      "title": "喜从天降",
+      "reading": "xǐ cóng tiān jiàng",
+      "subtitle": "niềm vui từ trên trời rơi xuống (thành ngữ)",
+      "detail": "niềm vui từ trên trời rơi xuống (thành ngữ); vui mừng trước tin tốt bất ngờ; sự kiện vui không ngờ tới"
+    },
+    {
+      "title": "喝茶",
+      "reading": "hē chá",
+      "subtitle": "uống trà",
+      "detail": "uống trà; đính hôn; có cuộc trò chuyện nghiêm túc; (ví von) làm việc với an ninh nhà nước (bị cảnh báo phải cư xử \"có trách nhiệm\")"
+    },
+    {
+      "title": "丧权辱国",
+      "reading": "sàng quán rǔ guó",
+      "subtitle": "mất quyền chủ quyền và làm nhục quốc gia (thành ngữ)",
+      "detail": "mất quyền chủ quyền và làm nhục quốc gia (thành ngữ); nhượng bộ lãnh thổ dưới điều kiện nhục nhã"
+    },
+    {
+      "title": "器件",
+      "reading": "qì jiàn",
+      "subtitle": "thiết bị",
+      "detail": "thiết bị; linh kiện"
+    },
+    {
+      "title": "噶伦",
+      "reading": "gá lún",
+      "subtitle": "quan chức chính phủ Tây Tạng",
+      "detail": "quan chức chính phủ Tây Tạng"
+    },
+    {
+      "title": "噶布伦",
+      "reading": "gá bù lún",
+      "subtitle": "quan chức chính phủ Tây Tạng",
+      "detail": "quan chức chính phủ Tây Tạng"
+    },
+    {
+      "title": "噶厦",
+      "reading": "gá xià",
+      "subtitle": "chính phủ Tây Tạng, giải tán năm 1959",
+      "detail": "chính phủ Tây Tạng, giải tán năm 1959"
+    },
+    {
+      "title": "噶隆",
+      "reading": "gá lóng",
+      "subtitle": "quan chức chính phủ Tây Tạng",
+      "detail": "quan chức chính phủ Tây Tạng; giống như 噶布伦"
+    },
+    {
+      "title": "严刑",
+      "reading": "yán xíng",
+      "subtitle": "pháp luật nghiêm khắc",
+      "detail": "pháp luật nghiêm khắc; hình phạt tàn nhẫn; thi hành luật tàn nhẫn một cách nghiêm ngặt"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "id": "pack_hospitality",
   "category": "Chuyên ngành",
-  "title": "Tiếng Trung Nhà hàng – Khách sạn – Du lịch",
-  "subtitle": "Lễ tân, đặt phòng, gọi món, chăm sóc khách hàng & hướng dẫn tour",
-  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)",
+  "title": "Tiếng Trung Nhà hàng – Khách sạn – Ẩm thực",
+  "subtitle": "Lễ tân, đặt phòng, gọi món, đặc sản Trung Hoa, pha chế & phục vụ khách hàng",
+  "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)",
   "items": [
     {
       "title": "预订",
@@ -64,6 +64,2466 @@
       "reading": "jǐngdiǎn",
       "subtitle": "Điểm tham quan",
       "detail": "下龙湾和会安古镇是越南最著名的景点。(Vịnh Hạ Long và phố cổ Hội An là các điểm tham quan nổi tiếng nhất Việt Nam.)"
+    },
+    {
+      "title": "喝茶",
+      "reading": "hē chá",
+      "subtitle": "Uống trà",
+      "detail": "Hán-Việt: HÁT TRÀ • Cấp độ: HSK1 • Ví dụ: 爸爸喜欢每天喝茶。 (Bàba xǐhuan měitiān hē chá.) — Bố thích uống trà mỗi ngày."
+    },
+    {
+      "title": "以",
+      "reading": "yǐ",
+      "subtitle": "sử dụng; bằng cách; dựa theo",
+      "detail": "Hán-Việt: DĨ • Cấp độ: HSK4 • Ví dụ: 就中国现状来说，还应该以教育为根本。 (Jiù zhōng guó xiàn zhuàng lái shuō, hái yīng gāi yǐ jiào yù wèi gēn běn.) — Về hiện trạng Trung Quốc mà nói, vẫn nên lấy giáo dục làm căn bản."
+    },
+    {
+      "title": "法",
+      "reading": "fǎ",
+      "subtitle": "pháp luật; phương pháp; cách",
+      "detail": "Hán-Việt: PHÁP • Cấp độ: HSK4"
+    },
+    {
+      "title": "一",
+      "reading": "yī",
+      "subtitle": "một; đơn; một cái (mạo từ)",
+      "detail": "Hán-Việt: NHẤT • Cấp độ: HSK1 • Ví dụ: 雾很大，四下里白茫茫的。挨了一通批。 (Wù hěn dà, sì xià lǐ bái máng máng de. āi le yí tòng pī.) — sương mù dầy đặc mịt mù khắp nơi. bị phê bình một trận."
+    },
+    {
+      "title": "一目了然",
+      "reading": "yī mù liǎo rán",
+      "subtitle": "rõ ràng ngay từ cái nhìn đầu tiên (thành ngữ)",
+      "detail": "Hán-Việt: NHẤT MỤC LIỄU NHIÊN • Cấp độ: HSK6 • Ví dụ: 标题要能简明地概括出写信的事由和写信人的态度，能使收信人对书信的内容一目了然。 (Biāo tí yào néng jiǎn míng dì gài kuò chū xiě xìn de shì yóu hé xiě xìn rén de tài dù, néng shǐ shōu xìn rén duì shū xìn de nèi róng yī mù liǎo rán.) — Tiêu đề phải có thể khái quát một cách rõ ràng chủ đề của thư và thái độ của người viết thư."
+    },
+    {
+      "title": "三明治",
+      "reading": "sān míng zhì",
+      "subtitle": "bánh sandwich (từ mượn)",
+      "detail": "Hán-Việt: TAM MINH TRỊ • Cấp độ: HSK6 • Ví dụ: 你可以帮我去商店买一个火腿三明治吗？ (Nǐ kě yǐ bāng wǒ qù shāng diàn mǎi yí gè huǒ tuǐ sān míng zhì ma?) — Bạn có thể mua cho tôi ổ bánh mì xăng uých giăm bông ở cửa hàng được không?"
+    },
+    {
+      "title": "不择手段",
+      "reading": "bù zé shǒu duàn",
+      "subtitle": "bằng mọi cách có thể; dù thủ đoạn gì; không từ thủ đoạn nào",
+      "detail": "Hán-Việt: BẤT TRẠCH THỦ ĐOẠN • Cấp độ: HSK6 • Ví dụ: 工于心计，为家族利益不择手段。 (Gōng yú xīn jì, wèi jiā zú lì yì bù zé shǒu duàn.) — Việc này chẳng lợi lộc gì mà làm hại gia đình."
+    },
+    {
+      "title": "不料",
+      "reading": "bù liào",
+      "subtitle": "một cách bất ngờ; ngạc nhiên",
+      "detail": "Hán-Việt: BẤT LIỆU • Cấp độ: HSK6 • Ví dụ: 海绵球拍今天本想出门，不料竟下起雨来。 (Hǎi mián qiú pāi jīn tiān běn xiǎng chū mén, bù liào jìng xià qǐ yǔ lái.) — vợt bóng bằng cao su xốp hôm nay vốn định đi ra ngoài, không ngờ trời lại mưa."
+    },
+    {
+      "title": "中华民族",
+      "reading": "Zhōng huá mín zú",
+      "subtitle": "dân tộc Trung Hoa; nhân dân Trung Hoa (cách gọi chung cho tất cả các nhóm dân tộc ở Trung Quốc)",
+      "detail": "Hán-Việt: TRUNG HOA DÂN TỘC • Cấp độ: HSK3 • Ví dụ: 举世无双的万里长城，是中华民族勤劳与智慧的结晶。 (Jǔ shì wú shuāng de wàn lǐ cháng chéng, shì zhōng huá mín zú qín láo yǔ zhì huì de jié jīng.) — Vạn Lý Trường Thành độc nhất vô nhị, là kết tinh của trí tuệ và sự lao động cần cù của dân tộc Trung Hoa."
+    },
+    {
+      "title": "中餐",
+      "reading": "zhōng cān",
+      "subtitle": "bữa trưa; món ăn Trung Quốc; đồ ăn Trung Quốc",
+      "detail": "Hán-Việt: TRUNG XAN • Cấp độ: HSK2 • Ví dụ: 在餐饮气氛方面，中餐热闹，西餐安静。 (Zài cān yǐn qì fēn fāng miàn, zhōng cān rè nào, xī cān ān jìng.) — Về không khí khi ăn, bữa ăn Trung Quốc náo nhiệt, phương Tây yên lặng."
+    },
+    {
+      "title": "之一",
+      "reading": "zhī yī",
+      "subtitle": "một trong (cái gì đó); một trong nhiều; một (phần ba, phần tư, phần trăm, v.v.)",
+      "detail": "Hán-Việt: CHI NHẤT • Cấp độ: HSK4 • Ví dụ: 它是我所做过的最好的作品之一，我想。 (Tā shì wǒ suǒ zuò guò de zuì hǎo de zuò pǐn zhī yī, wǒ xiǎng.) — Theo tôi đó là 1 trong các sản phẩm đẹp nhất tôi từng thiết kế."
+    },
+    {
+      "title": "之前",
+      "reading": "zhī qián",
+      "subtitle": "trước; trước khi; cách đây",
+      "detail": "Hán-Việt: CHI TIỀN • Cấp độ: HSK4 • Ví dụ: 娜塔莎，你之前告诉过我你叫这个名字？ (Nà tǎ shā, nǐ zhī qián gào sù guò wǒ nǐ jiào zhè ge míng zì?) — Natasha. Có phải lúc nãy cô đã nói cái tên đó?"
+    },
+    {
+      "title": "乘务员",
+      "reading": "chéng wù yuán",
+      "subtitle": "nhân viên phục vụ trên máy bay, tàu hỏa, thuyền, v.v.",
+      "detail": "Hán-Việt: THỪA VỤ VIÊN • Cấp độ: HSK6 • Ví dụ: 一路上乘务员对旅客照应的很好。 (Yī lù shàng chéng wù yuán duì lǚ kè zhào yìng de hěn hǎo.) — dọc đường đi, nhân viên phục vụ chăm sóc chúng tôi rất tốt."
+    },
+    {
+      "title": "井",
+      "reading": "jǐng",
+      "subtitle": "cái giếng; gọn gàng; ngăn nắp",
+      "detail": "Hán-Việt: TỈNH • Cấp độ: HSK6 • Ví dụ: 他最讨厌那种嫌贫爱富，落井下石的人。 (Tā zuì tǎo yàn nà zhǒng xián pín ài fù, luò jǐng xià shí de rén.) — anh ấy cực kỳ ghét loại người tham phú phụ bần, giậu đổ bìm leo."
+    },
+    {
+      "title": "交代",
+      "reading": "jiāo dài",
+      "subtitle": "bàn giao (nhiệm vụ cho người khác); dặn dò; bảo (ai làm gì); giải thích; báo cáo; tóm tắt",
+      "detail": "Hán-Việt: GIAO ĐẠI • Cấp độ: HSK6 • Ví dụ: 他估计半夜才能回来，交代家里给他留门。 (Tā gū jì bàn yè cái néng huí lái, jiāo dài jiā lǐ gěi tā liú mén.) — anh ấy dự tính đến nửa đêm mới về đến nhà, dặn người nhà để cửa cho anh ấy."
+    },
+    {
+      "title": "人格",
+      "reading": "rén gé",
+      "subtitle": "nhân cách; sự chính trực; phẩm giá",
+      "detail": "Hán-Việt: NHÂN CÁCH • Cấp độ: HSK6 • Ví dụ: 财富破产可以重建，人格破产难以再生。 (Cái fù pò chǎn kě yǐ chóng jiàn, rén gé pò chǎn nán yǐ zài shēng.) — Tiền tài phái sản có thể gây dựng lại, nhân cách phá sản khó có thể có lại."
+    },
+    {
+      "title": "份",
+      "reading": "fèn",
+      "subtitle": "lượng từ cho quà tặng, báo, tạp chí, giấy tờ, báo cáo, hợp đồng, v.v.",
+      "detail": "Hán-Việt: PHÂN • Cấp độ: HSK4 • Ví dụ: 他们共享一份完整的鸡和鱼的配餐餐点。 (Tā men gòng xiǎng yī fèn wán zhěng de jī hé yú de pèi cān cān diǎn.) — Họ chia sẻ một bữa ăn đầy đủ hương vị có gà và cá."
+    },
+    {
+      "title": "伯母",
+      "reading": "bó mǔ",
+      "subtitle": "vợ của anh trai của cha; thím; (cách xưng hô lịch sự với phụ nữ khoảng tuổi mẹ mình)",
+      "detail": "Hán-Việt: BÁ MẪU • Cấp độ: HSK6 • Ví dụ: 现在她又听到一个陌生的女孩喊她伯母，她似乎明白了什么。 (Xiàn zài tā yòu tīng dào yí gè mò shēng de nǚ hái hǎn tā bó mǔ, tā sì hū míng bái le shén me.) — Bây giờ chị lại nghe cô gái xa lạ gọi mình là bác gái, dường như chị đã hiểu được điều gì đó."
+    },
+    {
+      "title": "伺候",
+      "reading": "cì hou",
+      "subtitle": "phục vụ; hầu hạ",
+      "detail": "Hán-Việt: TÝ HẬU • Cấp độ: HSK6 • Ví dụ: 荒废我们的业务专心伺候你！ (Huāng fèi wǒ men de yè wù zhuān xīn cì hòu nǐ!) — Bọn tôi liều chết để cứu ông đấy nhé ông già mắc dịch."
+    },
+    {
+      "title": "作风",
+      "reading": "zuò fēng",
+      "subtitle": "phong cách; phong cách làm việc; cách thức",
+      "detail": "Hán-Việt: TÁC PHONG • Cấp độ: HSK6 • Ví dụ: 人的作风与思想感情是有连带关系的。 (Rén de zuò fēng yǔ sī xiǎng gǎn qíng shì yǒu lián dài guān xì de.) — tác phong và tư tưởng tình cảm của con người có liên quan với nhau."
+    },
+    {
+      "title": "你们",
+      "reading": "nǐ men",
+      "subtitle": "các bạn (số nhiều)",
+      "detail": "Hán-Việt: NỄ MÔN • Cấp độ: HSK1 • Ví dụ: 我保证你们中的很多人都知道这种感觉。 (Wǒ bǎo zhèng nǐ men zhōng de hěn duō rén dōu zhī dào zhè zhǒng gǎn jué.) — Tôi chắc chắn rất nhiều trong số các bạn hiểu cảm giác đó."
+    },
+    {
+      "title": "佳肴",
+      "reading": "jiā yáo",
+      "subtitle": "món ăn ngon; mỹ vị; thức ăn ngon",
+      "detail": "Hán-Việt: GIAI HÀO • Cấp độ: HSK6 • Ví dụ: 在这里你看到我和毛虫，蝗虫，蜜蜂蛹，美味佳肴一起享用美食。 (Zài zhè lǐ nǐ kàn dào wǒ hé máo chóng, huáng chóng, mì fēng yǒng, měi wèi jiā yáo yì qǐ xiǎng yòng měi shí.) — Và đây, bạn thấy tôi đang thưởng thức bữa ăn với sâu bướm, cào cào, ong, và những sơn hào hải vị."
+    },
+    {
+      "title": "依靠",
+      "reading": "yī kào",
+      "subtitle": "dựa vào cái gì đó (để hỗ trợ, v.v.); phụ thuộc vào",
+      "detail": "Hán-Việt: Y KHÁO • Cấp độ: HSK6 • Ví dụ: 这里面，“靠”就是依靠、按照的意思。 (Zhè lǐ miàn,“ kào” jiù shì yī kào, àn zhào de yì si.) — Ơ ̉ đây, chữ “kháo ” có nghĩa là dựa vào, dựa theo."
+    },
+    {
+      "title": "局限",
+      "reading": "jú xiàn",
+      "subtitle": "giới hạn; hạn chế; ràng buộc cái gì trong phạm vi nhất định",
+      "detail": "Hán-Việt: CỤC HẠN • Cấp độ: HSK6 • Ví dụ: 提倡艰苦朴素，不能只局限在生活问题上。 (Tí chàng jiān kǔ pǔ sù, bù néng zhǐ jú xiàn zài shēng huó wèn tí shàng.) — đưa ra sự gian khổ không chỉ giới hạn ở vấn đề sinh hoạt."
+    },
+    {
+      "title": "俩",
+      "reading": "liǎ",
+      "subtitle": "hai (cách nói thông tục của 两个); cả hai; một vài",
+      "detail": "Hán-Việt: LƯỠNG • Cấp độ: HSK4 • Ví dụ: 在兄弟俩停车加油时，车主逃脱后报警。 (Zài xiōng dì liǎ tíng chē jiā yóu shí, chē zhǔ táo tuō hòu bào jǐng.) — Khi hai em hắn dừng xe để đổ xăng thì chủ xe đã trốn thoát sau đó báo cảnh sát."
+    },
+    {
+      "title": "个人",
+      "reading": "gè rén",
+      "subtitle": "cá nhân; riêng tư; bản thân",
+      "detail": "Hán-Việt: CÁ NHÂN • Cấp độ: HSK5 • Ví dụ: 我就是不喜欢你和那个人经常呆在一起。 (Wǒ jiù shì bù xǐ huān nǐ hé nà ge rén jīng cháng dāi zài yì qǐ.) — tôi thật không thích bạn qua lại với anh chàng đó."
+    },
+    {
+      "title": "个别",
+      "reading": "gè bié",
+      "subtitle": "cá nhân; từng cái một; chỉ một vài; đặc biệt; hiếm",
+      "detail": "Hán-Việt: CÁ BIỆT • Cấp độ: HSK5 • Ví dụ: 这篇文章我只改动了个别词句。烈火。 (Zhè piān wén zhāng wǒ zhǐ gǎi dòng le gè bié cí jù. liè huǒ.) — bài văn này tôi chỉ sửa đổi một số câu chữ. lửa cháy hừng hực."
+    },
+    {
+      "title": "个性",
+      "reading": "gè xìng",
+      "subtitle": "cá tính; tính cách",
+      "detail": "Hán-Việt: CÁ TÍNH • Cấp độ: HSK5 • Ví dụ: 《西游记》塑造了四个个性独特的角色。 (< xī yóu jì> sù zào le sì gè gè xìng dú tè de jué sè.) — “Tây Du Ký ” xây dựng bốn nhân vật độc đáo."
+    },
+    {
+      "title": "个体",
+      "reading": "gè tǐ",
+      "subtitle": "cá nhân",
+      "detail": "Hán-Việt: CÁ THỂ • Cấp độ: HSK6 • Ví dụ: 大学毕业生做个体户一年免五项收费。 (Dà xué bì yè shēng zuò gè tǐ hù yī nián miǎn wǔ xiàng shōu fèi.) — Sinh viên tốt nghiệp đăng ký kinh doanh hộ cá thể được miễn thu phí hạng mục trong một năm."
+    },
+    {
+      "title": "借鉴",
+      "reading": "jiè jiàn",
+      "subtitle": "học hỏi từ kinh nghiệm của người khác; học từ cách người khác làm việc…",
+      "detail": "Hán-Việt: TÁ GIÁM • Cấp độ: HSK6 • Ví dụ: 我们的新艺术将借鉴无产阶级的自渎！ (Wǒ men de xīn yì shù jiāng jiè jiàn wú chǎn jiē jí de zì dú!) — Chương trình mới cho nghệ thuật là sự biểu tượng thủ dâm của giai cấp vô sản!"
+    },
+    {
+      "title": "做法",
+      "reading": "zuò fǎ",
+      "subtitle": "cách xử lý; phương pháp làm; cách làm",
+      "detail": "Hán-Việt: TỐ PHÁP • Cấp độ: HSK2 • Ví dụ: 人们对不关心群众疾苦的做法极为不满。 (Rén men duì bù guān xīn qún zhòng jí kǔ de zuò fǎ jí wéi bù mǎn.) — mọi người bất mãn với cách làm không đếm xỉa gì đến nỗi khổ của quần chúng"
+    },
+    {
+      "title": "做饭",
+      "reading": "zuò fàn",
+      "subtitle": "chuẩn bị bữa ăn; nấu ăn",
+      "detail": "Hán-Việt: TỐ PHẠN • Cấp độ: HSK2 • Ví dụ: 每逢寒食，人们即不生火做饭，只吃冷食。 (Měi féng hán shí, rén men jí bù shēng huǒ zuò fàn, zhǐ chī lěng shí.) — Hằng năm đến tiết Hàn Thực, mọi người không đốt lửa nấy cơm, chỉ ăn thức ăn nguội lạnh."
+    },
+    {
+      "title": "偷偷",
+      "reading": "tōu tōu",
+      "subtitle": "một cách lén lút; bí mật; ngấm ngầm",
+      "detail": "Hán-Việt: THÂU THÂU • Cấp độ: HSK5 • Ví dụ: 趁人不注意，他偷偷儿地溜走了。 (Chèn rén bù zhù yì, tā tōu tōu ér dì liū zǒu le.) — thừa lúc mọi người không chú ý, nó đã lén chuồn đi rồi."
+    },
+    {
+      "title": "伞",
+      "reading": "sǎn",
+      "subtitle": "cái ô; cái dù",
+      "detail": "Hán-Việt: TẢN • Cấp độ: HSK3 • Ví dụ: 然后你等待打开的冲击打开降落伞打开。 (Rán hòu nǐ děng dài dǎ kāi de chōng jī dǎ kāi jiàng luò sǎn dǎ kāi.) — Và rồi bạn chờ một cú giật mạnh khi dù của bạn mở."
+    },
+    {
+      "title": "家伙",
+      "reading": "jiā huo",
+      "subtitle": "món ăn, dụng cụ hoặc nội thất trong nhà; động vật nuôi; (thông tục) gã",
+      "detail": "Hán-Việt: GIA HỎA • Cấp độ: HSK6 • Ví dụ: 一个很棒，很乖，很帅气，很酷的家伙。 (Yí gè hěn bàng, hěn guāi, hěn shuài qì, hěn kù de jiā huo.) — Anh ta rất tuyệt vời, lịch thiệp, đẹp trai và dễ thương đến chết được. Xin lỗi cô?"
+    },
+    {
+      "title": "传单",
+      "reading": "chuán dān",
+      "subtitle": "tờ rơi; tờ quảng cáo; tờ gấp",
+      "detail": "Hán-Việt: TRUYỀN ĐƠN • Cấp độ: HSK6 • Ví dụ: 我需要一个用波兰语写传单的人。 (Wǒ xū yào yí gè yòng bō lán yǔ xiě chuán dān de rén.) — Tôi cần một người viết truyền đơn bằng tiếng Ba Lan."
+    },
+    {
+      "title": "伤脑筋",
+      "reading": "shāng nǎo jīn",
+      "subtitle": "thực sự đau đầu; cảm thấy cái gì đó thật đau đầu; vắt óc suy nghĩ",
+      "detail": "Hán-Việt: THƯƠNG NÃO CÂN • Cấp độ: HSK6 • Ví dụ: 你何苦在这些小事上伤脑筋？ (Nǐ hé kǔ zài zhè xiē xiǎo shì shàng shāng nǎo jīn?) — anh cần gì phải khổ sở vì những việc vặt ấy ？"
+    },
+    {
+      "title": "元素",
+      "reading": "yuán sù",
+      "subtitle": "thành phần cơ bản của cái gì đó; (hóa học) nguyên tố; (toán học) phần tử (thành viên của một tập hợp)",
+      "detail": "Hán-Việt: NGUYÊN TỐ • Cấp độ: HSK6 • Ví dụ: 魔术的魔术有一个特殊的元素。 (Mó shù de mó shù yǒu yí gè tè shū de yuán sù.) — Các trò mẹo ảo thuật có một yếu tố đặc biệt."
+    },
+    {
+      "title": "兄弟",
+      "reading": "xiōng dì",
+      "subtitle": "anh em; em trai; tôi (cách khiêm tốn nam giới dùng trong phát biểu công khai)",
+      "detail": "Hán-Việt: HUYNH ĐỆ • Cấp độ: HSK5 • Ví dụ: 在兄弟俩停车加油时，车主逃脱后报警。 (Zài xiōng dì liǎ tíng chē jiā yóu shí, chē zhǔ táo tuō hòu bào jǐng.) — Khi hai em hắn dừng xe để đổ xăng thì chủ xe đã trốn thoát sau đó báo cảnh sát."
+    },
+    {
+      "title": "先后",
+      "reading": "xiān hòu",
+      "subtitle": "sớm hay muộn; đầu và cuối; thứ tự ưu tiên; liên tiếp; hết cái này đến cái khác",
+      "detail": "Hán-Việt: TIÊN HẬU • Cấp độ: HSK5 • Ví dụ: 中加双方14日先后发布此访消息。 (Zhōng jiā shuāng fāng 14 rì xiān hòu fā bù cǐ fǎng xiāo xī.) — Ngày 14/9, Trung Quốc và Ca-na-đa lần lượt công bố thông tin về chuyến thăm lần này."
+    },
+    {
+      "title": "儿女",
+      "reading": "ér nǚ",
+      "subtitle": "con cái; con trai và con gái; nam thanh nữ tú (đang yêu)",
+      "detail": "Hán-Việt: NHI NỮ • Cấp độ: HSK5 • Ví dụ: 儿女都不在身边，他感到很孤独。身材魁伟。 (Ér nǚ dōu bù zài shēn biān, tā gǎn dào hěn gū dú. shēn cái kuí wěi.) — con cái không ở bên cạnh, ông ấy cảm thấy rất cô độc. dáng vẻ khôi ngô."
+    },
+    {
+      "title": "公然",
+      "reading": "gōng rán",
+      "subtitle": "một cách công khai; công khai; không che giấu",
+      "detail": "Hán-Việt: CÔNG NHIÊN • Cấp độ: HSK6 • Ví dụ: 中国海洋地质8号调查船编队的侵犯行为是公然无视世界和地区舆论谴责的行为。 (Zhōng guó hǎi yáng dì zhì 8 hào diào chá chuán biān duì de qīn fàn xíng wéi shì gōng rán wú shì shì jiè hé dì qū yú lùn qiǎn zé de xíng wéi.) — Vi phạm của nhóm tàu khảo sát Hải Dương 8 là ngang ngược, bất chấp dư luận khu vực và thế giới lên án."
+    },
+    {
+      "title": "其余",
+      "reading": "qí yú",
+      "subtitle": "phần còn lại; những cái khác; còn lại",
+      "detail": "Hán-Việt: KỲ DƯ • Cấp độ: HSK5 • Ví dụ: 这个班只有三个男学生，其余都是那学生。 (Zhè ge bān zhǐ yǒu sān gè nán xué shēng, qí yú dōu shì nà xué shēng.) — Lớp này chỉ có 3 học sinh nam, số còn lại đều là học sinh nữ."
+    },
+    {
+      "title": "再",
+      "reading": "zài",
+      "subtitle": "lại; một lần nữa; tái-; lần thứ hai; cái khác; rồi sau đó (sau việc gì đó, và chỉ sau đó)",
+      "detail": "Hán-Việt: TÁI • Cấp độ: HSK2 • Ví dụ: 先这么试一下看，再做决定。什么地方？ (Xiān zhè me shì yī xià kàn, zài zuò jué dìng. shén me dì fāng?) — trước hết phải làm thử như vầy xem rồi hãy quyết định. nơi nào"
+    },
+    {
+      "title": "冰",
+      "reading": "bīng",
+      "subtitle": "băng; làm lạnh cái gì đó; (vật thể hoặc chất) cảm thấy lạnh",
+      "detail": "Hán-Việt: BĂNG • Cấp độ: HSK4 • Ví dụ: 这就是我们降落在南极洲的罗斯陆缘冰。 (Zhè jiù shì wǒ men jiàng luò zài nán jí zhōu de luó sī lù yuán bīng.) — Đây là chúng tôi hạ cánh ở Ross Ice Shelf ở Châu Nam Cực."
+    },
+    {
+      "title": "分为",
+      "reading": "fēn wéi",
+      "subtitle": "chia thành (các phần); phân chia",
+      "detail": "Hán-Việt: PHÂN VI • Cấp độ: HSK4 • Ví dụ: 我们曾经认为宇宙的理论可以分为两部分。 (Wǒ men céng jīng rèn wéi yǔ zhòu de lǐ lùn kě yǐ fēn wéi liǎng bù fèn.) — Chúng ta từng nghĩ rằng lý thuyết của vũ trụ có thế được chia thành 2 phần."
+    },
+    {
+      "title": "剪子",
+      "reading": "jiǎn zi",
+      "subtitle": "cái kéo; kéo; dụng cụ cắt",
+      "detail": "Hán-Việt: TIỄN TỬ • Cấp độ: HSK5"
+    },
+    {
+      "title": "力争",
+      "reading": "lì zhēng",
+      "subtitle": "làm việc chăm chỉ để; làm mọi cách; cạnh tranh mạnh mẽ",
+      "detail": "Hán-Việt: LỰC TRANH • Cấp độ: HSK6 • Ví dụ: 许多国家尽他们最大的努力争办奥运会。 (Xǔ duō guó jiā jǐn tā men zuì dà de nǔ lì zhēng bàn ào yùn huì.) — Nhiều quốc gia cố gắng nỗ lực lớn nhất để tranh cử tổ chức thế vận hội."
+    },
+    {
+      "title": "勉强",
+      "reading": "miǎn qiǎng",
+      "subtitle": "làm một cách khó khăn; ép buộc ai đó làm gì; miễn cưỡng",
+      "detail": "Hán-Việt: MIỄN CƯỜNG • Cấp độ: HSK6 • Ví dụ: 他拗不过老大娘，只好勉强收下了礼物。 (Tā niù bù guò lǎo dà niáng, zhǐ hǎo miǎn qiǎng shōu xià le lǐ wù.) — anh ấy không lay chuyển được bà cụ, đành miễn cưỡng cầm lấy quà biếu."
+    },
+    {
+      "title": "动",
+      "reading": "dòng",
+      "subtitle": "(cái gì đó) di chuyển; bắt đầu chuyển động; dịch chuyển",
+      "detail": "Hán-Việt: ĐỘNG • Cấp độ: HSK1 • Ví dụ: 坚决反对任何形式的“台独”分裂活动。 (Jiān jué fǎn duì rèn hé xíng shì de“ tái dú” fēn liè huó dòng.) — kiên quyết phản đối hoạt động chia rẽ “Đài Loan độc lập ” dưới mọi hình thức."
+    },
+    {
+      "title": "勺",
+      "reading": "sháo",
+      "subtitle": "cái thìa; cái muôi; viết tắt của 公勺 (gōng sháo), xentilit (đơn vị thể tích)",
+      "detail": "Hán-Việt: CHƯỚC • Cấp độ: HSK6 • Ví dụ: 不过你要是想借勺糖，我可是乐意之极！ (Bù guò nǐ yào shì xiǎng jiè sháo táng, wǒ kě shì lè yì zhī jí!) — Nhưng nếu ông cần vay một cốc đường, tôi sẽ rất vui được giúp đỡ."
+    },
+    {
+      "title": "勺子",
+      "reading": "sháo zi",
+      "subtitle": "cái muỗng; cái vá",
+      "detail": "Hán-Việt: CHƯỚC TỬ • Cấp độ: HSK5 • Ví dụ: 这点不容置疑，但勺子总会碰锅沿。 (Zhè diǎn bù róng zhì yí, dàn sháo zi zǒng huì pèng guō yán.) — Không được nghi ngờ điều này, nhưng cái muỗng luôn luôn chạm vào mép nồi."
+    },
+    {
+      "title": "包子",
+      "reading": "bāo zi",
+      "subtitle": "bánh bao (bánh hấp có nhân)",
+      "detail": "Hán-Việt: BAO TỬ • Cấp độ: HSK5 • Ví dụ: 比如：这件衣服真土，他真是个土包子！ (Bǐ rú: zhè jiàn yī fú zhēn tǔ, tā zhēn shì gè tǔ bāo zi!) — Ví dụ: Cái áo này thật quê mùa, anh ấy đúng là người không sành điệu!"
+    },
+    {
+      "title": "汇报",
+      "reading": "huì bào",
+      "subtitle": "báo cáo; trình bày; thu thập thông tin và báo cáo lại",
+      "detail": "Hán-Việt: HỐI BÁO • Cấp độ: HSK6 • Ví dụ: 财政部部长受政府总理委托向国会汇报工作。 (Cái zhèng bù bù zhǎng shòu zhèng fǔ zǒng lǐ wěi tuō xiàng guó huì huì bào gōng zuò.) — Bộ trưởng Bộ Tài chính thừa ủy quyền Thủ tướng Chính phủ, thay mặt Chính phủ, báo cáo Quốc hội khi có yêu cầu."
+    },
+    {
+      "title": "匹",
+      "reading": "pǐ",
+      "subtitle": "lượng từ cho ngựa, la, v.v.; cách phát âm ở Đài Loan: pī; người bình thường",
+      "detail": "Hán-Việt: THẤT • Cấp độ: HSK5 • Ví dụ: 我看见这匹马带着一束马，把雪拖走了。 (Wǒ kàn jiàn zhè pǐ mǎ dài zhe yī shù mǎ, bǎ xuě tuō zǒu le.) — Tôi thấy một con ngựa đeo yên cương, kéo tuyết đi."
+    },
+    {
+      "title": "区分",
+      "reading": "qū fēn",
+      "subtitle": "phân biệt; vạch ra sự khác nhau; chia thành các loại",
+      "detail": "Hán-Việt: KHU PHÂN • Cấp độ: HSK6 • Ví dụ: 小王和老王之间没有一个确定的区分点。 (Xiǎo wáng hé lǎo wáng zhī jiān méi yǒu yí gè què dìng de qū fēn diǎn.) — Giữa Tiểu Vương và Lão Vương không có phân giới xác định nào cả."
+    },
+    {
+      "title": "千方百计",
+      "reading": "qiān fāng bǎi jì",
+      "subtitle": "nghĩa đen: nghìn cách, trăm kế (thành ngữ); bằng mọi phương tiện có thể",
+      "detail": "Hán-Việt: THIÊN PHƯƠNG BÁCH KẾ • Cấp độ: HSK6 • Ví dụ: 我要遇事善于冷静思考、千方百计争取成功的人”。 (Wǒ yào yù shì shàn yú lěng jìng sī kǎo, qiān fāng bǎi jì zhēng qǔ chéng gōng de rén”.) — Thầy muốn người khi gặp thì chuyện bình tĩnh suy nghĩ, tìm đủ mọi cách để giành lấy thành công ”."
+    },
+    {
+      "title": "半途而废",
+      "reading": "bàn tú ér fèi",
+      "subtitle": "bỏ dở giữa chừng (thành ngữ); để cái gì đó không hoàn thành",
+      "detail": "Hán-Việt: BÁN ĐỒ NHI PHẾ • Cấp độ: HSK6 • Ví dụ: 不管困难多大，他们也不会半途而废。 (Bù guǎn kùn nán duō dà, tā men yě bú huì bàn tú ér fèi.) — Cho dù khó khăn cỡ nào họ cũng không bỏ dở nửa chừng."
+    },
+    {
+      "title": "叉",
+      "reading": "chā",
+      "subtitle": "cái nĩa; cái chĩa; ngạnh",
+      "detail": "Hán-Việt: XOA • Cấp độ: HSK5 • Ví dụ: 机遇和挑战交叉并具有互相转化性质。 (Jī yù hé tiǎo zhàn jiāo chā bìng jù yǒu hù xiāng zhuǎn huà xìng zhì.) — Thách thức và cơ hội luôn đan xen và có tính chuyển hóa lẫn nhau."
+    },
+    {
+      "title": "反动",
+      "reading": "fǎn dòng",
+      "subtitle": "phản động; phản cách mạng",
+      "detail": "Hán-Việt: PHẢN ĐỘNG • Cấp độ: HSK6 • Ví dụ: 反动统治集团内部勾心斗角，四分五裂。 (Fǎn dòng tǒng zhì jí tuán nèi bù gōu xīn dòu jiǎo, sì fēn wǔ liè.) — Nội bộ tập đoàn thống trị phản động đang đấu đá nhau, chia năm xẻ bảy."
+    },
+    {
+      "title": "叔叔",
+      "reading": "shū shu",
+      "subtitle": "em trai của bố; chú; cách đọc tại Đài Loan: shú shu",
+      "detail": "Hán-Việt: THÚC THÚC • Cấp độ: HSK3 • Ví dụ: 叔叔：好的。哥哥、嫂子，你们放心吧。 (Shū shū: hǎo dī. gē gē, sǎo zi, nǐ men fàng xīn ba.) — Chú: Dạ. Anh, chị dâu, hai người yên tâm."
+    },
+    {
+      "title": "口味",
+      "reading": "kǒu wèi",
+      "subtitle": "sở thích của một người; khẩu vị (trong ăn uống); hương vị",
+      "detail": "Hán-Việt: KHẨU VỊ • Cấp độ: HSK5 • Ví dụ: 南甜北咸反映环境对饮食口味的影响。 (Nán tián běi xián fǎn yìng huán jìng duì yǐn shí kǒu wèi de yǐng xiǎng.) — Nam ngọt Bắc mặn phản ánh ảnh hưởng của hoàn cảnh đến khẩu vị ăn uống."
+    },
+    {
+      "title": "口气",
+      "reading": "kǒu qì",
+      "subtitle": "tông giọng; cách nói; kiểu biểu đạt",
+      "detail": "Hán-Việt: KHẨU KHÍ • Cấp độ: HSK6 • Ví dụ: 他说话的口气咄咄逼人，令人十分难堪。 (Tā shuō huà de kǒu qì duō duō bī rén, lìng rén shí fēn nán kān.) — giọng nói hăm doạ của hắn, khiến mọi người vô cùng khó chịu."
+    },
+    {
+      "title": "口袋",
+      "reading": "kǒu dài",
+      "subtitle": "túi; cái bao; cái bị",
+      "detail": "Hán-Việt: KHẨU ĐẠI • Cấp độ: HSK4 • Ví dụ: 他在口袋里摸了半天，摸出一张纸条来。 (Tā zài kǒu dài lǐ mō le bàn tiān, mō chū yī zhāng zhǐ tiáo lái.) — anh ấy lần mãi trong túi áo, tìm ra được một mẫu giấy."
+    },
+    {
+      "title": "只得",
+      "reading": "zhǐ dé",
+      "subtitle": "không có cách nào khác ngoài; đành phải",
+      "detail": "Hán-Việt: CHỈ ĐẮC • Cấp độ: HSK6 • Ví dụ: 因为道路封闭，公共汽车只得绕道而行。 (Yīn wèi dào lù fēng bì, gōng gòng qì chē zhǐ dé rào dào ér xíng.) — Do đường bị đóng nên các phương tiện giao thông phải đi vòng."
+    },
+    {
+      "title": "只有",
+      "reading": "zhǐ yǒu",
+      "subtitle": "chỉ có ...; (dùng cùng với 才 (cái)) chỉ nếu một ... (thì mới có thể ...) (Ví dụ: 只有通过治疗才能痊愈 (zhǐ yǒu tōng guò…",
+      "detail": "Hán-Việt: CHỈ HỮU • Cấp độ: HSK3 • Ví dụ: 只有傻子... 才为死人的荣誉吵架。 (Zhǐ yǒu shǎ zi... cái wèi sǐ rén de róng yù chǎo jià.) — Chỉ là 1... cuộc tranh cãi nhảm nhỉ về danh dự 1 người đã chết."
+    },
+    {
+      "title": "各位",
+      "reading": "gè wèi",
+      "subtitle": "mọi người; tất cả (khách, đồng nghiệp, v.v.); các bạn",
+      "detail": "Hán-Việt: CÁC VỊ • Cấp độ: HSK3 • Ví dụ: 陪审团各位能看清我伸出多少根手指吗？ (Péi shěn tuán gè wèi néng kàn qīng wǒ shēn chū duō shǎo gēn shǒu zhǐ ma?) — Phản đối bị bác bỏ. Mọi người trong bồi thẩm đoàn thấy tôi đưa ra bao nhiêu ngón chứ?"
+    },
+    {
+      "title": "各地",
+      "reading": "gè dì",
+      "subtitle": "ở khắp mọi nơi (của một quốc gia); các vùng khác nhau",
+      "detail": "Hán-Việt: CÁC ĐỊA • Cấp độ: HSK3 • Ví dụ: 她有来自全国各地甚至世界各地的思想。 (Tā yǒu lái zì quán guó gè dì shèn zhì shì jiè gè dì de sī xiǎng.) — Nó còn có tư tưởng của mọi nơi trong nước thậm chí mọi nơi khắp thế giới."
+    },
+    {
+      "title": "各种",
+      "reading": "gè zhǒng",
+      "subtitle": "mỗi loại; mọi loại; các loại khác nhau",
+      "detail": "Hán-Việt: CÁC CHỦNG • Cấp độ: HSK3 • Ví dụ: 大家都知道你的各种电器都有瓦特对吧？ (Dà jiā dōu zhī dào nǐ de gè zhǒng diàn qì dōu yǒu wǎ tè duì ba?) — Mọi người biết rằng mọi dụng cụ khác nhau đều có công suất, đúng không nào?"
+    },
+    {
+      "title": "吉利",
+      "reading": "jí lì",
+      "subtitle": "cát tường; may mắn; thuận lợi",
+      "detail": "Hán-Việt: CÁT LỢI • Cấp độ: HSK6 • Ví dụ: 奶奶：对对对，这大过年的多不吉利啊！ (Nǎi nǎi: duì duì duì, zhè dà guò nián de duō bù jí lì a!) — Bà nội: Đúng, đúng, năm mới không có may mắn đâu!"
+    },
+    {
+      "title": "吧",
+      "reading": "bā",
+      "subtitle": "quán bar (từ mượn) (phục vụ đồ uống, hoặc cung cấp truy cập Internet, v.v.); hút (thuốc lá, tẩu thuốc, v.v.)…",
+      "detail": "Hán-Việt: VÀ • Cấp độ: HSK2 • Ví dụ: 酒吧街的夜生活相当有趣并且丰富多彩。 (Jiǔ bā jiē de yè shēng huó xiāng dāng yǒu qù bìng qiě fēng fù duō cǎi.) — Sinh hoạt về đêm của đường quán rượu khá thú vị và phong phú nhiều màu sắc."
+    },
+    {
+      "title": "味儿",
+      "reading": "wèi r",
+      "subtitle": "hương vị",
+      "detail": "Hán-Việt: VỊ NHI • Cấp độ: HSK4 • Ví dụ: 嗨，多好呀，一股香甜香甜的奶油味儿。 (Hāi, duō hǎo ya, yī gǔ xiāng tián xiāng tián de nǎi yóu wèi ér.) — Hi Hi, được quá, một mùi sữa thơm ngon thơm ngọt."
+    },
+    {
+      "title": "味道",
+      "reading": "wèi dao",
+      "subtitle": "hương vị; mùi vị; (nghĩa bóng) cảm giác (về...); cảm nhận (về...); nét (của...); (nghĩa bóng) hứng thú; thú vị",
+      "detail": "Hán-Việt: VỊ ĐẠO • Cấp độ: HSK4 • Ví dụ: 吃的时候感觉味道有点怪，有点哈喇味。 (Chī de shí hòu gǎn jué wèi dào yǒu diǎn guài, yǒu diǎn hā lǎ wèi.) — Khi ăn, thịt có mùi lạ, mùi thịt kém tươi."
+    },
+    {
+      "title": "和",
+      "reading": "hé",
+      "subtitle": "(nối hai danh từ) và; cùng với; với (cách đọc ở Đài Loan hàn); (toán học) tổng; làm hoà",
+      "detail": "Hán-Việt: HÒA • Cấp độ: HSK1 • Ví dụ: 我就是不喜欢你和那个人经常呆在一起。 (Wǒ jiù shì bù xǐ huān nǐ hé nà ge rén jīng cháng dāi zài yì qǐ.) — tôi thật không thích bạn qua lại với anh chàng đó."
+    },
+    {
+      "title": "咖啡",
+      "reading": "kā fēi",
+      "subtitle": "cà phê (từ mượn)",
+      "detail": "Hán-Việt: GIÀ PHÊ • Cấp độ: HSK2 • Ví dụ: 看咖啡桌-它长在高度和宽度的10座。 (Kàn kā fēi zhuō- tā zhǎng zài gāo dù hé kuān dù de 10 zuò.) — Hãy nhìn cái bàn uống nước - nó tăng về chiều cao và bề rộng để thành cái ghế cho 10 người."
+    },
+    {
+      "title": "咸",
+      "reading": "xián",
+      "subtitle": "được ướp muối; mặn; keo kiệt",
+      "detail": "Hán-Việt: HÀM • Cấp độ: HSK4 • Ví dụ: 咸鸭蛋最好吃的不是蛋白，是它的蛋黄。 (Xián yā dàn zuì hǎo chī de bú shì dàn bái, shì tā de dàn huáng.) — Cái ngon của trứng vịt muối không phải là lòng trắng trứng, mà là lòng đỏ của trứng."
+    },
+    {
+      "title": "品质",
+      "reading": "pǐn zhì",
+      "subtitle": "tính cách; chất lượng vốn có (của một người); chất lượng (của sản phẩm hoặc dịch vụ, hoặc như trong \"chất lượn…",
+      "detail": "Hán-Việt: PHẨM CHẤT • Cấp độ: HSK6 • Ví dụ: 但是,国内企业则难以满足产品质量标准。 (Dàn shì, guó nèi qǐ yè zé nán yǐ mǎn zú chǎn pǐn zhì liàng biāo zhǔn.) — Tuy nhiên, các doanh nghiệp nội địa lại rất khó đáp ứng được các tiêu chuẩn, quy chuẩn chất lượng sản phẩm."
+    },
+    {
+      "title": "哪",
+      "reading": "nǎ",
+      "subtitle": "như thế nào; cái nào",
+      "detail": "Hán-Việt: NÁ • Cấp độ: HSK1 • Ví dụ: 接下来会发生什么？我们从那里去哪里？ (Jiē xià lái huì fā shēng shén me? wǒ men cóng nà lǐ qù nǎ lǐ?) — Vì thế cái gì kế tiếp đây? Chúng ta sẽ đi đến đâu từ đây?"
+    },
+    {
+      "title": "哪些",
+      "reading": "nǎ xiē",
+      "subtitle": "những cái nào?; ai?; gì?",
+      "detail": "Hán-Việt: NÁ TA • Cấp độ: HSK1 • Ví dụ: 你有没有决定这个学期要修哪些课程？ (Nǐ yǒu méi yǒu jué dìng zhè ge xué qī yào xiū nǎ xiē kè chéng?) — Học kỳ này, bạn đã định học môn gì chưa?"
+    },
+    {
+      "title": "单位",
+      "reading": "dān wèi",
+      "subtitle": "đơn vị (đo lường); đơn vị (nhóm người); đơn vị công tác (nơi làm việc, đặc biệt ở Trung Quốc trước cải cách ki…",
+      "detail": "Hán-Việt: ĐƠN VỊ • Cấp độ: HSK5 • Ví dụ: 他们自称是当地生产效益最好的单位。 (Tā men zì chēng shì dāng dì shēng chǎn xiào yì zuì hǎo de dān wèi.) — họ lên tiếng là đơn vị có thành quả sản xuất tốt nhất ở đây."
+    },
+    {
+      "title": "嘴巴",
+      "reading": "zuǐ ba",
+      "subtitle": "miệng (LT:张 (zhāng)); cái tát (LT:个 (gè))",
+      "detail": "Hán-Việt: CHỦY BA • Cấp độ: HSK4 • Ví dụ: 我记得，我叫他去，是因为他嘴巴不干净。 (Wǒ jì de, wǒ jiào tā qù, shì yīn wèi tā zuǐ bā bù gàn jìng.) — Theo tôi nhớ, đó là bởi vì lão có một cái miệng láo xược."
+    },
+    {
+      "title": "在",
+      "reading": "zài",
+      "subtitle": "tồn tại; còn sống; (ai đó hoặc cái gì đó) ở (vị trí); (dùng trước động từ để chỉ hành động đang diễn ra)",
+      "detail": "Hán-Việt: TẠI • Cấp độ: HSK1 • Ví dụ: 还有，在这他妈的破箱子里我还能干嘛？ (Hái yǒu, zài zhè tā mā de pò xiāng zi lǐ wǒ hái néng gàn ma?) — Bên cạnh đó, có chuyện gì để làm trong cái hộp lìn này?"
+    },
+    {
+      "title": "型",
+      "reading": "xíng",
+      "subtitle": "khuôn; loại; phong cách",
+      "detail": "Hán-Việt: HÌNH • Cấp độ: HSK4 • Ví dụ: 于是我回家了，我做了这顶帽子的原型。 (Yú shì wǒ huí jiā le, wǒ zuò le zhè dǐng mào zi de yuán xíng.) — Và nên, tôi về nhà, chế tạo ra mô hình của chiếc mũ này đây."
+    },
+    {
+      "title": "型号",
+      "reading": "xíng hào",
+      "subtitle": "mẫu (phiên bản cụ thể của một sản phẩm sản xuất); loại (quy cách sản phẩm về màu sắc, kích thước v.v.)",
+      "detail": "Hán-Việt: HÌNH HÀO • Cấp độ: HSK4 • Ví dụ: 历史的丰碑这种型号的战斗机已经退役了。 (Lì shǐ de fēng bēi zhè zhǒng xíng hào de zhàn dòu jī yǐ jīng tuì yì le.) — tấm bia lịch sử to lớn máy bay chiến đấu loại này đã không sử dụng từ lâu rồi."
+    },
+    {
+      "title": "野",
+      "reading": "yě",
+      "subtitle": "cánh đồng; trống trải; không gian mở",
+      "detail": "Hán-Việt: DÃ • Cấp độ: HSK6 • Ví dụ: 整个田野、山庄都笼罩在夕照的红光中。 (Zhěng gè tián yě, shān zhuāng dōu lǒng zhào zài xī zhào de hóng guāng zhōng.) — Cả sơn trang, thôn dã đều chìm trong bóng chiều tà."
+    },
+    {
+      "title": "坚固",
+      "reading": "jiān gù",
+      "subtitle": "vững chắc; một cách vững chắc; cứng",
+      "detail": "Hán-Việt: KIÊN CỐ • Cấp độ: HSK6 • Ví dụ: 洪水再大也冲不垮坚固的堤坝。 (Hóng shuǐ zài dà yě chōng bù kuǎ jiān gù de dī bà.) — nước lũ có to hơn nữa cũng không làm vỡ đê được."
+    },
+    {
+      "title": "报",
+      "reading": "bào",
+      "subtitle": "thông báo; thông tin; báo cáo",
+      "detail": "Hán-Việt: BÁO • Cấp độ: HSK3 • Ví dụ: c)公司组管理及调度业务之综合报告。 (C) gōng sī zǔ guǎn理 jí diào度 yè wù zhī zōng hé bào gào.) — c) Báo cáo tổng hợp công tác quản lý, điều hành của nhóm công ty."
+    },
+    {
+      "title": "报到",
+      "reading": "bào dào",
+      "subtitle": "báo cáo có mặt; đăng ký; điểm danh",
+      "detail": "Hán-Việt: BÁO ĐÁO • Cấp độ: HSK6 • Ví dụ: 与会报到者将取得会议进行表决之议题之表决卡。 (Yù huì bào dào zhě jiāng qǔ dé huì yì jìn行 biǎo jué zhī yì tí zhī biǎo jué kǎ.) — Người đăng ký dự họp sẽ được cấp thẻ biểu quyết tương ứng với số vấn đề cần biểu quyết trong chương trình họp;"
+    },
+    {
+      "title": "报告",
+      "reading": "bào gào",
+      "subtitle": "thông báo; báo cáo; cho biết",
+      "detail": "Hán-Việt: BÁO CÁO • Cấp độ: HSK5 • Ví dụ: c)公司组管理及调度业务之综合报告。 (C) gōng sī zǔ guǎn理 jí diào度 yè wù zhī zōng hé bào gào.) — c) Báo cáo tổng hợp công tác quản lý, điều hành của nhóm công ty."
+    },
+    {
+      "title": "报销",
+      "reading": "bào xiāo",
+      "subtitle": "nộp báo cáo chi tiêu; xin hoàn tiền; ghi sổ xoá sổ",
+      "detail": "Hán-Việt: BÁO TIÊU • Cấp độ: HSK6 • Ví dụ: 这就意味着，家庭宠物看病可由商业保险报销。 (Zhè jiù yì wèi zhe, jiā tíng chǒng wù kàn bìng kě yóu shāng yè bǎo xiǎn bào xiāo.) — Điều đó có nghĩa là thú cưng của các gia đình khám bệnh có thể do bảo hiểm thương mại thanh toán."
+    },
+    {
+      "title": "块",
+      "reading": "kuài",
+      "subtitle": "cục; tảng; miếng; lượng từ cho miếng vải, bánh, xà phòng, v.v.…",
+      "detail": "Hán-Việt: KHỐI • Cấp độ: HSK1 • Ví dụ: 水果商：那……七块钱一斤吧。怎么样？ (Shuǐ guǒ shāng: nà…… qī kuài qián yī jīn ba. zěn me yàng?) — Người bán trái cây: Thế ..7 đồng 1 cân vậy. Thế nào?"
+    },
+    {
+      "title": "压榨",
+      "reading": "yā zhà",
+      "subtitle": "ép; vắt; chiết xuất nước, dầu v.v. bằng cách vắt",
+      "detail": "Hán-Việt: ÁP TRÁ • Cấp độ: HSK6 • Ví dụ: 用甘蔗制糖，一般分压榨和煎熬两个步骤。 (Yòng gān zhè zhì táng, yì bān fēn yā zhà hé jiān áo liǎng gè bù zhòu.) — dùng mía làm đường, nói chung chia làm hai bước ép mía và nấu mật"
+    },
+    {
+      "title": "外向",
+      "reading": "wài xiàng",
+      "subtitle": "hướng ngoại (tính cách); (kinh tế, v.v.) định hướng xuất khẩu",
+      "detail": "Hán-Việt: NGOẠI HƯỚNG • Cấp độ: HSK6 • Ví dụ: 这么外向的人，也许你的行李箱也装满了书。 (Zhè me wài xiàng de rén, yě xǔ nǐ de xíng lǐ xiāng yě zhuāng mǎn le shū.) — Những người hướng ngoại, có lẽ hành lý của bạn cũng đầy sách."
+    },
+    {
+      "title": "外地",
+      "reading": "wài dì",
+      "subtitle": "các khu vực trong nước khác với nơi một người đang ở",
+      "detail": "Hán-Việt: NGOẠI ĐỊA • Cấp độ: HSK2 • Ví dụ: 尽管在外地工作，但他们一直心系家乡。 (Jǐn guǎn zài wài dì gōng zuò, dàn tā men yì zhí xīn xì jiā xiāng.) — Dù làm ăn xa nhưng họ vẫn luôn hướng về quê hương."
+    },
+    {
+      "title": "外卖",
+      "reading": "wài mài",
+      "subtitle": "(của nhà hàng) cung cấp bữa ăn mang về hoặc giao hàng tận nhà; kinh doanh đồ ăn mang về; bữa ăn mang về",
+      "detail": "Hán-Việt: NGOẠI MẠI • Cấp độ: HSK2 • Ví dụ: 当场记者问父亲如何庆祝，他答道：“今晚全家吃外卖中餐。 (Dāng chǎng jì zhě wèn fù qīn rú hé qìng zhù, tā dá dào:“ jīn wǎn quán jiā chī wài mài zhōng cān.) — Lúc ấy phóng viên phỏng vấn hai vị phụ huynh sẽ ăn mừng thế nào, ông bố nói: “Đêm nay cả nhà sẽ đi ăn quán thức ăn nhanh Trung Quốc."
+    },
+    {
+      "title": "梦见",
+      "reading": "mèng jiàn",
+      "subtitle": "mơ thấy (cái gì hoặc ai đó); thấy trong mơ",
+      "detail": "Hán-Việt: MỘNG KIẾN • Cấp độ: HSK4 • Ví dụ: 又发恶梦了，今次又梦见什么了？ (Yòu fā è mèng le, jīn cì yòu mèng jiàn shén me le?) — Lại một cơn ác mộng khác! Lần này cậu đã mơ những gì nữa?"
+    },
+    {
+      "title": "大人",
+      "reading": "dà ren",
+      "subtitle": "người lớn; trưởng thành; cách xưng hô tôn trọng với cấp trên",
+      "detail": "Hán-Việt: ĐẠI NHÂN • Cấp độ: HSK2 • Ví dụ: 这孩子学习很自觉，从不要大人来督促。 (Zhè hái zi xué xí hěn zì jué, cóng bù yào dà rén lái dū cù.) — Đứa bé này học hành tự giác, trước giờ không cần người lớn đôn đốc."
+    },
+    {
+      "title": "大力",
+      "reading": "dà lì",
+      "subtitle": "một cách mạnh mẽ; dữ dội",
+      "detail": "Hán-Việt: ĐẠI LỰC • Cấp độ: HSK6 • Ví dụ: 当前大力发掘海洋、森林经济和旅游潜力。 (Dāng qián dà lì fā jué hǎi yáng, sēn lín jīng jì hé lǚ yóu qián lì.) — Trước mắt sẽ đẩy mạnh khai thác tiềm năng về kinh tế biển, rừng và du lịch."
+    },
+    {
+      "title": "大哥",
+      "reading": "dà gē",
+      "subtitle": "anh trai cả; đại ca (cách xưng hô lịch sự với người đàn ông cùng tuổi); trưởng nhóm; sếp",
+      "detail": "Hán-Việt: ĐẠI CA • Cấp độ: HSK4 • Ví dụ: 那么你大哥刘备是怎样带你和张飞的呢？ (Nà me nǐ dà gē liú bèi shì zěn yàng dài nǐ hé zhāng fēi de ne?) — Đại ca Lưu Bị của huynh đã làm gì cho huynh và Trương Phi?"
+    },
+    {
+      "title": "大姐",
+      "reading": "dà jiě",
+      "subtitle": "chị gái; chị lớn; chị (cũng là cách xưng hô lịch sự cho cô gái hoặc phụ nữ lớn tuổi hơn một chút so với người…",
+      "detail": "Hán-Việt: ĐẠI THƯ • Cấp độ: HSK4 • Ví dụ: 因为大姐姐总是支持他们的小妹妹。 (Yīn wèi dà jiě jiě zǒng shì zhī chí tā men de xiǎo mèi mèi.) — Bởi vì những người chị luôn có nhiệm vụ phải hỗ trợ em mình"
+    },
+    {
+      "title": "大妈",
+      "reading": "dà mā",
+      "subtitle": "vợ của anh trai bố; thím (cách gọi thân mật cho phụ nữ lớn tuổi)",
+      "detail": "Hán-Việt: ĐẠI MA • Cấp độ: HSK4 • Ví dụ: 屎一把、尿一把，大妈才把你拉扯大。 (Shǐ yī bǎ, niào yī bǎ, dà mā cái bǎ nǐ lā chě dà.) — hết ị lại tè, mẹ vất vả lắm mới nuôi dưỡng mày khôn lớn."
+    },
+    {
+      "title": "大厦",
+      "reading": "dà shà",
+      "subtitle": "(dùng trong tên các tòa nhà lớn như 百老汇大厦 Broadway Mansions (ở Thượng Hải) hoặc 帝国大厦 Empire State Building, v.…",
+      "detail": "Hán-Việt: ĐẠI HẠ • Cấp độ: HSK6 • Ví dụ: 站在这里抬头看，这座大厦显得特别高。 (Zhàn zài zhè lǐ tái tóu kàn, zhè zuò dà shà xiǎn de tè bié gāo.) — Đứng ở đây ngước đầu nhìn, tòa lầu này hiện ra rất cao."
+    },
+    {
+      "title": "大方",
+      "reading": "dà fang",
+      "subtitle": "hào phóng; rộng lượng; phong cách",
+      "detail": "Hán-Việt: ĐẠI PHƯƠNG • Cấp độ: HSK5 • Ví dụ: 她的衣服式样简单，却不失端庄大方。 (Tā de yī fú shì yàng jiǎn dān, què bù shī duān zhuāng dà fāng.) — Kiểu dáng trang phục của cô ấy đơn giản, nhưng cực kỳ trang nhã."
+    },
+    {
+      "title": "大爷",
+      "reading": "dà ye",
+      "subtitle": "(thông tục) anh trai của cha; bác; cách gọi tôn trọng cho người đàn ông lớn tuổi",
+      "detail": "Hán-Việt: ĐẠI GIA • Cấp độ: HSK4 • Ví dụ: 此人行迹诡秘，定非善类。老大爷。 (Cǐ rén xíng jì guǐ mì, dìng fēi shàn lèi. lǎo dà yé.) — người này hành động mờ ám, nhất định không phải là người lương thiện. cụ già."
+    },
+    {
+      "title": "大肆",
+      "reading": "dà sì",
+      "subtitle": "một cách tùy tiện; không kiềm chế (của kẻ địch hoặc kẻ xấu); không kiểm soát",
+      "detail": "Hán-Việt: ĐẠI TỨ • Cấp độ: HSK6 • Ví dụ: 他借题发挥，发表了长篇演说大肆渲染此事。 (Tā jiè tí fā huī, fā biǎo le cháng piān yǎn shuō dà sì xuàn rǎn cǐ shì.) — Bà là một chuyên gia về tham nhũng, và đã nói rộng rãi và viết rộng rãi về chủ đề này."
+    },
+    {
+      "title": "大臣",
+      "reading": "dà chén",
+      "subtitle": "đại thần (trong chế độ quân chủ); bộ trưởng nội các",
+      "detail": "Hán-Việt: ĐẠI THẦN • Cấp độ: HSK6 • Ví dụ: 因此他便问朝中大臣，这究竟是为什么。 (Yīn cǐ tā biàn wèn cháo zhōng dà chén, zhè jiū jìng shì wèi shén me.) — Thế là ông bèn hỏi các đại thần trong triều xem lý do tại sao."
+    },
+    {
+      "title": "夹子",
+      "reading": "jiā zi",
+      "subtitle": "cái kẹp; kẹp; cặp",
+      "detail": "Hán-Việt: GIÁP TỬ • Cấp độ: HSK5 • Ví dụ: 我爱她因为她从不用各种洗浴液不穿带夹子的文胸。 (Wǒ ài tā yīn wèi tā cóng bù yòng gè zhǒng xǐ yù yè bù chuān dài jiā zi de wén xiōng.) — tôi thích cô ta bởi vì cô ta không thoa lên người đủ thứ mỹ phẩm và không mặc áo ngực cài móc"
+    },
+    {
+      "title": "夹杂",
+      "reading": "jiā zá",
+      "subtitle": "trộn lẫn (các chất khác biệt); hòa lẫn; một sự pha trộn",
+      "detail": "Hán-Việt: GIÁP TẠP • Cấp độ: HSK6 • Ví dụ: 不要在你的智慧中夹杂傲慢。 (Bú yào zài nǐ de zhì huì zhōng jiā zá ào màn.) — Đừng để cho ngạo mạn chen lẫn vào trong trí tuệ của bạn."
+    },
+    {
+      "title": "奶茶",
+      "reading": "nǎi chá",
+      "subtitle": "trà sữa",
+      "detail": "Hán-Việt: NÃI TRÀ • Cấp độ: HSK3"
+    },
+    {
+      "title": "她们",
+      "reading": "tā men",
+      "subtitle": "họ; các cô ấy (nữ)",
+      "detail": "Hán-Việt: THA MÔN • Cấp độ: HSK1 • Ví dụ: 那你至少能告诉我她们要把我送哪儿吗？ (Nà nǐ zhì shǎo néng gào sù wǒ tā men yào bǎ wǒ sòng nǎ ér ma?) — Ít nhất anh hãy nói cho tôi biết họ sẽ đưa tôi đi đâu"
+    },
+    {
+      "title": "好不容易",
+      "reading": "hǎo bù róng yì",
+      "subtitle": "một cách rất khó khăn; rất khó khăn",
+      "detail": "Hán-Việt: HẢO BẤT DUNG DỊ • Cấp độ: HSK6 • Ví dụ: 挣脱魔掌、她好不容易挣脱了他的纠缠。 (Zhèng tuō mó zhǎng, tā hǎo bù róng yì zhèng tuō le tā de jiū chán.) — Vùng ra khỏi bàn tay quỷ dữ, cô ấy cũng khó thoát sự quấy nhiễu của hắn."
+    },
+    {
+      "title": "好容易",
+      "reading": "hǎo róng yì",
+      "subtitle": "(cách dùng thành ngữ) rất khó khăn; gặp khó khăn (thuyết phục ai đó, từ bỏ điều gì đó, v.v.)…",
+      "detail": "Hán-Việt: HẢO DUNG DỊ • Cấp độ: HSK6 • Ví dụ: 跑遍了全城，好容易才买到这本书。 (Pǎo biàn le quán chéng, hǎo róng yì cái mǎi dào zhè běn shū.) — đi khắp thành phố, khó khăn lắm mới mua được quyển sách này."
+    },
+    {
+      "title": "如何",
+      "reading": "rú hé",
+      "subtitle": "như thế nào; cách gì; cái gì",
+      "detail": "Hán-Việt: NHƯ HÀ • Cấp độ: HSK5 • Ví dụ: 这就是我们通常如何照亮我们的办公室。 (Zhè jiù shì wǒ men tōng cháng rú hé zhào liàng wǒ men de bàn gōng shì.) — Chúng ta thường thắp sáng văn phòng như thế này."
+    },
+    {
+      "title": "娇气",
+      "reading": "jiāo qì",
+      "subtitle": "mỏng manh; khó tính; kén cá chọn canh",
+      "detail": "Hán-Việt: KIỀU KHÍ • Cấp độ: HSK6"
+    },
+    {
+      "title": "子女",
+      "reading": "zǐ nǚ",
+      "subtitle": "con cái; con trai và con gái",
+      "detail": "Hán-Việt: TỬ NỮ • Cấp độ: HSK3 • Ví dụ: 老人没有子女，病中全靠街坊尽心扶持。 (Lǎo rén méi yǒu zǐ nǚ, bìng zhōng quán kào jiē fāng jìn xīn fú chí.) — người già không con cái đều nhờ vào sự giúp đỡ tận tình của dân phố."
+    },
+    {
+      "title": "字母",
+      "reading": "zì mǔ",
+      "subtitle": "chữ cái (của bảng chữ cái)",
+      "detail": "Hán-Việt: TỰ MẪU • Cấp độ: HSK6 • Ví dụ: 他有键和字母， 还有什么你想要什么？ (Tā yǒu jiàn hé zì mǔ, hái yǒu shén me nǐ xiǎng yào shén me?) — Anh ấy có chìa khóa và lá thư, ông còn muốn gì nữa?"
+    },
+    {
+      "title": "季",
+      "reading": "jì",
+      "subtitle": "mùa; tháng cuối của một mùa; người thứ tư hoặc trẻ nhất trong số các anh em",
+      "detail": "Hán-Việt: QUÝ • Cấp độ: HSK4 • Ví dụ: 四季如春的昆明，气候温和，风景宜人。 (Sì jì rú chūn de kūn míng, qì hòu wēn hé, fēng jǐng yí rén.) — Côn Minh bốn mùa đều như mùa xuân, thời tiết ôn hoà, cảnh đẹp mê hồn."
+    },
+    {
+      "title": "守",
+      "reading": "shǒu",
+      "subtitle": "canh gác; phòng thủ; theo dõi",
+      "detail": "Hán-Việt: THỦ • Cấp độ: HSK4 • Ví dụ: 守法是每一个公民应尽的最基本的义务。 (Shǒu fǎ shì měi yí gè gōng mín yīng jǐn de zuì jī běn de yì wù.) — tuân thủ pháp luật là nghĩa vụ cơ bản nhất của mỗi công dân."
+    },
+    {
+      "title": "定期",
+      "reading": "dìng qī",
+      "subtitle": "vào các ngày cố định; định kỳ; theo định kỳ",
+      "detail": "Hán-Việt: ĐỊNH KỲ • Cấp độ: HSK6 • Ví dụ: 2.董事会可召开定期或不定期会议。 (2. dǒng shì huì kě zhào kāi dìng qī huò不 dìng qī huì yì.) — 2. Hội đồng quản trị có thể họp định kỳ hoặc bất thường."
+    },
+    {
+      "title": "宣传",
+      "reading": "xuān chuán",
+      "subtitle": "truyền bá; quảng cáo; tuyên truyền",
+      "detail": "Hán-Việt: TUYÊN TRUYỀN • Cấp độ: HSK5 • Ví dụ: 本版诗文，照片均由运动会宣传组供稿。 (Běn bǎn shī wén, zhào piān jūn yóu yùn dòng huì xuān chuán zǔ gōng gǎo.) — bản in thơ, ảnh đều do tổ tuyên truyền hội thể thao đưa bản thảo."
+    },
+    {
+      "title": "宰",
+      "reading": "zǎi",
+      "subtitle": "mổ; làm thịt; giết (động vật,...); (thông tục) chặt chém; lừa bịp; nói thách; (hình thức kết hợp) cai trị…",
+      "detail": "Hán-Việt: TỂ • Cấp độ: HSK6 • Ví dụ: 春秋时，晏婴在齐国历任三朝的宰相。 (Chūn qiū shí, yàn yīng zài qí guó lì rèn sān cháo de zǎi xiàng.) — Thời Xuân Thu, A ́ n Anh làm tể tướng qua ba triều đại nước Tề."
+    },
+    {
+      "title": "寸",
+      "reading": "cùn",
+      "subtitle": "một đơn vị đo chiều dài; inch; ngón cái",
+      "detail": "Hán-Việt: THỐN • Cấp độ: HSK5 • Ví dụ: 尺寸太大了。 您要设定最大值吗 ？ (Chǐ cùn tài dà le. nín yào shè dìng zuì dà zhí ma?) — Kích cỡ quá lớn. Đặt giá trị kích cỡ tối đa?"
+    },
+    {
+      "title": "封闭",
+      "reading": "fēng bì",
+      "subtitle": "đóng kín; niêm phong; đóng cửa (địa điểm bất hợp pháp); khép kín (tức là cách ly khỏi thông tin bên ngoài)",
+      "detail": "Hán-Việt: PHONG BẾ • Cấp độ: HSK6 • Ví dụ: 因为道路封闭，公共汽车只得绕道而行。 (Yīn wèi dào lù fēng bì, gōng gòng qì chē zhǐ dé rào dào ér xíng.) — Do đường bị đóng nên các phương tiện giao thông phải đi vòng."
+    },
+    {
+      "title": "专利",
+      "reading": "zhuān lì",
+      "subtitle": "bằng sáng chế; điều gì đó một nhóm người nhất định được hưởng (hoặc sở hữu, v.v.) một cách độc quyền…",
+      "detail": "Hán-Việt: CHUYÊN LỢI • Cấp độ: HSK6 • Ví dụ: 革新创新指数中的研发投资、专利数量不多。 (Gé xīn chuàng xīn zhǐ shù zhōng de yán fā tóu zī, zhuān lì shù liàng bù duō.) — Chỉ số đổi mới sáng tạo bao gồm các khoản đầu tư cho nghiên cứu phát triển (R&D), số lượng các bằng sáng chế được cấp chưa nhiều."
+    },
+    {
+      "title": "对外",
+      "reading": "duì wài",
+      "subtitle": "bên ngoài; nước ngoài; liên quan đến (các vấn đề) bên ngoài hoặc nước ngoài",
+      "detail": "Hán-Việt: ĐỐI NGOẠI • Cấp độ: HSK6 • Ví dụ: 对外工作得到重视并取得许多重要之成果。 (Duì wài gōng zuò dé dào zhòng shì bìng qǔ dé xǔ duō zhòng yào zhī chéng guǒ.) — Công tác đối ngoại được chú trọng và đạt nhiều kết quả quan trọng."
+    },
+    {
+      "title": "对于",
+      "reading": "duì yú",
+      "subtitle": "về; liên quan đến (cái gì đó); đối với",
+      "detail": "Hán-Việt: ĐỐI Ư • Cấp độ: HSK5 • Ví dụ: 对于一半的观众来说，这样做是科学的。 (Duì yú yí bàn de guān zhòng lái shuō, zhè yàng zuò shì kē xué de.) — Và tôi đã từng như thế đối với một nửa khán giả là những nhà khoa học"
+    },
+    {
+      "title": "就是说",
+      "reading": "jiù shì shuō",
+      "subtitle": "nói cách khác; tức là",
+      "detail": "Hán-Việt: TỰU THỊ THUYẾT • Cấp độ: HSK6 • Ví dụ: 最有力的说服条件，就是说话人的品德。 (Zuì yǒu lì de shuō fú tiáo jiàn, jiù shì shuō huà rén de pǐn dé.) — Điều kiện có sức thuyết phục nhất, đó là phẩm đức của người nói."
+    },
+    {
+      "title": "居然",
+      "reading": "jū rán",
+      "subtitle": "một cách bất ngờ; ngạc nhiên; đi xa đến mức",
+      "detail": "Hán-Việt: CƯ NHIÊN • Cấp độ: HSK5 • Ví dụ: 这么重的担子，他居然挑着走了十公里。 (Zhè me zhòng de dàn zi, tā jū rán tiāo zhe zǒu le shí gōng lǐ.) — Một gánh nặng như thế, không ngờ anh ấy gánh đi được 10 km."
+    },
+    {
+      "title": "左",
+      "reading": "zuǒ",
+      "subtitle": "trái; cánh tả (chính trị); đông",
+      "detail": "Hán-Việt: TẢ • Cấp độ: HSK1 • Ví dụ: 12 个小时左右，我们在另一个国家。 (12 gè xiǎo shí zuǒ yòu, wǒ men zài lìng yí gè guó jiā.) — Khoảng 12 giờ nữa chúng ta sẽ ở một nước khác."
+    },
+    {
+      "title": "巧",
+      "reading": "qiǎo",
+      "subtitle": "một cách tình cờ; trùng hợp; đúng lúc",
+      "detail": "Hán-Việt: XẢO • Cấp độ: HSK3 • Ví dụ: 着落。左胳膊上带着红箍儿。巧取豪夺。 (Zhuó luò. zuǒ gē bó shàng dài zhe hóng gū er. qiǎo qǔ háo duó.) — nơi ngụ lại. trên cánh tay trái đeo băng đỏ. lừa dối cưỡng đoạt của cải, quyền lợi"
+    },
+    {
+      "title": "差距",
+      "reading": "chā jù",
+      "subtitle": "chênh lệch; khoảng cách",
+      "detail": "Hán-Việt: SAI CỰ • Cấp độ: HSK6 • Ví dụ: 因此，我们要缩小差距，防止掉队”。 (Yīn cǐ, wǒ men yào suō xiǎo chā jù, fáng zhǐ diào duì”.) — \"Do đó điều quan trọng là chúng ta cũng cần thu hẹp khoảng cách này để không bị bỏ lại phía sau \"\".\""
+    },
+    {
+      "title": "帅哥",
+      "reading": "shuài gē",
+      "subtitle": "chàng trai đẹp; sát gái; đẹp trai (cách xưng hô)",
+      "detail": "Hán-Việt: SOÁI CA • Cấp độ: HSK4 • Ví dụ: 那么，刚才和你谈话的帅哥是什么人？ (Nà me, gāng cái hé nǐ tán huà de shuài gē shì shén me rén?) — Vậy, những anh chàng đẹp mã cô nói chuyện cùng là ai thế?"
+    },
+    {
+      "title": "师傅",
+      "reading": "shī fu",
+      "subtitle": "bậc thầy; công nhân lành nghề; cách xưng hô tôn trọng cho đàn ông lớn tuổi",
+      "detail": "Hán-Việt: SƯ PHÓ • Cấp độ: HSK4 • Ví dụ: 师傅见他有出息，愿意特别拉扯他一把。 (Shī fù jiàn tā yǒu chū xī, yuàn yì tè bié lā chě tā yī bǎ.) — sư phụ thấy anh ấy có triển vọng, nên đã đặc biệt nâng đỡ anh ta."
+    },
+    {
+      "title": "带有",
+      "reading": "dài yǒu",
+      "subtitle": "có như một đặc điểm hoặc tính chất; có một yếu tố của (tự tin, ngọt ngào, ác ý, v.v.)…",
+      "detail": "Hán-Việt: ĐÁI HỮU • Cấp độ: HSK5 • Ví dụ: 他的每篇作品都带有鲜明的时代印记。 (Tā de měi piān zuò pǐn dōu dài yǒu xiān míng de shí dài yìn jì.) — mỗi tác phẩm của anh ấy đều mang dấu ấn thời đại rõ nét."
+    },
+    {
+      "title": "常年",
+      "reading": "cháng nián",
+      "subtitle": "quanh năm; trong nhiều năm; liên tục qua các năm",
+      "detail": "Hán-Việt: THƯỜNG NIÊN • Cấp độ: HSK6 • Ví dụ: 解放军战士常年守卫在祖国的海防前哨。 (Jiě fàng jūn zhàn shì cháng nián shǒu wèi zài zǔ guó de hǎi fáng qián shào.) — các chiến sĩ giải phóng quân quanh năm trấn giữ nơi tiền tiêu bờ biển của tổ quốc."
+    },
+    {
+      "title": "平原",
+      "reading": "píng yuán",
+      "subtitle": "cánh đồng; đồng bằng",
+      "detail": "Hán-Việt: BÌNH NGUYÊN • Cấp độ: HSK6 • Ví dụ: 海水上升摧残九龙江平原的村庄和庄稼。 (Hǎi shuǐ shàng shēng cuī cán jiǔ lóng jiāng píng yuán de cūn zhuāng hé zhuāng jià.) — Nước biển dâng tàn phá làng mạc và mùa màng vùng đồng bằng sông Cửu Long."
+    },
+    {
+      "title": "底下",
+      "reading": "dǐ xia",
+      "subtitle": "vị trí bên dưới cái gì; sau đó",
+      "detail": "Hán-Việt: ĐỂ HẠ • Cấp độ: HSK3 • Ví dụ: 大面儿上搞得很干净，柜子底下还有尘土。 (Dà miàn er shàng gǎo dé hěn gān jìng, guì zi dǐ xià hái yǒu chén tǔ.) — bề mặt rất sạch sẽ nhưng dưới tủ thì vẫn còn bụi"
+    },
+    {
+      "title": "店",
+      "reading": "diàn",
+      "subtitle": "quán trọ; khách sạn kiểu cũ (LT:家 (jiā)); (hình thức kết hợp) cửa hàng; tiệm",
+      "detail": "Hán-Việt: ĐIẾM • Cấp độ: HSK2 • Ví dụ: 像你在你的牢房里经营一家理发店一样。 (Xiàng nǐ zài nǐ de láo fáng lǐ jīng yíng yī jiā lǐ fà diàn yī yàng.) — Cũng có những cách làm ra tiền hơi bất hợp pháp, như là việc bạn mở một tiệm hớt tóc ở ngoài phòng giam."
+    },
+    {
+      "title": "厨师",
+      "reading": "chú shī",
+      "subtitle": "đầu bếp",
+      "detail": "Hán-Việt: TRÙ SƯ • Cấp độ: HSK6 • Ví dụ: 每个家庭都有一个厨师，通常是妈妈。 (Měi gè jiā tíng dōu yǒu yí gè chú shī, tōng cháng shì mā mā.) — Mỗi gia đình đều có đầu bếp riêng, thường người mẹ."
+    },
+    {
+      "title": "广告",
+      "reading": "guǎng gào",
+      "subtitle": "quảng cáo; mục quảng cáo",
+      "detail": "Hán-Việt: QUẢNG CÁO • Cấp độ: HSK4 • Ví dụ: 广告越来越多了，电视台就是想多赚钱。 (Guǎng gào yuè lái yuè duō le, diàn shì tái jiù shì xiǎng duō zhuàn qián.) — Quảng cáo ngày càng nhiều, đài truyền hình luôn muốn kiếm nhiều tiền mà."
+    },
+    {
+      "title": "弊端",
+      "reading": "bì duān",
+      "subtitle": "vấn đề hệ thống (đôi khi chỉ các hành vi tham nhũng)",
+      "detail": "Hán-Việt: TỆ ĐOAN • Cấp độ: HSK6 • Ví dụ: 这个弊端可以通过提高组相联路数来改善。 (Zhè ge bì duān kě yǐ tōng guò tí gāo zǔ xiāng lián lù shù lái gǎi shàn.) — Điều này có thể gây ra sự nhầm lẫn về mức độ liên kết giữa các khu vực của nó."
+    },
+    {
+      "title": "后代",
+      "reading": "hòu dài",
+      "subtitle": "hậu duệ; con cháu; đời sau; các thời đại sau; các thế hệ sau",
+      "detail": "Hán-Việt: HẬU ĐẠI • Cấp độ: HSK6 • Ví dụ: 这些远古的事，大都是后代人们的推测。 (Zhè xiē yuǎn gǔ de shì, dà dū shì hòu dài rén men de tuī cè.) — những việc xa xưa đó, phần lớn do người đời sau suy đoán ra."
+    },
+    {
+      "title": "彻底",
+      "reading": "chè dǐ",
+      "subtitle": "triệt để; một cách triệt để; hoàn toàn",
+      "detail": "Hán-Việt: TRIỆT ĐỂ • Cấp độ: HSK5 • Ví dụ: 两年之内这条马路的面貌就会彻底改变。 (Liǎng nián zhī nèi zhè tiáo mǎ lù de miàn mào jiù huì chè dǐ gǎi biàn.) — Diện mạo con đường này đã thay đổi triệt để trong vòng hai năm."
+    },
+    {
+      "title": "心态",
+      "reading": "xīn tài",
+      "subtitle": "thái độ (của tâm); trạng thái tâm lý; cách suy nghĩ",
+      "detail": "Hán-Việt: TÂM THÁI • Cấp độ: HSK6 • Ví dụ: 用白描的手法折射不同人物的不同心态。 (Yòng bái miáo de shǒu fǎ zhé shè bù tóng rén wù de bù tóng xīn tài.) — dùng cách viết mộc mạc để thể hiện tâm trạng không giống nhau của những nhân vật khác nhau."
+    },
+    {
+      "title": "怎么",
+      "reading": "zěn me",
+      "subtitle": "như thế nào?; cái gì?; tại sao?",
+      "detail": "Hán-Việt: CHẨM MA • Cấp độ: HSK1 • Ví dụ: 下一步怎么个稿法儿，至今还没准谱儿。 (Xià yī bù zěn me gè gǎo fǎ ér, zhì jīn hái méi zhǔn pǔ ér.) — giai đoạn sau làm như thế nào, đến giờ vẫn chưa có gì chắc chắn."
+    },
+    {
+      "title": "急忙",
+      "reading": "jí máng",
+      "subtitle": "một cách vội vàng",
+      "detail": "Hán-Việt: CẤP MANG • Cấp độ: HSK5 • Ví dụ: 早晨街上尽是些急急忙忙赶着上班的人。 (Zǎo chén jiē shàng jìn shì xiē jí jí máng máng gǎn zhe shàng bān de rén.) — sáng sớm, trên đường toàn là những người vội vã cho kịp giờ làm."
+    },
+    {
+      "title": "急躁",
+      "reading": "jí zào",
+      "subtitle": "cáu kỉnh; dễ cáu; nóng nảy",
+      "detail": "Hán-Việt: CẤP TÁO • Cấp độ: HSK6 • Ví dụ: 别急躁，大家商量好再动手。扩大生产。 (Bié jí zào, dà jiā shāng liáng hǎo zài dòng shǒu. kuò dà shēng chǎn.) — đừng hấp tấp, mọi người bàn bạc xong hãy làm. mở rộng sản xuất."
+    },
+    {
+      "title": "性",
+      "reading": "xìng",
+      "subtitle": "bản chất; tính cách; đặc tính",
+      "detail": "Hán-Việt: TÍNH • Cấp độ: HSK3 • Ví dụ: 学习要有长性、有耐心，不能一暴十寒。 (Xué xí yào yǒu cháng xìng, yǒu nài xīn, bù néng yī pù shí hán.) — học hành phải nhẫn nại, kiên trì, không thể học buổi đực buổi cái."
+    },
+    {
+      "title": "恩人",
+      "reading": "ēn rén",
+      "subtitle": "ân nhân; một người đã giúp đỡ ai đó một cách đáng kể",
+      "detail": "Hán-Việt: ÂN NHÂN • Cấp độ: HSK6 • Ví dụ: 这里有几个人敢说自己杀过异鬼和瑟恩人？ (Zhè lǐ yǒu jǐ gè rén gǎn shuō zì jǐ shā guò yì guǐ hé sè ēn rén?) — Bao nhiêu huynh đệ có thể xưng là đã giết 1 Bóng Trắng và 1 tên Thenn?"
+    },
+    {
+      "title": "恼火",
+      "reading": "nǎo huǒ",
+      "subtitle": "bực bội; cáu kỉnh; khó chịu",
+      "detail": "Hán-Việt: NÃO HỎA • Cấp độ: HSK6 • Ví dụ: 他对这次事故大为恼火。 (Tā duì zhè cì shì gù dà wèi nǎo huǒ.) — anh ấy rất tức giận vì tai nạn này."
+    },
+    {
+      "title": "想方设法",
+      "reading": "xiǎng fāng shè fǎ",
+      "subtitle": "nghĩ ra mọi phương pháp có thể (thành ngữ); nghĩ cách; tìm mọi cách thử cái này cái kia",
+      "detail": "Hán-Việt: TƯỞNG PHƯƠNG THIẾT PHÁP • Cấp độ: HSK6 • Ví dụ: 他想方设法托亲戚出面购买土地。 (Tā xiǎng fāng shè fǎ tuō qīn qī chū miàn gòu mǎi tǔ dì.) — Không chịu bó tay, anh tìm cách “lách luật ” bằng cách mua thêm đất rồi nhờ anh em, bà con họ hàng đứng tên giùm."
+    },
+    {
+      "title": "想法",
+      "reading": "xiǎng fǎ",
+      "subtitle": "cách nghĩ; ý kiến; quan niệm; nghĩ cách (làm gì đó)",
+      "detail": "Hán-Việt: TƯỞNG PHÁP • Cấp độ: HSK2 • Ví dụ: 因为医生最初的想法是他妻子的手机响。 (Yīn wèi yī shēng zuì chū de xiǎng fǎ shì tā qī zǐ de shǒu jī xiǎng.) — Bởi vì nên nhớ là ý tưởng đầu tiên của tiến sỹ Soljacic là về máy di động của vợ ông ta kêu bíp bíp."
+    },
+    {
+      "title": "愉快",
+      "reading": "yú kuài",
+      "subtitle": "vui tươi; một cách vui vẻ; vui thích",
+      "detail": "Hán-Việt: DU KHOÁI • Cấp độ: HSK4 • Ví dụ: 罗森的方法就不会令人愉快了，相信我！ (Luó sēn de fāng fǎ jiù bú huì lìng rén yú kuài le, xiāng xìn wǒ!) — Phương pháp của Rosen sẽ ít dễ chịu hơn nhiều, tin tôi đi!"
+    },
+    {
+      "title": "爱不释手",
+      "reading": "ài bù shì shǒu",
+      "subtitle": "(thành ngữ) thích đến mức không muốn đặt xuống; thấy cái gì đó hoàn toàn không thể cưỡng lại",
+      "detail": "Hán-Việt: ÁI BẤT THÍCH THỦ • Cấp độ: HSK6 • Ví dụ: 一个郑国人将盒子拿在手里看了半天，爱不释手，终于出高价将楚人的盒子买了下来。 (Yí gè zhèng guó rén jiāng hé zi ná zài shǒu lǐ kàn le bàn tiān, ài bù shì shǒu, zhōng yú chū gāo jià jiāng chǔ rén de hé zi mǎi le xià lái.) — Một người nước Trịnh cầm cái hộp xem tới xem lui hồi lâu, không nỡ rời tay, cuối cùng trả giá cao mua cái hộp của người nước Sở."
+    },
+    {
+      "title": "态度",
+      "reading": "tài du",
+      "subtitle": "cách thức; tác phong; thái độ",
+      "detail": "Hán-Việt: THÁI ĐỘ • Cấp độ: HSK4 • Ví dụ: 她在生活中保持了平和远视的乐观态度。 (Tā zài shēng huó zhōng bǎo chí le píng hé yuǎn shì de lè guān tài dù.) — trong cuộc sống cô ấy luôn giữ thái độ lạc quan và niềm tin vào sự ôn hoà."
+    },
+    {
+      "title": "应聘",
+      "reading": "yìng pìn",
+      "subtitle": "chấp nhận lời mời làm việc; ứng tuyển vào vị trí đã quảng cáo",
+      "detail": "Hán-Việt: ỨNG SÍNH • Cấp độ: HSK5 • Ví dụ: 于是，第二天男人去应聘，结果被顺利录取。 (Yú shì, dì èr tiān nán rén qù yìng pìn, jié guǒ bèi shùn lì lù qǔ.) — Vì thế, hôm sau chàng trai đi nộp đơn, kết quả được tuyển."
+    },
+    {
+      "title": "成熟",
+      "reading": "chéng shú",
+      "subtitle": "trưởng thành; chín; trưởng thành; làm cho chín; cách phát âm ở Đài Loan chéng shóu",
+      "detail": "Hán-Việt: THÀNH THỤC • Cấp độ: HSK4 • Ví dụ: 未来“成熟期”的关键词是提质升级。 (Wèi lái“ chéng shú qī” de guān jiàn cí shì tí zhì shēng jí.) — \"Cụm từ then chốt của \"\"thời kỳ chín muồi\"\" trong tương lai là nâng cao chất lượng và nâng cấp.\""
+    },
+    {
+      "title": "所谓",
+      "reading": "suǒ wèi",
+      "subtitle": "cái gọi là; điều được gọi là",
+      "detail": "Hán-Việt: SỞ VỊ • Cấp độ: HSK5 • Ví dụ: 我会把它与所谓的宇宙常数联系起来。 (Wǒ huì bǎ tā yǔ suǒ wèi de yǔ zhòu cháng shù lián xì qǐ lái.) — Và tôi sẽ liên tưởng sự mơ hồ đó với sự bất biến của vũ trụ học"
+    },
+    {
+      "title": "扇子",
+      "reading": "shàn zi",
+      "subtitle": "cái quạt",
+      "detail": "Hán-Việt: PHIẾN TỬ • Cấp độ: HSK5 • Ví dụ: 自19世纪起，章山扇子就闻名国内外。 (Zì 19 shì jì qǐ, zhāng shān shàn zi jiù wén míng guó nèi wài.) — Ngay từ thế kỷ 19, quạt Chàng Sơn đã nổi tiếng trong và ngoài nước."
+    },
+    {
+      "title": "手",
+      "reading": "shǒu",
+      "subtitle": "tay; (trang trọng) cầm; người làm các công việc nhất định",
+      "detail": "Hán-Việt: THỦ • Cấp độ: HSK1 • Ví dụ: 如今添了个助手，你可以稍微轻省点儿。 (Rú jīn tiān le gè zhù shǒu, nǐ kě yǐ shāo wēi qīng shěng diǎn ér.) — giờ đây có thêm một người trợ giúp, anh có thể thoải mái một chút."
+    },
+    {
+      "title": "手段",
+      "reading": "shǒu duàn",
+      "subtitle": "phương pháp; cách thức; phương tiện (làm gì đó); kỹ năng; khả năng; mánh khoé; thủ đoạn",
+      "detail": "Hán-Việt: THỦ ĐOẠN • Cấp độ: HSK5 • Ví dụ: 手段驱逐舰并不像我想象的那样疯狂。 (Shǒu duàn qū zhú jiàn bìng bù xiàng wǒ xiǎng xiàng de nà yàng fēng kuáng.) — Nghĩa là Shredder có thể không điên như là em tưởng."
+    },
+    {
+      "title": "才",
+      "reading": "cái",
+      "subtitle": "khả năng; tài năng; người thuộc một kiểu nào đó; một cá nhân có năng lực",
+      "detail": "Hán-Việt: TÀI • Cấp độ: HSK3 • Ví dụ: 我要杀了谁才能摘掉挂在我头上的赏金？ (Wǒ yào shā le shuí cái néng zhāi diào guà zài wǒ tóu shàng de shǎng jīn?) — Bây giờ tôi phải giết ai để khỏi bị treo giải nữa?"
+    },
+    {
+      "title": "托",
+      "reading": "tuō",
+      "subtitle": "nâng bằng tay; đỡ bằng lòng bàn tay; vật dùng để đỡ: cái chống, cái gác (ví dụ: chỗ gác tay)…",
+      "detail": "Hán-Việt: THÁC • Cấp độ: HSK6 • Ví dụ: 我要公出一个月，家里的事就拜托你了。 (Wǒ yào gōng chū yí gè yuè, jiā lǐ de shì jiù bài tuō nǐ le.) — tôi phải đi công tác một tháng, việc nhà phải nhờ anh vậy."
+    },
+    {
+      "title": "扶",
+      "reading": "fú",
+      "subtitle": "đỡ bằng tay; giúp ai đó đứng lên; tự đỡ bằng cách bám vào thứ gì đó",
+      "detail": "Hán-Việt: PHÙ • Cấp độ: HSK5 • Ví dụ: 程颐吩咐小书僮赶快搀扶他出去看杨时。 (Chéng yí fēn fù xiǎo shū tóng gǎn kuài chān fú tā chū qù kàn yáng shí.) — Trình Di bảo thư đồng mau dìu ông ra cửa đón Dương Thời."
+    },
+    {
+      "title": "把关",
+      "reading": "bǎ guān",
+      "subtitle": "canh giữ cửa ải; kiểm tra việc gì đó",
+      "detail": "Hán-Việt: BẢ QUAN • Cấp độ: HSK6 • Ví dụ: 我们看到的更多的是从人类的把关到算法的传递。 (Wǒ men kàn dào de gèng duō de shì cóng rén lèi de bǎ guān dào suàn fǎ de chuán dì.) — Những gì chúng ta thấy dường như là sự truyền đi ngọn đuốc từ những người gác cửa tới những cơ chế dựa trên thuật toán."
+    },
+    {
+      "title": "投掷",
+      "reading": "tóu zhì",
+      "subtitle": "ném cái gì đó đi xa; phóng; ném vào",
+      "detail": "Hán-Việt: ĐẦU TRỊCH • Cấp độ: HSK6 • Ví dụ: 永远不要向一个全副武装的人投掷粪便。 (Yǒng yuǎn bú yào xiàng yí gè quán fù wǔ zhuāng de rén tóu zhì fèn biàn.) — Nhưng chưa bao giờ tôi thấy hỏa lực pháo binh dày đặc đến như vậy."
+    },
+    {
+      "title": "招待",
+      "reading": "zhāo dài",
+      "subtitle": "tổ chức tiệc; tiếp đãi; chiêu đãi (khách); phục vụ (khách hàng)",
+      "detail": "Hán-Việt: CHIÊU ĐÃI • Cấp độ: HSK5 • Ví dụ: 亲戚朋友来了，主人总要招待三道茶。 (Qīn qī péng yǒu lái le, zhǔ rén zǒng yào zhāo dài sān dào chá.) — người thân bạn bè đến, chủ nhà lúc nào cũng tiếp đãi ba chung trà."
+    },
+    {
+      "title": "捎",
+      "reading": "shāo",
+      "subtitle": "mang cái gì đó cho ai; gửi",
+      "detail": "Hán-Việt: SAO • Cấp độ: HSK6 • Ví dụ: 石窟。你要的东西我捎带脚儿就买来了。 (Shí kū. nǐ yào de dōng xī wǒ shāo dài jiǎo ér jiù mǎi lái le.) — hầm đá. những thứ mà anh cần, tôi tiện thể đã mua về đây."
+    },
+    {
+      "title": "捏",
+      "reading": "niē",
+      "subtitle": "cầm giữa ngón cái và ngón tay; cấu; nặn (bằng ngón tay)",
+      "detail": "Hán-Việt: NIẾT • Cấp độ: HSK6 • Ví dụ: 这本来是捏造的，一对证，就露馅儿了。 (Zhè běn lái shì niē zào de, yī duì zhèng, jiù lòu xiàn ér le.) — đây vốn là bịa đặt, đem đối chứng là lộ ra ngay."
+    },
+    {
+      "title": "舍得",
+      "reading": "shě de",
+      "subtitle": "sẵn sàng từ bỏ cái gì đó",
+      "detail": "Hán-Việt: XẢ ĐẮC • Cấp độ: HSK5 • Ví dụ: ♡女人想要奢侈品，其实要的是男人的舍得！ (♡ nǚ rén xiǎng yào shē chǐ pǐn, qí shí yào de shì nán rén de shě de!) — Phụ nữ muốn mua đồ xa xỉ, cái cần thực sự chính là xem người đàn ông có chịu chi trả không!"
+    },
+    {
+      "title": "掌声",
+      "reading": "zhǎng shēng",
+      "subtitle": "tràng vỗ tay",
+      "detail": "Hán-Việt: CHƯỞNG THANH • Cấp độ: HSK6 • Ví dụ: 我们还没有做完，但是要时刻准备好掌声。 (Wǒ men hái méi yǒu zuò wán, dàn shì yào shí kè zhǔn bèi hǎo zhǎng shēng.) — Chúng tôi vẫn chưa làm được điều này, nhưng hãy giữ những tràng pháo tay đó sẳn sàng"
+    },
+    {
+      "title": "揍",
+      "reading": "zòu",
+      "subtitle": "đánh; đấm (ai đó); (khẩu ngữ) đập vỡ (cái gì)",
+      "detail": "Hán-Việt: THẤU • Cấp độ: HSK6 • Ví dụ: 尽一切力量完成任务。小心别把玻璃揍了。 (Jǐn yī qiè lì liàng wán chéng rèn wù. xiǎo xīn bié bǎ bō lí zòu le.) — cố gắng hết khả năng để hoàn thành nhiệm vụ. cẩn thận đừng làm vỡ kính."
+    },
+    {
+      "title": "提交",
+      "reading": "tí jiāo",
+      "subtitle": "nộp (báo cáo v.v.); chuyển (vấn đề) cho ai đó",
+      "detail": "Hán-Việt: ĐỀ GIAO • Cấp độ: HSK6 • Ví dụ: 他已向联邦议会提交了新政府部长名单。 (Tā yǐ xiàng lián bāng yì huì tí jiāo le xīn zhèng fǔ bù zhǎng míng dān.) — Ông đã trình danh sách các Bộ trưởng Chính phủ mới lên Quốc hội liên bang Mi-an-ma."
+    },
+    {
+      "title": "搬家",
+      "reading": "bān jiā",
+      "subtitle": "chuyển nhà; di dời; loại bỏ (cái gì đó)",
+      "detail": "Hán-Việt: BÀN GIA • Cấp độ: HSK3 • Ví dụ: 公路拓宽工程。这家工厂去年已经搬家了。 (Gōng lù tuò kuān gōng chéng. zhè jiā gōng chǎng qù nián yǐ jīng bān jiā le.) — công trình mở rộng đường quốc lộ. nhà máy này năm ngoái đã chuyển chỗ rồi."
+    },
+    {
+      "title": "据悉",
+      "reading": "jù xī",
+      "subtitle": "theo báo cáo; được đưa tin (rằng)",
+      "detail": "Hán-Việt: CỨ TẤT • Cấp độ: HSK6 • Ví dụ: 据悉，这个揭秘组织一直在协助斯诺登。 (Jù xī, zhè ge jiē mì zǔ zhī yì zhí zài xié zhù sī nuò dēng.) — Được biết, tổ chức bí mật này luôn giúp đỡ Snowden."
+    },
+    {
+      "title": "据说",
+      "reading": "jù shuō",
+      "subtitle": "nghe nói rằng; theo báo cáo",
+      "detail": "Hán-Việt: CỨ THUYẾT • Cấp độ: HSK5 • Ví dụ: 据说，古代统治天下的有七十二家圣贤。 (Jù shuō, gǔ dài tǒng zhì tiān xià de yǒu qī shí èr jiā shèng xián.) — Nghe nói có bảy mươi hai vị thánh hiền thống trị thiên hạ thời cổ đại."
+    },
+    {
+      "title": "携带",
+      "reading": "xié dài",
+      "subtitle": "mang theo (trên người); đỡ đần (người già); cách phát âm Đài Loan xī dài",
+      "detail": "Hán-Việt: HUỀ ĐÁI • Cấp độ: HSK6 • Ví dụ: 男子携带一把枪，他倾向于使用它。 (Nán zi xié dài yī bǎ qiāng, tā qīng xiàng yú shǐ yòng tā.) — Người mang theo súng thì sẽ có ý định sử dụng súng."
+    },
+    {
+      "title": "改良",
+      "reading": "gǎi liáng",
+      "subtitle": "cải thiện (cái gì đó); cải cách (một hệ thống)",
+      "detail": "Hán-Việt: CẢI LƯƠNG • Cấp độ: HSK6 • Ví dụ: 他在品种改良上面下了很多功夫。 (Tā zài pǐn zhǒng gǎi liáng shàng miàn xià le hěn duō gōng fu.) — anh ấy có nhiều đóng góp trong phương diện cải tiến chủng loại sản phẩm."
+    },
+    {
+      "title": "改造",
+      "reading": "gǎi zào",
+      "subtitle": "cải tạo; cải cách; tân trang",
+      "detail": "Hán-Việt: CẢI TẠO • Cấp độ: HSK3 • Ví dụ: 现在，这些工厂被改造成一个个艺术馆。 (Xiàn zài, zhè xiē gōng chǎng bèi gǎi zào chéng yí gè gè yì shù guǎn.) — Ngày nay, những nhà máy này được cản tạo thành bảo tàng nghệ thuật."
+    },
+    {
+      "title": "改革",
+      "reading": "gǎi gé",
+      "subtitle": "cải cách",
+      "detail": "Hán-Việt: CẢI CÁCH • Cấp độ: HSK5 • Ví dụ: 经过改革，这家老工厂呈现出了新面貌。 (Jīng guò gǎi gé, zhè jiā lǎo gōng chǎng chéng xiàn chū le xīn miàn mào.) — Trải qua cảu cách, công xưởng cũ này đã xuất hiện diện mạo mới."
+    },
+    {
+      "title": "教训",
+      "reading": "jiào xun",
+      "subtitle": "đưa ra hướng dẫn; la mắng ai; quở trách; một trận mắng; bài học cay đắng",
+      "detail": "Hán-Việt: GIÁO HUẤN • Cấp độ: HSK5 • Ví dụ: 这次的教训太深刻了，千万不可重蹈覆辙。 (Zhè cì de jiào xùn tài shēn kè le, qiān wàn bù kě chóng dǎo fù zhé.) — Bài học kinh nghiệm lần này quá sâu sắc, tuyệt đối không thể giẫm lên vết xe đổ."
+    },
+    {
+      "title": "敢于",
+      "reading": "gǎn yú",
+      "subtitle": "có dũng khí làm gì; dám; làm một cách táo bạo",
+      "detail": "Hán-Việt: CẢM Ư • Cấp độ: HSK6 • Ví dụ: 我们要敢于创新，打破陈腐的传统观念。 (Wǒ men yào gǎn yú chuàng xīn, dǎ pò chén fǔ de chuán tǒng guān niàn.) — Chúng ta phải dám đổi mới, phá bỏ những quan niệm truyền thống cũ kỹ lạc hậu."
+    },
+    {
+      "title": "新陈代谢",
+      "reading": "xīn chén dài xiè",
+      "subtitle": "trao đổi chất (sinh học); cái mới thay thế cái cũ (thành ngữ)",
+      "detail": "Hán-Việt: TÂN TRẦN ĐẠI TẠ • Cấp độ: HSK6 • Ví dụ: 但它不是新陈代谢的一部分。 (Dàn tā bú shì xīn chén dài xiè de yī bù fèn.) — Nhưng bản thân nó ko phải một phần của trao đổi chất."
+    },
+    {
+      "title": "方式",
+      "reading": "fāng shì",
+      "subtitle": "cách thức; kiểu; phong cách; chế độ; mẫu hình",
+      "detail": "Hán-Việt: PHƯƠNG THỨC • Cấp độ: HSK5 • Ví dụ: 一大群人通过这种方式交流，这样说话。 (Yī dà qún rén tōng guò zhè zhǒng fāng shì jiāo liú, zhè yàng shuō huà.) — Và cả nhóm người giao tiếp như vậy, nói kiểu như vậy."
+    },
+    {
+      "title": "方法",
+      "reading": "fāng fǎ",
+      "subtitle": "phương pháp; cách thức; cách",
+      "detail": "Hán-Việt: PHƯƠNG PHÁP • Cấp độ: HSK4 • Ví dụ: 大家也真能和衷共济地讨论救灾的方法。 (Dà jiā yě zhēn néng hé zhōng gòng jì dì tǎo lùn jiù zāi de fāng fǎ.) — Mọi người đồng tâm hiệp lực bàn bạc cách cứu trợ."
+    },
+    {
+      "title": "旅店",
+      "reading": "lǚ diàn",
+      "subtitle": "quán trọ; khách sạn nhỏ",
+      "detail": "Hán-Việt: LỮ ĐIẾM • Cấp độ: HSK6 • Ví dụ: 《太空一号》 纽约那间旅店里发生了什么？ (< tài kōng yī hào> niǔ yuē nà jiān lǚ diàn lǐ fā shēng le shén me?) — Chuyện gì đã xảy ra tại căn phòng ở New York đó?"
+    },
+    {
+      "title": "旅馆",
+      "reading": "lǚ guǎn",
+      "subtitle": "khách sạn",
+      "detail": "Hán-Việt: LỮ QUÁN • Cấp độ: HSK3 • Ví dụ: 我刚到青岛的时候，根本没有预定旅馆。 (Wǒ gāng dào qīng dǎo de shí hòu, gēn běn méi yǒu yù dìng lǚ guǎn.) — Khi tôi vừa đến Thanh Đảo, không có đặt khách sạn trước."
+    },
+    {
+      "title": "早饭",
+      "reading": "zǎo fàn",
+      "subtitle": "bữa sáng",
+      "detail": "Hán-Việt: TẢO PHẠN • Cấp độ: HSK1 • Ví dụ: 妈妈：小明，你去哪儿？连早饭也不吃。 (Mā mā: xiǎo míng, nǐ qù nǎ ér? lián zǎo fàn yě bù chī.) — Mẹ: Tiểu Minh, con đi đâu vậy? Ngay cả bữa sáng cũng không ăn à."
+    },
+    {
+      "title": "早餐",
+      "reading": "zǎo cān",
+      "subtitle": "bữa sáng",
+      "detail": "Hán-Việt: TẢO XAN • Cấp độ: HSK2 • Ví dụ: 哲学早餐俱乐部帮助发明了现代科学家。 (Zhé xué zǎo cān jù lè bù bāng zhù fā míng le xiàn dài kē xué jiā.) — Chính nhờ câu lạc bộ bữa sáng triết học đã giúp sáng tạo ra các nhà khoa học hiện đại."
+    },
+    {
+      "title": "明明",
+      "reading": "míng míng",
+      "subtitle": "rõ ràng; một cách rõ ràng; không còn nghi ngờ gì",
+      "detail": "Hán-Việt: MINH MINH • Cấp độ: HSK6 • Ví dụ: 明明有着自己的梦想，却是力不从心。 (Míng míng yǒu zhe zì jǐ de mèng xiǎng, què shì lì bù cóng xīn.) — Biết rõ khát vọng của bản thân nhưng lực bất tòng tâm."
+    },
+    {
+      "title": "时事",
+      "reading": "shí shì",
+      "subtitle": "xu hướng hiện tại; tình hình hiện tại; cách mọi thứ đang diễn ra",
+      "detail": "Hán-Việt: THỜI SỰ • Cấp độ: HSK6 • Ví dụ: 《今日焦点》也涉及越南当天发生的时事问题“。 (< jīn rì jiāo diǎn> yě shè jí yuè nán dàng tiān fā shēng de shí shì wèn tí“.) — \"Ngoài ra còn có mục Vấn đề hôm nay đề cập những vấn đề thời sự của Việt Nam trong ngày \"\"..\""
+    },
+    {
+      "title": "晚饭",
+      "reading": "wǎn fàn",
+      "subtitle": "bữa tối; cơm tối; bữa ăn tối",
+      "detail": "Hán-Việt: VÃN PHẠN • Cấp độ: HSK1 • Ví dụ: 在这家小饭馆签约后，我被带去吃晚饭。 (Zài zhè jiā xiǎo fàn guǎn qiān yuē hòu, wǒ bèi dài qù chī wǎn fàn.) — Tôi bị kéo đi ăn tối sau khi hợp đồng cho nhà hàng nhỏ này được ký kết."
+    },
+    {
+      "title": "晚餐",
+      "reading": "wǎn cān",
+      "subtitle": "bữa tối; bữa ăn tối",
+      "detail": "Hán-Việt: VÃN XAN • Cấp độ: HSK2 • Ví dụ: 让它成为你的晚餐和鸡尾酒会的一部分。 (Ràng tā chéng wéi nǐ de wǎn cān hé jī wěi jiǔ huì de yī bù fèn.) — Biến nó thành một phần của câu chuyện bên bàn bữa tối hoặc bữa cocktail của bạn."
+    },
+    {
+      "title": "曝光",
+      "reading": "bào guāng",
+      "subtitle": "phơi sáng (nhiếp ảnh); (bóng) phơi bày (một vụ bê bối); (quảng cáo) sự xuất hiện",
+      "detail": "Hán-Việt: BỘC QUANG • Cấp độ: HSK6 • Ví dụ: 许多大的贪污案件被曝光、调查和起诉。 (Xǔ duō dà de tān wū àn jiàn bèi bào guāng, diào chá hé qǐ sù.) — Điển hình là vụ tiêu cực tại PMU 18, vụ chia chác đất đai cho quan chức ở Đồ Sơn và nhiều địa phương khác."
+    },
+    {
+      "title": "更加",
+      "reading": "gèng jiā",
+      "subtitle": "hơn (so với cái gì đó); càng hơn",
+      "detail": "Hán-Việt: CÁNH GIA • Cấp độ: HSK5 • Ví dụ: 他们做出了及时的反应并显得更加敏捷。 (Tā men zuò chū le jí shí de fǎn yìng bìng xiǎn de gèng jiā mǐn jié.) — Họ đã có những phản ứng kịp thời và tỏ ra nhạy bén hơn."
+    },
+    {
+      "title": "会",
+      "reading": "huì",
+      "subtitle": "có thể; có kỹ năng; biết cách; có khả năng; chắc chắn; gặp gỡ; tụ họp",
+      "detail": "Hán-Việt: HỘI • Cấp độ: HSK1 • Ví dụ: 看，建立世界变化的部落的人会这么做。 (Kàn, jiàn lì shì jiè biàn huà de bù luò de rén huì zhè me zuò.) — Nhìn mà xem, những người xây nên những bộ lạc làm thay đổi thế giới đã làm như vậy,."
+    },
+    {
+      "title": "月饼",
+      "reading": "yuè bǐng",
+      "subtitle": "bánh trung thu (đặc biệt cho Tết Trung Thu)",
+      "detail": "Hán-Việt: NGUYỆT BÍNH • Cấp độ: HSK5 • Ví dụ: 月饼，最初起源于唐朝军队祝捷食品。 (Yuè bǐng, zuì chū qǐ yuán yú táng cháo jūn duì zhù jié shí pǐn.) — Bánh Trung Thu, khởi nguồn là món ăn để quân lính ăn mừng chiến thắng vào đời Đường."
+    },
+    {
+      "title": "有条不紊",
+      "reading": "yǒu tiáo bù wěn",
+      "subtitle": "chu đáo và kỹ lưỡng (thành ngữ); sắp xếp một cách có phương pháp",
+      "detail": "Hán-Việt: HỮU ĐIỀU BẤT VẶN • Cấp độ: HSK6 • Ví dụ: 天安门广场上竖起了倒计时牌，各方面的工作都有条不紊地开始了。 (Tiān ān mén guǎng chǎng shàng shù qǐ le dào jì shí pái, gè fāng miàn de gōng zuò dōu yǒu tiáo bù wěn dì kāi shǐ le.) — Quảng trường Thiên An Môn dựng lên bia cột đếm ngược thời gian, công việc mọi mặt đều có đâu vào đó cả mà bắt đầu."
+    },
+    {
+      "title": "服务",
+      "reading": "fú wù",
+      "subtitle": "phục vụ; dịch vụ",
+      "detail": "Hán-Việt: PHỤC VỤ • Cấp độ: HSK2 • Ví dụ: 服务器证书无效。 您是否想要继续 ？ (Fú wù qì zhèng shū wú xiào. nín shì fǒu xiǎng yào jì xù?) — Chứng nhận máy phục vụ không phải hợp lệ. Bạn vẫn muốn tiếp tục không?"
+    },
+    {
+      "title": "服务员",
+      "reading": "fú wù yuán",
+      "subtitle": "bồi bàn; nhân viên phục vụ; nhân viên chăm sóc khách hàng",
+      "detail": "Hán-Việt: PHỤC VỤ VIÊN • Cấp độ: HSK2 • Ví dụ: 服务员：好的，我已经帮您预订好了房间。 (Fú wù yuán: hǎo de, wǒ yǐ jīng bāng nín yù dìng hǎo le fáng jiān.) — Nhân viên phục vụ: Vậy được, tôi đã giúp chị đặt phòng xong rồi."
+    },
+    {
+      "title": "朝气蓬勃",
+      "reading": "zhāo qì péng bó",
+      "subtitle": "tràn đầy năng lượng tuổi trẻ (thành ngữ); mạnh mẽ; năng động; một người hoạt bát",
+      "detail": "Hán-Việt: TRIÊU KHÍ BỒNG BỘT • Cấp độ: HSK6 • Ví dụ: 她朝气蓬勃，充满活力。 (Tā zhāo qì péng bó, chōng mǎn huó lì.) — cô ấy tràn đầy sức sống."
+    },
+    {
+      "title": "杆",
+      "reading": "gān",
+      "subtitle": "cái sào",
+      "detail": "Hán-Việt: CAN • Cấp độ: HSK6 • Ví dụ: 贸易杠杆是十分重要的宏观指标之一。 (Mào yì gàng gǎn shì shí fēn zhòng yào de hóng guān zhǐ biāo zhī yī.) — Cán cân thương mại là một chỉ tiêu vĩ mô rất quan trọng."
+    },
+    {
+      "title": "杯",
+      "reading": "bēi",
+      "subtitle": "cái cúp; cúp vô địch; lượng từ cho một số đồ chứa chất lỏng: ly, cốc",
+      "detail": "Hán-Việt: BÔI • Cấp độ: HSK1 • Ví dụ: 爸爸：来来来，祝大家身体健康，干杯！ (Bà bà: lái lái lái, zhù dà jiā shēn tǐ jiàn kāng, gān bēi!) — Ba: Nào nào, chúc sức khoẻ mọi người, cạn ly!"
+    },
+    {
+      "title": "某",
+      "reading": "mǒu",
+      "subtitle": "một vài; một cái nào đó; ai đó hoặc cái gì đó không xác định",
+      "detail": "Hán-Việt: MỖ • Cấp độ: HSK5 • Ví dụ: 如果某些人成功了,新监狱是要造的了。 (Rú guǒ mǒu xiē rén chéng gōng le, xīn jiān yù shì yào zào de le.) — nếu một số người không thay đổi, đó sẽ là một nhà tù mới"
+    },
+    {
+      "title": "梳子",
+      "reading": "shū zi",
+      "subtitle": "cái lược",
+      "detail": "Hán-Việt: SƠ TỬ • Cấp độ: HSK5"
+    },
+    {
+      "title": "构建",
+      "reading": "gòu jiàn",
+      "subtitle": "xây dựng (cái gì đó trừu tượng)",
+      "detail": "Hán-Việt: CẤU KIẾN • Cấp độ: HSK6 • Ví dụ: 日本人杀害了10万名工人来构建这些公路。 (Rì běn rén shā hài le 10 wàn míng gōng rén lái gòu jiàn zhè xiē gōng lù.) — Người nhật đã giết gần 100,000 công nhân khi xây dựng đường ray tàu này."
+    },
+    {
+      "title": "模样",
+      "reading": "mú yàng",
+      "subtitle": "dáng vẻ; phong cách; diện mạo",
+      "detail": "Hán-Việt: MÔ DẠNG • Cấp độ: HSK6 • Ví dụ: 看你打扮成这模样，我几乎认不出来了。 (Kàn nǐ dǎ bàn chéng zhè mú yàng, wǒ jī hū rèn bù chū lái le.) — bạn ăn mặc thế này, xuýt nữa tôi nhận không ra."
+    },
+    {
+      "title": "样",
+      "reading": "yàng",
+      "subtitle": "cách; thứ; phương thức",
+      "detail": "Hán-Việt: DẠNG • Cấp độ: HSK6 • Ví dụ: 他们不同意这样做。病人不同意这样做。 (Tā men bù tóng yì zhè yàng zuò. bìng rén bù tóng yì zhè yàng zuò.) — Họ không được chấp nhận để làm điều này. Bệnh nhân không được chấp nhận để làm việc này."
+    },
+    {
+      "title": "样式",
+      "reading": "yàng shì",
+      "subtitle": "loại; phong cách",
+      "detail": "Hán-Việt: DẠNG THỨC • Cấp độ: HSK5 • Ví dụ: 这些鞋样式新颖，质量上乘。 (Zhè xiē xié yàng shì xīn yǐng, zhì liàng shàng chéng.) — mấy đôi giày này kiểu dáng mới lạ, chất lượng hảo hạng."
+    },
+    {
+      "title": "机关",
+      "reading": "jī guān",
+      "subtitle": "cơ chế; bánh răng; vận hành bằng máy; văn phòng; cơ quan; ban ngành; tổ chức; thiết lập; cơ sở",
+      "detail": "Hán-Việt: CƠ QUAN • Cấp độ: HSK6 • Ví dụ: 全国人民代表大会是最高国家权力机关。 (Quán guó rén mín dài biǎo dà huì shì zuì gāo guó jiā quán lì jī guān.) — đại hội đại biểu nhân dân toàn quốc là cơ quan quyền lực cao nhất của nhà nước."
+    },
+    {
+      "title": "柜台",
+      "reading": "guì tái",
+      "subtitle": "quầy bán hàng; quầy lễ tân; quầy bar",
+      "detail": "Hán-Việt: QUỸ ĐÀI • Cấp độ: HSK5 • Ví dụ: 他们从柜台后面走出来，他们没有穿裤子。 (Tā men cóng guì tái hòu miàn zǒu chū lái, tā men méi yǒu chuān kù zi.) — và anh ta ra khỏi quầy mà không có quần dài trên người."
+    },
+    {
+      "title": "款式",
+      "reading": "kuǎn shì",
+      "subtitle": "mẫu mã; phong cách; thiết kế",
+      "detail": "Hán-Việt: KHOẢN THỨC • Cấp độ: HSK6 • Ví dụ: 各豆浆款式被打标以取样送检。 (Gè dòu jiāng kuǎn shì bèi dǎ biāo yǐ qǔ yàng sòng jiǎn.) — Các mẫu sản phẩm sữa đậu nành được đánh dấu để đưa đi kiểm định chất lượng."
+    },
+    {
+      "title": "武术",
+      "reading": "wǔ shù",
+      "subtitle": "kỹ năng hoặc kỹ thuật quân sự (thời xưa); các môn thể thao võ thuật (một số tuyên bố phát triển tâm linh)…",
+      "detail": "Hán-Việt: VÕ THUẬT • Cấp độ: HSK5 • Ví dụ: 你是为了自己，还是为了中国武术而战？ (Nǐ shì wèi le zì jǐ, hái shì wèi le zhōng guó wǔ shù ér zhàn?) — Ông hãy đánh vì bản thân hay vì võ thuật Trung Quốc, chúng tôi ủng hộ ông."
+    },
+    {
+      "title": "历代",
+      "reading": "lì dài",
+      "subtitle": "nhiều thế hệ liên tiếp; nhiều triều đại liên tiếp; các triều đại trong quá khứ",
+      "detail": "Hán-Việt: LỊCH ĐẠI • Cấp độ: HSK6 • Ví dụ: 历代赞颂泰山的诗词、歌赋多达一千余首。 (Lì dài zàn sòng tài shān de shī cí, gē fù duō dá yī qiān yú shǒu.) — Thi từ, ca phú ca tụng Thái Sơn có hơn ngàn bài."
+    },
+    {
+      "title": "归还",
+      "reading": "guī huán",
+      "subtitle": "trả lại cái gì; phục hồi",
+      "detail": "Hán-Việt: QUY HOÀN • Cấp độ: HSK6 • Ví dụ: 他必须去把一件礼物归还给商店。 (Tā bì xū qù bǎ yī jiàn lǐ wù guī huán gěi shāng diàn.) — Anh ấy phải đam trả món quà lại cho cửa hàng."
+    },
+    {
+      "title": "毅然",
+      "reading": "yì rán",
+      "subtitle": "một cách kiên quyết; quyết tâm; không do dự",
+      "detail": "Hán-Việt: NGHỊ NHIÊN • Cấp độ: HSK6 • Ví dụ: 以后，林冲毅然上了梁山，走上了反抗宋朝的道路。 (Yǐ hòu, lín chōng yì rán shàng le liáng shān, zǒu shàng le fǎn kàng sòng cháo de dào lù.) — Sau đó Lâm Xung kiên quyết lên Lương Sơn, đi theo con đường chống lại nhà Tống."
+    },
+    {
+      "title": "气候",
+      "reading": "qì hòu",
+      "subtitle": "(khí tượng) khí hậu; (bóng) bầu không khí; điều kiện thịnh hành (trong các vấn đề nhân sự)",
+      "detail": "Hán-Việt: KHÍ HẬU • Cấp độ: HSK4 • Ví dụ: 四季如春的昆明，气候温和，风景宜人。 (Sì jì rú chūn de kūn míng, qì hòu wēn hé, fēng jǐng yí rén.) — Côn Minh bốn mùa đều như mùa xuân, thời tiết ôn hoà, cảnh đẹp mê hồn."
+    },
+    {
+      "title": "水产品",
+      "reading": "shuǐ chǎn pǐn",
+      "subtitle": "sản phẩm thủy sản (bao gồm cá, cua, rong biển v.v.)",
+      "detail": "Hán-Việt: THỦY SẢN PHẨM • Cấp độ: HSK5 • Ví dụ: 所以去完角质以后一定要马上使用补水产品。 (Suǒ yǐ qù wán jiǎo zhì yǐ hòu yí dìng yào mǎ shàng shǐ yòng bǔ shuǐ chǎn pǐn.) — do đó, sau khi tẩy tế bào chết phải dùng sản phẩm bổ sung nước."
+    },
+    {
+      "title": "泛滥",
+      "reading": "fàn làn",
+      "subtitle": "bị lũ lụt; tràn bờ; ngập lụt",
+      "detail": "Hán-Việt: PHIẾM LẠM • Cấp độ: HSK6 • Ví dụ: 下游河床狭窄，因而河水容易泛滥。 (Xià yóu hé chuáng xiá zhǎi, yīn ér hé shuǐ róng yì fàn làn.) — hạ lưu dòng sông rất hẹp, cho nên nước sông rất dễ lan tràn."
+    },
+    {
+      "title": "汽水",
+      "reading": "qì shuǐ",
+      "subtitle": "nước ngọt có ga; nước uống có carbonate",
+      "detail": "Hán-Việt: KHÍ THỦY • Cấp độ: HSK4 • Ví dụ: 它可以碾碎一个空汽水罐。 (Tā kě yǐ niǎn suì yí gè kōng qì shuǐ guàn.) — Và nó có thể bóp vụn một lon soda không."
+    },
+    {
+      "title": "没法儿",
+      "reading": "méi fǎ r",
+      "subtitle": "(khẩu ngữ) không thể làm gì được; (khẩu ngữ) không có cách nào...; đơn giản là không thể tin được...…",
+      "detail": "Hán-Việt: MỘT PHÁP NHI • Cấp độ: HSK4 • Ví dụ: 我也是,离了敲诈勒索我没法儿活。 (Wǒ yě shì, lí le qiāo zhà lè suǒ wǒ méi fǎ ér huó.) — tôi cũng vậy. nếu không thì tôi không sống sót nổi"
+    },
+    {
+      "title": "没辙",
+      "reading": "méi zhé",
+      "subtitle": "hết cách; không tìm được lối thoát",
+      "detail": "Hán-Việt: MỘT TRIỆT • Cấp độ: HSK6 • Ví dụ: 你来得正好，我正没辙呢！ (Nǐ lái de zhèng hǎo, wǒ zhèng méi zhé ne!) — anh đến thật đúng lúc, tôi đang nghĩ không ra đây ！"
+    },
+    {
+      "title": "沙子",
+      "reading": "shā zi",
+      "subtitle": "cát; sạn",
+      "detail": "Hán-Việt: SA TỬ • Cấp độ: HSK3 • Ví dụ: 在我们的世界里，大部分沙子都是这样的。 (Zài wǒ men de shì jiè lǐ, dà bù fèn shā zi dōu shì zhè yàng de.) — Hầu hết cát trên thế giới của chúng ta đều trông giống thế này."
+    },
+    {
+      "title": "沙滩",
+      "reading": "shā tān",
+      "subtitle": "bãi biển; bờ cát",
+      "detail": "Hán-Việt: SA THAN • Cấp độ: HSK5 • Ví dụ: 你们知道沙滩的彼岸有什么在等待我们吗？ (Nǐ men zhī dào shā tān de bǐ àn yǒu shén me zài děng dài wǒ men ma?) — Anh em biết điều gì chờ đợi ta trên bãi biển kia không?"
+    },
+    {
+      "title": "油腻",
+      "reading": "yóu nì",
+      "subtitle": "thức ăn nhiều dầu mỡ; đồ ăn béo ngậy; (về món ăn) nhiều dầu; nhiều mỡ; béo…",
+      "detail": "Hán-Việt: DU NỊ • Cấp độ: HSK6 • Ví dụ: 你最近是不是胖了？要多运动少吃油腻的食物哦！ (Nǐ zuì jìn shì bú shì pàng le? yào duō yùn dòng shǎo chī yóu nì de shí wù ó!) — Gần đây bạn béo lên phải không? Cần phải năng vận động, ăn ít thực phẩm dầu mỡ!"
+    },
+    {
+      "title": "波涛汹涌",
+      "reading": "bō tāo xiōng yǒng",
+      "subtitle": "sóng cuộn trào; biển gầm rú",
+      "detail": "Hán-Việt: BA ĐÀO HUNG DŨNG • Cấp độ: HSK6 • Ví dụ: 眼见就要追到了，岂知王母娘娘拔下头上的金簪一挥，一道波涛汹涌的天河就出现了。 (Yǎn jiàn jiù yào zhuī dào le, qǐ zhī wáng mǔ niáng niáng bá xià tou shàng de jīn zān yī huī, yī dào bō tāo xiōng yǒng de tiān hé jiù chū xiàn le.) — lập tức đuổi kip, không biết Vương Mẫu Nương Nương rút kim châm trên đầu xuống vẩy, một dải thiên hà sóng trào cuồn cuộn xuất hiện."
+    },
+    {
+      "title": "洞",
+      "reading": "dòng",
+      "subtitle": "hang; lỗ; số không (cách nói rõ ràng khi đánh vần số)",
+      "detail": "Hán-Việt: ĐỖNG • Cấp độ: HSK5 • Ví dụ: 这只动物的文件追溯到拉斯科洞穴壁画。 (Zhè zhǐ dòng wù de wén jiàn zhuī sù dào lā sī kē dòng xué bì huà.) — Các tài liệu về động vật này đưa chúng ta về với những hình vẽ tại hang động Lascaux, Tây Nam nước Pháp, cách đây 16.000 năm."
+    },
+    {
+      "title": "流行",
+      "reading": "liú xíng",
+      "subtitle": "(về bệnh truyền nhiễm, v.v.) lan truyền; lây lan; (về phong cách quần áo, bài hát, v.v.) phổ biến",
+      "detail": "Hán-Việt: LƯU HÀNH • Cấp độ: HSK4 • Ví dụ: 我喜欢穿舒适的衣服，而不是流行的衣服。 (Wǒ xǐ huān chuān shū shì de yī fú, ér bú shì liú xíng de yī fú.) — tôi thích ăn mặc thoải mái hơn là ăn mặc thời trang."
+    },
+    {
+      "title": "流露",
+      "reading": "liú lù",
+      "subtitle": "bộc lộ (một cách gián tiếp, ngầm hiểu); thể hiện (sự quan tâm, khinh thường, v.v.) qua hành động, giọng điệu,…",
+      "detail": "Hán-Việt: LƯU LỘ • Cấp độ: HSK6 • Ví dụ: 这被视为他流露出生前退位意向。 (Zhè bèi shì wéi tā liú lù chū shēng qián tuì wèi yì xiàng.) — Đây được coi là Nhà vua có ý định thoái vị."
+    },
+    {
+      "title": "海报",
+      "reading": "hǎi bào",
+      "subtitle": "áp phích; tờ quảng cáo; thông báo",
+      "detail": "Hán-Việt: HẢI BÁO • Cấp độ: HSK6 • Ví dụ: 第二天，伊朗人开始对自己的海报作出反应。 (Dì èr tiān, yī lǎng rén kāi shǐ duì zì jǐ de hǎi bào zuò chū fǎn yìng.) — Ngày tiếp theo, người Iran bắt đầu hồi âm với áp phích của chính họ."
+    },
+    {
+      "title": "淡水",
+      "reading": "dàn shuǐ",
+      "subtitle": "nước uống được (nước có hàm lượng muối thấp); nước ngọt",
+      "detail": "Hán-Việt: ĐẠM THỦY • Cấp độ: HSK6 • Ví dụ: 海水比淡水重，因此压力也来得大。 (Hǎi shuǐ bǐ dàn shuǐ zhòng, yīn cǐ yā lì yě lái de dà.) — nước biển nặng hơn nước ngọt, vì vậy áp lực rõ ràng cũng lớn hơn."
+    },
+    {
+      "title": "混",
+      "reading": "hún",
+      "subtitle": "bùn; đục (biến thể của 浑 (hún)); không não; ngu ngốc (biến thể của 浑 (hún)); cách phát âm Đài Loan hùn",
+      "detail": "Hán-Việt: HỖN • Cấp độ: HSK6 • Ví dụ: 那些混蛋现在还给你布置了家庭作业 ？ (Nà xiē hùn dàn xiàn zài huán gěi nǐ bù zhì le jiā tíng zuò yè?) — Giờ lũ khốn đó còn cho anh bài tập về nhà sao?"
+    },
+    {
+      "title": "测定",
+      "reading": "cè dìng",
+      "subtitle": "xác định (bằng cách đo lường hoặc khảo sát)",
+      "detail": "Hán-Việt: TRẮC ĐỊNH • Cấp độ: HSK6 • Ví dụ: 中国已经用土圭观测太阳测定出冬至来了，它是二十四节气中最早制订出的一个。 (Zhōng guó yǐ jīng yòng tǔ guī guān cè tài yáng cè dìng chū dōng zhì lái le, tā shì èr shí sì jié qì zhōng zuì zǎo zhì dìng chū de yí gè.) — Trung Quốc đã dùng thổ khuê quan sát mặt trời mà tính ngày Đông chí, là ngày được xác định sớm nhất trong 24 tiết khí."
+    },
+    {
+      "title": "涌现",
+      "reading": "yǒng xiàn",
+      "subtitle": "xuất hiện số lượng lớn; nổi lên; xuất hiện một cách nổi bật",
+      "detail": "Hán-Việt: DŨNG HIỆN • Cấp độ: HSK6 • Ví dụ: 从此，西就的百万富翁、亿万富翁不断涌现。 (Cóng cǐ, xī jiù de bǎi wàn fù wēng, yì wàn fù wēng bù duàn yǒng xiàn.) — Cũng từ đây ngày càng xuất hiện nhiều các triệu phú, tỷ phú hoa ly ở Tây Tựu."
+    },
+    {
+      "title": "汤",
+      "reading": "tāng",
+      "subtitle": "canh; nước nóng hoặc sôi; thang thuốc đông y",
+      "detail": "Hán-Việt: THANG • Cấp độ: HSK4 • Ví dụ: 我想尝尝法式浓汤，便向老板点了一道。 (Wǒ xiǎng cháng cháng fǎ shì nóng tāng, biàn xiàng lǎo bǎn diǎn le yī dào.) — Tôi muốn thưởng thức món canh kiểu Pháp, mới gọi ông chủ."
+    },
+    {
+      "title": "溜",
+      "reading": "liū",
+      "subtitle": "lẻn đi; trốn thoát một cách lén lút; trượt băng",
+      "detail": "Hán-Việt: LƯU • Cấp độ: HSK6 • Ví dụ: 不知什么原因，他这阵子显得灰溜溜的。 (Bù zhī shén me yuán yīn, tā zhè zhèn zi xiǎn de huī liū liū de.) — không biết vì nguyên nhân gì, nó tỏ ra rất chán chường."
+    },
+    {
+      "title": "温柔",
+      "reading": "wēn róu",
+      "subtitle": "dịu dàng và mềm mại; nhẹ nhàng; ngọt ngào (thường dùng để tả cô gái hoặc phụ nữ)",
+      "detail": "Hán-Việt: ÔN NHU • Cấp độ: HSK5 • Ví dụ: 它是你的眼睛不是吗？温柔、明亮、飘渺。 (Tā shì nǐ de yǎn jīng bú shì ma? wēn róu, míng liàng, piāo miǎo.) — Có phải là ánh mắt của em không? Dịu dàng, lấp lánh, mông lung."
+    },
+    {
+      "title": "滋味",
+      "reading": "zī wèi",
+      "subtitle": "mùi vị; hương vị; cảm giác",
+      "detail": "Hán-Việt: TƯ VỊ • Cấp độ: HSK6 • Ví dụ: B：你又没下岗，你当然体会不到其中的滋味了。 (B: nǐ yòu méi xià gǎng, nǐ dāng rán tǐ huì bú dào qí zhōng de zī wèi le.) — B: Bạn chưa từng bị cho thôi việc, đương nhiên không hiểu được mùi vị của nó rồi."
+    },
+    {
+      "title": "渔民",
+      "reading": "yú mín",
+      "subtitle": "ngư dân; người dân đánh cá",
+      "detail": "Hán-Việt: NGƯ DÂN • Cấp độ: HSK6 • Ví dụ: 其中有年近七旬的老渔民陈文情。 (Qí zhōng yǒu nián jìn qī xún de lǎo yú mín chén wén qíng.) — Trong đám người đến chờ tàu hôm ấy có lão ngư dân Trần Văn Tình, nhìn dáng người nom đã đến tuổi thất tuần."
+    },
+    {
+      "title": "潜移默化",
+      "reading": "qián yí mò huà",
+      "subtitle": "ảnh hưởng một cách không nhận ra; tác động một cách bí mật",
+      "detail": "Hán-Việt: TIỀM DI MẶC HÓA • Cấp độ: HSK6"
+    },
+    {
+      "title": "炒作",
+      "reading": "chǎo zuò",
+      "subtitle": "quảng cáo rầm rộ; quảng bá (trên truyền thông)",
+      "detail": "Hán-Việt: SAO TÁC • Cấp độ: HSK6 • Ví dụ: 该事件被视为“肮脏”的炒作，旨在打击传统鱼露生产业。 (Gāi shì jiàn bèi shì wéi“ āng zāng” de chǎo zuò, zhǐ zài dǎ jī chuán tǒng yú lù shēng chǎn yè.) — Vụ việc được coi là một “chiến dịch truyền thông “bẩn” nhằm đẩy ngành sản xuất nước mắm truyền thống vào thế khốn khó."
+    },
+    {
+      "title": "为",
+      "reading": "wéi",
+      "subtitle": "làm (với tư cách); xem cái gì như; làm như",
+      "detail": "Hán-Việt: VI • Cấp độ: HSK2 • Ví dụ: 我认为这部电影是那个演员最好的作品。 (Wǒ rèn wéi zhè bù diàn yǐng shì nà ge yǎn yuán zuì hǎo de zuò pǐn.) — Tôi thấy bộ phim này là bộ phim hay nhất của diễn viên đó."
+    },
+    {
+      "title": "为止",
+      "reading": "wéi zhǐ",
+      "subtitle": "cho đến; (dùng kết hợp với các từ như 到 (dào) hoặc 至 (zhì) trong cấu trúc dạng 到...到...为止)",
+      "detail": "Hán-Việt: VI CHỈ • Cấp độ: HSK5 • Ví dụ: 所有人回到你的宿舍，直至另行通知为止。 (Suǒ yǒu rén huí dào nǐ de sù shè, zhí zhì lìng xíng tōng zhī wéi zhǐ.) — Mọi người hãy trở về ký túc xá trước khi có thông báo tiếp theo."
+    },
+    {
+      "title": "烤肉",
+      "reading": "kǎo ròu",
+      "subtitle": "món nướng (nghĩa đen: thịt nướng)",
+      "detail": "Hán-Việt: KHẢO NHỤC • Cấp độ: HSK5 • Ví dụ: 就像汉堡一样我们刚把那该死的烤肉。 (Jiù xiàng hàn bǎo yī yàng wǒ men gāng bǎ nà gāi sǐ de kǎo ròu.) — Giống như ảnh bánh kẹp, chúng tôi chỉ đơn giản cắt cái bếp nướng làm đôi."
+    },
+    {
+      "title": "烹饪",
+      "reading": "pēng rèn",
+      "subtitle": "nấu nướng; nghệ thuật ẩm thực",
+      "detail": "Hán-Việt: PHANH NHẪM • Cấp độ: HSK6 • Ví dụ: 这种烹饪使我学会了如何为自己做饭。 (Zhè zhǒng pēng rèn shǐ wǒ xué huì le rú hé wèi zì jǐ zuò fàn.) — Nấu ăn kiểu đó chỉ thôi thúc tôi tự học nấu cho mình ăn."
+    },
+    {
+      "title": "无可奈何",
+      "reading": "wú kě nài hé",
+      "subtitle": "không có cách nào khác; không có lựa chọn nào khác; viết tắt của 无奈 (wú nài)",
+      "detail": "Hán-Việt: VÔ KHẢ NẠI HÀ • Cấp độ: HSK6 • Ví dụ: 他脸上一副十分懊丧的无可奈何的神情。 (Tā liǎn shàng yī fù shí fēn ào sàng de wú kě nài hé de shén qíng.) — Hắn mang bộ mặt chán nản không biết làm cách nào."
+    },
+    {
+      "title": "无从",
+      "reading": "wú cóng",
+      "subtitle": "không có cách; ngoài thẩm quyền hoặc khả năng; việc không có cách làm",
+      "detail": "Hán-Việt: VÔ TÒNG • Cấp độ: HSK6 • Ví dụ: 他们商量取一别号，又苦于胸无点墨，无从着想。 (Tā men shāng liáng qǔ yī bié hào, yòu kǔ yú xiōng wú diǎn mò, wú cóng zhuó xiǎng.) — Họ bàn nhau lấy một cái biệt hiệu, nhưng khổ nỗi do ít học nên không cách gì nghĩ ra được."
+    },
+    {
+      "title": "无微不至",
+      "reading": "wú wēi bù zhì",
+      "subtitle": "theo mọi cách có thể (thành ngữ); tỉ mỉ",
+      "detail": "Hán-Việt: VÔ VI BẤT CHÍ • Cấp độ: HSK6 • Ví dụ: 我们来到这里；受到了同志们无微不至的关怀。 (Wǒ men lái dào zhè lǐ; shòu dào le tóng zhì men wú wēi bù zhì de guān huái.) — chúng tôi đến đây nhận được sự quan tâm chu đáo của các bạn."
+    },
+    {
+      "title": "无能为力",
+      "reading": "wú néng wéi lì",
+      "subtitle": "bất lực (thành ngữ); bất khả kháng; không có cách nào",
+      "detail": "Hán-Việt: VÔ NĂNG VI LỰC • Cấp độ: HSK6 • Ví dụ: 牧羊人在河对岸看到了这一幕，却无能为力。 (Mù yáng rén zài hé duì àn kàn dào le zhè yí mù, què wú néng wéi lì.) — Người chăn dê bên bờ bên kia nhìn thấy cảnh đó nhưng hoàn toàn bất lực."
+    },
+    {
+      "title": "无关",
+      "reading": "wú guān",
+      "subtitle": "không liên quan; không có gì liên quan (đến cái gì khác)",
+      "detail": "Hán-Việt: VÔ QUAN • Cấp độ: HSK6 • Ví dụ: 直到我27岁的时候，它都无关紧要了。 (Zhí dào wǒ 27 suì de shí hòu, tā dōu wú guān jǐn yào le.) — Và điều này không phải là vấn đề gì to tát cho đến khi tôi 27 tuổi."
+    },
+    {
+      "title": "照样",
+      "reading": "zhào yàng",
+      "subtitle": "như trước; (giống) như thường lệ; theo cách tương tự",
+      "detail": "Hán-Việt: CHIẾU DẠNG • Cấp độ: HSK6 • Ví dụ: 这意味着，不管退休还是在职干部只要犯法都照样被处理。 (Zhè yì wèi zhe, bù guǎn tuì xiū hái shì zài zhí gàn bù zhǐ yào fàn fǎ dōu zhào yàng bèi chǔ lǐ.) — Điều này có nghĩa là cho dù cán bộ đó có về hưu hay “hạ cánh an toàn” hoặc đang đương chức thì khi vi phạm pháp luật vẫn phải bị xử lý như mọi người dân bình thường."
+    },
+    {
+      "title": "熬",
+      "reading": "áo",
+      "subtitle": "nấu lửa nhỏ; chiết xuất bằng cách đun nóng; sắc thuốc; chịu đựng",
+      "detail": "Hán-Việt: NGAO • Cấp độ: HSK6 • Ví dụ: 用甘蔗制糖，一般分压榨和煎熬两个步骤。 (Yòng gān zhè zhì táng, yì bān fēn yā zhà hé jiān áo liǎng gè bù zhòu.) — dùng mía làm đường, nói chung chia làm hai bước ép mía và nấu mật"
+    },
+    {
+      "title": "烫",
+      "reading": "tàng",
+      "subtitle": "làm bỏng; bị bỏng (do nước nóng); chần (nấu ăn)",
+      "detail": "Hán-Việt: NĂNG • Cấp độ: HSK5 • Ví dụ: 她闭上眼睛，滚烫的泪珠颗颗滑落。 (Tā bì shàng yǎn jīng, gǔn tàng de lèi zhū kē kē huá luò.) — Chị nhắm mắt lại, từng giọt nước mắt nặng nề rơi xuống."
+    },
+    {
+      "title": "爆发",
+      "reading": "bào fā",
+      "subtitle": "bùng nổ; phun trào; phát nổ",
+      "detail": "Hán-Việt: BẠO PHÁT • Cấp độ: HSK6 • Ví dụ: 这时候，狼忍耐不住了，突然爆发起来。 (Zhè shí hòu, láng rěn nài bú zhù le, tū rán bào fā qǐ lái.) — Lúc này, sói không còn kiên nhẫn được nữa, đột nhiên bộc lộ bản chất."
+    },
+    {
+      "title": "特长",
+      "reading": "tè cháng",
+      "subtitle": "thế mạnh cá nhân; khả năng đặc biệt hoặc điểm mạnh của một người",
+      "detail": "Hán-Việt: ĐẶC TRƯỜNG • Cấp độ: HSK6 • Ví dụ: 如能善用他的特长和经验，比较地容易获得事半功倍的效果。 (Rú néng shàn yòng tā de tè cháng hé jīng yàn, bǐ jiào dì róng yì huò dé shì bàn gōng bèi de xiào guǒ.) — nếu như có thể vận dụng sở trường và kinh nghiệm của anh ấy thì có thể làm chơi ăn thật"
+    },
+    {
+      "title": "理所当然",
+      "reading": "lǐ suǒ dāng rán",
+      "subtitle": "đương nhiên (thành ngữ); hợp lý và được mong đợi một cách tự nhiên; không thể tránh khỏi và đúng đắn",
+      "detail": "Hán-Việt: LÝ SỞ ĐƯƠNG NHIÊN • Cấp độ: HSK6 • Ví dụ: 所以这部电影很受欢迎也是理所当然的。 (Suǒ yǐ zhè bù diàn yǐng hěn shòu huān yíng yě shì lǐ suǒ dāng rán de.) — Cho nên bộ phim này tất được yêu thích cũng là lẽ đương nhiên."
+    },
+    {
+      "title": "甜",
+      "reading": "tián",
+      "subtitle": "ngọt",
+      "detail": "Hán-Việt: ĐIỀM • Cấp độ: HSK3 • Ví dụ: “我又甜美，又多汁，红得比你漂亮”。 (“ wǒ yòu tián měi, yòu duō zhī, hóng dé bǐ nǐ piào liàng”.) — “Tôi vừa tươi ngọt, lại nhiều nước, đẹp hơn bạn nhiều ”."
+    },
+    {
+      "title": "用法",
+      "reading": "yòng fǎ",
+      "subtitle": "cách dùng",
+      "detail": "Hán-Việt: DỤNG PHÁP • Cấp độ: HSK6 • Ví dụ: 《战争罪和反人类罪不适用法定时效公约》等。 (< zhàn zhēng zuì hé fǎn rén lèi zuì bù shì yòng fǎ dìng shí xiào gōng yuē> děng.) — Công ước về không áp dụng những hạn chế luật pháp đối với tội phạm chiến tranh và tội chống nhân loại…"
+    },
+    {
+      "title": "田",
+      "reading": "tián",
+      "subtitle": "cánh đồng; nông trại",
+      "detail": "Hán-Việt: ĐIỀN • Cấp độ: HSK6 • Ví dụ: 整个田野、山庄都笼罩在夕照的红光中。 (Zhěng gè tián yě, shān zhuāng dōu lǒng zhào zài xī zhào de hóng guāng zhōng.) — Cả sơn trang, thôn dã đều chìm trong bóng chiều tà."
+    },
+    {
+      "title": "田野",
+      "reading": "tián yě",
+      "subtitle": "cánh đồng; đất trống",
+      "detail": "Hán-Việt: ĐIỀN DÃ • Cấp độ: HSK5 • Ví dụ: 整个田野、山庄都笼罩在夕照的红光中。 (Zhěng gè tián yě, shān zhuāng dōu lǒng zhào zài xī zhào de hóng guāng zhōng.) — Cả sơn trang, thôn dã đều chìm trong bóng chiều tà."
+    },
+    {
+      "title": "由此",
+      "reading": "yóu cǐ",
+      "subtitle": "bằng cách này; từ đây",
+      "detail": "Hán-Việt: DO THỬ • Cấp độ: HSK5 • Ví dụ: 由此，雄王祭祖日日益具有巨大意义。 (Yóu cǐ, xióng wáng jì zǔ rì rì yì jù yǒu jù dà yì yì.) — Kể từ đó, đến nay, ngày giỗ Tổ Hùng Vương ngày càng mang một ý nghĩa to lớn."
+    },
+    {
+      "title": "申报",
+      "reading": "shēn bào",
+      "subtitle": "báo cáo (với cơ quan chức năng); khai báo (với hải quan)",
+      "detail": "Hán-Việt: THÂN BÁO • Cấp độ: HSK6 • Ví dụ: 审批后，申请单位才能编制和申报检修计划。 (Shěn pī hòu, shēn qǐng dān wèi cái néng biān zhì hé shēn bào jiǎn xiū jì huà.) — Sau khi được phê duyện, đơn vị xin phép mới có thể lập và xin phép kế hoạch kiểm tu."
+    },
+    {
+      "title": "留念",
+      "reading": "liú niàn",
+      "subtitle": "giữ làm kỷ niệm; nhớ về một cách trìu mến",
+      "detail": "Hán-Việt: LƯU NIỆM • Cấp độ: HSK6 • Ví dụ: 这份礼物是老师与学生之间的珍贵留念。 (Zhè fèn lǐ wù shì lǎo shī yǔ xué shēng zhī jiān de zhēn guì liú niàn.) — Lễ vật này là là lưu niệm quí báu giữa giáo viên với học sinh."
+    },
+    {
+      "title": "留恋",
+      "reading": "liú liàn",
+      "subtitle": "lưu luyến; ghét phải rời đi; nhớ về một cách trìu mến",
+      "detail": "Hán-Việt: LƯU LUYẾN • Cấp độ: HSK6 • Ví dụ: 就要离开学校了，大家十分留恋。 (Jiù yào lí kāi xué xiào le, dà jiā shí fēn liú liàn.) — sắp phải rời xa trường rồi, mọi người vô cùng lưu luyến."
+    },
+    {
+      "title": "画蛇添足",
+      "reading": "huà shé tiān zú",
+      "subtitle": "vẽ rắn thêm chân (thành ngữ); làm hỏng kết quả bằng cách thêm vào điều không cần thiết; làm quá mức",
+      "detail": "Hán-Việt: HỌA XÀ THIÊM TÚC • Cấp độ: HSK6"
+    },
+    {
+      "title": "疲劳",
+      "reading": "pí láo",
+      "subtitle": "mệt mỏi; một cách mệt mỏi; sự mệt mỏi",
+      "detail": "Hán-Việt: BÌ LAO • Cấp độ: HSK5 • Ví dụ: 我出去散散步，疲劳就会消失的。 (Wǒ chū qù sàn sàn bù, pí láo jiù huì xiāo shī de.) — tôi ra ngoài tản bộ, mọi mệt nhọc đều tan biến."
+    },
+    {
+      "title": "白酒",
+      "reading": "bái jiǔ",
+      "subtitle": "baijiu, một loại rượu thường được chưng cất từ cao lương…",
+      "detail": "Hán-Việt: BẠCH TỬU • Cấp độ: HSK5 • Ví dụ: 因此，喜欢喝白酒的主要是年龄较大的人。 (Yīn cǐ, xǐ huān hē bái jiǔ de zhǔ yào shì nián líng jiào dà de rén.) — Vì thế, người yêu thích loại rượu này chủ yếu là người có độ tuổi cao."
+    },
+    {
+      "title": "百",
+      "reading": "bǎi",
+      "subtitle": "một trăm; nhiều; tất cả các loại",
+      "detail": "Hán-Việt: BÁCH • Cấp độ: HSK2 • Ví dụ: 她百分之25的成绩是以英语为基础的。 (Tā bǎi fēn zhī 25 de chéng jì shì yǐ yīng yǔ wèi jī chǔ de.) — 25% của điểm tổng của cô bé quyết định bởi môn tiếng Anh."
+    },
+    {
+      "title": "鼓",
+      "reading": "gǔ",
+      "subtitle": "cái trống; đánh trống; gõ",
+      "detail": "Hán-Việt: CỔ • Cấp độ: HSK5 • Ví dụ: 赶街。大家一鼓励，我于是恢复了信心。 (Gǎn jiē. dà jiā yī gǔ lì, wǒ yú shì huī fù le xìn xīn.) — đi chợ. mọi người mới khuyến khích, tôi liền khôi phục lại lòng tin."
+    },
+    {
+      "title": "盲目",
+      "reading": "máng mù",
+      "subtitle": "mù quáng; một cách mù quáng; thiếu hiểu biết",
+      "detail": "Hán-Việt: MANH MỤC • Cấp độ: HSK6 • Ví dụ: 盲目，六个月，而且会杀死你所有的亲人！ (Máng mù, liù gè yuè, ér qiě huì shā sǐ nǐ suǒ yǒu de qīn rén!) — \"Và cô nói gì trong tình huống đó? \"\"Bình tĩnh đi\"\"?\""
+    },
+    {
+      "title": "相应",
+      "reading": "xiāng yìng",
+      "subtitle": "tương ứng; trả lời (lẫn nhau); đồng ý (giữa các bên)",
+      "detail": "Hán-Việt: TƯƠNG ỨNG • Cấp độ: HSK6 • Ví dụ: 我对强健的人类复兴有着相应的里程碑。 (Wǒ duì qiáng jiàn de rén lèi fù xīng yǒu zhe xiāng yìng de lǐ chéng bēi.) — Tôi có một cột mốc tương ứng với sự trẻ hoá mạnh mẽ ở người."
+    },
+    {
+      "title": "看法",
+      "reading": "kàn fǎ",
+      "subtitle": "cách nhìn; quan điểm; ý kiến",
+      "detail": "Hán-Việt: KHÁN PHÁP • Cấp độ: HSK4 • Ví dụ: 两派学者对这个问题有两种不同的看法。 (Liǎng pài xué zhě duì zhè ge wèn tí yǒu liǎng zhǒng bù tóng de kàn fǎ.) — học giả của hai phái có hai cách nhìn khác nhau về vấn đề này."
+    },
+    {
+      "title": "真相",
+      "reading": "zhēn xiàng",
+      "subtitle": "sự thật về cái gì; thực tế",
+      "detail": "Hán-Việt: CHÂN TƯỚNG • Cấp độ: HSK6 • Ví dụ: 在我的再三追问下，你终于说出了真相。 (Zài wǒ de zài sān zhuī wèn xià, nǐ zhōng yú shuō chū le zhēn xiàng.) — Tôi hỏi vặn nhiều lần, rốt cuộc anh đã nói rõ sự thật."
+    },
+    {
+      "title": "瞎",
+      "reading": "xiā",
+      "subtitle": "mù; một cách vô căn cứ; một cách khờ dại",
+      "detail": "Hán-Việt: HẠT • Cấp độ: HSK5 • Ví dụ: 我一只眼瞎了，另一只眼睛也不太好。 (Wǒ yī zhī yǎn xiā le, lìng yī zhī yǎn jīng yě bù tài hǎo.) — Tôi mù một mắt, và mắt còn lại không tốt lắm."
+    },
+    {
+      "title": "硬",
+      "reading": "yìng",
+      "subtitle": "cứng; cứng nhắc; rắn; (bóng) mạnh mẽ; kiên định; một cách kiên quyết; không thỏa hiệp",
+      "detail": "Hán-Việt: NGẠNH • Cấp độ: HSK4 • Ví dụ: 有了这根硬棒的拐棍儿，上山就得力了。 (Yǒu le zhè gēn yìng bàng de guǎi gùn er, shàng shān jiù dé lì le.) — có cây gậy chắc chắn này, lên núi rất được việc."
+    },
+    {
+      "title": "示范",
+      "reading": "shì fàn",
+      "subtitle": "trình diễn; cho thấy cách làm gì đó; minh họa",
+      "detail": "Hán-Việt: THỊ PHẠM • Cấp độ: HSK6 • Ví dụ: 用典型示范的方法推广先进经验。 (Yòng diǎn xíng shì fàn de fāng fǎ tuī guǎng xiān jìn jīng yàn.) — dùng phương pháp điển hình để mở rộng kinh nghiệm tiên tiến."
+    },
+    {
+      "title": "祖先",
+      "reading": "zǔ xiān",
+      "subtitle": "tổ tiên; tổ tông; (sinh học) loài tổ tiên; loài cổ đại mà từ đó các loài ngày nay tiến hóa",
+      "detail": "Hán-Việt: TỔ TIÊN • Cấp độ: HSK5 • Ví dụ: 为了纪念祖先或者家乡，人们就有了姓。 (Wèi le jì niàn zǔ xiān huò zhě jiā xiāng, rén men jiù yǒu le xìng.) — Để kỷ niệm tổ tiên hoặc quê nhà, con người mới có họ."
+    },
+    {
+      "title": "神态",
+      "reading": "shén tài",
+      "subtitle": "diện mạo; cách thức; phong thái",
+      "detail": "Hán-Việt: THẦN THÁI • Cấp độ: HSK6 • Ví dụ: 大殿青砖红柱，飞檐凌空，殿内塑像金面王冠，神态威严。 (Dà diàn qīng zhuān hóng zhù, fēi yán líng kōng, diàn nèi sù xiàng jīn miàn wáng guān, shén tài wēi yán.) — Đại điện gạch xanh cột đỏ, mái cong cao vút, trong điện mặt vàng nón quan, thần thái uy nghiêm."
+    },
+    {
+      "title": "私人",
+      "reading": "sī rén",
+      "subtitle": "riêng tư; cá nhân; giữa người với người",
+      "detail": "Hán-Việt: TƯ NHÂN • Cấp độ: HSK5 • Ví dụ: 是否有一个私人地方，我们可以谈谈吗？ (Shì fǒu yǒu yí gè sī rén dì fāng, wǒ men kě yǐ tán tán ma?) — Có nơi nào kín đáo để chúng ta có thể nói chuyện?"
+    },
+    {
+      "title": "私自",
+      "reading": "sī zì",
+      "subtitle": "riêng tư; cá nhân; bí mật; không được phê duyệt rõ ràng",
+      "detail": "Hán-Việt: TƯ TỰ • Cấp độ: HSK6 • Ví dụ: 自私自利的人是不会受到别人尊敬的。 (Zì sī zì lì de rén shì bú huì shòu dào bié rén zūn jìng de.) — những người chỉ biết tự tư tự lợi sẽ không được người khác tôn trọng."
+    },
+    {
+      "title": "种植",
+      "reading": "zhòng zhí",
+      "subtitle": "trồng; trồng trọt (một loại cây); canh tác",
+      "detail": "Hán-Việt: CHỦNG THỰC • Cấp độ: HSK4 • Ví dụ: 许多制药公司更开辟基地，大面积种植。 (Xǔ duō zhì yào gōng sī gèng kāi pì jī dì, dà miàn jī zhòng zhí.) — Nhiều công ty Dược đã chú trọng quy hoạch phát triển loại cây này thành vùng nguyên liệu để khai thác làm thuốc."
+    },
+    {
+      "title": "种种",
+      "reading": "zhǒng zhǒng",
+      "subtitle": "tất cả các loại",
+      "detail": "Hán-Việt: CHỦNG CHỦNG • Cấp độ: HSK6 • Ví dụ: 总统的声明澄清了种种谣传和猜测。 (Zǒng tǒng de shēng míng chéng qīng le zhǒng zhǒng yáo chuán hé cāi cè.) — tuyên bố của tổng thống làm sáng tỏ những lời đồn đoán và tin vịt."
+    },
+    {
+      "title": "称呼",
+      "reading": "chēng hu",
+      "subtitle": "gọi; xưng hô; cách gọi; danh xưng",
+      "detail": "Hán-Việt: XƯNG HÔ • Cấp độ: HSK5 • Ví dụ: 然后有一些朋友打电话给我，他们互相称呼。 (Rán hòu yǒu yī xiē péng yǒu dǎ diàn huà gěi wǒ, tā men hù xiāng chēng hū.) — Và sau đó là một vài người bạn gọi cho tôi, họ gọi cho nhau nữa."
+    },
+    {
+      "title": "竟然",
+      "reading": "jìng rán",
+      "subtitle": "một cách bất ngờ; ngạc nhiên; trước mọi thứ",
+      "detail": "Hán-Việt: CÁNH NHIÊN • Cấp độ: HSK4 • Ví dụ: 在他面前，她自己竟然变得那么浅薄。 (Zài tā miàn qián, tā zì jǐ jìng rán biàn dé nà me qiǎn bó.) — Trước mặt anh ấy, cô ấy luôn tự biến mình thành nông cạn như thế."
+    },
+    {
+      "title": "等到",
+      "reading": "děng dào",
+      "subtitle": "đợi đến; khi mà (cái gì sẵn sàng,...)",
+      "detail": "Hán-Việt: ĐẲNG ĐÁO • Cấp độ: HSK2 • Ví dụ: 保持但无声音的收音机，等到我们有它。 (Bǎo chí dàn wú shēng yīn de shōu yīn jī, děng dào wǒ men yǒu tā.) — Mở điện đài nhưng không nghe tiếng cho đến khi chúng ta tóm được hắn."
+    },
+    {
+      "title": "筐",
+      "reading": "kuāng",
+      "subtitle": "cái rổ",
+      "detail": "Hán-Việt: KHUÔNG • Cấp độ: HSK6 • Ví dụ: 富足村民利用晒干水葫芦编织收纳筐。 (Fù zú cūn mín lì yòng shài gàn shuǐ hú lú biān zhī shōu nà kuāng.) — Những chiếc thùng quần áo được đan khéo léo bằng những thân bèo phơi khô."
+    },
+    {
+      "title": "答辩",
+      "reading": "dá biàn",
+      "subtitle": "trả lời (một cáo buộc); bảo vệ luận án",
+      "detail": "Hán-Việt: ĐÁP BIỆN • Cấp độ: HSK6 • Ví dụ: 答辩时，由于过度紧张，他错乱地回答着教授们提出的问题。 (Dá biàn shí, yóu yú guò dù jǐn zhāng, tā cuò luàn dì huí dá zhe jiào shòu men tí chū de wèn tí.) — khi trả lời do quá căng thẳng nên anh ấy đã trả lời lộn xộn câu hỏi do giáo viên đặt ra."
+    },
+    {
+      "title": "节省",
+      "reading": "jié shěng",
+      "subtitle": "tiết kiệm; để tiết kiệm; sử dụng một cách tiết kiệm",
+      "detail": "Hán-Việt: TIẾT TỈNH • Cấp độ: HSK5 • Ví dụ: 会帮你节省开销,又不需要你掏腰包。 (Huì bāng nǐ jié shěng kāi xiāo, yòu bù xū yào nǐ tāo yāo bāo.) — nó sẽ tiết kiệm cho cậu được khối tiền đấy và nó miễn phí cho cậu đấy"
+    },
+    {
+      "title": "简历",
+      "reading": "jiǎn lì",
+      "subtitle": "sơ yếu lý lịch (CV); hồ sơ cá nhân; ghi chú tiểu sử",
+      "detail": "Hán-Việt: GIẢN LỊCH • Cấp độ: HSK5 • Ví dụ: A：你不是去了很多招聘会吗？投了多少简历？ (A: nǐ bú shì qù le hěn duō zhāo pìn huì ma? tóu le duō shǎo jiǎn lì?) — A: Không phải bạn đi rất nhiều ngày hội việc làm sao? Nộp bao nhiêu sơ yếu lí lịch rồi?"
+    },
+    {
+      "title": "粗鲁",
+      "reading": "cū lǔ",
+      "subtitle": "thô lỗ; thô tục (trong cách cư xử); cục cằn",
+      "detail": "Hán-Việt: THÔ LỖ • Cấp độ: HSK6 • Ví dụ: 他是个火性人，说话粗鲁，你别介意。 (Tā shì gè huǒ xìng rén, shuō huà cū lǔ, nǐ bié jiè yì.) — nó là một người nóng tính, nói năng thô lỗ, anh đừng để bụng."
+    },
+    {
+      "title": "糖",
+      "reading": "táng",
+      "subtitle": "đường; kẹo; ngọt",
+      "detail": "Hán-Việt: ĐƯỜNG • Cấp độ: HSK3 • Ví dụ: 5、翻炒均匀后放盐，糖味精调味即可。 (5, fān chǎo jūn yún hòu fàng yán, táng wèi jīng tiáo wèi jí kě.) — 5. Đảo đều rồi nêm muối, đường, bột ngọt cho thích hợp."
+    },
+    {
+      "title": "糟",
+      "reading": "zāo",
+      "subtitle": "bã; cặn; ngâm rượu",
+      "detail": "Hán-Việt: TAO • Cấp độ: HSK5 • Ví dụ: 最糟糕的事就是你站在桌子上又唱又跳。 (Zuì zāo gāo de shì jiù shì nǐ zhàn zài zhuō zi shàng yòu chàng yòu tiào.) — việc tệ hại nhất chính là bạn đứng trên bàn vừa nhảy vừa hát."
+    },
+    {
+      "title": "红",
+      "reading": "hóng",
+      "subtitle": "đỏ; phổ biến; cách mạng",
+      "detail": "Hán-Việt: HỒNG • Cấp độ: HSK2 • Ví dụ: 她一时答不上，急得满脸飞红。黑龙江。 (Tā yī shí dá bù shàng, jí dé mǎn liǎn fēi hóng. hēi lóng jiāng.) — nhất thời trả lời không được, cô ấy đỏ cả mặt. Hắc Long Giang."
+    },
+    {
+      "title": "红色",
+      "reading": "hóng sè",
+      "subtitle": "màu đỏ (màu sắc); cách mạng",
+      "detail": "Hán-Việt: HỒNG SẮC • Cấp độ: HSK2 • Ví dụ: 为了突出重点，老师用红色标注了内容。 (Wèi le tū chū zhòng diǎn, lǎo shī yòng hóng sè biāo zhù le nèi róng.) — Để nổi bật trọng điểm, giáo viên dùng màu đỏ đánh dấu nội dung."
+    },
+    {
+      "title": "红茶",
+      "reading": "hóng chá",
+      "subtitle": "trà đen",
+      "detail": "Hán-Việt: HỒNG TRÀ • Cấp độ: HSK3 • Ví dụ: 海伦，可以为我们弄些冰红茶吗？ (Hǎi lún, kě yǐ wèi wǒ men nòng xiē bīng hóng chá ma?) — Cô Helen. Sao không làm cho tụi cháu món trà đá của cô nhỉ?"
+    },
+    {
+      "title": "红酒",
+      "reading": "hóng jiǔ",
+      "subtitle": "rượu vang đỏ",
+      "detail": "Hán-Việt: HỒNG TỬU • Cấp độ: HSK3 • Ví dụ: 这是最高等级的红酒，味道非常好。 (Zhè shì zuì gāo děng jí de hóng jiǔ, wèi dào fēi cháng hǎo.) — Đây là rượu vang cao cấp nhất, mùi vị vô cùng ngon."
+    },
+    {
+      "title": "纷纷",
+      "reading": "fēn fēn",
+      "subtitle": "hết cái này đến cái khác; liên tiếp; từng cái một",
+      "detail": "Hán-Việt: PHÂN PHÂN • Cấp độ: HSK5 • Ví dụ: 对于中国此举，越南各界纷纷给予热赞。 (Duì yú zhōng guó cǐ jǔ, yuè nán gè jiè fēn fēn jǐ yǔ rè zàn.) — Các tầng lớp xã hội Việt Nam nhiệt liệt ngợi ca hành động này của Trung Quốc."
+    },
+    {
+      "title": "累",
+      "reading": "lěi",
+      "subtitle": "tích lũy; liên lụy hoặc dính líu (cách phát âm Đài Loan lèi); liên tục",
+      "detail": "Hán-Việt: LŨY • Cấp độ: HSK2 • Ví dụ: 对领导者来说，这是一个新的累积压力。 (Duì lǐng dǎo zhě lái shuō, zhè shì yí gè xīn de lěi jī yā lì.) — Nó tích luỹ dần thành một áp lực mới lên người lãnh đạo."
+    },
+    {
+      "title": "结",
+      "reading": "jiē",
+      "subtitle": "(cây) ra (quả hoặc hạt); cách phát âm Đài Loan jié",
+      "detail": "Hán-Việt: KẾT • Cấp độ: HSK4 • Ví dụ: 任何靠阿谀奉承得势的人都没有好结果。 (Rèn hé kào ē yú fèng chéng dé shì de rén dōu méi yǒu hǎo jié guǒ.) — Bất kỳ ai dựa thế a dua nịnh hót thì đều không có kết qủa tốt đẹp."
+    },
+    {
+      "title": "统筹兼顾",
+      "reading": "tǒng chóu jiān gù",
+      "subtitle": "kế hoạch tổng thể, tính đến tất cả các yếu tố",
+      "detail": "Hán-Việt: THỐNG TRÙ KIÊM CỐ • Cấp độ: HSK6"
+    },
+    {
+      "title": "绿茶",
+      "reading": "lǜ chá",
+      "subtitle": "trà xanh; (tiếng lóng) (về một cô gái) tưởng chừng như ngây thơ và quyến rũ nhưng thực ra lại toan tính và thủ…",
+      "detail": "Hán-Việt: LỤC TRÀ • Cấp độ: HSK3 • Ví dụ: 所以这件上衣的颜色纯粹来自绿茶。 (Suǒ yǐ zhè jiàn shàng yī de yán sè chún cuì lái zì lǜ chá.) — Màu của chiếc áo vét này có được hoàn toàn từ trà xanh."
+    },
+    {
+      "title": "紧紧",
+      "reading": "jǐn jǐn",
+      "subtitle": "một cách chặt chẽ; một cách khăng khít",
+      "detail": "Hán-Việt: KHẨN KHẨN • Cấp độ: HSK5 • Ví dụ: 把它紧紧地握在手里，我觉得奇怪了。 (Bǎ tā jǐn jǐn dì wò zài shǒu lǐ, wǒ jué de qí guài le.) — Bằng cách giữ chặt nó tôi cảm thấy rời rạc nhiều hơn một cách lạ lẫm."
+    },
+    {
+      "title": "编织",
+      "reading": "biān zhī",
+      "subtitle": "đan; thêu; tết; bện; (nghĩa bóng) tạo ra (một cái gì đó trừu tượng, ví dụ: giấc mơ, lời nói dối, v.v.)",
+      "detail": "Hán-Việt: BIÊN CHỨC • Cấp độ: HSK6 • Ví dụ: 富足村民利用晒干水葫芦编织收纳筐。 (Fù zú cūn mín lì yòng shài gàn shuǐ hú lú biān zhī shōu nà kuāng.) — Những chiếc thùng quần áo được đan khéo léo bằng những thân bèo phơi khô."
+    },
+    {
+      "title": "羊肉",
+      "reading": "yáng ròu",
+      "subtitle": "thịt cừu; thịt dê",
+      "detail": "Hán-Việt: DƯƠNG NHỤC • Cấp độ: HSK2 • Ví dụ: 牛肉我还吃得来，羊肉就吃不来了。 (Niú ròu wǒ hái chī de lái, yáng ròu jiù chī bù lái le.) — thịt bò thì tôi còn ăn được, chứ thịt cừu thì chịu thua thôi."
+    },
+    {
+      "title": "美食",
+      "reading": "měi shí",
+      "subtitle": "món ngon; món ăn tinh tế; ẩm thực hảo hạng",
+      "detail": "Hán-Việt: MỸ THỰC • Cấp độ: HSK3 • Ví dụ: 他热爱旅游，经常行走在美食与美景之间。 (Tā rè ài lǚ yóu, jīng cháng xíng zǒu zài měi shí yǔ měi jǐng zhī jiān.) — Anh ấy rất thích đi du lịch, thường xuyên đi giữa món ăn ngon và phong cảnh đẹp."
+    },
+    {
+      "title": "翅膀",
+      "reading": "chì bǎng",
+      "subtitle": "cánh",
+      "detail": "Hán-Việt: SÍ BÀNG • Cấp độ: HSK5 • Ví dụ: 他恨不得长出翅膀来一下子飞到北京去。 (Tā hèn bù dé zhǎng chū chì bǎng lái yī xià zi fēi dào běi jīng qù.) — anh ấy hận không thể mọc thêm đôi cánh để bay đến Bắc Kinh."
+    },
+    {
+      "title": "翼",
+      "reading": "yì",
+      "subtitle": "cánh; khu vực xung quanh hồng tâm; hỗ trợ",
+      "detail": "Hán-Việt: DỰC • Cấp độ: HSK6 • Ví dụ: 我军用两个团的兵力牵制了敌人的右翼。 (Wǒ jūn yòng liǎng gè tuán de bīng lì qiān zhì le dí rén de yòu yì.) — quân ta sử dụng hai trung đoàn kềm chế cánh phải của địch."
+    },
+    {
+      "title": "老",
+      "reading": "lǎo",
+      "subtitle": "tiền tố dùng trước họ của một người hoặc số thứ tự sinh của các con trong gia đình hoặc để chỉ sự thân mật hoặ…",
+      "detail": "Hán-Việt: LÃO • Cấp độ: HSK3 • Ví dụ: 我的老北花了他一辈子的时间寻找这个。 (Wǒ de lǎo běi huā le tā yī bèi zi de shí jiān xún zhǎo zhè ge.) — Cha tôi đã dành cả đời để đi tìm thứ này."
+    },
+    {
+      "title": "耕地",
+      "reading": "gēng dì",
+      "subtitle": "đất canh tác; cày đất",
+      "detail": "Hán-Việt: CANH ĐỊA • Cấp độ: HSK6 • Ví dụ: 不能随便占用耕地。塌下心来。 (Bù néng suí biàn zhàn yòng gēng dì. tā xià xīn lái.) — không thể tuỳ tiện chiếm dụng đất canh tác. giữ bình tĩnh"
+    },
+    {
+      "title": "耳朵",
+      "reading": "ěr duo",
+      "subtitle": "tai; cái quai (của tách)",
+      "detail": "Hán-Việt: NHĨ ĐÓA • Cấp độ: HSK3 • Ví dụ: 它们穿过我的器官和腿，烧掉我的耳朵。 (Tā men chuān guò wǒ de qì guān hé tuǐ, shāo diào wǒ de ěr duǒ.) — Chúng chảy xiết trong huyết quản và đốt cháy đôi tai."
+    },
+    {
+      "title": "职工",
+      "reading": "zhí gōng",
+      "subtitle": "nhân viên; cán bộ nhân viên; công nhân",
+      "detail": "Hán-Việt: CHỨC CÔNG • Cấp độ: HSK3 • Ví dụ: 这是一个全职工作，但它是如何工作的。 (Zhè shì yí gè quán zhí gōng zuò, dàn tā shì rú hé gōng zuò de.) — Đó là một công việc toàn thời gian nhưng đó là cách nó hoạt động."
+    },
+    {
+      "title": "肉",
+      "reading": "ròu",
+      "subtitle": "thịt; thịt quả; phần thịt (của quả)",
+      "detail": "Hán-Việt: NHỤC • Cấp độ: HSK1 • Ví dụ: 再来一道菜。我的最爱之一。椰菜牛肉。 (Zài lái yī dào cài. wǒ de zuì ài zhī yī. yē cài niú ròu.) — Một món ăn khác. Một trong những món khoái khẩu của tôi. Thịt bò với súp lơ xanh."
+    },
+    {
+      "title": "肌肉",
+      "reading": "jī ròu",
+      "subtitle": "cơ; thịt",
+      "detail": "Hán-Việt: CƠ NHỤC • Cấp độ: HSK5 • Ví dụ: 如果我们家有肌肉，它就会穿过女人。 (Rú guǒ wǒ men jiā yǒu jī ròu, tā jiù huì chuān guò nǚ rén.) — Nếu có một nguồn lực trong gia đình chúng tôi, nguồn ấy truyền qua những người phụ nữ."
+    },
+    {
+      "title": "胳膊",
+      "reading": "gē bo",
+      "subtitle": "cánh tay",
+      "detail": "Hán-Việt: CẶC BÁC • Cấp độ: HSK5 • Ví dụ: 着落。左胳膊上带着红箍儿。巧取豪夺。 (Zhuó luò. zuǒ gē bó shàng dài zhe hóng gū er. qiǎo qǔ háo duó.) — nơi ngụ lại. trên cánh tay trái đeo băng đỏ. lừa dối cưỡng đoạt của cải, quyền lợi"
+    },
+    {
+      "title": "脾气",
+      "reading": "pí qi",
+      "subtitle": "tính cách; khí chất; tính tình; tính xấu",
+      "detail": "Hán-Việt: TÌ KHÍ • Cấp độ: HSK4 • Ví dụ: 但我们不该为这点小事发脾气，对不对？ (Dàn wǒ men bù gāi wèi zhè diǎn xiǎo shì fā pí qì, duì bú duì?) — Chúng ta không nên có bất kì vấn đề gì, phải không?"
+    },
+    {
+      "title": "臂",
+      "reading": "bì",
+      "subtitle": "cánh tay",
+      "detail": "Hán-Việt: TÝ • Cấp độ: HSK6 • Ví dụ: 你可以看到手臂变色，略带紫色的颜色。 (Nǐ kě yǐ kàn dào shǒu bì biàn sè, lüè dài zǐ sè de yán sè.) — Bạn có thể nhìn thấy cánh tay bị đổi màu thành tím bầm"
+    },
+    {
+      "title": "自力更生",
+      "reading": "zì lì gēng shēng",
+      "subtitle": "tái sinh nhờ nỗ lực của chính mình (thành ngữ); tự lực cánh sinh",
+      "detail": "Hán-Việt: TỰ LỰC CÁNH SINH • Cấp độ: HSK6"
+    },
+    {
+      "title": "自我",
+      "reading": "zì wǒ",
+      "subtitle": "tự-; cái tôi (tâm lý học)",
+      "detail": "Hán-Việt: TỰ NGÃ • Cấp độ: HSK6 • Ví dụ: 所以在你的眼前，这部分只是自我组装。 (Suǒ yǐ zài nǐ de yǎn qián, zhè bù fèn zhǐ shì zì wǒ zǔ zhuāng.) — Và trước mắt bạn, những phế phẩm này đã tự kết nối lại."
+    },
+    {
+      "title": "自然",
+      "reading": "zì rán",
+      "subtitle": "tự nhiên; một cách tự nhiên",
+      "detail": "Hán-Việt: TỰ NHIÊN • Cấp độ: HSK4 • Ví dụ: 一般来说，发现的过程受到自然的启发。 (Yì bān lái shuō, fā xiàn de guò chéng shòu dào zì rán de qǐ fā.) — Quá trình khám phá, nói chung là, được truyền cảm hứng từ tự nhiên."
+    },
+    {
+      "title": "至少",
+      "reading": "zhì shǎo",
+      "subtitle": "ít nhất; (nói một cách) tối thiểu",
+      "detail": "Hán-Việt: CHÍ THIỂU • Cấp độ: HSK4 • Ví dụ: 因为至少我知道那些杀人狂魔想要什么。 (Yīn wèi zhì shǎo wǒ zhī dào nà xiē shā rén kuáng mó xiǎng yào shén me.) — Bởi vì ít ra tôi biết bọn hút máu giết người đó cần gì."
+    },
+    {
+      "title": "兴致勃勃",
+      "reading": "xìng zhì bó bó",
+      "subtitle": "trở nên phấn chấn (thành ngữ); tinh thần cao độ; tràn đầy nhiệt huyết",
+      "detail": "Hán-Việt: HỨNG TRÍ BỘT BỘT • Cấp độ: HSK6 • Ví dụ: 大家爬山已经很累了，谁知他还是兴致勃勃地说笑。 (Dà jiā pá shān yǐ jīng hěn lèi le, shuí zhī tā hái shì xìng zhì bó bó dì shuō xiào.) — mọi người leo núi rất mệt, ai ngờ anh ấy lại hào hứng cười nói suốt."
+    },
+    {
+      "title": "色彩",
+      "reading": "sè cǎi",
+      "subtitle": "màu sắc; tô màu; sự tô màu; (bóng) hương vị; đặc trưng",
+      "detail": "Hán-Việt: SẮC THÁI • Cấp độ: HSK6 • Ví dụ: 无法从色彩管理文本文件中装入设置 。 (Wú fǎ cóng sè cǎi guǎn lǐ wén běn wén jiàn zhōng zhuāng rù shè zhì.) — Không thể nạp thiết lập từ tập tin văn bản Thiết lập Quản lý Màu."
+    },
+    {
+      "title": "花瓣",
+      "reading": "huā bàn",
+      "subtitle": "cánh hoa",
+      "detail": "Hán-Việt: HOA BIỆN • Cấp độ: HSK6 • Ví dụ: 她就像月光下的一片雪白的花瓣一样飘落在他的脚下。 (Tā jiù xiàng yuè guāng xià de yī piàn xuě bái de huā bàn yī yàng piāo luò zài tā de jiǎo xià.) — Chị như một cánh hoa trắng như tuyết lấp ánh dưới trăng, nhẹ nhàng rơi dưới chân ông."
+    },
+    {
+      "title": "茫然",
+      "reading": "máng rán",
+      "subtitle": "đờ đẫn; một cách vô hồn; bối rối",
+      "detail": "Hán-Việt: MANG NHIÊN • Cấp độ: HSK6 • Ví dụ: 事情发生的原因和经过我都茫然。 (Shì qíng fā shēng de yuán yīn hé jīng guò wǒ dōu máng rán.) — nguyên nhân và quá trình xảy ra sự việc tôi hoàn toàn không biết gì cả."
+    },
+    {
+      "title": "茶",
+      "reading": "chá",
+      "subtitle": "trà; cây trà",
+      "detail": "Hán-Việt: TRÀ • Cấp độ: HSK1 • Ví dụ: 那么，约翰，你是怎样得到这个茶壶的？ (Nà me, yuē hàn, nǐ shì zěn yàng dé dào zhè ge chá hú de?) — Vậy, John, làm thế nào mà cậu có được ấm trà này?"
+    },
+    {
+      "title": "茶叶",
+      "reading": "chá yè",
+      "subtitle": "trà; lá trà",
+      "detail": "Hán-Việt: TRÀ DIỆP • Cấp độ: HSK4 • Ví dụ: 茶叶蛋是一种小吃，咸鸭蛋可以用来做菜。 (Chá yè dàn shì yī zhǒng xiǎo chī, xián yā dàn kě yǐ yòng lái zuò cài.) — Hột gà trà là món ăn vặt, trứng vịt muối dùng làm món ăn."
+    },
+    {
+      "title": "菜",
+      "reading": "cài",
+      "subtitle": "rau (LT:棵 (kē)); món ăn (LT:样 (yàng),道 (dào),盘 (pán)); (kỹ năng, v.v.) yếu; kém",
+      "detail": "Hán-Việt: THÁI • Cấp độ: HSK1 • Ví dụ: 进行工作。这几道凉菜，吃起来真利口。 (Jìn xíng gōng zuò. zhè jǐ dào liáng cài, chī qǐ lái zhēn lì kǒu.) — tiến hành công tác; bắt tay vào công việc. mấy món xà-lách này ăn thiệt ngon."
+    },
+    {
+      "title": "菜单",
+      "reading": "cài dān",
+      "subtitle": "thực đơn",
+      "detail": "Hán-Việt: THÁI ĐƠN • Cấp độ: HSK3 • Ví dụ: 此菜单包含引用文档信息的链接 。 (Cǐ cài dān bāo hán yǐn yòng wén dàng xìn xī de liàn jiē.) — Trình đơn chứa các liên kết chỉ tới thông tin tài liệu."
+    },
+    {
+      "title": "葡萄酒",
+      "reading": "pú tao jiǔ",
+      "subtitle": "rượu (nho)",
+      "detail": "Hán-Việt: BỒ ĐÀO TỬU • Cấp độ: HSK5 • Ví dụ: 多项研究业已证实，常喝红葡萄酒有益健康。 (Duō xiàng yán jiū yè yǐ zhèng shí, cháng hē hóng pú táo jiǔ yǒu yì jiàn kāng.) — Rất nhiều nghiên cứu đã chứng thực rằng, thường xuyên uống rượu vang có ích cho sức khỏe."
+    },
+    {
+      "title": "蔬菜",
+      "reading": "shū cài",
+      "subtitle": "rau",
+      "detail": "Hán-Việt: SƠ THÁI • Cấp độ: HSK5 • Ví dụ: 我来一份金枪鱼三明治和一碗蔬菜汤。 (Wǒ lái yī fèn jīn qiāng yú sān míng zhì hé yī wǎn shū cài tāng.) — Tôi sẽ dùng món bánh xăng uých cá ngừ và một chén súp rau."
+    },
+    {
+      "title": "蛋糕",
+      "reading": "dàn gāo",
+      "subtitle": "bánh ngọt",
+      "detail": "Hán-Việt: ĐẢN CAO • Cấp độ: HSK3 • Ví dụ: 黄酒特别有营养，被称为“液体蛋糕”。 (Huáng jiǔ tè bié yǒu yíng yǎng, bèi chēng wéi“ yè tǐ dàn gāo”.) — rượu Hoàng đặc biết rất có dinh dưỡng, được mệnh danh là “bánh kem dịch thể ”."
+    },
+    {
+      "title": "行为",
+      "reading": "xíng wéi",
+      "subtitle": "hành động; cách cư xử; hành vi",
+      "detail": "Hán-Việt: HÀNH VI • Cấp độ: HSK5 • Ví dụ: 说脏话、随地吐痰等都是不文明的行为。 (Shuō zāng huà, suí dì tǔ tán děng dōu shì bù wén míng de xíng wéi.) — Nói những lời hạ tiện, khạc nhổ bừa bãi đều là những hành vi không văn minh."
+    },
+    {
+      "title": "冲突",
+      "reading": "chōng tū",
+      "subtitle": "xung đột; mâu thuẫn; sự va chạm của các lực đối lập",
+      "detail": "Hán-Việt: XUNG ĐỘT • Cấp độ: HSK6 • Ví dụ: 存在，假装，断点，语音，冲突和驱逐。 (Cún zài, jiǎ zhuāng, duàn diǎn, yǔ yīn, chōng tū hé qū zhú.) — Hiện thân, Giả vờ, Bước ngoặt, Giọng nói, Đối đầu và trục xuất."
+    },
+    {
+      "title": "表彰",
+      "reading": "biǎo zhāng",
+      "subtitle": "tuyên dương; khen ngợi; ghi nhận (trong báo cáo)",
+      "detail": "Hán-Việt: BIỂU CHƯƠNG • Cấp độ: HSK6 • Ví dụ: 做土地规划时，我们在乡广播站播出，然后公布好人好事，及时表彰”。 (Zuò tǔ dì guī huà shí, wǒ men zài xiāng guǎng bō zhàn bō chū, rán hòu gōng bù hǎo rén hǎo shì, jí shí biǎo zhāng”.) — Khi mà giải phóng mặt bằng rộng thì chúng tôi phát trên đài phát thanh, rồi công bốnhững gương người tốt việc tốt và sau đó tuyên dương khen thưởng kịp thời”."
+    },
+    {
+      "title": "表面上",
+      "reading": "biǎo miàn shang",
+      "subtitle": "bề ngoài; một cách hời hợt; trên bề mặt",
+      "detail": "Hán-Việt: BIỂU DIỆN THƯỢNG • Cấp độ: HSK6 • Ví dụ: 他表面上不动声色，骨子里却早有打算。 (Tā biǎo miàn shàng bù dòng shēng sè, gǔ zi lǐ què zǎo yǒu dǎ suàn.) — vẻ mặt bình tĩnh không có thái độ gì nhưng trong lòng đã có tính toán hết rồi."
+    },
+    {
+      "title": "被告",
+      "reading": "bèi gào",
+      "subtitle": "bị cáo",
+      "detail": "Hán-Việt: BỊ CÁO • Cấp độ: HSK6 • Ví dụ: 他赌咒曾看到过被告从犯罪现场离开。 (Tā dǔ zhòu céng kàn dào guò bèi gào cóng fàn zuì xiàn chǎng lí kāi.) — anh ấy thề đã từng nhìn thấy bị cáo rời khỏi hiện trường gây án."
+    },
+    {
+      "title": "西方",
+      "reading": "Xī fāng",
+      "subtitle": "phương Tây; các nước phương Tây",
+      "detail": "Hán-Việt: TÂY PHƯƠNG • Cấp độ: HSK2 • Ví dụ: 我刚刚在西方世界做了两个星期治安官！ (Wǒ gāng gāng zài xī fāng shì jiè zuò le liǎng gè xīng qī zhì ān guān!) — 2 tuần qua tôi là cảnh sát trưởng của thế giới miền Tây."
+    },
+    {
+      "title": "西餐",
+      "reading": "xī cān",
+      "subtitle": "Món ăn kiểu Tây",
+      "detail": "Hán-Việt: TÂY XAN • Cấp độ: HSK2 • Ví dụ: 在餐饮气氛方面，中餐热闹，西餐安静。 (Zài cān yǐn qì fēn fāng miàn, zhōng cān rè nào, xī cān ān jìng.) — Về không khí khi ăn, bữa ăn Trung Quốc náo nhiệt, phương Tây yên lặng."
+    },
+    {
+      "title": "规范",
+      "reading": "guī fàn",
+      "subtitle": "chuẩn mực; tiêu chuẩn; quy cách",
+      "detail": "Hán-Việt: QUY PHẠM • Cấp độ: HSK6 • Ví dụ: 他问，女性需要做什么来符合女性规范？ (Tā wèn, nǚ xìng xū yào zuò shén me lái fú hé nǚ xìng guī fàn?) — Anh ấy hỏi rằng, phụ nữ cần phải làm những gì để phù hợp với chuẩn mực đối với người phụ nữ?"
+    },
+    {
+      "title": "视野",
+      "reading": "shì yě",
+      "subtitle": "trường nhìn; (nghĩa bóng) cách nhìn; góc nhìn",
+      "detail": "Hán-Việt: THỊ DÃ • Cấp độ: HSK6 • Ví dụ: 谷歌地球从这个视野到你的后花园。 (Gǔ gē dì qiú cóng zhè ge shì yě dào nǐ de hòu huā yuán.) — Google Earth bắt đầu từ góc này và đi xuống sân sau nhà bạn"
+    },
+    {
+      "title": "亲",
+      "reading": "qīn",
+      "subtitle": "cha mẹ; người thân (ruột thịt); họ hàng",
+      "detail": "Hán-Việt: THÂN • Cấp độ: HSK3 • Ví dụ: 你母亲有可观的退休费，并不附属于谁。 (Nǐ mǔ qīn yǒu kě guān de tuì xiū fèi, bìng bù fù shǔ yú shuí.) — Mẹ anh có mức lương hưu đáng kể, không phải lệ thuộc vào ai."
+    },
+    {
+      "title": "亲眼",
+      "reading": "qīn yǎn",
+      "subtitle": "tận mắt; cá nhân",
+      "detail": "Hán-Việt: THÂN NHÃN • Cấp độ: HSK6 • Ví dụ: 当然。 但我敢肯定你会想亲眼看到它。 (Dāng rán. dàn wǒ gǎn kěn dìng nǐ huì xiǎng qīn yǎn kàn dào tā.) — Nhưng tôi chắc là anh sẽ muốn tự mình xem đó."
+    },
+    {
+      "title": "亲身",
+      "reading": "qīn shēn",
+      "subtitle": "cá nhân; tự mình",
+      "detail": "Hán-Việt: THÂN THÂN • Cấp độ: HSK6 • Ví dụ: 我第一手亲身体验过乌干达的一名高中生。 (Wǒ dì yī shǒu qīn shēn tǐ yàn guò wū gàn dá de yī míng gāo zhōng shēng.) — Tôi đã trải qua lần đầu tiên khi còn là học sinh phổ thông tại Uganda."
+    },
+    {
+      "title": "解除",
+      "reading": "jiě chú",
+      "subtitle": "loại bỏ; cách chức; thoát khỏi",
+      "detail": "Hán-Việt: GIẢI TRỪ • Cấp độ: HSK6 • Ví dụ: 朝鲜说，李英浩因病被解除所有职务。 (Cháo xiān shuō, lǐ yīng hào yīn bìng bèi jiě chú suǒ yǒu zhí wù.) — Truyền thông Bắc Triều Tiên cho biết, ông Ri bị bãi miễn toàn bộ chức vụ vì vấn đề về sức khoẻ."
+    },
+    {
+      "title": "语气",
+      "reading": "yǔ qì",
+      "subtitle": "giọng điệu; cách nói; ngữ khí",
+      "detail": "Hán-Việt: NGỮ KHÍ • Cấp độ: HSK5 • Ví dụ: 说「不」的要领：语气委婉，语意坚定。 (Shuō\" bù\" de yào lǐng: yǔ qì wěi wǎn, yǔ yì jiān dìng.) — Cách nói từ “Không ” là: ngữ khí dịu dàng, ngữ âm kiên định."
+    },
+    {
+      "title": "语音",
+      "reading": "yǔ yīn",
+      "subtitle": "âm thanh lời nói; phát âm; cách phát âm thông thường (thay vì cách phát âm văn học) của một ký tự tiếng Trung",
+      "detail": "Hán-Việt: NGỮ ÂM • Cấp độ: HSK4 • Ví dụ: 语音留言:第一次保存的语音留言。 (Yǔ yīn liú yán: dì yī cì bǎo cún de yǔ yīn liú yán.) — Lưu lời thoại: Trước hết hãy giữ lại tin nhắn thoại."
+    },
+    {
+      "title": "说法",
+      "reading": "shuō fa",
+      "subtitle": "cách nói; cách diễn đạt; công thức",
+      "detail": "Hán-Việt: THUYẾT PHÁP • Cấp độ: HSK5 • Ví dụ: 她有一种说法，认为喝牛奶能防止感冒。 (Tā yǒu yī zhǒng shuō fǎ, rèn wéi hē niú nǎi néng fáng zhǐ gǎn mào.) — Cô ấy có một cách nói, cho rằng uống sữa bò có thể phòng trừ cảm mạo."
+    },
+    {
+      "title": "调",
+      "reading": "diào",
+      "subtitle": "điều chuyển; di chuyển (quân đội hoặc cán bộ); điều tra",
+      "detail": "Hán-Việt: ĐIỆU • Cấp độ: HSK3 • Ví dụ: 搞社会调查，不能浮光掠影，走马观花。 (Gǎo shè huì diào chá, bù néng fú guāng lüè yǐng, zǒu mǎ guān huā.) — Điều tra xã hội không thể sơ sài, cưỡi ngựa xem hoa."
+    },
+    {
+      "title": "调解",
+      "reading": "tiáo jiě",
+      "subtitle": "hoà giải; đưa các bên đến thoả thuận",
+      "detail": "Hán-Việt: ĐIỀU GIẢI • Cấp độ: HSK6 • Ví dụ: 其中一些实际上是用来调解经验的。 (Qí zhōng yī xiē shí jì shàng shì yòng lái tiáo jiě jīng yàn de.) — Một số thiết bị khác thì lại dùng để điều hoà các trải nghiệm"
+    },
+    {
+      "title": "诸位",
+      "reading": "zhū wèi",
+      "subtitle": "(đại từ) mọi người; Quý ông và Quý bà; Các ngài",
+      "detail": "Hán-Việt: CHƯ VỊ • Cấp độ: HSK6 • Ví dụ: 这儿的生活条件不太好，请诸位克服一下。 (Zhè ér de shēng huó tiáo jiàn bù tài hǎo, qǐng zhū wèi kè fú yī xià.) — điều kiện sống ở đây không tốt lắm, xin các vị hãy chịu đựng một tí."
+    },
+    {
+      "title": "谦虚",
+      "reading": "qiān xū",
+      "subtitle": "khiêm tốn; tự hạ mình; nói một cách khiêm tốn",
+      "detail": "Hán-Việt: KHIÊM HƯ • Cấp độ: HSK5 • Ví dụ: 张红：说起谦虚，这也算一种中国文化呢。 (Zhāng hóng: shuō qǐ qiān xū, zhè yě suàn yī zhǒng zhōng guó wén huà ne.) — Trương Hồng: Nói đến khiêm tốn, đây cũng là một loại văn hoá của Trung Quốc đó."
+    },
+    {
+      "title": "讲究",
+      "reading": "jiǎng jiu",
+      "subtitle": "chú trọng; chọn lọc kỹ lưỡng; chọn một cách tao nhã",
+      "detail": "Hán-Việt: GIẢNG CỨU • Cấp độ: HSK5 • Ví dụ: 要讲究策略，有勇有谋，智勇双全。 (Yào jiǎng jiū cè lüè, yǒu yǒng yǒu móu, zhì yǒng shuāng quán.) — muốn sách lược được coi trọng thì phài có tài trí và lòng dũng cảm, cả hai đều phải toàn vẹn"
+    },
+    {
+      "title": "读音",
+      "reading": "dú yīn",
+      "subtitle": "cách phát âm; âm đọc mang tính văn liệu (thay vì khẩu ngữ) của một chữ Hán",
+      "detail": "Hán-Việt: ĐỘC ÂM • Cấp độ: HSK2 • Ví dụ: 你知道，我们打开它，我读音乐。 (Nǐ zhī dào, wǒ men dǎ kāi tā, wǒ dú yīn lè.) — Và, như các bạn biết, chúng ta mở nó ra và tôi đọc bản nhạc."
+    },
+    {
+      "title": "宾馆",
+      "reading": "bīn guǎn",
+      "subtitle": "nhà khách; nhà nghỉ; khách sạn",
+      "detail": "Hán-Việt: TÂN QUÁN • Cấp độ: HSK3 • Ví dụ: 对了，带上宾馆的名片，免得迷路。 (Duì le, dài shàng bīn guǎn de míng piàn, miǎn de mí lù.) — đúng rồi, hãy mang theo danh thiếp của khách sạn, ngộ nhỡ lạc đường."
+    },
+    {
+      "title": "赌",
+      "reading": "dǔ",
+      "subtitle": "cá cược; đánh bạc",
+      "detail": "Hán-Việt: ĐỔ • Cấp độ: HSK6 • Ví dụ: 好，那我们玩吧，但是这次我不想赌钱。 (Hǎo, nà wǒ men wán ba, dàn shì zhè cì wǒ bù xiǎng dǔ qián.) — Được rồi, chúng ta hãy chơi, nhưng lần này tôi không muốn đánh cá tiền."
+    },
+    {
+      "title": "起飞",
+      "reading": "qǐ fēi",
+      "subtitle": "(của máy bay) cất cánh",
+      "detail": "Hán-Việt: KHỞI PHI • Cấp độ: HSK4 • Ví dụ: 受天气影响，你乘坐的飞机将延迟起飞。 (Shòu tiān qì yǐng xiǎng, nǐ chéng zuò de fēi jī jiāng yán chí qǐ fēi.) — Bị ảnh hưởng của thời tiết, chuyến bay của bạn sẽ cất cánh chậm."
+    },
+    {
+      "title": "距离",
+      "reading": "jù lí",
+      "subtitle": "khoảng cách; cách xa",
+      "detail": "Hán-Việt: CỰ LY • Cấp độ: HSK4 • Ví dụ: 也许射击的子弹，在近距离在困难的情况。 (Yě xǔ shè jī de zǐ dàn, zài jìn jù lí zài kùn nán de qíng kuàng.) — Nó còn bắn được đạn súng săn cho tình huống phức tạp ở cự ly gần."
+    },
+    {
+      "title": "跳水",
+      "reading": "tiào shuǐ",
+      "subtitle": "nhảy xuống nước; (thể thao) môn nhảy cầu; tự tử bằng cách nhảy xuống nước",
+      "detail": "Hán-Việt: KHIÊU THỦY • Cấp độ: HSK6 • Ví dụ: 中国跳水奥运冠军陈若琳点燃了主火炬。 (Zhōng guó tiào shuǐ ào yùn guàn jūn chén ruò lín diǎn rán le zhǔ huǒ jù.) — Vận động viên Trung Quốc Trần Nhược Lâm, nhà vô địch nhảy cầu Thế vận hội Ô-lim-pích đã thắp cháy bồn lửa thiêng."
+    },
+    {
+      "title": "轻易",
+      "reading": "qīng yì",
+      "subtitle": "dễ dàng; đơn giản; một cách thiếu thận trọng; cẩu thả",
+      "detail": "Hán-Việt: KHINH DỊ • Cấp độ: HSK4 • Ví dụ: 不过，这种招术别轻易使用，有损阴德。 (Bù guò, zhè zhǒng zhāo shù bié qīng yì shǐ yòng, yǒu sǔn yīn dé.) — Nhưng xảo thuật này đừng tuỳ tiện sử dụng thất đức lắm."
+    },
+    {
+      "title": "轮",
+      "reading": "lún",
+      "subtitle": "bánh xe; đĩa; vòng; chuyến tàu hơi nước; thay phiên; xoay vòng",
+      "detail": "Hán-Việt: LUÂN • Cấp độ: HSK4 • Ví dụ: 轮到她射击，大家的眼睛都盯住了靶心。 (Lún dào tā shè jī, dà jiā de yǎn jīng dōu dīng zhù le bǎ xīn.) — đến lượt cô ấy bắn, mọi người đều nhìn chằm chằm vào tấm bia."
+    },
+    {
+      "title": "轮子",
+      "reading": "lún zi",
+      "subtitle": "bánh xe; (miệt thị) người tập Pháp Luân Công",
+      "detail": "Hán-Việt: LUÂN TỬ • Cấp độ: HSK4 • Ví dụ: 所以，它是一个轮子-腿混合机器人。 (Suǒ yǐ, tā shì yí gè lún zi- tuǐ hùn hé jī qì rén.) — Qua cái tên bạn chắc hẳn đoán được nó là một robot chân bánh xe lai."
+    },
+    {
+      "title": "辣",
+      "reading": "là",
+      "subtitle": "cay (nóng); hăng; (ớt, hành sống, v.v.) làm rát",
+      "detail": "Hán-Việt: LẠT • Cấp độ: HSK4 • Ví dụ: 川菜以麻椒味著名，麻而不燥，辣而适口。 (Chuān cài yǐ má jiāo wèi zhù míng, má ér bù zào, là ér shì kǒu.) — Món ăn Tứ Xuyên nổi tiếng là cay tê, tê mà không nóng, cay mà vừa miệng."
+    },
+    {
+      "title": "辣椒",
+      "reading": "là jiāo",
+      "subtitle": "ớt cay",
+      "detail": "Hán-Việt: LẠT TIÊU • Cấp độ: HSK5 • Ví dụ: 鸡半只，油、盐、辣椒面、黑芝麻各适量。 (Jī bàn zhǐ, yóu, yán, là jiāo miàn, hēi zhī má gè shì liàng.) — Nửa con gà, dầu, muối, bột ớt, vừng đen."
+    },
+    {
+      "title": "办法",
+      "reading": "bàn fǎ",
+      "subtitle": "cách; phương pháp; cách thức (làm gì đó)",
+      "detail": "Hán-Việt: BIỆN PHÁP • Cấp độ: HSK3 • Ví dụ: 即使你当时在场，恐怕也没有别的办法。 (Jí shǐ nǐ dāng shí zài chǎng, kǒng pà yě méi yǒu bié de bàn fǎ.) — cho dù lúc đó có anh ở đây e rằng cũng không có cách nào khác."
+    },
+    {
+      "title": "追求",
+      "reading": "zhuī qiú",
+      "subtitle": "theo đuổi (một mục tiêu, v.v.) một cách ngoan cố; tìm kiếm; tán tỉnh",
+      "detail": "Hán-Việt: TRUY CẦU • Cấp độ: HSK5 • Ví dụ: 他追求新颖、奇特，甚至不怕被人质疑。 (Tā zhuī qiú xīn yǐng, qí tè, shèn zhì bù pà bèi rén zhì yí.) — Anh ấy theo đuổi mới mẻ, lạ lùng, thậm chí không sợ người khác chất vấn."
+    },
+    {
+      "title": "退",
+      "reading": "tuì",
+      "subtitle": "rút lui; rút khỏi; từ chối; trả lại (cái gì đó); từ chối",
+      "detail": "Hán-Việt: THOÁI • Cấp độ: HSK5 • Ví dụ: 虽然肢体残缺了，革命意志可不能衰退。 (Suī rán zhī tǐ cán quē le, gé mìng yì zhì kě bù néng shuāi tuì.) — Mặc dù khiếm khuyết thân thể nhưng ý chí cách mạng không hề bị suy yếu."
+    },
+    {
+      "title": "逐年",
+      "reading": "zhú nián",
+      "subtitle": "năm này qua năm khác; mỗi năm trôi qua; qua các năm",
+      "detail": "Hán-Việt: TRỤC NIÊN • Cấp độ: HSK6 • Ví dụ: 新开辟的老挝市场销售量也逐年递增。 (Xīn kāi pì de lǎo wō shì chǎng xiāo shòu liàng yě zhú nián dì zēng.) — thị trường Lào tuy mới mở nhưng lượng tiêu thụ cũng đang tăng dần."
+    },
+    {
+      "title": "逐步",
+      "reading": "zhú bù",
+      "subtitle": "một cách tiến triển; từng bước một",
+      "detail": "Hán-Việt: TRỤC BỘ • Cấp độ: HSK5 • Ví dụ: 逐步消灭脑力劳动和体力劳动的差别。 (Zhú bù xiāo miè nǎo lì láo dòng hé tǐ lì láo dòng de chā bié.) — Xoá bỏ dần sự chênh lệch giữa lao động trí óc và lao động chân tay."
+    },
+    {
+      "title": "途径",
+      "reading": "tú jìng",
+      "subtitle": "cách; phương pháp; kênh",
+      "detail": "Hán-Việt: ĐỒ KÍNH • Cấp độ: HSK6 • Ví dụ: 运动与节食结合也许是减肥最有效的途径。 (Yùn dòng yǔ jié shí jié hé yě xǔ shì jiǎn féi zuì yǒu xiào de tú jìng.) — Kết hợp tập luyện với ăn kiêng có lẽ là cách giảm cân hiệu quả nhất."
+    },
+    {
+      "title": "逗",
+      "reading": "dòu",
+      "subtitle": "trêu chọc (một cách vui vẻ); dụ dỗ; (khẩu ngữ) nói đùa; (khẩu ngữ) vui; hài hước",
+      "detail": "Hán-Việt: ĐẬU • Cấp độ: HSK5 • Ví dụ: 所以呢？ 那你干嘛还要在桌下挑逗我？ (Suǒ yǐ ne? nà nǐ gàn má hái yào zài zhuō xià tiǎo dòu wǒ?) — Sao anh lại đá vào chân tôi . dưới gầm bàn?"
+    },
+    {
+      "title": "这就是说",
+      "reading": "zhè jiù shì shuō",
+      "subtitle": "nói cách khác; tức là",
+      "detail": "Hán-Việt: GIÁ TỰU THỊ THUYẾT • Cấp độ: HSK6 • Ví dụ: 这就是说， 试图写入档案% 1 时被拒绝了 。 (Zhè jiù shì shuō, shì tú xiě rù dàng àn% 1 shí bèi jù jué le.) — Có nghĩa là một việc cố ghi vào tập tin% 1 đã bị từ chối."
+    },
+    {
+      "title": "这样",
+      "reading": "zhè yàng",
+      "subtitle": "loại này; như vậy; cách này",
+      "detail": "Hán-Việt: GIÁ DẠNG • Cấp độ: HSK2"
+    },
+    {
+      "title": "造型",
+      "reading": "zào xíng",
+      "subtitle": "tạo mẫu; tạo hình; diện mạo; phong cách; thiết kế; hình thức; dáng; tạo dáng",
+      "detail": "Hán-Việt: TẠO HÌNH • Cấp độ: HSK6 • Ví dụ: 建设廉洁的创造型政府要有路线图。 (Jiàn shè lián jié de chuàng zào xíng zhèng fǔ yào yǒu lù xiàn tú.) — Nỗ lực xây dựng Chính phủ liêm chính, kiến tạo là một lộ trình."
+    },
+    {
+      "title": "运作",
+      "reading": "yùn zuò",
+      "subtitle": "vận hành; hoạt động; cách thức hoạt động",
+      "detail": "Hán-Việt: VẬN TÁC • Cấp độ: HSK6 • Ví dụ: 这里有一个描述它如何运作的计划。 (Zhè lǐ yǒu yí gè miáo shù tā rú hé yùn zuò de jì huà.) — Lược đồ này sẽ cho các bạn thấy nó hoạt động như thế nào,"
+    },
+    {
+      "title": "道",
+      "reading": "dào",
+      "subtitle": "đường; con đường (LT:条 (tiáo),股 (gǔ)); (hình thức kết hợp) cách; lý do; nguyên tắc…",
+      "detail": "Hán-Việt: ĐẠO • Cấp độ: HSK2 • Ví dụ: 我知道，但是没人知道我在这儿，对吗？ (Wǒ zhī dào, dàn shì méi rén zhī dào wǒ zài zhè ér, duì ma?) — Anh biết! Nhưng không có ai biết là anh từng ở đây, được chứ?"
+    },
+    {
+      "title": "道路",
+      "reading": "dào lù",
+      "subtitle": "đường; lối; cách",
+      "detail": "Hán-Việt: ĐẠO LỘ • Cấp độ: HSK2 • Ví dụ: 我认为这种技术不仅改变了道路-是的。 (Wǒ rèn wéi zhè zhǒng jì shù bù jǐn gǎi biàn le dào lù- shì de.) — Và tôi nghĩ công nghệ này sẽ không chỉ thay đổi cái cách -- Vâng."
+    },
+    {
+      "title": "远远",
+      "reading": "yuǎn yuǎn",
+      "subtitle": "xa; rất xa; cách biệt rõ ràng",
+      "detail": "Hán-Việt: VIỄN VIỄN • Cấp độ: HSK6 • Ví dụ: 对人造卫星的反应远远超出了武器的范围。 (Duì rén zào wèi xīng de fǎn yìng yuǎn yuǎn chāo chū le wǔ qì de fàn wéi.) — Và những phản ứng đối với Sputnik đã không chỉ dừng ở sự tăng vọt trong số vũ trang."
+    },
+    {
+      "title": "遗失",
+      "reading": "yí shī",
+      "subtitle": "mất; để quên (một cách vô ý)",
+      "detail": "Hán-Việt: DI THẤT • Cấp độ: HSK6 • Ví dụ: 却只能在小小的空间里，飞翔，遗失了自由。 (Què zhǐ néng zài xiǎo xiǎo de kōng jiān lǐ, fēi xiáng, yí shī le zì yóu.) — nhưng chỉ có thể ở trong không gian nhỏ bé, bay lượn, mất đi tự do."
+    },
+    {
+      "title": "那",
+      "reading": "nà",
+      "subtitle": "(chỉ định) đó; cái; những (phát âm thông tục nèi); (đại từ) đó (chỉ người, sự vật hoặc tình huống)…",
+      "detail": "Hán-Việt: NA • Cấp độ: HSK1"
+    },
+    {
+      "title": "那些",
+      "reading": "nà xiē",
+      "subtitle": "những cái đó",
+      "detail": "Hán-Việt: NA TA • Cấp độ: HSK1 • Ví dụ: 因为至少我知道那些杀人狂魔想要什么。 (Yīn wèi zhì shǎo wǒ zhī dào nà xiē shā rén kuáng mó xiǎng yào shén me.) — Bởi vì ít ra tôi biết bọn hút máu giết người đó cần gì."
+    },
+    {
+      "title": "那么",
+      "reading": "nà me",
+      "subtitle": "như vậy; theo cách đó; hoặc là",
+      "detail": "Hán-Việt: NA MA • Cấp độ: HSK2 • Ví dụ: 那么，约翰，你是怎样得到这个茶壶的？ (Nà me, yuē hàn, nǐ shì zěn yàng dé dào zhè ge chá hú de?) — Vậy, John, làm thế nào mà cậu có được ấm trà này?"
+    },
+    {
+      "title": "部位",
+      "reading": "bù wèi",
+      "subtitle": "phần (đặc biệt là của cơ thể, nhưng cũng có thể là của rau củ, ví dụ: rễ, hoặc của trang phục, ví dụ: tay áo,…",
+      "detail": "Hán-Việt: BỘ VỊ • Cấp độ: HSK6 • Ví dụ: 最后检查前臂护挡是否紧贴前臂和手肘部位。 (Zuì hòu jiǎn chá qián bì hù dǎng shì fǒu jǐn tiē qián bì hé shǒu zhǒu bù wèi.) — Cuối cùng kiểm tra xem giáp bảo về cánh tay phía trước có áp sát vào vị trí mặt trước cánh tay và khuỷu tay hay không."
+    },
+    {
+      "title": "酒",
+      "reading": "jiǔ",
+      "subtitle": "rượu (đặc biệt là rượu gạo); đồ uống có cồn; rượu bia",
+      "detail": "Hán-Việt: TỬU • Cấp độ: HSK2 • Ví dụ: Rex酒店具有热情、周到的员工队伍。 (Rex jiǔ diàn jù yǒu rè qíng, zhōu dào de yuán gōng duì wǔ.) — Khách sạn Rex luôn có đội ngũ nhân viên phục vụ nhiệt tình, chu đáo."
+    },
+    {
+      "title": "酒吧",
+      "reading": "jiǔ bā",
+      "subtitle": "quán bar; tiệm rượu; phòng rượu",
+      "detail": "Hán-Việt: TỬU VÀ • Cấp độ: HSK5 • Ví dụ: 楼上有酒吧和舞厅，晚上可以到哪里跳舞。 (Lóu shàng yǒu jiǔ bā hé wǔ tīng, wǎn shàng kě yǐ dào nǎ lǐ tiào wǔ.) — Trên lầu có quán bar và vũ trường, buổi tối có thể đến đó khiêu vũ."
+    },
+    {
+      "title": "酒店",
+      "reading": "jiǔ diàn",
+      "subtitle": "quán rượu; quán bar; khách sạn",
+      "detail": "Hán-Việt: TỬU ĐIẾM • Cấp độ: HSK2 • Ví dụ: Rex酒店具有热情、周到的员工队伍。 (Rex jiǔ diàn jù yǒu rè qíng, zhōu dào de yuán gōng duì wǔ.) — Khách sạn Rex luôn có đội ngũ nhân viên phục vụ nhiệt tình, chu đáo."
+    },
+    {
+      "title": "酒鬼",
+      "reading": "jiǔ guǐ",
+      "subtitle": "kẻ say rượu",
+      "detail": "Hán-Việt: TỬU QUỶ • Cấp độ: HSK5 • Ví dụ: 你们为那愚蠢的酒鬼要杀我？ (Nǐ men wèi nà yú chǔn de jiǔ guǐ yào shā wǒ?) — Bọn mày muốn giết tao vì tên say xỉn, ngớ ngẩn đó à?"
+    },
+    {
+      "title": "酗酒",
+      "reading": "xù jiǔ",
+      "subtitle": "uống rượu nhiều; say rượu; uống quá chén",
+      "detail": "Hán-Việt: HÚ TỬU • Cấp độ: HSK6 • Ví dụ: 他酗酒，不但打我还用烟头烫我。 (Tā xù jiǔ, bù dàn dǎ wǒ hái yòng yān tóu tàng wǒ.) — Ổng uống cồn y tế, và đánh tôi và lấy thuốc lá đốt tôi."
+    },
+    {
+      "title": "酷",
+      "reading": "kù",
+      "subtitle": "tàn nhẫn; mạnh (ví dụ: rượu); (từ mượn) ngầu",
+      "detail": "Hán-Việt: KHỐC • Cấp độ: HSK6 • Ví dụ: 。为首的一个残酷而强大的魔法师和龙。 (. wéi shǒu de yí gè cán kù ér qiáng dà de mó fǎ shī hé lóng.) — ...dẫn đầu bởi một tu sĩ ác độc và quyền lực, và một con Rồng."
+    },
+    {
+      "title": "酸甜苦辣",
+      "reading": "suān tián kǔ là",
+      "subtitle": "chua, ngọt, đắng và cay nóng; nghĩa bóng: niềm vui và nỗi buồn của cuộc sống",
+      "detail": "Hán-Việt: TOAN ĐIỀM KHỔ LẠT • Cấp độ: HSK5"
+    },
+    {
+      "title": "酝酿",
+      "reading": "yùn niàng",
+      "subtitle": "(rượu) lên men; (khủng hoảng) đang hình thành; suy nghĩ kỹ (vấn đề)",
+      "detail": "Hán-Việt: UẤN NHƯỠNG • Cấp độ: HSK6 • Ví dụ: 大家先酝酿一下，好充分发表意见。 (Dà jiā xiān yùn niàng yī xià, hǎo chōng fèn fā biǎo yì jiàn.) — mọi người hãy chuẩn bị trước, để phát biểu cho đầy đủ ý kiến."
+    },
+    {
+      "title": "钓",
+      "reading": "diào",
+      "subtitle": "câu cá bằng lưỡi câu và mồi",
+      "detail": "Hán-Việt: ĐIẾU • Cấp độ: HSK5 • Ví dụ: 孙爷爷对钓鱼产生兴趣后，一钓就是一天。 (Sūn yé yé duì diào yú chǎn shēng xìng qù hòu, yī diào jiù shì yī tiān.) — Ông Tôn sau khi nảy ra hứng thú đối với câu cá, hễ câu là đi cả ngày."
+    },
+    {
+      "title": "钩子",
+      "reading": "gōu zi",
+      "subtitle": "cái móc",
+      "detail": "Hán-Việt: CÂU TỬ • Cấp độ: HSK6 • Ví dụ: 你是如何知道你是在钩子上放饵的，对吗？ (Nǐ shì rú hé zhī dào nǐ shì zài gōu zi shàng fàng ěr de, duì ma?) — Đó là cách để bạn biết là mình bị mắc bẫy, đúng không."
+    },
+    {
+      "title": "销毁",
+      "reading": "xiāo huǐ",
+      "subtitle": "tiêu hủy (bằng cách nung chảy hoặc đốt); hủy diệt",
+      "detail": "Hán-Việt: TIÊU HỦY • Cấp độ: HSK6 • Ví dụ: 他认为这些录音带必须立即销毁。 (Tā rèn wéi zhè xiē lù yīn dài bì xū lì jí xiāo huǐ.) — Ông ấy cho rằng những băng ghi âm này phải bị tiêu hủy ngay lập tức."
+    },
+    {
+      "title": "锤",
+      "reading": "chuí",
+      "subtitle": "búa; rèn thành hình; cái quả cân (ví dụ: của cân đòn hoặc cân bàn)",
+      "detail": "Hán-Việt: CHUY • Cấp độ: HSK6 • Ví dụ: 这个黑锤子婚礼确切时间是什么时候？ (Zhè ge hēi chuí zi hūn lǐ què qiè shí jiān shì shén me shí hòu?) — Và khi nào thì cái tên Black Hammer này định làm đám cưới đây?"
+    },
+    {
+      "title": "钟",
+      "reading": "zhōng",
+      "subtitle": "một cái chuông (lớn) (LT: 架 (jià)); đồng hồ (LT: 座 (zuò)); khoảng thời gian…",
+      "detail": "Hán-Việt: CHUNG • Cấp độ: HSK5 • Ví dụ: 在18分钟内完成所有的任务，我保证。 (Zài 18 fēn zhōng nèi wán chéng suǒ yǒu de rèn wù, wǒ bǎo zhèng.) — Chúng ta sẽ giải quyết mọi vấn đề trên trong 18 phút tới đây, tôi hứa"
+    },
+    {
+      "title": "开朗",
+      "reading": "kāi lǎng",
+      "subtitle": "rộng rãi và sáng sủa; mở và rõ ràng; (về tính cách) lạc quan",
+      "detail": "Hán-Việt: KHAI LÃNG • Cấp độ: HSK6 • Ví dụ: 这些学生们一天总是那么活泼开朗，笑容可掬。 (Zhè xiē xué shēng men yī tiān zǒng shì nà me huó pō kāi lǎng, xiào róng kě jū.) — mấy em học sinh này suốt ngày thoải mái năng động, cười tươi như hoa."
+    },
+    {
+      "title": "间隔",
+      "reading": "jiàn gé",
+      "subtitle": "khoảng cách; khoảng thời gian; ngăn",
+      "detail": "Hán-Việt: GIÁN CÁCH • Cấp độ: HSK6 • Ví dụ: 但提前量不得超过一个图定列车间隔。 (Dàn tí qián liàng bù dé chāo guò yí gè tú dìng liè chē jiàn gé.) — Nhưng không được gửi tàu trước hơn 1 gián cách đoàn tàu của biểu đồ chạy tàu."
+    },
+    {
+      "title": "降落",
+      "reading": "jiàng luò",
+      "subtitle": "hạ xuống; hạ cánh",
+      "detail": "Hán-Việt: GIÁNG LẠC • Cấp độ: HSK5 • Ví dụ: 这就是我们降落在南极洲的罗斯陆缘冰。 (Zhè jiù shì wǒ men jiàng luò zài nán jí zhōu de luó sī lù yuán bīng.) — Đây là chúng tôi hạ cánh ở Ross Ice Shelf ở Châu Nam Cực."
+    },
+    {
+      "title": "陆续",
+      "reading": "lù xù",
+      "subtitle": "lần lượt; liên tiếp; từng cái một",
+      "detail": "Hán-Việt: LỤC TỤC • Cấp độ: HSK5 • Ví dụ: 当年流散在外的灾民陆续返回了家乡。 (Dāng nián liú sàn zài wài de zāi mín lù xù fǎn huí le jiā xiāng.) — năm ấy, các người dân bị nạn tản mạn ở bên ngoài lần lượt quay trở về quê hương."
+    },
+    {
+      "title": "阳光",
+      "reading": "yáng guāng",
+      "subtitle": "ánh nắng; (về tính cách) lạc quan; năng động; minh bạch (công khai cho công chúng xem xét)",
+      "detail": "Hán-Việt: DƯƠNG QUANG • Cấp độ: HSK4 • Ví dụ: 镀金塔的顶尖在阳光下十分耀眼。局势。 (Dù jīn tǎ de dǐng jiān zài yáng guāng xià shí fēn yào yǎn. jú shì.) — đỉnh tháp mạ vàng lấp lánh dưới ánh mặt trời. tình thế; thế cục."
+    },
+    {
+      "title": "隔",
+      "reading": "gé",
+      "subtitle": "tách ra; ngăn cách; đứng hoặc nằm giữa",
+      "detail": "Hán-Việt: CÁCH • Cấp độ: HSK4 • Ví dụ: 虽然时隔多年，那事他犹然记得很清楚。 (Suī rán shí gé duō nián, nà shì tā yóu rán jì de hěn qīng chǔ.) — tuy xa đã lâu lắm rồi mà việc đó anh ấy vẫn nhớ rất rõ."
+    },
+    {
+      "title": "隔离",
+      "reading": "gé lí",
+      "subtitle": "tách biệt; cách ly",
+      "detail": "Hán-Việt: CÁCH LY • Cấp độ: HSK6 • Ví dụ: 在这个国家的种族隔离是违法的，先生。 (Zài zhè ge guó jiā de zhǒng zú gé lí shì wéi fǎ de, xiān shēng.) — Ở đất nước này, phân biệt chủng tộc là bất hợp pháp, thưa ông."
+    },
+    {
+      "title": "随手",
+      "reading": "suí shǒu",
+      "subtitle": "một cách tiện lợi; không thêm rắc rối; tiện tay",
+      "detail": "Hán-Việt: TÙY THỦ • Cấp độ: HSK6 • Ví dụ: “为了您自己的舒适，请随手关门”。 (“ wèi le nín zì jǐ de shū shì, qǐng suí shǒu guān mén”.) — “Vì sự thoải mái của chính quý khách, xin tiện tay đóng cửa ”."
+    },
+    {
+      "title": "雌雄",
+      "reading": "cí xióng",
+      "subtitle": "đực và cái",
+      "detail": "Hán-Việt: THƯ HÙNG • Cấp độ: HSK6 • Ví dụ: 雌雄同色，仅在蜡膜的颜色有差异。 (Cí xióng tóng sè, jǐn zài là mó de yán sè yǒu chā yì.) — Chúng có cùng tập tính; chỉ khác nhau ở màu lông."
+    },
+    {
+      "title": "离",
+      "reading": "lí",
+      "subtitle": "rời khỏi; tách khỏi; cách",
+      "detail": "Hán-Việt: LY • Cấp độ: HSK2 • Ví dụ: 尼古拉斯，你在这里你是不是想离开我？ (Ní gǔ lā sī, nǐ zài zhè lǐ nǐ shì bú shì xiǎng lí kāi wǒ?) — Nicholas, cậu đây rồi! - Cậu đã cố chạy thoát khỏi tôi à?"
+    },
+    {
+      "title": "电车",
+      "reading": "diàn chē",
+      "subtitle": "xe điện bánh hơi",
+      "detail": "Hán-Việt: ĐIỆN XA • Cấp độ: HSK6 • Ví dụ: 孩子，你以为我们能在电车里做爱？ (Hái zi, nǐ yǐ wéi wǒ men néng zài diàn chē lǐ zuò ài?) — Nhóc, cậu tưởng chúng ta có thể làm tình trên một chiếc xe điện sao?"
+    },
+    {
+      "title": "面子",
+      "reading": "miàn zi",
+      "subtitle": "bề mặt ngoài; bên ngoài của cái gì đó; thể diện; sĩ diện",
+      "detail": "Hán-Việt: DIỆN TỬ • Cấp độ: HSK6 • Ví dụ: 如果汤姆不能信守诺言，他就会丢面子。 (Rú guǒ tāng mǔ bù néng xìn shǒu nuò yán, tā jiù huì diū miàn zi.) — Tom sẽ mất mặt nếu nó không giữ lời hứa."
+    },
+    {
+      "title": "面临",
+      "reading": "miàn lín",
+      "subtitle": "đối mặt với cái gì đó; đối diện với",
+      "detail": "Hán-Việt: DIỆN LÂM • Cấp độ: HSK5 • Ví dụ: 这是城市中农业发展所面临的巨大挑战。 (Zhè shì chéng shì zhōng nóng yè fā zhǎn suǒ miàn lín de jù dà tiǎo zhàn.) — Đây là một thách thức không nhỏ để phát triển nông nghiệp giữa lòng phố thị."
+    },
+    {
+      "title": "面试",
+      "reading": "miàn shì",
+      "subtitle": "được phỏng vấn (với tư cách ứng viên); phỏng vấn",
+      "detail": "Hán-Việt: DIỆN THÍ • Cấp độ: HSK4 • Ví dụ: 每位候选人的“面试”时间约为两小时。 (Měi wèi hòu xuǎn rén de“ miàn shì” shí jiān yuē wèi liǎng xiǎo shí.) — \"Thời gian trả lời \"\"phỏng vấn\"\" của mỗi ứng viên khoảng 2 tiếng đồng hồ.\""
+    },
+    {
+      "title": "革命",
+      "reading": "gé mìng",
+      "subtitle": "rút bỏ mệnh trời (và chuyển sang triều đại mới) (nghĩa gốc); cách mạng; mang tính cách mạng",
+      "detail": "Hán-Việt: CÁCH MỆNH • Cấp độ: HSK5 • Ví dụ: 在伊斯兰革命之后你们似乎都记得伊朗。 (Zài yī sī lán gé mìng zhī hòu nǐ men sì hū dōu jì de yī lǎng.) — Để các bạn nhớ đến Iran sau cuộc cách mạng hồi giáo."
     }
   ]
 }

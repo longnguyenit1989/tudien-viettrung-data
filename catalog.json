@@ -4,89 +4,119 @@
     "category": "Chuyên ngành",
     "title": "Tiếng Trung Thương mại & Xuất nhập khẩu",
     "subtitle": "Hợp đồng, báo giá, hải quan, thanh toán L/C, vận chuyển container & đàm phán",
-    "itemCount": 18,
-    "sizeLabel": "~5 KB",
+    "itemCount": 420,
+    "sizeLabel": "~118 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_business_trade.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
   {
     "id": "pack_factory",
     "category": "Chuyên ngành",
-    "title": "Tiếng Trung Công xưởng, Nhà máy & QC",
-    "subtitle": "Dây chuyền sản xuất, kiểm tra chất lượng (QC/QA), 5S, an toàn lao động & kho bãi",
-    "itemCount": 15,
-    "sizeLabel": "~4 KB",
+    "title": "Tiếng Trung Công xưởng, Nhà máy & Kỹ thuật",
+    "subtitle": "Dây chuyền sản xuất, QC/QA, 5S, cơ khí, điện tử, xây dựng & an toàn lao động",
+    "itemCount": 420,
+    "sizeLabel": "~187 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_factory.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
   {
     "id": "pack_it_tech",
     "category": "Chuyên ngành",
-    "title": "Tiếng Trung IT, Lập trình & AI",
-    "subtitle": "Phát triển phần mềm, cơ sở dữ liệu, Cloud, Agile & trí tuệ nhân tạo",
-    "itemCount": 14,
-    "sizeLabel": "~4 KB",
+    "title": "Tiếng Trung IT, Lập trình, Máy tính & AI",
+    "subtitle": "Phần mềm, lập trình, cơ sở dữ liệu, mạng, bảo mật, Cloud & trí tuệ nhân tạo",
+    "itemCount": 420,
+    "sizeLabel": "~128 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_it_tech.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
   {
     "id": "pack_hospitality",
     "category": "Chuyên ngành",
-    "title": "Tiếng Trung Nhà hàng – Khách sạn – Du lịch",
-    "subtitle": "Lễ tân, đặt phòng, gọi món, chăm sóc khách hàng & hướng dẫn tour",
-    "itemCount": 10,
-    "sizeLabel": "~3 KB",
+    "title": "Tiếng Trung Nhà hàng – Khách sạn – Ẩm thực",
+    "subtitle": "Lễ tân, đặt phòng, gọi món, đặc sản Trung Hoa, pha chế & phục vụ khách hàng",
+    "itemCount": 420,
+    "sizeLabel": "~186 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_hospitality.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
   {
     "id": "pack_ecommerce",
     "category": "Chuyên ngành",
-    "title": "Tiếng Trung TMĐT & Nhập hàng Taobao / 1688",
-    "subtitle": "Hỏi giá sỉ, kiểm tra hàng tồn, vận chuyển nội địa, đổi trả & đánh giá shop",
-    "itemCount": 10,
-    "sizeLabel": "~3 KB",
+    "title": "Tiếng Trung TMĐT, Bán hàng & Marketing",
+    "subtitle": "Nhập hàng Taobao/1688, livestream, quảng cáo, thương hiệu & chăm sóc khách hàng",
+    "itemCount": 420,
+    "sizeLabel": "~118 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_ecommerce.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
+  },
+  {
+    "id": "pack_medical",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung Y tế, Bệnh viện & Sức khỏe",
+    "subtitle": "Khám chữa bệnh, triệu chứng, khoa phòng, thuốc men & chăm sóc sức khỏe",
+    "itemCount": 420,
+    "sizeLabel": "~189 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_medical.json",
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
+  },
+  {
+    "id": "pack_finance_accounting",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung Tài chính, Ngân hàng & Kế toán",
+    "subtitle": "Ngân hàng, chứng khoán, đầu tư, báo cáo tài chính, kiểm toán & thuế vụ",
+    "itemCount": 420,
+    "sizeLabel": "~113 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_finance_accounting.json",
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
+  },
+  {
+    "id": "pack_law_admin",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung Pháp luật, Hợp đồng & Hành chính",
+    "subtitle": "Luật pháp, tòa án, tranh chấp, sở hữu trí tuệ, hồ sơ & thủ tục hành chính",
+    "itemCount": 420,
+    "sizeLabel": "~126 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_law_admin.json",
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
+  },
+  {
+    "id": "pack_travel_transport",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung Du lịch, Hàng không & Giao thông",
+    "subtitle": "Sân bay, đặt vé, tàu cao tốc, hỏi đường, khách sạn & thủ tục xuất nhập cảnh",
+    "itemCount": 420,
+    "sizeLabel": "~135 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_travel_transport.json",
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
   {
     "id": "pack_hsk_reading",
     "category": "Đọc hiểu HSK",
-    "title": "Đọc hiểu song ngữ Trung – Việt (HSK 2–5)",
-    "subtitle": "Các bài đọc ngắn về văn hóa, công nghệ, sức khỏe & thói quen học tập",
-    "itemCount": 5,
-    "sizeLabel": "~3 KB",
+    "title": "Đọc hiểu & Câu song ngữ Trung – Việt (HSK 1–6)",
+    "subtitle": "Bài đọc ngắn và hàng trăm câu đọc hiểu song ngữ chuẩn HSK có Pinyin",
+    "itemCount": 380,
+    "sizeLabel": "~160 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_hsk_reading.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
   {
     "id": "pack_hsk_practice",
     "category": "Đề luyện HSK",
-    "title": "Luyện đề trắc nghiệm HSK 1–5 có giải thích",
-    "subtitle": "Câu hỏi ngữ pháp & từ vựng HSK kèm phân tích đáp án chi tiết",
-    "itemCount": 8,
-    "sizeLabel": "~3 KB",
+    "title": "Luyện đề điền từ & trắc nghiệm HSK 1–6",
+    "subtitle": "Gần 400 câu hỏi điền từ ngữ cảnh chuẩn HSK 1–6 kèm đáp án & dịch nghĩa",
+    "itemCount": 380,
+    "sizeLabel": "~144 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_hsk_practice.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
-  },
-  {
-    "id": "pack_sentences",
-    "category": "Gói mở rộng",
-    "title": "Câu giao tiếp thực chiến hàng ngày",
-    "subtitle": "Mẫu câu phản xạ tự nhiên hay dùng nhất trong đời sống & công việc",
-    "itemCount": 8,
-    "sizeLabel": "~2 KB",
-    "url": "https://tudien-viettrung-data.pages.dev/pack_sentences.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
   {
     "id": "pack_places_names",
     "category": "Gói mở rộng",
-    "title": "Địa danh, Thành phố & Danh thắng Trung Quốc",
-    "subtitle": "Cách đọc Pinyin, âm Hán-Việt và đặc trưng các địa danh nổi tiếng",
-    "itemCount": 10,
-    "sizeLabel": "~3 KB",
+    "title": "Địa danh, Tỉnh thành & Danh thắng Trung Quốc",
+    "subtitle": "400 địa danh, thành phố, tỉnh thành, sông núi & thắng cảnh nổi tiếng Trung Quốc",
+    "itemCount": 400,
+    "sizeLabel": "~113 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_places_names.json",
-    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   }
 ]

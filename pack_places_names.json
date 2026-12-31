@@ -1,9 +1,9 @@
 {
   "id": "pack_places_names",
   "category": "Gói mở rộng",
-  "title": "Địa danh, Thành phố & Danh thắng Trung Quốc",
-  "subtitle": "Cách đọc Pinyin, âm Hán-Việt và đặc trưng các địa danh nổi tiếng",
-  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)",
+  "title": "Địa danh, Tỉnh thành & Danh thắng Trung Quốc",
+  "subtitle": "400 địa danh, thành phố, tỉnh thành, sông núi & thắng cảnh nổi tiếng Trung Quốc",
+  "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)",
   "items": [
     {
       "title": "北京",
@@ -64,6 +64,2346 @@
       "reading": "Sūzhōu",
       "subtitle": "Tô Châu",
       "detail": "Nổi tiếng với các khu vườn cổ điển tinh tế và câu ca 'Trên có thiên đàng, dưới có Tô Hàng'."
+    },
+    {
+      "title": "3C",
+      "reading": "sān C",
+      "subtitle": "máy tính, truyền thông và điện tử tiêu dùng",
+      "detail": "máy tính, truyền thông và điện tử tiêu dùng; Chứng nhận Bắt buộc của Trung Quốc (CCC)"
+    },
+    {
+      "title": "B站",
+      "reading": "B zhàn",
+      "subtitle": "(thông tục) Bilibili, trang web chia sẻ video của Trung Quốc nổi bật với bình luận người d",
+      "detail": "(thông tục) Bilibili, trang web chia sẻ video của Trung Quốc nổi bật với bình luận người dùng cuộn trên màn hình 弹幕 (dàn mù) phủ lên video"
+    },
+    {
+      "title": "IP",
+      "reading": "I P",
+      "subtitle": "sở hữu trí tuệ (ở Trung Quốc, đặc biệt từ 2015, thường dùng trong ngành công nghiệp giải t",
+      "detail": "sở hữu trí tuệ (ở Trung Quốc, đặc biệt từ 2015, thường dùng trong ngành công nghiệp giải trí cho tác phẩm sáng tạo được sử dụng làm cơ sở cho sản phẩm mới, như manga được chuyển thể thành phim truyền hình, hoặc hình ảnh nhân vật hoạt hình x"
+    },
+    {
+      "title": "U盾",
+      "reading": "U dùn",
+      "subtitle": "khóa USB dùng làm mã bảo mật trong ngân hàng trực tuyến Trung Quốc",
+      "detail": "khóa USB dùng làm mã bảo mật trong ngân hàng trực tuyến Trung Quốc"
+    },
+    {
+      "title": "㵐水",
+      "reading": "Jué Shuǐ",
+      "subtitle": "sông Jue ở Hồ Bắc",
+      "detail": "sông Jue ở Hồ Bắc"
+    },
+    {
+      "title": "鹮嘴鹬",
+      "reading": "huán zuǐ yù",
+      "subtitle": "(loài chim ở Trung Quốc) chim mỏ cong (Ibidorhyncha struthersii)",
+      "detail": "(loài chim ở Trung Quốc) chim mỏ cong (Ibidorhyncha struthersii)"
+    },
+    {
+      "title": "一中一台",
+      "reading": "yī zhōng yī tái",
+      "subtitle": "một Trung Quốc và một Đài Loan (chính sách)",
+      "detail": "một Trung Quốc và một Đài Loan (chính sách)"
+    },
+    {
+      "title": "一中原则",
+      "reading": "yī zhōng yuán zé",
+      "subtitle": "nguyên tắc Một Trung Quốc, học thuyết chính thức rằng Đài Loan là một tỉnh của Trung Quốc",
+      "detail": "nguyên tắc Một Trung Quốc, học thuyết chính thức rằng Đài Loan là một tỉnh của Trung Quốc"
+    },
+    {
+      "title": "一二九运动",
+      "reading": "Yī èr jiǔ Yùn dòng",
+      "subtitle": "Phong trào 9 tháng 12 (1935), cuộc biểu tình do sinh viên lãnh đạo yêu cầu chính phủ Trung",
+      "detail": "Phong trào 9 tháng 12 (1935), cuộc biểu tình do sinh viên lãnh đạo yêu cầu chính phủ Trung Quốc kháng cự sự xâm lược của Nhật Bản"
+    },
+    {
+      "title": "一二八事变",
+      "reading": "Yī èr bā Shì biàn",
+      "subtitle": "Sự kiện Thượng Hải ngày 28 tháng 1 năm 1932, cuộc nổi dậy của Trung Quốc chống lại khu vực",
+      "detail": "Sự kiện Thượng Hải ngày 28 tháng 1 năm 1932, cuộc nổi dậy của Trung Quốc chống lại khu vực của Nhật Bản ở Thượng Hải"
+    },
+    {
+      "title": "一个中国政策",
+      "reading": "yī gè Zhōng guó zhèng cè",
+      "subtitle": "chính sách một Trung Quốc",
+      "detail": "chính sách một Trung Quốc"
+    },
+    {
+      "title": "一卡通",
+      "reading": "Yī kǎ tōng",
+      "subtitle": "tên của các loại thẻ thông minh không tiếp xúc, nổi bật là Yikatong (chủ yếu cho giao thôn",
+      "detail": "tên của các loại thẻ thông minh không tiếp xúc, nổi bật là Yikatong (chủ yếu cho giao thông công cộng ở Bắc Kinh) và iPASS (chủ yếu cho giao thông công cộng ở Đài Loan)"
+    },
+    {
+      "title": "一国两制",
+      "reading": "yī guó liǎng zhì",
+      "subtitle": "một quốc gia, hai chế độ (đề xuất của Trung Quốc liên quan đến Hồng Kông, Ma Cao và Đài Lo",
+      "detail": "một quốc gia, hai chế độ (đề xuất của Trung Quốc liên quan đến Hồng Kông, Ma Cao và Đài Loan)"
+    },
+    {
+      "title": "一家人不说两家话",
+      "reading": "yī jiā rén bù shuō liǎng jiā huà",
+      "subtitle": "nghĩa đen: người trong nhà nói chuyện thẳng thắn với nhau, không khách sáo, như thể từ hai",
+      "detail": "nghĩa đen: người trong nhà nói chuyện thẳng thắn với nhau, không khách sáo, như thể từ hai gia đình khác nhau (thành ngữ); nghĩa bóng: người trong nhà không cần khách sáo khi nhờ giúp đỡ; người cùng một gia đình nên đoàn kết (và bạn tốt cũn"
+    },
+    {
+      "title": "一山不容二虎",
+      "reading": "yī shān bù róng èr hǔ",
+      "subtitle": "nghĩa đen: một núi không thể có hai hổ (thành ngữ)",
+      "detail": "nghĩa đen: một núi không thể có hai hổ (thành ngữ); nghĩa bóng: thị trấn này không đủ chỗ cho hai chúng ta; (hai đối thủ) cạnh tranh khốc liệt"
+    },
+    {
+      "title": "一带一路",
+      "reading": "Yī dài Yī lù",
+      "subtitle": "Sáng kiến Vành đai và Con đường, kế hoạch của chính phủ Trung Quốc nhằm cung cấp tài chính",
+      "detail": "Sáng kiến Vành đai và Con đường, kế hoạch của chính phủ Trung Quốc nhằm cung cấp tài chính và chuyên môn kỹ thuật để xây dựng cơ sở hạ tầng khắp Âu-Á và đông bắc Phi, công bố năm 2013"
+    },
+    {
+      "title": "一览众山小",
+      "reading": "yī lǎn zhòng shān xiǎo",
+      "subtitle": "(câu cuối của bài thơ 望岳 của nhà thơ đời Đường Đỗ Phủ 杜甫 (Dù Fǔ)) nhìn một lần thấy tất cả",
+      "detail": "(câu cuối của bài thơ 望岳 của nhà thơ đời Đường Đỗ Phủ 杜甫 (Dù Fǔ)) nhìn một lần thấy tất cả các ngọn núi nhỏ bên dưới (từ đỉnh núi Thái Sơn 泰山 (Tài Shān)); (nghĩa bóng) cảnh tượng hùng vĩ từ nơi rất cao"
+    },
+    {
+      "title": "一边倒",
+      "reading": "yī biān dǎo",
+      "subtitle": "có lợi thế áp đảo một bên",
+      "detail": "có lợi thế áp đảo một bên; hỗ trợ vô điều kiện"
+    },
+    {
+      "title": "一面倒",
+      "reading": "yī miàn dǎo",
+      "subtitle": "hoàn toàn về một phía",
+      "detail": "hoàn toàn về một phía; một chiều; lệch lạc; thiên lệch; áp đảo về một phía"
+    },
+    {
+      "title": "丁加奴",
+      "reading": "Dīng jiā nú",
+      "subtitle": "Terengganu, bang đông bắc trên bán đảo Malaysia",
+      "detail": "Terengganu, bang đông bắc trên bán đảo Malaysia"
+    },
+    {
+      "title": "丁汝昌",
+      "reading": "Dīng Rǔ chāng",
+      "subtitle": "Đinh Nhữ Xương (1836-1895), chỉ huy hải quân Bắc Trung Quốc thời nhà Thanh",
+      "detail": "Đinh Nhữ Xương (1836-1895), chỉ huy hải quân Bắc Trung Quốc thời nhà Thanh"
+    },
+    {
+      "title": "丁玲",
+      "reading": "Dīng Líng",
+      "subtitle": "Đinh Linh (1904-1986), nữ tiểu thuyết gia, tác giả tiểu thuyết Mặt trời chiếu trên sông Ta",
+      "detail": "Đinh Linh (1904-1986), nữ tiểu thuyết gia, tác giả tiểu thuyết Mặt trời chiếu trên sông Tang Càn 太阳照在桑干河上, bị phê phán trong những năm 1950 là chống Đảng"
+    },
+    {
+      "title": "丁青",
+      "reading": "Dīng qīng",
+      "subtitle": "huyện Dêngqên, Tiếng Tạng: Steng chen rdzong, thuộc châu Chamdo 昌都地区 (Chāng dū dì qū), Tây",
+      "detail": "huyện Dêngqên, Tiếng Tạng: Steng chen rdzong, thuộc châu Chamdo 昌都地区 (Chāng dū dì qū), Tây Tạng"
+    },
+    {
+      "title": "丁青县",
+      "reading": "Dīng qīng Xiàn",
+      "subtitle": "huyện Dêngqên, Tiếng Tạng: Steng chen rdzong, thuộc châu Chamdo 昌都地区 (Chāng dū dì qū), Tây",
+      "detail": "huyện Dêngqên, Tiếng Tạng: Steng chen rdzong, thuộc châu Chamdo 昌都地区 (Chāng dū dì qū), Tây Tạng"
+    },
+    {
+      "title": "丁韪良",
+      "reading": "Dīng Wěi liáng",
+      "subtitle": "William A.P. Martin (1827-1916), nhà truyền giáo người Mỹ sống 62 năm ở Trung Quốc từ 1850",
+      "detail": "William A.P. Martin (1827-1916), nhà truyền giáo người Mỹ sống 62 năm ở Trung Quốc từ 1850 đến 1916, và giúp thành lập nhiều trường đại học Trung Quốc, hiệu trưởng đầu tiên của Đại học Bắc Kinh"
+    },
+    {
+      "title": "七喜",
+      "reading": "Qī xǐ",
+      "subtitle": "7 Up (nước giải khát)",
+      "detail": "7 Up (nước giải khát); nhà sản xuất máy tính Hedy Holding Co., Trung Quốc"
+    },
+    {
+      "title": "七堵",
+      "reading": "Qī dǔ",
+      "subtitle": "Khu Qidu hoặc Chitu của thành phố Cơ Long 基隆市 (Jī lóng Shì), Đài Loan",
+      "detail": "Khu Qidu hoặc Chitu của thành phố Cơ Long 基隆市 (Jī lóng Shì), Đài Loan"
+    },
+    {
+      "title": "七堵区",
+      "reading": "Qī dǔ Qū",
+      "subtitle": "Khu Qidu hoặc Chitu của thành phố Cơ Long 基隆市 (Jī lóng Shì), Đài Loan",
+      "detail": "Khu Qidu hoặc Chitu của thành phố Cơ Long 基隆市 (Jī lóng Shì), Đài Loan"
+    },
+    {
+      "title": "七夕",
+      "reading": "Qī xī",
+      "subtitle": "lễ Thất Tịch, tối mồng bảy tháng bảy âm lịch",
+      "detail": "lễ Thất Tịch, tối mồng bảy tháng bảy âm lịch; lễ hội của các cô gái; Ngày lễ Tình nhân của Trung Quốc, khi Ngưu Lang và Chức Nữ 牛郎织女 được phép gặp nhau mỗi năm một lần"
+    },
+    {
+      "title": "七夕节",
+      "reading": "Qī xī jié",
+      "subtitle": "Lễ hội Thất Tịch hay lễ Thất Tịch vào ngày 7 tháng 7 âm lịch",
+      "detail": "Lễ hội Thất Tịch hay lễ Thất Tịch vào ngày 7 tháng 7 âm lịch; lễ hội của các cô gái; Ngày lễ Tình nhân của Trung Quốc, khi Ngưu Lang và Chức Nữ 牛郎织女 (niú lǎng zhī nǚ) được phép gặp nhau mỗi năm một lần"
+    },
+    {
+      "title": "七巧板",
+      "reading": "qī qiǎo bǎn",
+      "subtitle": "trò chơi xếp hình tangram (trò chơi ghép khối truyền thống của Trung Quốc)",
+      "detail": "trò chơi xếp hình tangram (trò chơi ghép khối truyền thống của Trung Quốc)"
+    },
+    {
+      "title": "七情",
+      "reading": "qī qíng",
+      "subtitle": "bảy trạng thái cảm xúc",
+      "detail": "bảy trạng thái cảm xúc; bảy cảm xúc trong lý thuyết và liệu pháp y học cổ truyền Trung Quốc, cụ thể là: vui 喜 (xǐ), giận 怒 (nù), lo âu 忧 (yōu), suy nghĩ 思 (sī), buồn 悲 (bēi), sợ 恐 (kǒng), kinh ngạc 惊 (jīng); bảy mối quan hệ"
+    },
+    {
+      "title": "七方",
+      "reading": "qī fāng",
+      "subtitle": "(y học Trung Quốc) bảy loại phương thuốc 大方 (dà fāng), 小方 (xiǎo fāng), 缓方 (huǎn fāng), 急方 ",
+      "detail": "(y học Trung Quốc) bảy loại phương thuốc 大方 (dà fāng), 小方 (xiǎo fāng), 缓方 (huǎn fāng), 急方 (jí fāng), 奇方 (jī fāng), 偶方 (ǒu fāng) và 重方 (chóng fāng) hoặc 复方 (fù fāng)"
+    },
+    {
+      "title": "七星",
+      "reading": "Qī xīng",
+      "subtitle": "quận Thất Tinh của thành phố Quế Lâm 桂林市 (Guì lín shì), Quảng Tây",
+      "detail": "quận Thất Tinh của thành phố Quế Lâm 桂林市 (Guì lín shì), Quảng Tây"
+    },
+    {
+      "title": "七星区",
+      "reading": "Qī xīng Qū",
+      "subtitle": "quận Thất Tinh của thành phố Quế Lâm 桂林市 (Guì lín shì), Quảng Tây",
+      "detail": "quận Thất Tinh của thành phố Quế Lâm 桂林市 (Guì lín shì), Quảng Tây"
+    },
+    {
+      "title": "七河州",
+      "reading": "Qī hé zhōu",
+      "subtitle": "vùng Semirechye của Kazakhstan, giáp hồ Balkash 巴尔喀什湖 (Bā ěr kā shí Hú)",
+      "detail": "vùng Semirechye của Kazakhstan, giáp hồ Balkash 巴尔喀什湖 (Bā ěr kā shí Hú)"
+    },
+    {
+      "title": "七台河市",
+      "reading": "Qī tái hé Shì",
+      "subtitle": "Thành phố cấp địa khu Qitaihe, tỉnh Hắc Long Giang",
+      "detail": "Thành phố cấp địa khu Qitaihe, tỉnh Hắc Long Giang"
+    },
+    {
+      "title": "七叶树",
+      "reading": "qī yè shù",
+      "subtitle": "cây dẻ ngựa Trung Quốc (Aesculus chinensis)",
+      "detail": "cây dẻ ngựa Trung Quốc (Aesculus chinensis)"
+    },
+    {
+      "title": "七号电池",
+      "reading": "qī hào diàn chí",
+      "subtitle": "pin AAA (Trung Quốc)",
+      "detail": "pin AAA (Trung Quốc); tương đương tại Đài Loan: 四号电池 (sì hào diàn chí)"
+    },
+    {
+      "title": "七里河",
+      "reading": "Qī lǐ hé",
+      "subtitle": "Quận Qilihe của thành phố Lan Châu 兰州市 (Lán zhōu Shì), tỉnh Cam Túc",
+      "detail": "Quận Qilihe của thành phố Lan Châu 兰州市 (Lán zhōu Shì), tỉnh Cam Túc"
+    },
+    {
+      "title": "七里河区",
+      "reading": "Qī lǐ hé Qū",
+      "subtitle": "Quận Qilihe của thành phố Lan Châu 兰州市 (Lán zhōu Shì), tỉnh Cam Túc",
+      "detail": "Quận Qilihe của thành phố Lan Châu 兰州市 (Lán zhōu Shì), tỉnh Cam Túc"
+    },
+    {
+      "title": "丈八蛇矛",
+      "reading": "zhàng bā shé máo",
+      "subtitle": "vũ khí cổ dạng giáo dài mười tám thước Trung Quốc 尺 (chǐ), mũi giáo uốn lượn như thân rắn",
+      "detail": "vũ khí cổ dạng giáo dài mười tám thước Trung Quốc 尺 (chǐ), mũi giáo uốn lượn như thân rắn"
+    },
+    {
+      "title": "三七开定论",
+      "reading": "sān qī kāi dìng lùn",
+      "subtitle": "ba mươi phần trăm thất bại, bảy mươi phần trăm thành công, phán quyết chính thức của Trung",
+      "detail": "ba mươi phần trăm thất bại, bảy mươi phần trăm thành công, phán quyết chính thức của Trung Quốc về Mao Trạch Đông"
+    },
+    {
+      "title": "三中全会",
+      "reading": "Sān Zhōng Quán huì",
+      "subtitle": "hội nghị toàn thể lần thứ ba của đại hội đại biểu toàn quốc Đảng Cộng sản Trung Quốc",
+      "detail": "hội nghị toàn thể lần thứ ba của đại hội đại biểu toàn quốc Đảng Cộng sản Trung Quốc"
+    },
+    {
+      "title": "三亚",
+      "reading": "Sān yà",
+      "subtitle": "Tam Á, thành phố cấp địa khu, Hải Nam",
+      "detail": "Tam Á, thành phố cấp địa khu, Hải Nam"
+    },
+    {
+      "title": "三亚市",
+      "reading": "Sān yà Shì",
+      "subtitle": "Thành phố Tam Á, cấp địa khu, Hải Nam",
+      "detail": "Thành phố Tam Á, cấp địa khu, Hải Nam"
+    },
+    {
+      "title": "三侠五义",
+      "reading": "Sān xiá wǔ yì",
+      "subtitle": "Sanxia wuyi (ba hiệp sĩ và năm người nghĩa hiệp), tiểu thuyết biên tập từ truyện kể thời c",
+      "detail": "Sanxia wuyi (ba hiệp sĩ và năm người nghĩa hiệp), tiểu thuyết biên tập từ truyện kể thời cuối nhà Thanh của bậc thầy kể chuyện pinghua 评话 Thạch Ngọc Côn 石玉昆"
+    },
+    {
+      "title": "三元",
+      "reading": "sān yuán",
+      "subtitle": "(xưa) giải nhất kỳ thi khoa bảng ba cấp: tỉnh 解元 (jiè yuán), hội 会元 (huì yuán) và đình 状元 ",
+      "detail": "(xưa) giải nhất kỳ thi khoa bảng ba cấp: tỉnh 解元 (jiè yuán), hội 会元 (huì yuán) và đình 状元 (zhuàng yuán)"
+    },
+    {
+      "title": "三元区",
+      "reading": "Sān yuán Qū",
+      "subtitle": "Sanyuan, một quận của thành phố Tam Minh 三明市 (San1ming2 Shì), Phúc Kiến",
+      "detail": "Sanyuan, một quận của thành phố Tam Minh 三明市 (San1ming2 Shì), Phúc Kiến"
+    },
+    {
+      "title": "三光政策",
+      "reading": "Sān guāng Zhèng cè",
+      "subtitle": "chính sách Tam Quang (giết sạch, đốt sạch, cướp sạch), chính sách của Nhật Bản ở Trung Quố",
+      "detail": "chính sách Tam Quang (giết sạch, đốt sạch, cướp sạch), chính sách của Nhật Bản ở Trung Quốc trong Thế chiến II"
+    },
+    {
+      "title": "三公经费",
+      "reading": "sān gōng jīng fèi",
+      "subtitle": "\"ba khoản chi công\" của chính phủ Trung Quốc, tức là di chuyển hàng không, chi phí ăn uống",
+      "detail": "\"ba khoản chi công\" của chính phủ Trung Quốc, tức là di chuyển hàng không, chi phí ăn uống và giải trí, và xe công"
+    },
+    {
+      "title": "三北",
+      "reading": "Sān běi",
+      "subtitle": "ba vùng phía bắc Trung Quốc, 东北 (Dōng běi), 华北 (Huá běi) và 西北 (Xī běi)",
+      "detail": "ba vùng phía bắc Trung Quốc, 东北 (Dōng běi), 华北 (Huá běi) và 西北 (Xī běi)"
+    },
+    {
+      "title": "三北防护林",
+      "reading": "Sān běi Fáng hù lín",
+      "subtitle": "Vạn lý trường thành xanh của Trung Quốc, chương trình trồng rừng quy mô lớn ở rìa phía đôn",
+      "detail": "Vạn lý trường thành xanh của Trung Quốc, chương trình trồng rừng quy mô lớn ở rìa phía đông sa mạc Gobi nhằm ngăn chặn sa mạc hóa, bắt đầu năm 1978 và dự kiến hoàn thành năm 2050"
+    },
+    {
+      "title": "三十六计",
+      "reading": "sān shí liù jì",
+      "subtitle": "Ba Mươi Sáu Kế, một tiểu luận Trung Quốc dùng để minh họa một loạt kế sách sử dụng trong c",
+      "detail": "Ba Mươi Sáu Kế, một tiểu luận Trung Quốc dùng để minh họa một loạt kế sách sử dụng trong chính trị, chiến tranh, và trong giao tiếp dân sự; tất cả mưu kế và chiến lược có thể có"
+    },
+    {
+      "title": "三原",
+      "reading": "Sān yuán",
+      "subtitle": "huyện Sanyuan ở Xianyang 咸阳 (Xián yáng), Thiểm Tây",
+      "detail": "huyện Sanyuan ở Xianyang 咸阳 (Xián yáng), Thiểm Tây"
+    },
+    {
+      "title": "三原县",
+      "reading": "Sān yuán Xiàn",
+      "subtitle": "huyện Sanyuan ở Xianyang 咸阳 (Xián yáng), Thiểm Tây",
+      "detail": "huyện Sanyuan ở Xianyang 咸阳 (Xián yáng), Thiểm Tây"
+    },
+    {
+      "title": "三反",
+      "reading": "Sān fǎn",
+      "subtitle": "chiến dịch \"Ba Phản\" (phản tham nhũng, phản lãng phí, phản quan liêu), cuộc thanh trừng đầ",
+      "detail": "chiến dịch \"Ba Phản\" (phản tham nhũng, phản lãng phí, phản quan liêu), cuộc thanh trừng đầu những năm 1951-52 ở Trung Quốc"
+    },
+    {
+      "title": "三反运动",
+      "reading": "sān fǎn yùn dòng",
+      "subtitle": "chiến dịch \"Ba Phản\" (phản tham nhũng, phản lãng phí, phản quan liêu), cuộc thanh trừng đầ",
+      "detail": "chiến dịch \"Ba Phản\" (phản tham nhũng, phản lãng phí, phản quan liêu), cuộc thanh trừng đầu những năm 1951-52 ở Trung Quốc"
+    },
+    {
+      "title": "三句话不离本行",
+      "reading": "sān jù huà bù lí běn háng",
+      "subtitle": "lúc nào cũng nói chuyện công việc (thành ngữ)",
+      "detail": "lúc nào cũng nói chuyện công việc (thành ngữ)"
+    },
+    {
+      "title": "三台",
+      "reading": "Sān tái",
+      "subtitle": "huyện Santai ở Miên Dương 绵阳 (Mián yáng), bắc Tứ Xuyên",
+      "detail": "huyện Santai ở Miên Dương 绵阳 (Mián yáng), bắc Tứ Xuyên"
+    },
+    {
+      "title": "三台县",
+      "reading": "Sān tái Xiàn",
+      "subtitle": "huyện Santai ở Miên Dương 绵阳 (Mián yáng), phía bắc Tứ Xuyên",
+      "detail": "huyện Santai ở Miên Dương 绵阳 (Mián yáng), phía bắc Tứ Xuyên"
+    },
+    {
+      "title": "三合会",
+      "reading": "sān hé huì",
+      "subtitle": "băng nhóm tội phạm Trung Quốc",
+      "detail": "băng nhóm tội phạm Trung Quốc; hội Tam Hoàng, hội kín chống Mãn Thanh ở Trung Quốc thời nhà Thanh"
+    },
+    {
+      "title": "三国",
+      "reading": "Sān guó",
+      "subtitle": "thời kỳ Tam Quốc (220-280) trong lịch sử Trung Quốc",
+      "detail": "thời kỳ Tam Quốc (220-280) trong lịch sử Trung Quốc; bất kỳ thời Tam Quốc nào trong lịch sử Hàn Quốc, đặc biệt từ thế kỷ 1 SCN đến khi thống nhất dưới thời Tân La 新罗 (Xīn luó) năm 658"
+    },
+    {
+      "title": "三国演义",
+      "reading": "Sān guó Yǎn yì",
+      "subtitle": "Tam Quốc Diễn Nghĩa của La Quán Trung 罗贯中 (Luó Guàn zhōng), một trong Tứ Đại Danh Tác của ",
+      "detail": "Tam Quốc Diễn Nghĩa của La Quán Trung 罗贯中 (Luó Guàn zhōng), một trong Tứ Đại Danh Tác của văn học Trung Quốc, là câu chuyện hư cấu về thời Tam Quốc khi nhà Hán tan rã khoảng năm 200 SCN, miêu tả Thục Hán 蜀汉 (Shǔ Hàn) của Lưu Bị 刘备 (Liú Bèi)"
+    },
+    {
+      "title": "三家村",
+      "reading": "Sān jiā cūn",
+      "subtitle": "(nghĩa đen) ngôi làng ba hộ gia đình",
+      "detail": "(nghĩa đen) ngôi làng ba hộ gia đình; Tam Gia Thôn, một chuyên mục tiểu luận trên báo Bắc Kinh từ 1961-1966, do Đặng Thác 邓拓 (Dèng Tuò), Ngô Hàm 吴晗 (Wú Hán) và Liêu Mạc Sa 廖沫沙 (Liào Mò shā) viết, bị phê phán là chống Đảng trong Cách mạng Vă"
+    },
+    {
+      "title": "三宝鸟",
+      "reading": "sān bǎo niǎo",
+      "subtitle": "(loài chim ở Trung Quốc) chim sả đô la phương đông (Eurystomus orientalis)",
+      "detail": "(loài chim ở Trung Quốc) chim sả đô la phương đông (Eurystomus orientalis)"
+    },
+    {
+      "title": "三小",
+      "reading": "sān xiǎo",
+      "subtitle": "(Đài Loan) (thô tục) chuyện quái gì vậy? (từ tiếng Đài Loan 啥潲, phiên âm Tai-lo [siánn-siâ",
+      "detail": "(Đài Loan) (thô tục) chuyện quái gì vậy? (từ tiếng Đài Loan 啥潲, phiên âm Tai-lo [siánn-siâ], tương đương với tiếng Quan Thoại 什么 (shén me))"
+    },
+    {
+      "title": "三屉桌",
+      "reading": "sān tì zhuō",
+      "subtitle": "bàn ba ngăn kéo (đồ nội thất truyền thống Trung Quốc)",
+      "detail": "bàn ba ngăn kéo (đồ nội thất truyền thống Trung Quốc)"
+    },
+    {
+      "title": "三岔口",
+      "reading": "Sān chà kǒu",
+      "subtitle": "\"Ngã ba đường\", vở kinh kịch nổi tiếng, dựa trên câu chuyện từ 水浒传 (Shuǐ hǔ Zhuàn)",
+      "detail": "\"Ngã ba đường\", vở kinh kịch nổi tiếng, dựa trên câu chuyện từ 水浒传 (Shuǐ hǔ Zhuàn)"
+    },
+    {
+      "title": "三峡",
+      "reading": "Sān xiá",
+      "subtitle": "Tam Hiệp trên sông Trường Giang hoặc Dương Tử, gồm: hiệp Khúc Đường 瞿塘峡 (Qú táng Xiá), hiệ",
+      "detail": "Tam Hiệp trên sông Trường Giang hoặc Dương Tử, gồm: hiệp Khúc Đường 瞿塘峡 (Qú táng Xiá), hiệp Vu 巫峡 (Wū Xiá) và hiệp Tây Lăng 西陵峡 (Xī líng Xiá); thị trấn Tam Hiệp hoặc Sanhsia ở Tân Bắc 新北市 (Xīn běi shì), Đài Loan"
+    },
+    {
+      "title": "三峡大坝",
+      "reading": "Sān xiá Dà bà",
+      "subtitle": "Đập Tam Hiệp trên sông Dương Tử",
+      "detail": "Đập Tam Hiệp trên sông Dương Tử"
+    },
+    {
+      "title": "三峡水库",
+      "reading": "Sān xiá Shuǐ kù",
+      "subtitle": "Hồ chứa Tam Hiệp trên sông Trường Giang hay Dương Tử",
+      "detail": "Hồ chứa Tam Hiệp trên sông Trường Giang hay Dương Tử"
+    },
+    {
+      "title": "三弦",
+      "reading": "sān xián",
+      "subtitle": "sanxian, họ nhạc cụ gảy 3 dây cỡ lớn, có hộp âm bằng gỗ bọc da rắn và cần đàn dài, dùng tr",
+      "detail": "sanxian, họ nhạc cụ gảy 3 dây cỡ lớn, có hộp âm bằng gỗ bọc da rắn và cần đàn dài, dùng trong nhạc dân gian, nhạc kịch và dàn nhạc Trung Quốc"
+    },
+    {
+      "title": "三拗汤",
+      "reading": "sān ào tāng",
+      "subtitle": "thang tam áo (y học cổ truyền Trung Quốc)",
+      "detail": "thang tam áo (y học cổ truyền Trung Quốc)"
+    },
+    {
+      "title": "三明",
+      "reading": "Sān míng",
+      "subtitle": "Sanming, thành phố cấp địa khu ở Phúc Kiến",
+      "detail": "Sanming, thành phố cấp địa khu ở Phúc Kiến"
+    },
+    {
+      "title": "三明市",
+      "reading": "Sān míng Shì",
+      "subtitle": "Sanming, thành phố cấp địa khu ở Phúc Kiến",
+      "detail": "Sanming, thành phố cấp địa khu ở Phúc Kiến"
+    },
+    {
+      "title": "三星",
+      "reading": "Sān xīng",
+      "subtitle": "Thị trấn Sanxing hoặc Sanhsing ở huyện Nghi Lan 宜兰县 (Yí lán Xiàn), Đài Loan",
+      "detail": "Thị trấn Sanxing hoặc Sanhsing ở huyện Nghi Lan 宜兰县 (Yí lán Xiàn), Đài Loan; Công ty điện tử Samsung (Hàn Quốc)"
+    },
+    {
+      "title": "三星堆",
+      "reading": "Sān xīng duī",
+      "subtitle": "di chỉ khảo cổ Sanxingdui ở ngoại ô Thành Đô (Tứ Xuyên), trưng bày cổ vật đồng nổi bật từ ",
+      "detail": "di chỉ khảo cổ Sanxingdui ở ngoại ô Thành Đô (Tứ Xuyên), trưng bày cổ vật đồng nổi bật từ thế kỷ 11-12 trước Công nguyên"
+    },
+    {
+      "title": "三民",
+      "reading": "Sān mín",
+      "subtitle": "quận Sanmin của thành phố Cao Hùng 高雄市 (Gāo xióng shì), phía nam Đài Loan",
+      "detail": "quận Sanmin của thành phố Cao Hùng 高雄市 (Gāo xióng shì), phía nam Đài Loan"
+    },
+    {
+      "title": "三民区",
+      "reading": "Sān mín Qū",
+      "subtitle": "Quận Sanmin của thành phố Cao Hùng 高雄市 (Gāo xióng shì), phía nam Đài Loan",
+      "detail": "Quận Sanmin của thành phố Cao Hùng 高雄市 (Gāo xióng shì), phía nam Đài Loan"
+    },
+    {
+      "title": "三水",
+      "reading": "Sān shuǐ",
+      "subtitle": "Sanshui, một quận của Foshan 佛山市 (Fo2shan1 Shì), Quảng Đông",
+      "detail": "Sanshui, một quận của Foshan 佛山市 (Fo2shan1 Shì), Quảng Đông"
+    },
+    {
+      "title": "三水区",
+      "reading": "Sān shuǐ Qū",
+      "subtitle": "Sanshui, một quận của Foshan 佛山市 (Fo2shan1 Shì), Quảng Đông",
+      "detail": "Sanshui, một quận của Foshan 佛山市 (Fo2shan1 Shì), Quảng Đông"
+    },
+    {
+      "title": "三江并流",
+      "reading": "Sān Jiāng Bìng liú",
+      "subtitle": "Công viên Quốc gia Tam Giang Tịnh Lưu, khu vực bảo tồn Di sản Thế giới ở vùng núi tây bắc ",
+      "detail": "Công viên Quốc gia Tam Giang Tịnh Lưu, khu vực bảo tồn Di sản Thế giới ở vùng núi tây bắc Vân Nam: ba con sông là sông Nộ 怒江 (Nù jiāng) hay Salween, sông Kim Sa 金沙江 (Jīn shā jiāng) hay thượng nguồn Trường Giang và sông Lan Thương 澜沧江 (Lán c"
+    },
+    {
+      "title": "三江侗族自治县",
+      "reading": "Sān jiāng Dòng zú Zì zhì xiàn",
+      "subtitle": "huyện tự trị dân tộc Đồng Tam Giang ở Liễu Châu 柳州 (Liǔ zhōu), Quảng Tây",
+      "detail": "huyện tự trị dân tộc Đồng Tam Giang ở Liễu Châu 柳州 (Liǔ zhōu), Quảng Tây"
+    },
+    {
+      "title": "三江平原",
+      "reading": "Sān jiāng píng yuán",
+      "subtitle": "đồng bằng Tam Giang ở Hắc Long Giang, vùng đất ngập nước rộng lớn do sông Hắc Long Giang 黑",
+      "detail": "đồng bằng Tam Giang ở Hắc Long Giang, vùng đất ngập nước rộng lớn do sông Hắc Long Giang 黑龙江 (Hēi lóng jiāng) hay Amur, sông Tùng Hoa 松花江 (Sōng huā jiāng), sông Ussuri 乌苏里江 (Wū sū lǐ jiāng) tưới nước"
+    },
+    {
+      "title": "三江源",
+      "reading": "Sān jiāng yuán",
+      "subtitle": "Khu bảo tồn thiên nhiên quốc gia Tam Giang Nguyên, vùng cao nguyên Thanh Hải nơi có thượng",
+      "detail": "Khu bảo tồn thiên nhiên quốc gia Tam Giang Nguyên, vùng cao nguyên Thanh Hải nơi có thượng nguồn của sông Trường Giang hay Dương Tử, sông Hoàng Hà và sông Lan Thương hay sông Mê Kông"
+    },
+    {
+      "title": "三江生态旅游区",
+      "reading": "Sān jiāng Shēng tài Lǚ yóu Qū",
+      "subtitle": "Khu du lịch sinh thái Tam Giang ở huyện Ôn Xuyên 汶川县 (Wèn chuān xiàn), tây bắc Tứ Xuyên",
+      "detail": "Khu du lịch sinh thái Tam Giang ở huyện Ôn Xuyên 汶川县 (Wèn chuān xiàn), tây bắc Tứ Xuyên"
+    },
+    {
+      "title": "三河",
+      "reading": "Sān hé",
+      "subtitle": "Sanhe, thành phố cấp huyện ở Lang Phường 廊坊 (Láng fáng), Hà Bắc",
+      "detail": "Sanhe, thành phố cấp huyện ở Lang Phường 廊坊 (Láng fáng), Hà Bắc"
+    },
+    {
+      "title": "三河市",
+      "reading": "Sān hé Shì",
+      "subtitle": "Sanhe, thành phố cấp huyện ở Lang Phường 廊坊 (Láng fáng), Hà Bắc",
+      "detail": "Sanhe, thành phố cấp huyện ở Lang Phường 廊坊 (Láng fáng), Hà Bắc"
+    },
+    {
+      "title": "三法司",
+      "reading": "sān fǎ sī",
+      "subtitle": "ba bộ chủ quản tư pháp (thời Trung Quốc hoàng triều)",
+      "detail": "ba bộ chủ quản tư pháp (thời Trung Quốc hoàng triều)"
+    },
+    {
+      "title": "三皇五帝",
+      "reading": "sān huáng wǔ dì",
+      "subtitle": "ba vị vua 三皇 (sān huáng) và năm vị đế 五帝 (wǔ dì) trong thần thoại và truyền thuyết",
+      "detail": "ba vị vua 三皇 (sān huáng) và năm vị đế 五帝 (wǔ dì) trong thần thoại và truyền thuyết; hệ thống sử học sớm nhất của Trung Quốc"
+    },
+    {
+      "title": "三皇炮捶",
+      "reading": "sān huáng pào chuí",
+      "subtitle": "Pao Chui (môn võ Trung Quốc)",
+      "detail": "Pao Chui (môn võ Trung Quốc)"
+    },
+    {
+      "title": "三穗",
+      "reading": "Sān suì",
+      "subtitle": "huyện Sansui trong châu tự trị Miêu và Đồng Kiềm Đông Nam 黔东南州 (Qián dōng nán zhōu), Quý C",
+      "detail": "huyện Sansui trong châu tự trị Miêu và Đồng Kiềm Đông Nam 黔东南州 (Qián dōng nán zhōu), Quý Châu"
+    },
+    {
+      "title": "三穗县",
+      "reading": "Sān suì Xiàn",
+      "subtitle": "huyện Sansui trong châu tự trị Miêu và Đồng Kiềm Đông Nam 黔东南州 (Qián dōng nán zhōu), Quý C",
+      "detail": "huyện Sansui trong châu tự trị Miêu và Đồng Kiềm Đông Nam 黔东南州 (Qián dōng nán zhōu), Quý Châu"
+    },
+    {
+      "title": "三自爱国教会",
+      "reading": "Sān zì Ài guó Jiào huì",
+      "subtitle": "Phong trào Yêu nước Tam Tự, hội thánh Tin Lành được chính phủ Trung Quốc chấp thuận từ năm",
+      "detail": "Phong trào Yêu nước Tam Tự, hội thánh Tin Lành được chính phủ Trung Quốc chấp thuận từ năm 1949"
+    },
+    {
+      "title": "三自教会",
+      "reading": "Sān zì Jiào huì",
+      "subtitle": "Phong trào Yêu nước Tam Tự, hội thánh Tin Lành được chính phủ Trung Quốc chấp thuận từ năm",
+      "detail": "Phong trào Yêu nước Tam Tự, hội thánh Tin Lành được chính phủ Trung Quốc chấp thuận từ năm 1949"
+    },
+    {
+      "title": "三号电池",
+      "reading": "sān hào diàn chí",
+      "subtitle": "pin cỡ C (Trung Quốc) (tương đương Đài Loan: pin cỡ số 2 二号电池 (èr hào diàn chí))",
+      "detail": "pin cỡ C (Trung Quốc) (tương đương Đài Loan: pin cỡ số 2 二号电池 (èr hào diàn chí)); pin AA (Đài Loan) (tương đương Trung Quốc: pin cỡ số 5 五号电池 (wǔ hào diàn chí))"
+    },
+    {
+      "title": "三貂角",
+      "reading": "Sān diāo jiǎo",
+      "subtitle": "mũi San Diego hoặc Santiao, điểm cực đông của đảo Đài Loan",
+      "detail": "mũi San Diego hoặc Santiao, điểm cực đông của đảo Đài Loan"
+    },
+    {
+      "title": "三足乌",
+      "reading": "sān zú wū",
+      "subtitle": "quạ vàng ba chân sống trên mặt trời (trong thần thoại Đông Bắc Á và Trung Quốc)",
+      "detail": "quạ vàng ba chân sống trên mặt trời (trong thần thoại Đông Bắc Á và Trung Quốc); Tiếng Hàn: samjog'o"
+    },
+    {
+      "title": "三足金乌",
+      "reading": "sān zú jīn wū",
+      "subtitle": "quạ vàng ba chân sống trên mặt trời (trong thần thoại Đông Bắc Á và Trung Quốc)",
+      "detail": "quạ vàng ba chân sống trên mặt trời (trong thần thoại Đông Bắc Á và Trung Quốc); Tiếng Hàn: samjog'o"
+    },
+    {
+      "title": "三趾啄木鸟",
+      "reading": "sān zhǐ zhuó mù niǎo",
+      "subtitle": "(loài chim ở Trung Quốc) gõ kiến ba ngón Âu-Á (Picoides tridactylus)",
+      "detail": "(loài chim ở Trung Quốc) gõ kiến ba ngón Âu-Á (Picoides tridactylus)"
+    },
+    {
+      "title": "三趾滨鹬",
+      "reading": "sān zhǐ bīn yù",
+      "subtitle": "(loài chim ở Trung Quốc) chim giẽ cát (Calidris alba)",
+      "detail": "(loài chim ở Trung Quốc) chim giẽ cát (Calidris alba)"
+    },
+    {
+      "title": "三趾翠鸟",
+      "reading": "sān zhǐ cuì niǎo",
+      "subtitle": "(loài chim ở Trung Quốc) chim bói cá lùn phương Đông (Ceyx erithacus)",
+      "detail": "(loài chim ở Trung Quốc) chim bói cá lùn phương Đông (Ceyx erithacus)"
+    },
+    {
+      "title": "三趾鸦雀",
+      "reading": "sān zhǐ yā què",
+      "subtitle": "(loài chim ở Trung Quốc) hồng tước ba ngón (Cholornis paradoxa)",
+      "detail": "(loài chim ở Trung Quốc) hồng tước ba ngón (Cholornis paradoxa)"
+    },
+    {
+      "title": "三趾鸥",
+      "reading": "sān zhǐ ōu",
+      "subtitle": "(loài chim ở Trung Quốc) mòng biển chân đen (Rissa tridactyla)",
+      "detail": "(loài chim ở Trung Quốc) mòng biển chân đen (Rissa tridactyla)"
+    },
+    {
+      "title": "三退",
+      "reading": "sān tuì",
+      "subtitle": "rút khỏi Đảng Cộng sản, Đoàn Thanh niên Cộng sản và Đội Thiếu niên Tiền phong Trung Quốc",
+      "detail": "rút khỏi Đảng Cộng sản, Đoàn Thanh niên Cộng sản và Đội Thiếu niên Tiền phong Trung Quốc"
+    },
+    {
+      "title": "三道眉草鹀",
+      "reading": "sān dào méi cǎo wú",
+      "subtitle": "(loài chim ở Trung Quốc) sẻ ngô đồng cỏ (Emberiza cioides)",
+      "detail": "(loài chim ở Trung Quốc) sẻ ngô đồng cỏ (Emberiza cioides)"
+    },
+    {
+      "title": "三都水族自治县",
+      "reading": "Sān dū Shuǐ zú Zì zhì xiàn",
+      "subtitle": "huyện tự trị dân tộc Thủy Tam Đô, châu tự trị dân tộc Bố Y và Miêu, Qiannan 黔南州 (Qián nán ",
+      "detail": "huyện tự trị dân tộc Thủy Tam Đô, châu tự trị dân tộc Bố Y và Miêu, Qiannan 黔南州 (Qián nán zhōu), Quý Châu"
+    },
+    {
+      "title": "三都县",
+      "reading": "Sān dū Xiàn",
+      "subtitle": "huyện tự trị dân tộc Thủy Tam Đô, châu tự trị dân tộc Bố Y và Miêu, Qiannan 黔南州 (Qián nán ",
+      "detail": "huyện tự trị dân tộc Thủy Tam Đô, châu tự trị dân tộc Bố Y và Miêu, Qiannan 黔南州 (Qián nán zhōu), Quý Châu"
+    },
+    {
+      "title": "三里屯",
+      "reading": "Sān lǐ tún",
+      "subtitle": "Sanlitun (tên đường ở Bắc Kinh)",
+      "detail": "Sanlitun (tên đường ở Bắc Kinh)"
+    },
+    {
+      "title": "三里河",
+      "reading": "Sān lǐ hé",
+      "subtitle": "Sanlihe (tên đường ở Bắc Kinh)",
+      "detail": "Sanlihe (tên đường ở Bắc Kinh)"
+    },
+    {
+      "title": "三重",
+      "reading": "Sān chóng",
+      "subtitle": "thành phố Sanchong hoặc Sanch'ung ở Tân Bắc 新北市 (Xīn běi shì), Đài Loan",
+      "detail": "thành phố Sanchong hoặc Sanch'ung ở Tân Bắc 新北市 (Xīn běi shì), Đài Loan; Tỉnh Mie ở miền trung Nhật Bản"
+    },
+    {
+      "title": "三门",
+      "reading": "Sān mén",
+      "subtitle": "huyện Sanmen ở Thai Châu 台州 (Tāi zhōu), Chiết Giang",
+      "detail": "huyện Sanmen ở Thai Châu 台州 (Tāi zhōu), Chiết Giang"
+    },
+    {
+      "title": "三门峡",
+      "reading": "Sān mén xiá",
+      "subtitle": "Sanmenxia, thành phố cấp địa khu ở Hà Nam",
+      "detail": "Sanmenxia, thành phố cấp địa khu ở Hà Nam"
+    },
+    {
+      "title": "三门峡市",
+      "reading": "Sān mén xiá Shì",
+      "subtitle": "Sanmenxia, thành phố cấp địa khu ở Hà Nam",
+      "detail": "Sanmenxia, thành phố cấp địa khu ở Hà Nam"
+    },
+    {
+      "title": "三门县",
+      "reading": "Sān mén Xiàn",
+      "subtitle": "huyện Sanmen ở Thai Châu 台州 (Tāi zhōu), Chiết Giang",
+      "detail": "huyện Sanmen ở Thai Châu 台州 (Tāi zhōu), Chiết Giang"
+    },
+    {
+      "title": "三鹿集团",
+      "reading": "Sān lù Jí tuán",
+      "subtitle": "Tập đoàn Sanlu, công ty quốc doanh Trung Quốc về sản phẩm sữa liên quan đến vụ bê bối nhiễ",
+      "detail": "Tập đoàn Sanlu, công ty quốc doanh Trung Quốc về sản phẩm sữa liên quan đến vụ bê bối nhiễm melamine năm 2008"
+    },
+    {
+      "title": "上下五千年",
+      "reading": "Shàng xià Wǔ Qiān nián",
+      "subtitle": "Câu chuyện 5000 năm lịch sử Trung Quốc trong ba tập của Cao Dư Chương 曹余章 (Cáo Yú zhāng)",
+      "detail": "Câu chuyện 5000 năm lịch sử Trung Quốc trong ba tập của Cao Dư Chương 曹余章 (Cáo Yú zhāng)"
+    },
+    {
+      "title": "上刀山，下油锅",
+      "reading": "shàng dāo shān , xià yóu guō",
+      "subtitle": "nghĩa đen: trèo núi đao, xuống chảo dầu (thành ngữ)",
+      "detail": "nghĩa đen: trèo núi đao, xuống chảo dầu (thành ngữ); nghĩa bóng: trải qua gian khổ và thử thách"
+    },
+    {
+      "title": "上刀山，下火海",
+      "reading": "shàng dāo shān , xià huǒ hǎi",
+      "subtitle": "nghĩa đen: trèo núi đao, xuống biển lửa (thành ngữ)",
+      "detail": "nghĩa đen: trèo núi đao, xuống biển lửa (thành ngữ); nghĩa bóng: trải qua gian khổ và thử thách (thường vì mục đích cao cả)"
+    },
+    {
+      "title": "上合",
+      "reading": "Shàng Hé",
+      "subtitle": "Tổ chức Hợp tác Thượng Hải (SCO) (viết tắt của 上海合作组织 (Shàng hǎi Hé zuò Zǔ zhī))",
+      "detail": "Tổ chức Hợp tác Thượng Hải (SCO) (viết tắt của 上海合作组织 (Shàng hǎi Hé zuò Zǔ zhī))"
+    },
+    {
+      "title": "上合组织",
+      "reading": "Shàng Hé Zǔ zhī",
+      "subtitle": "Tổ chức Hợp tác Thượng Hải (SCO)",
+      "detail": "Tổ chức Hợp tác Thượng Hải (SCO)"
+    },
+    {
+      "title": "上城区",
+      "reading": "Shàng chéng Qū",
+      "subtitle": "quận Shangcheng của thành phố Hàng Châu 杭州市 (Háng zhōu shì), Chiết Giang",
+      "detail": "quận Shangcheng của thành phố Hàng Châu 杭州市 (Háng zhōu shì), Chiết Giang"
+    },
+    {
+      "title": "上山下乡",
+      "reading": "shàng shān xià xiāng",
+      "subtitle": "làm việc ngoài đồng (đặc biệt là thanh niên mới tốt nghiệp)",
+      "detail": "làm việc ngoài đồng (đặc biệt là thanh niên mới tốt nghiệp); trải nghiệm nông nghiệp cưỡng bức đối với trí thức thành phố"
+    },
+    {
+      "title": "上思",
+      "reading": "Shàng sī",
+      "subtitle": "huyện Shangsi, Phòng Thành Cảng 防城港 (Fáng chéng gǎng), Quảng Tây",
+      "detail": "huyện Shangsi, Phòng Thành Cảng 防城港 (Fáng chéng gǎng), Quảng Tây"
+    },
+    {
+      "title": "上思县",
+      "reading": "Shàng sī Xiàn",
+      "subtitle": "Huyện Shangsi ở Fangchenggang 防城港 (Fáng chéng gǎng), Quảng Tây",
+      "detail": "Huyện Shangsi ở Fangchenggang 防城港 (Fáng chéng gǎng), Quảng Tây"
+    },
+    {
+      "title": "上方宝剑",
+      "reading": "shàng fāng bǎo jiàn",
+      "subtitle": "thanh kiếm hoàng gia (trao quyền hành đầy đủ)",
+      "detail": "thanh kiếm hoàng gia (trao quyền hành đầy đủ); phiên bản Trung Quốc thời xưa của 007 được phép giết"
+    },
+    {
+      "title": "上杭",
+      "reading": "Shàng háng",
+      "subtitle": "Thượng Hàng, thành phố cấp huyện ở Long Nham 龙岩, Phúc Kiến",
+      "detail": "Thượng Hàng, thành phố cấp huyện ở Long Nham 龙岩, Phúc Kiến"
+    },
+    {
+      "title": "上杭县",
+      "reading": "Shàng háng Xiàn",
+      "subtitle": "huyện Thượng Hàng ở Long Nham 龙岩, Phúc Kiến",
+      "detail": "huyện Thượng Hàng ở Long Nham 龙岩, Phúc Kiến"
+    },
+    {
+      "title": "上林",
+      "reading": "Shàng lín",
+      "subtitle": "huyện Thượng Lâm ở Nam Ninh 南宁 (Nán níng), Quảng Tây",
+      "detail": "huyện Thượng Lâm ở Nam Ninh 南宁 (Nán níng), Quảng Tây"
+    },
+    {
+      "title": "上林县",
+      "reading": "Shàng lín Xiàn",
+      "subtitle": "huyện Thượng Lâm ở Nam Ninh 南宁 (Nán níng), Quảng Tây",
+      "detail": "huyện Thượng Lâm ở Nam Ninh 南宁 (Nán níng), Quảng Tây"
+    },
+    {
+      "title": "上栗",
+      "reading": "Shàng lì",
+      "subtitle": "huyện Shangli ở Pingxiang 萍乡, Jiangxi",
+      "detail": "huyện Shangli ở Pingxiang 萍乡, Jiangxi"
+    },
+    {
+      "title": "上栗县",
+      "reading": "Shàng lì Xiàn",
+      "subtitle": "huyện Shangli ở Pingxiang 萍乡, Jiangxi",
+      "detail": "huyện Shangli ở Pingxiang 萍乡, Jiangxi"
+    },
+    {
+      "title": "上校",
+      "reading": "shàng xiào",
+      "subtitle": "sĩ quan cấp cao trong quân đội Trung Quốc",
+      "detail": "sĩ quan cấp cao trong quân đội Trung Quốc; đại tá"
+    },
+    {
+      "title": "上汽",
+      "reading": "Shàng Qì",
+      "subtitle": "viết tắt của 上海汽车工业集团, Tập đoàn Công nghiệp Ô tô Thượng Hải (SAIC)",
+      "detail": "viết tắt của 上海汽车工业集团, Tập đoàn Công nghiệp Ô tô Thượng Hải (SAIC)"
+    },
+    {
+      "title": "上海交通大学",
+      "reading": "Shàng hǎi Jiāo tōng Dà xué",
+      "subtitle": "Đại học Giao thông Thượng Hải",
+      "detail": "Đại học Giao thông Thượng Hải"
+    },
+    {
+      "title": "上海合作组织",
+      "reading": "Shàng hǎi Hé zuò Zǔ zhī",
+      "subtitle": "Tổ chức Hợp tác Thượng Hải (SCO)",
+      "detail": "Tổ chức Hợp tác Thượng Hải (SCO)"
+    },
+    {
+      "title": "上海外国语大学",
+      "reading": "Shàng hǎi Wài guó yǔ Dà xué",
+      "subtitle": "Đại học Ngoại ngữ Thượng Hải (SISU)",
+      "detail": "Đại học Ngoại ngữ Thượng Hải (SISU)"
+    },
+    {
+      "title": "上海大剧院",
+      "reading": "Shàng hǎi Dà jù yuàn",
+      "subtitle": "Nhà hát lớn Thượng Hải",
+      "detail": "Nhà hát lớn Thượng Hải"
+    },
+    {
+      "title": "上海大学",
+      "reading": "Shàng hǎi Dà xué",
+      "subtitle": "Đại học Thượng Hải",
+      "detail": "Đại học Thượng Hải"
+    },
+    {
+      "title": "上海市",
+      "reading": "Shàng hǎi Shì",
+      "subtitle": "Thành phố trực thuộc trung ương Thượng Hải ở đông nam Trung Quốc, viết tắt: 沪",
+      "detail": "Thành phố trực thuộc trung ương Thượng Hải ở đông nam Trung Quốc, viết tắt: 沪"
+    },
+    {
+      "title": "上海戏剧学院",
+      "reading": "Shàng hǎi Xì jù Xué yuàn",
+      "subtitle": "Học viện Sân khấu Thượng Hải",
+      "detail": "Học viện Sân khấu Thượng Hải"
+    },
+    {
+      "title": "上海汽车工业集团",
+      "reading": "Shàng hǎi Qì chē Gōng yè Jí tuán",
+      "subtitle": "Tập đoàn Công nghiệp Ô tô Thượng Hải (SAIC)",
+      "detail": "Tập đoàn Công nghiệp Ô tô Thượng Hải (SAIC)"
+    },
+    {
+      "title": "上海浦东发展银行",
+      "reading": "Shàng hǎi Pǔ dōng Fā zhǎn Yín háng",
+      "subtitle": "Ngân hàng Phát triển Phố Đông Thượng Hải",
+      "detail": "Ngân hàng Phát triển Phố Đông Thượng Hải"
+    },
+    {
+      "title": "上海环球金融中心",
+      "reading": "Shàng hǎi Huán qiú Jīn róng Zhōng xīn",
+      "subtitle": "Trung tâm Tài chính Thế giới Thượng Hải (SWFC), tòa nhà chọc trời",
+      "detail": "Trung tâm Tài chính Thế giới Thượng Hải (SWFC), tòa nhà chọc trời"
+    },
+    {
+      "title": "上海白菜",
+      "reading": "Shàng hǎi bái cài",
+      "subtitle": "cải thìa non",
+      "detail": "cải thìa non; cải thìa Thượng Hải"
+    },
+    {
+      "title": "上海话",
+      "reading": "Shàng hǎi huà",
+      "subtitle": "tiếng Thượng Hải",
+      "detail": "tiếng Thượng Hải; phương ngữ Thượng Hải"
+    },
+    {
+      "title": "上海证券交易所",
+      "reading": "Shàng hǎi Zhèng quàn Jiāo yì suǒ",
+      "subtitle": "Sở Giao dịch Chứng khoán Thượng Hải (SSE)",
+      "detail": "Sở Giao dịch Chứng khoán Thượng Hải (SSE)"
+    },
+    {
+      "title": "上海财经大学",
+      "reading": "Shàng hǎi Cái jīng Dà xué",
+      "subtitle": "Đại học Tài chính và Kinh tế Thượng Hải (SUFE)",
+      "detail": "Đại học Tài chính và Kinh tế Thượng Hải (SUFE)"
+    },
+    {
+      "title": "上海音乐学院",
+      "reading": "Shàng hǎi Yīn yuè Xué yuàn",
+      "subtitle": "Học viện Âm nhạc Thượng Hải",
+      "detail": "Học viện Âm nhạc Thượng Hải"
+    },
+    {
+      "title": "上海体育场",
+      "reading": "Shàng hǎi Tǐ yù chǎng",
+      "subtitle": "Sân vận động Thượng Hải",
+      "detail": "Sân vận động Thượng Hải"
+    },
+    {
+      "title": "上火",
+      "reading": "shàng huǒ",
+      "subtitle": "nổi giận",
+      "detail": "nổi giận; bị nội nhiệt (y học cổ truyền Trung Quốc)"
+    },
+    {
+      "title": "上焦",
+      "reading": "shàng jiāo",
+      "subtitle": "(y học cổ truyền Trung Quốc) thượng tiêu, phần cơ thể trong khoang ngực (trên cơ hoành, ba",
+      "detail": "(y học cổ truyền Trung Quốc) thượng tiêu, phần cơ thể trong khoang ngực (trên cơ hoành, bao gồm tim và phổi)"
+    },
+    {
+      "title": "上犹",
+      "reading": "Shàng yóu",
+      "subtitle": "huyện Shangyou ở Ganzhou 赣州 (Gàn zhōu), Giang Tây",
+      "detail": "huyện Shangyou ở Ganzhou 赣州 (Gàn zhōu), Giang Tây"
+    },
+    {
+      "title": "上犹县",
+      "reading": "Shàng yóu Xiàn",
+      "subtitle": "huyện Shangyou ở Ganzhou 赣州 (Gàn zhōu), Giang Tây",
+      "detail": "huyện Shangyou ở Ganzhou 赣州 (Gàn zhōu), Giang Tây"
+    },
+    {
+      "title": "上发条",
+      "reading": "shàng fā tiáo",
+      "subtitle": "lên dây (đồng hồ hoặc cơ chế máy móc)",
+      "detail": "lên dây (đồng hồ hoặc cơ chế máy móc)"
+    },
+    {
+      "title": "上纲上线",
+      "reading": "shàng gāng shàng xiàn",
+      "subtitle": "chuyện bé xé ra to",
+      "detail": "chuyện bé xé ra to"
+    },
+    {
+      "title": "上蔡",
+      "reading": "Shàng cài",
+      "subtitle": "huyện Thượng Thái ở Trú Mã Điện 驻马店 (Zhù mǎ diàn), Hà Nam",
+      "detail": "huyện Thượng Thái ở Trú Mã Điện 驻马店 (Zhù mǎ diàn), Hà Nam"
+    },
+    {
+      "title": "上蔡县",
+      "reading": "Shàng cài Xiàn",
+      "subtitle": "huyện Thượng Thái ở Trú Mã Điện 驻马店 (Zhù mǎ diàn), Hà Nam",
+      "detail": "huyện Thượng Thái ở Trú Mã Điện 驻马店 (Zhù mǎ diàn), Hà Nam"
+    },
+    {
+      "title": "上虞",
+      "reading": "Shàng yú",
+      "subtitle": "Thượng Ngu, thành phố cấp huyện ở Thiệu Hưng 绍兴 (Shào xīng), Chiết Giang",
+      "detail": "Thượng Ngu, thành phố cấp huyện ở Thiệu Hưng 绍兴 (Shào xīng), Chiết Giang"
+    },
+    {
+      "title": "上街区",
+      "reading": "Shàng jiē Qū",
+      "subtitle": "Quận Thượng Nhai của thành phố Trịnh Châu 郑州市 (Zhèng zhōu Shì), Hà Nam",
+      "detail": "Quận Thượng Nhai của thành phố Trịnh Châu 郑州市 (Zhèng zhōu Shì), Hà Nam"
+    },
+    {
+      "title": "上证",
+      "reading": "Shàng Zhèng",
+      "subtitle": "Sở Giao dịch Chứng khoán Thượng Hải (SSE), viết tắt của 上海证券交易所 (Shàng hǎi Zhèng quàn Jiāo",
+      "detail": "Sở Giao dịch Chứng khoán Thượng Hải (SSE), viết tắt của 上海证券交易所 (Shàng hǎi Zhèng quàn Jiāo yì suǒ)"
+    },
+    {
+      "title": "上证综合指数",
+      "reading": "Shàng zhèng zōng hé zhǐ shù",
+      "subtitle": "Chỉ số Tổng hợp Sở Giao dịch Chứng khoán Thượng Hải (SSE)",
+      "detail": "Chỉ số Tổng hợp Sở Giao dịch Chứng khoán Thượng Hải (SSE)"
+    },
+    {
+      "title": "上饶",
+      "reading": "Shàng ráo",
+      "subtitle": "Thượng Nhiêu, thành phố và huyện cấp địa khu ở Giang Tây",
+      "detail": "Thượng Nhiêu, thành phố và huyện cấp địa khu ở Giang Tây"
+    },
+    {
+      "title": "上饶市",
+      "reading": "Shàng ráo Shì",
+      "subtitle": "Thượng Nhiêu, thành phố cấp địa khu ở Giang Tây",
+      "detail": "Thượng Nhiêu, thành phố cấp địa khu ở Giang Tây"
+    },
+    {
+      "title": "上高",
+      "reading": "Shàng gāo",
+      "subtitle": "huyện Thượng Cao ở Nghi Xuân 宜春, Giang Tây",
+      "detail": "huyện Thượng Cao ở Nghi Xuân 宜春, Giang Tây"
+    },
+    {
+      "title": "上高县",
+      "reading": "Shàng gāo Xiàn",
+      "subtitle": "huyện Shanggao ở Nghi Xuân 宜春, Giang Tây",
+      "detail": "huyện Shanggao ở Nghi Xuân 宜春, Giang Tây"
+    },
+    {
+      "title": "下半身",
+      "reading": "xià bàn shēn",
+      "subtitle": "nửa dưới của cơ thể",
+      "detail": "nửa dưới của cơ thể; Phe Dưới (phong trào thơ ca Trung Quốc đầu thế kỷ 21)"
+    },
+    {
+      "title": "下沉市场",
+      "reading": "xià chén shì chǎng",
+      "subtitle": "thị trường Trung Quốc, ngoại trừ các thành phố hạng nhất và hạng hai",
+      "detail": "thị trường Trung Quốc, ngoại trừ các thành phố hạng nhất và hạng hai"
+    },
+    {
+      "title": "下花园",
+      "reading": "Xià huā yuán",
+      "subtitle": "Quận Xiahuayuan của thành phố Zhangjiakou 张家口市 (Zhāng jiā kǒu shì), Hà Bắc",
+      "detail": "Quận Xiahuayuan của thành phố Zhangjiakou 张家口市 (Zhāng jiā kǒu shì), Hà Bắc"
+    },
+    {
+      "title": "下花园区",
+      "reading": "Xià huā yuán Qū",
+      "subtitle": "Quận Xiahuayuan của thành phố Zhangjiakou 张家口市 (Zhāng jiā kǒu shì), Hà Bắc",
+      "detail": "Quận Xiahuayuan của thành phố Zhangjiakou 张家口市 (Zhāng jiā kǒu shì), Hà Bắc"
+    },
+    {
+      "title": "下西洋",
+      "reading": "xià Xī yáng",
+      "subtitle": "ra khơi hướng tây (từ Trung Quốc) (dùng để chỉ các chuyến hải trình thế kỷ 15 của Trịnh Hò",
+      "detail": "ra khơi hướng tây (từ Trung Quốc) (dùng để chỉ các chuyến hải trình thế kỷ 15 của Trịnh Hòa 郑和 (Zhèng Hé) đến các vùng giáp Ấn Độ Dương)"
+    },
+    {
+      "title": "下关",
+      "reading": "Xià guān",
+      "subtitle": "quận Xiaguan của thành phố Nam Kinh 南京市, tỉnh Giang Tô 江苏",
+      "detail": "quận Xiaguan của thành phố Nam Kinh 南京市, tỉnh Giang Tô 江苏"
+    },
+    {
+      "title": "下陆",
+      "reading": "Xià lù",
+      "subtitle": "quận Xialu của thành phố Hoàng Thạch 黄石市 (Huáng shí shì), Hồ Bắc",
+      "detail": "quận Xialu của thành phố Hoàng Thạch 黄石市 (Huáng shí shì), Hồ Bắc"
+    },
+    {
+      "title": "下陆区",
+      "reading": "Xià lù Qū",
+      "subtitle": "quận Xialu của thành phố Hoàng Thạch 黄石市 (Huáng shí shì), Hồ Bắc",
+      "detail": "quận Xialu của thành phố Hoàng Thạch 黄石市 (Huáng shí shì), Hồ Bắc"
+    },
+    {
+      "title": "不来梅",
+      "reading": "Bù lái méi",
+      "subtitle": "Thành phố Bremen",
+      "detail": "Thành phố Bremen"
+    },
+    {
+      "title": "不依",
+      "reading": "bù yī",
+      "subtitle": "không đồng ý",
+      "detail": "không đồng ý; không chấp nhận; không dễ dàng bỏ qua; không để ai đó thoát khỏi chuyện gì một cách dễ dàng"
+    },
+    {
+      "title": "不列颠哥伦比亚",
+      "reading": "Bù liè diān Gē lún bǐ yà",
+      "subtitle": "British Columbia, tỉnh thuộc bờ biển Thái Bình Dương của Canada",
+      "detail": "British Columbia, tỉnh thuộc bờ biển Thái Bình Dương của Canada"
+    },
+    {
+      "title": "不列颠哥伦比亚省",
+      "reading": "Bù liè diān Gē lún bǐ yà shěng",
+      "subtitle": "British Columbia, tỉnh thuộc bờ biển Thái Bình Dương của Canada",
+      "detail": "British Columbia, tỉnh thuộc bờ biển Thái Bình Dương của Canada"
+    },
+    {
+      "title": "不列颠诸岛",
+      "reading": "Bù liè diān Zhū dǎo",
+      "subtitle": "Quần đảo Anh",
+      "detail": "Quần đảo Anh"
+    },
+    {
+      "title": "不到长城非好汉",
+      "reading": "bù dào Cháng chéng fēi hǎo hàn",
+      "subtitle": "nghĩa đen: chưa đến Vạn Lý Trường Thành chưa phải hảo hán",
+      "detail": "nghĩa đen: chưa đến Vạn Lý Trường Thành chưa phải hảo hán; nghĩa bóng: vượt qua khó khăn trước khi đạt mục tiêu"
+    },
+    {
+      "title": "不到黄河心不死",
+      "reading": "bù dào Huáng Hé xīn bù sǐ",
+      "subtitle": "nghĩa đen: không dừng cho đến khi đến sông Hoàng Hà (thành ngữ)",
+      "detail": "nghĩa đen: không dừng cho đến khi đến sông Hoàng Hà (thành ngữ); nghĩa bóng: kiên trì đến cùng để đạt mục tiêu; tiếp tục khi còn hy vọng"
+    },
+    {
+      "title": "不可挽回",
+      "reading": "bù kě wǎn huí",
+      "subtitle": "không thể đảo ngược",
+      "detail": "không thể đảo ngược"
+    },
+    {
+      "title": "不可逆",
+      "reading": "bù kě nì",
+      "subtitle": "không thể đảo ngược",
+      "detail": "không thể đảo ngược"
+    },
+    {
+      "title": "不可逆转",
+      "reading": "bù kě nì zhuǎn",
+      "subtitle": "không thể đảo ngược",
+      "detail": "không thể đảo ngược"
+    },
+    {
+      "title": "不周山",
+      "reading": "Bù zhōu Shān",
+      "subtitle": "Núi Bất Chu, một ngọn núi trong truyền thuyết Trung Quốc",
+      "detail": "Núi Bất Chu, một ngọn núi trong truyền thuyết Trung Quốc"
+    },
+    {
+      "title": "不咎既往",
+      "reading": "bù jiù jì wǎng",
+      "subtitle": "không trách cứ lỗi lầm quá khứ",
+      "detail": "không trách cứ lỗi lầm quá khứ; bỏ qua sai lầm đã qua; chuyện gì qua để nó qua"
+    },
+    {
+      "title": "不好惹",
+      "reading": "bù hǎo rě",
+      "subtitle": "không dễ động vào",
+      "detail": "không dễ động vào; không dễ bị bắt nạt; không chịu được chuyện vô lý"
+    },
+    {
+      "title": "不好说",
+      "reading": "bù hǎo shuō",
+      "subtitle": "khó nói",
+      "detail": "khó nói; không chắc; chuyện khó nói; không dễ nói ra"
+    },
+    {
+      "title": "不平等条约",
+      "reading": "bù píng děng tiáo yuē",
+      "subtitle": "(thuật ngữ xuất hiện khoảng những năm 1920) hiệp ước bất bình đẳng – một hiệp ước giữa Tru",
+      "detail": "(thuật ngữ xuất hiện khoảng những năm 1920) hiệp ước bất bình đẳng – một hiệp ước giữa Trung Quốc và một hoặc nhiều quốc gia xâm lược (bao gồm Nga, Nhật Bản và các cường quốc phương Tây khác) áp đặt những điều kiện nhục nhã lên Trung Quốc ("
+    },
+    {
+      "title": "不拘小节",
+      "reading": "bù jū xiǎo jié",
+      "subtitle": "không quá bận tâm đến những chuyện nhỏ nhặt (thành ngữ)",
+      "detail": "không quá bận tâm đến những chuyện nhỏ nhặt (thành ngữ)"
+    },
+    {
+      "title": "不明事理",
+      "reading": "bù míng shì lǐ",
+      "subtitle": "không hiểu chuyện (thành ngữ)",
+      "detail": "không hiểu chuyện (thành ngữ); vô lý"
+    },
+    {
+      "title": "不第",
+      "reading": "bù dì",
+      "subtitle": "trượt kỳ thi khoa cử (thời Trung Quốc phong kiến)",
+      "detail": "trượt kỳ thi khoa cử (thời Trung Quốc phong kiến)"
+    },
+    {
+      "title": "不管怎样",
+      "reading": "bù guǎn zěn yàng",
+      "subtitle": "dù sao đi nữa",
+      "detail": "dù sao đi nữa; bất kể chuyện gì xảy ra"
+    },
+    {
+      "title": "不经之谈",
+      "reading": "bù jīng zhī tán",
+      "subtitle": "lời nói vô lý",
+      "detail": "lời nói vô lý; câu chuyện hoang đường"
+    },
+    {
+      "title": "不莱梅",
+      "reading": "Bù lái méi",
+      "subtitle": "Bremen (thành phố ở Đức)",
+      "detail": "Bremen (thành phố ở Đức)"
+    },
+    {
+      "title": "不蒸馒头争口气",
+      "reading": "bù zhēng mán tou zhēng kǒu qì",
+      "subtitle": "không để bị áp đảo (thành ngữ)",
+      "detail": "không để bị áp đảo (thành ngữ); quyết tâm trả thù"
+    },
+    {
+      "title": "不识庐山真面目",
+      "reading": "bù shí Lú shān zhēn miàn mù",
+      "subtitle": "nghĩa đen: không biết mặt thật của núi Lư Sơn (thành ngữ)",
+      "detail": "nghĩa đen: không biết mặt thật của núi Lư Sơn (thành ngữ); nghĩa bóng: không thấy rừng vì quá chú ý từng cái cây"
+    },
+    {
+      "title": "不识泰山",
+      "reading": "bù shí Tài Shān",
+      "subtitle": "không nhận ra núi Thái Sơn (thành ngữ)",
+      "detail": "không nhận ra núi Thái Sơn (thành ngữ); nghĩa bóng: không nhận ra người nổi tiếng"
+    },
+    {
+      "title": "不显山不露水",
+      "reading": "bù xiǎn shān bù lù shuǐ",
+      "subtitle": "nghĩa đen: không lộ núi không lộ nước (thành ngữ)",
+      "detail": "nghĩa đen: không lộ núi không lộ nước (thành ngữ); nghĩa bóng: che giấu sự thật quan trọng"
+    },
+    {
+      "title": "丑鸭",
+      "reading": "chǒu yā",
+      "subtitle": "(loài chim ở Trung Quốc) vịt hề (Histrionicus histrionicus)",
+      "detail": "(loài chim ở Trung Quốc) vịt hề (Histrionicus histrionicus)"
+    },
+    {
+      "title": "且末",
+      "reading": "Qiě mò",
+      "subtitle": "Huyện Qiemo hoặc huyện Thả Mạt, Châu tự trị Mông Cổ Bayingolin, Tân Cương 巴音郭楞蒙古自治州 (Bā yī",
+      "detail": "Huyện Qiemo hoặc huyện Thả Mạt, Châu tự trị Mông Cổ Bayingolin, Tân Cương 巴音郭楞蒙古自治州 (Bā yīn guō léng Měng gǔ Zì zhì zhōu), Xinjiang"
+    },
+    {
+      "title": "且末县",
+      "reading": "Qiě mò Xiàn",
+      "subtitle": "Huyện Cherchen (Sơ Xa) hoặc Huyện Thả Mạt, Châu tự trị Mông Cổ Bayingolin, Tân Cương 巴音郭楞蒙",
+      "detail": "Huyện Cherchen (Sơ Xa) hoặc Huyện Thả Mạt, Châu tự trị Mông Cổ Bayingolin, Tân Cương 巴音郭楞蒙古自治州 (Bā yīn guō léng Měng gǔ Zì zhì zhōu), Xinjiang"
+    },
+    {
+      "title": "世界金融中心",
+      "reading": "Shì jiè Jīn róng Zhōng xīn",
+      "subtitle": "Trung tâm Tài chính Thế giới (Thành phố New York)",
+      "detail": "Trung tâm Tài chính Thế giới (Thành phố New York)"
+    },
+    {
+      "title": "丘北",
+      "reading": "Qiū běi",
+      "subtitle": "huyện Qiubei trong châu tự trị dân tộc Choang và Miêu Văn Sơn 文山壮族苗族自治州 (Wén shān Zhuàng z",
+      "detail": "huyện Qiubei trong châu tự trị dân tộc Choang và Miêu Văn Sơn 文山壮族苗族自治州 (Wén shān Zhuàng zú Miáo zú zì zhì zhōu), Vân Nam"
+    },
+    {
+      "title": "丘北县",
+      "reading": "Qiū běi Xiàn",
+      "subtitle": "huyện Qiubei trong châu tự trị dân tộc Choang và Miêu Văn Sơn 文山壮族苗族自治州 (Wén shān Zhuàng z",
+      "detail": "huyện Qiubei trong châu tự trị dân tộc Choang và Miêu Văn Sơn 文山壮族苗族自治州 (Wén shān Zhuàng zú Miáo zú zì zhì zhōu), Vân Nam"
+    },
+    {
+      "title": "丘县",
+      "reading": "Qiū xiàn",
+      "subtitle": "huyện Qiu ở Hà Bắc",
+      "detail": "huyện Qiu ở Hà Bắc"
+    },
+    {
+      "title": "丘鹬",
+      "reading": "qiū yù",
+      "subtitle": "(loài chim ở Trung Quốc) chim dẽ gỗ phương Âu (Scolopax rusticola)",
+      "detail": "(loài chim ở Trung Quốc) chim dẽ gỗ phương Âu (Scolopax rusticola)"
+    },
+    {
+      "title": "丫挺",
+      "reading": "yā tǐng",
+      "subtitle": "(tiếng địa phương Bắc Kinh) đồ khốn",
+      "detail": "(tiếng địa phương Bắc Kinh) đồ khốn; nát đấy"
+    },
+    {
+      "title": "中亚夜鹰",
+      "reading": "Zhōng yà yè yīng",
+      "subtitle": "(loài chim ở Trung Quốc) chim cuốc của Vaurie (Caprimulgus centralasicus)",
+      "detail": "(loài chim ở Trung Quốc) chim cuốc của Vaurie (Caprimulgus centralasicus)"
+    },
+    {
+      "title": "中亚鸽",
+      "reading": "zhōng yà gē",
+      "subtitle": "(loài chim ở Trung Quốc) bồ câu mắt vàng (Columba eversmanni)",
+      "detail": "(loài chim ở Trung Quốc) bồ câu mắt vàng (Columba eversmanni)"
+    },
+    {
+      "title": "中伏",
+      "reading": "zhōng fú",
+      "subtitle": "giai đoạn thứ hai trong ba giai đoạn thời tiết nóng hàng năm (三伏 (sān fú)), bắt đầu vào cu",
+      "detail": "giai đoạn thứ hai trong ba giai đoạn thời tiết nóng hàng năm (三伏 (sān fú)), bắt đầu vào cuối tháng Bảy và kéo dài 10 hoặc 20 ngày, tùy theo lịch Trung Quốc năm đó"
+    },
+    {
+      "title": "中俄伊犁条约",
+      "reading": "Zhōng É Yī lí Tiáo yuē",
+      "subtitle": "Hiệp ước Saint Petersburg năm 1881, theo đó Nga trả lại tỉnh Yili cho nhà Thanh Trung Quốc",
+      "detail": "Hiệp ước Saint Petersburg năm 1881, theo đó Nga trả lại tỉnh Yili cho nhà Thanh Trung Quốc để đổi lấy khoản bồi thường và các quyền theo hiệp ước bất bình đẳng"
+    },
+    {
+      "title": "中俄北京条约",
+      "reading": "Zhōng É Běi jīng Tiáo yuē",
+      "subtitle": "Hiệp ước Bắc Kinh năm 1860 giữa nhà Thanh Trung Quốc và Nga Sa hoàng",
+      "detail": "Hiệp ước Bắc Kinh năm 1860 giữa nhà Thanh Trung Quốc và Nga Sa hoàng"
+    },
+    {
+      "title": "中俄尼布楚条约",
+      "reading": "Zhōng É Ní bù chǔ Tiáo yuē",
+      "subtitle": "Hiệp ước Nerchinsk (1698) giữa nhà Thanh Trung Quốc và Nga",
+      "detail": "Hiệp ước Nerchinsk (1698) giữa nhà Thanh Trung Quốc và Nga"
+    },
+    {
+      "title": "中俄改订条约",
+      "reading": "Zhōng É Gǎi dìng Tiáo yuē",
+      "subtitle": "Hiệp ước Saint Petersburg năm 1881, theo đó Nga trả lại tỉnh Yili cho nhà Thanh Trung Quốc",
+      "detail": "Hiệp ước Saint Petersburg năm 1881, theo đó Nga trả lại tỉnh Yili cho nhà Thanh Trung Quốc để đổi lấy khoản bồi thường và các quyền theo hiệp ước bất bình đẳng"
+    },
+    {
+      "title": "中信银行",
+      "reading": "Zhōng xìn Yín háng",
+      "subtitle": "Ngân hàng CITIC Trung Quốc",
+      "detail": "Ngân hàng CITIC Trung Quốc"
+    },
+    {
+      "title": "中共",
+      "reading": "Zhōng Gòng",
+      "subtitle": "viết tắt của 中国共产党 (Zhōng guó Gòng chǎn dǎng), Đảng Cộng sản Trung Quốc",
+      "detail": "viết tắt của 中国共产党 (Zhōng guó Gòng chǎn dǎng), Đảng Cộng sản Trung Quốc"
+    },
+    {
+      "title": "中共中央",
+      "reading": "Zhōng Gòng Zhōng yāng",
+      "subtitle": "Ban Chấp hành Trung ương Đảng Cộng sản Trung Quốc, viết tắt của 中国共产党中央委员会 (Zhōng guó Gòng",
+      "detail": "Ban Chấp hành Trung ương Đảng Cộng sản Trung Quốc, viết tắt của 中国共产党中央委员会 (Zhōng guó Gòng chǎn dǎng Zhōng yāng Wěi yuán huì)"
+    },
+    {
+      "title": "中共中央宣传部",
+      "reading": "Zhōng gòng Zhōng yāng Xuān chuán bù",
+      "subtitle": "Ban Tuyên truyền Trung ương Đảng Cộng sản Trung Quốc",
+      "detail": "Ban Tuyên truyền Trung ương Đảng Cộng sản Trung Quốc"
+    },
+    {
+      "title": "中共中央组织部",
+      "reading": "Zhōng gòng Zhōng yāng Zǔ zhī bù",
+      "subtitle": "Ban Tổ chức Trung ương Đảng Cộng sản Trung Quốc, giám sát việc bổ nhiệm đảng viên vào các ",
+      "detail": "Ban Tổ chức Trung ương Đảng Cộng sản Trung Quốc, giám sát việc bổ nhiệm đảng viên vào các vị trí chính thức trên toàn Trung Quốc; viết tắt 中组部 (Zhōng zǔ bù)"
+    },
+    {
+      "title": "中共中央办公厅",
+      "reading": "Zhōng gòng Zhōng yāng Bàn gōng tīng",
+      "subtitle": "Văn phòng Trung ương Đảng Cộng sản Trung Quốc, chịu trách nhiệm về các vấn đề kỹ thuật và ",
+      "detail": "Văn phòng Trung ương Đảng Cộng sản Trung Quốc, chịu trách nhiệm về các vấn đề kỹ thuật và hậu cần liên quan đến Trung ương Đảng; viết tắt 中办 (Zhōng Bàn)"
+    },
+    {
+      "title": "中北大学",
+      "reading": "Zhōng běi Dà xué",
+      "subtitle": "Đại học Bắc Trung Quốc (Sơn Tây)",
+      "detail": "Đại học Bắc Trung Quốc (Sơn Tây)"
+    },
+    {
+      "title": "中区",
+      "reading": "zhōng qū",
+      "subtitle": "quận trung tâm (của thành phố)",
+      "detail": "quận trung tâm (của thành phố); khu vực trung tâm"
+    },
+    {
+      "title": "中南",
+      "reading": "Zhōng Nán",
+      "subtitle": "miền Nam Trung Trung Quốc (Hà Nam, Hồ Bắc, Hồ Nam, Quảng Đông, Quảng Tây, Hải Nam)",
+      "detail": "miền Nam Trung Trung Quốc (Hà Nam, Hồ Bắc, Hồ Nam, Quảng Đông, Quảng Tây, Hải Nam); viết tắt của Trung Quốc-Nam Phi"
+    },
+    {
+      "title": "中印",
+      "reading": "Zhōng Yìn",
+      "subtitle": "Trung Quốc-Ấn Độ",
+      "detail": "Trung Quốc-Ấn Độ"
+    },
+    {
+      "title": "中原",
+      "reading": "Zhōng yuán",
+      "subtitle": "Trung Nguyên, vùng trung và hạ lưu sông Hoàng Hà, bao gồm Hà Nam, tây Sơn Đông, nam Sơn Tâ",
+      "detail": "Trung Nguyên, vùng trung và hạ lưu sông Hoàng Hà, bao gồm Hà Nam, tây Sơn Đông, nam Sơn Tây và Hà Bắc"
+    },
+    {
+      "title": "中原区",
+      "reading": "Zhōng yuán Qū",
+      "subtitle": "Quận Trung Nguyên của thành phố Trịnh Châu 郑州市 (Zhèng zhōu Shì), Hà Nam",
+      "detail": "Quận Trung Nguyên của thành phố Trịnh Châu 郑州市 (Zhèng zhōu Shì), Hà Nam"
+    },
+    {
+      "title": "中古",
+      "reading": "Zhōng Gǔ",
+      "subtitle": "Trung Quốc-Cuba",
+      "detail": "Trung Quốc-Cuba; Trung Quốc và Cuba"
+    },
+    {
+      "title": "中和",
+      "reading": "Zhōng hé",
+      "subtitle": "Thành phố Zhonghe hoặc Chungho ở Tân Bắc 新北市 (Xīn běi shì), Đài Loan",
+      "detail": "Thành phố Zhonghe hoặc Chungho ở Tân Bắc 新北市 (Xīn běi shì), Đài Loan"
+    },
+    {
+      "title": "中国",
+      "reading": "Zhōng guó",
+      "subtitle": "[HSK1]",
+      "detail": "[HSK1]; Trung Quốc"
+    },
+    {
+      "title": "中国中央电视台",
+      "reading": "Zhōng guó Zhōng yāng Diàn shì tái",
+      "subtitle": "Đài Truyền hình Trung ương Trung Quốc (CCTV), mạng lưới truyền hình nhà nước Trung Quốc",
+      "detail": "Đài Truyền hình Trung ương Trung Quốc (CCTV), mạng lưới truyền hình nhà nước Trung Quốc"
+    },
+    {
+      "title": "中国中心主义",
+      "reading": "Zhōng guó zhōng xīn zhǔ yì",
+      "subtitle": "Chủ nghĩa trọng Trung Quốc",
+      "detail": "Chủ nghĩa trọng Trung Quốc"
+    },
+    {
+      "title": "中国交通建设",
+      "reading": "Zhōng guó Jiāo tōng Jiàn shè",
+      "subtitle": "Tập đoàn Xây dựng Giao thông Trung Quốc",
+      "detail": "Tập đoàn Xây dựng Giao thông Trung Quốc"
+    },
+    {
+      "title": "中国交通运输协会",
+      "reading": "Zhōng guó Jiāo tōng Yùn shū Xié huì",
+      "subtitle": "Hiệp hội Giao thông Vận tải Trung Quốc (CCTA)",
+      "detail": "Hiệp hội Giao thông Vận tải Trung Quốc (CCTA)"
+    },
+    {
+      "title": "中国人",
+      "reading": "Zhōng guó rén",
+      "subtitle": "Người Trung Quốc",
+      "detail": "Người Trung Quốc"
+    },
+    {
+      "title": "中国人大",
+      "reading": "Zhōng guó rén dà",
+      "subtitle": "Đại hội Đại biểu Nhân dân Toàn quốc Trung Quốc",
+      "detail": "Đại hội Đại biểu Nhân dân Toàn quốc Trung Quốc"
+    },
+    {
+      "title": "中国人权组织",
+      "reading": "Zhōng guó Rén quán Zǔ zhī",
+      "subtitle": "Tổ chức Nhân quyền Trung Quốc (tổ chức của người Trung Quốc ở nước ngoài, trụ sở tại New Y",
+      "detail": "Tổ chức Nhân quyền Trung Quốc (tổ chức của người Trung Quốc ở nước ngoài, trụ sở tại New York)"
+    },
+    {
+      "title": "中国人民大学",
+      "reading": "Zhōng guó Rén mín Dà xué",
+      "subtitle": "Đại học Nhân dân Trung Quốc",
+      "detail": "Đại học Nhân dân Trung Quốc"
+    },
+    {
+      "title": "中国人民志愿军",
+      "reading": "Zhōng guó rén mín zhì yuàn jūn",
+      "subtitle": "Quân tình nguyện Nhân dân Trung Quốc được triển khai để hỗ trợ Triều Tiên năm 1950",
+      "detail": "Quân tình nguyện Nhân dân Trung Quốc được triển khai để hỗ trợ Triều Tiên năm 1950"
+    },
+    {
+      "title": "中国人民解放军",
+      "reading": "Zhōng guó Rén mín Jiě fàng jūn",
+      "subtitle": "Quân Giải phóng Nhân dân Trung Quốc (PLA)",
+      "detail": "Quân Giải phóng Nhân dân Trung Quốc (PLA)"
+    },
+    {
+      "title": "中国人民银行",
+      "reading": "Zhōng guó Rén mín Yín háng",
+      "subtitle": "Ngân hàng Nhân dân Trung Quốc",
+      "detail": "Ngân hàng Nhân dân Trung Quốc"
+    },
+    {
+      "title": "中国伊斯兰教协会",
+      "reading": "Zhōng guó Yī sī lán jiào Xié huì",
+      "subtitle": "Hiệp hội Hồi giáo Yêu nước Trung Quốc",
+      "detail": "Hiệp hội Hồi giáo Yêu nước Trung Quốc"
+    },
+    {
+      "title": "中国作协",
+      "reading": "Zhōng guó Zuò Xié",
+      "subtitle": "hiệp hội Nhà văn Trung Quốc (CWA) (viết tắt của 中国作家协会 (Zhōng guó Zuò jiā Xié huì))",
+      "detail": "hiệp hội Nhà văn Trung Quốc (CWA) (viết tắt của 中国作家协会 (Zhōng guó Zuò jiā Xié huì))"
+    },
+    {
+      "title": "中国作家协会",
+      "reading": "Zhōng guó Zuò jiā Xié huì",
+      "subtitle": "hiệp hội Nhà văn Trung Quốc (CWA)",
+      "detail": "hiệp hội Nhà văn Trung Quốc (CWA)"
+    },
+    {
+      "title": "中国传媒大学",
+      "reading": "Zhōng guó Chuán méi Dà xué",
+      "subtitle": "Đại học Truyền thông Trung Quốc (CUC), học viện cao nhất về giáo dục phát thanh, điện ảnh ",
+      "detail": "Đại học Truyền thông Trung Quốc (CUC), học viện cao nhất về giáo dục phát thanh, điện ảnh và truyền hình ở Trung Quốc"
+    },
+    {
+      "title": "中国光大银行",
+      "reading": "Zhōng guó Guāng dà Yín háng",
+      "subtitle": "Ngân hàng Quang Đại Trung Quốc",
+      "detail": "Ngân hàng Quang Đại Trung Quốc"
+    },
+    {
+      "title": "中国共产党",
+      "reading": "Zhōng guó Gòng chǎn dǎng",
+      "subtitle": "Đảng Cộng sản Trung Quốc",
+      "detail": "Đảng Cộng sản Trung Quốc"
+    },
+    {
+      "title": "中国剩余定理",
+      "reading": "Zhōng guó shèng yú dìng lǐ",
+      "subtitle": "Định lý số dư Trung Quốc (toán học)",
+      "detail": "Định lý số dư Trung Quốc (toán học)"
+    },
+    {
+      "title": "中国化",
+      "reading": "Zhōng guó huà",
+      "subtitle": "đồng hóa thành Trung Quốc",
+      "detail": "đồng hóa thành Trung Quốc; mang đặc điểm Trung Quốc"
+    },
+    {
+      "title": "中国北方工业公司",
+      "reading": "Zhōng guó Běi fāng Gōng yè Gōng sī",
+      "subtitle": "Tổng công ty Công nghiệp Phương Bắc Trung Quốc (Norinco)",
+      "detail": "Tổng công ty Công nghiệp Phương Bắc Trung Quốc (Norinco)"
+    },
+    {
+      "title": "中国商用飞机",
+      "reading": "Zhōng guó Shāng yòng Fēi jī",
+      "subtitle": "COMAC (công ty hàng không Trung Quốc)",
+      "detail": "COMAC (công ty hàng không Trung Quốc)"
+    },
+    {
+      "title": "中国商飞",
+      "reading": "Zhōng guó Shāng fēi",
+      "subtitle": "COMAC, công ty hàng không Trung Quốc (viết tắt của 中国商用飞机 (Zhōng guó Shāng yòng Fēi jī))",
+      "detail": "COMAC, công ty hàng không Trung Quốc (viết tắt của 中国商用飞机 (Zhōng guó Shāng yòng Fēi jī))"
+    },
+    {
+      "title": "中国国家博物馆",
+      "reading": "Zhōng guó Guó jiā Bó wù guǎn",
+      "subtitle": "Bảo tàng Quốc gia Trung Quốc",
+      "detail": "Bảo tàng Quốc gia Trung Quốc"
+    },
+    {
+      "title": "中国国家航天局",
+      "reading": "Zhōng guó Guó jiā Háng tiān jú",
+      "subtitle": "Cơ quan Quản lý Không gian Quốc gia Trung Quốc (CNSA)",
+      "detail": "Cơ quan Quản lý Không gian Quốc gia Trung Quốc (CNSA)"
+    },
+    {
+      "title": "中国国际广播电台",
+      "reading": "Zhōng guó Guó jì Guǎng bō Diàn tái",
+      "subtitle": "Đài Phát thanh Quốc tế Trung Quốc",
+      "detail": "Đài Phát thanh Quốc tế Trung Quốc; CRI"
+    },
+    {
+      "title": "中国地球物理学会",
+      "reading": "Zhōng guó Dì qiú Wù lǐ Xué huì",
+      "subtitle": "Hội Địa vật lý Trung Quốc",
+      "detail": "Hội Địa vật lý Trung Quốc"
+    },
+    {
+      "title": "中国地质大学",
+      "reading": "Zhōng guó Dì zhì Dà xué",
+      "subtitle": "Đại học Địa chất Trung Quốc",
+      "detail": "Đại học Địa chất Trung Quốc"
+    },
+    {
+      "title": "中国地质调查局",
+      "reading": "Zhōng guó Dì zhì Diào chá jú",
+      "subtitle": "Cục Khảo sát Địa chất Trung Quốc (CGS)",
+      "detail": "Cục Khảo sát Địa chất Trung Quốc (CGS)"
+    },
+    {
+      "title": "中国地震台网",
+      "reading": "Zhōng guó Dì zhèn Tái wǎng",
+      "subtitle": "Trung tâm Mạng lưới Động đất Trung Quốc (CENC), trung tâm thông tin của Cục Động đất Trung",
+      "detail": "Trung tâm Mạng lưới Động đất Trung Quốc (CENC), trung tâm thông tin của Cục Động đất Trung Quốc 中国地震局 (Zhōng guó Dì zhèn jú)"
+    },
+    {
+      "title": "中国地震局",
+      "reading": "Zhōng guó Dì zhèn jú",
+      "subtitle": "Cục Địa chấn Trung Quốc (CEA)",
+      "detail": "Cục Địa chấn Trung Quốc (CEA); Cục Địa chấn Nhà nước"
+    },
+    {
+      "title": "中国梦",
+      "reading": "Zhōng guó Mèng",
+      "subtitle": "Giấc mơ Trung Quốc (tức là sự phục hưng vĩ đại của dân tộc Trung Hoa), thuật ngữ liên quan",
+      "detail": "Giấc mơ Trung Quốc (tức là sự phục hưng vĩ đại của dân tộc Trung Hoa), thuật ngữ liên quan đến Tập Cận Bình 习近平 (Xí Jìn píng)"
+    },
+    {
+      "title": "中国大蝾螈",
+      "reading": "Zhōng guó dà róng yuán",
+      "subtitle": "Kỳ giông khổng lồ Trung Quốc (Andrias davidianus davidianus)",
+      "detail": "Kỳ giông khổng lồ Trung Quốc (Andrias davidianus davidianus)"
+    },
+    {
+      "title": "中国天主教爱国会",
+      "reading": "Zhōng guó Tiān zhǔ jiào Ài guó huì",
+      "subtitle": "Hiệp hội Yêu nước Công giáo Trung Quốc",
+      "detail": "Hiệp hội Yêu nước Công giáo Trung Quốc"
+    },
+    {
+      "title": "中国好声音",
+      "reading": "Zhōng guó Hǎo Shēng yīn",
+      "subtitle": "The Voice of China, chương trình thực tế tìm kiếm tài năng của Trung Quốc",
+      "detail": "The Voice of China, chương trình thực tế tìm kiếm tài năng của Trung Quốc"
+    },
+    {
+      "title": "中国小说史略",
+      "reading": "Zhōng guó Xiǎo shuō Shǐ lüè",
+      "subtitle": "Lược sử Tiểu thuyết Trung Quốc của Lỗ Tấn 鲁迅 (Lǔ Xùn)",
+      "detail": "Lược sử Tiểu thuyết Trung Quốc của Lỗ Tấn 鲁迅 (Lǔ Xùn)"
+    },
+    {
+      "title": "中国工商银行",
+      "reading": "Zhōng guó Gōng shāng Yín háng",
+      "subtitle": "Ngân hàng Công thương Trung Quốc (ICBC)",
+      "detail": "Ngân hàng Công thương Trung Quốc (ICBC)"
+    },
+    {
+      "title": "中国工程院",
+      "reading": "Zhōng guó Gōng chéng yuàn",
+      "subtitle": "Viện Hàn lâm Kỹ thuật Trung Quốc",
+      "detail": "Viện Hàn lâm Kỹ thuật Trung Quốc"
+    },
+    {
+      "title": "中国左翼作家联盟",
+      "reading": "Zhōng guó Zuǒ yì Zuò jiā Lián méng",
+      "subtitle": "Liên minh Nhà văn Cánh tả, một tổ chức của các nhà văn thành lập ở Trung Quốc năm 1930",
+      "detail": "Liên minh Nhà văn Cánh tả, một tổ chức của các nhà văn thành lập ở Trung Quốc năm 1930"
+    },
+    {
+      "title": "中国广播公司",
+      "reading": "Zhōng guó Guǎng bō Gōng sī",
+      "subtitle": "Tổng công ty Phát thanh Trung Quốc (BCC)",
+      "detail": "Tổng công ty Phát thanh Trung Quốc (BCC)"
+    },
+    {
+      "title": "中国建设银行",
+      "reading": "Zhōng guó Jiàn shè Yín háng",
+      "subtitle": "Ngân hàng Xây dựng Trung Quốc",
+      "detail": "Ngân hàng Xây dựng Trung Quốc"
+    },
+    {
+      "title": "中国式",
+      "reading": "Zhōng guó shì",
+      "subtitle": "phong cách Trung Quốc",
+      "detail": "phong cách Trung Quốc"
+    },
+    {
+      "title": "中国政法大学",
+      "reading": "Zhōng guó Zhèng fǎ Dà xué",
+      "subtitle": "Đại học Khoa học Chính trị và Pháp luật Trung Quốc, Bắc Kinh, với cơ sở đại học tại Xương ",
+      "detail": "Đại học Khoa học Chính trị và Pháp luật Trung Quốc, Bắc Kinh, với cơ sở đại học tại Xương Bình 昌平 (Chāng píng), và cơ sở sau đại học ở quận Hải Điến 海淀区 (Hǎi diàn Qū)"
+    },
+    {
+      "title": "中国文联",
+      "reading": "Zhōng guó wén lián",
+      "subtitle": "viết tắt của 中国文学艺术界联合会, Liên hiệp Giới Văn học Nghệ thuật Trung Quốc (CFLAC)",
+      "detail": "viết tắt của 中国文学艺术界联合会, Liên hiệp Giới Văn học Nghệ thuật Trung Quốc (CFLAC)"
+    },
+    {
+      "title": "中国新民党",
+      "reading": "Zhōng guó Xīn mín dǎng",
+      "subtitle": "Đảng Dân chủ Mới Trung Quốc, một đảng tồn tại ngắn ngủi được thành lập năm 2007 bởi nhà ho",
+      "detail": "Đảng Dân chủ Mới Trung Quốc, một đảng tồn tại ngắn ngủi được thành lập năm 2007 bởi nhà hoạt động nhân quyền Quách Toàn, người bị bỏ tù năm 2009"
+    },
+    {
+      "title": "中国新闻社",
+      "reading": "Zhōng guó Xīn wén shè",
+      "subtitle": "Trung Quốc Tân Văn xã",
+      "detail": "Trung Quốc Tân Văn xã"
+    },
+    {
+      "title": "中国新闻网",
+      "reading": "Zhōng guó Xīn wén wǎng",
+      "subtitle": "Trang web của Tân Văn Xã Trung Quốc (chinanews.com)",
+      "detail": "Trang web của Tân Văn Xã Trung Quốc (chinanews.com)"
+    },
+    {
+      "title": "中国林蛙",
+      "reading": "Zhōng guó lín wā",
+      "subtitle": "Ếch nâu Trung Quốc (Rana chensinensis)",
+      "detail": "Ếch nâu Trung Quốc (Rana chensinensis)"
+    },
+    {
+      "title": "中国核能总公司",
+      "reading": "Zhōng guó Hé néng Zǒng gōng sī",
+      "subtitle": "Tập đoàn hạt nhân Quốc gia Trung Quốc (CNNC)",
+      "detail": "Tập đoàn hạt nhân Quốc gia Trung Quốc (CNNC)"
+    },
+    {
+      "title": "中国残疾人联合会",
+      "reading": "Zhōng guó Cán jí rén Lián hé huì",
+      "subtitle": "Liên đoàn Người khuyết tật Trung Quốc",
+      "detail": "Liên đoàn Người khuyết tật Trung Quốc"
+    },
+    {
+      "title": "中国残联",
+      "reading": "Zhōng guó Cán lián",
+      "subtitle": "Liên đoàn Người khuyết tật Trung Quốc (viết tắt của 中国残疾人联合会 (Zhōng guó Cán jí rén Lián hé",
+      "detail": "Liên đoàn Người khuyết tật Trung Quốc (viết tắt của 中国残疾人联合会 (Zhōng guó Cán jí rén Lián hé huì))"
+    },
+    {
+      "title": "中国民主促进会",
+      "reading": "Zhōng guó Mín zhǔ Cù jìn huì",
+      "subtitle": "Hiệp hội Thúc đẩy Dân chủ Trung Quốc",
+      "detail": "Hiệp hội Thúc đẩy Dân chủ Trung Quốc"
+    },
+    {
+      "title": "中国民主同盟",
+      "reading": "Zhōng guó Mín zhǔ Tóng méng",
+      "subtitle": "Liên minh Dân chủ Trung Quốc",
+      "detail": "Liên minh Dân chủ Trung Quốc"
+    },
+    {
+      "title": "中国民主建国会",
+      "reading": "Zhōng guó Mín zhǔ Jiàn guó huì",
+      "subtitle": "Hiệp hội Kiến quốc Dân chủ Trung Quốc",
+      "detail": "Hiệp hội Kiến quốc Dân chủ Trung Quốc"
+    },
+    {
+      "title": "中国民用航空局",
+      "reading": "Zhōng guó Mín yòng Háng kōng jú",
+      "subtitle": "Cục Hàng không Dân dụng Trung Quốc (CAAC)",
+      "detail": "Cục Hàng không Dân dụng Trung Quốc (CAAC)"
+    },
+    {
+      "title": "中国气象局",
+      "reading": "Zhōng guó Qì xiàng jú",
+      "subtitle": "Cục Khí tượng Trung Quốc (CMA)",
+      "detail": "Cục Khí tượng Trung Quốc (CMA)"
+    },
+    {
+      "title": "中国法学会",
+      "reading": "Zhōng guó Fǎ xué huì",
+      "subtitle": "Hội Luật học Trung Quốc",
+      "detail": "Hội Luật học Trung Quốc"
+    },
+    {
+      "title": "中国海",
+      "reading": "Zhōng guó Hǎi",
+      "subtitle": "các biển Trung Quốc (các biển ở phía tây Thái Bình Dương, xung quanh Trung Quốc: biển Bột ",
+      "detail": "các biển Trung Quốc (các biển ở phía tây Thái Bình Dương, xung quanh Trung Quốc: biển Bột Hải, biển Hoàng Hải, biển Hoa Đông, biển Đông)"
+    },
+    {
+      "title": "中国海事局",
+      "reading": "Zhōng guó hǎi shì jú",
+      "subtitle": "Cục An toàn Hàng hải Trung Quốc",
+      "detail": "Cục An toàn Hàng hải Trung Quốc"
+    },
+    {
+      "title": "中国消费者协会",
+      "reading": "Zhōng guó Xiāo fèi zhě Xié huì",
+      "subtitle": "Hiệp hội Người tiêu dùng Trung Quốc (CCA)",
+      "detail": "Hiệp hội Người tiêu dùng Trung Quốc (CCA)"
+    },
+    {
+      "title": "中国特色社会主义",
+      "reading": "Zhōng guó tè sè shè huì zhǔ yì",
+      "subtitle": "chủ nghĩa xã hội đặc sắc Trung Quốc, cụm từ được ĐCSTQ giới thiệu năm 1986 để chỉ mô hình ",
+      "detail": "chủ nghĩa xã hội đặc sắc Trung Quốc, cụm từ được ĐCSTQ giới thiệu năm 1986 để chỉ mô hình tư tưởng của họ, bao gồm cả cải cách kinh tế thời kỳ hậu Mao Trạch Đông"
+    },
+    {
+      "title": "中国产",
+      "reading": "Zhōng guó chǎn",
+      "subtitle": "sản xuất tại Trung Quốc",
+      "detail": "sản xuất tại Trung Quốc; tài năng nội địa"
+    },
+    {
+      "title": "中国画",
+      "reading": "Zhōng guó huà",
+      "subtitle": "tranh Trung Quốc",
+      "detail": "tranh Trung Quốc"
+    },
+    {
+      "title": "中国石化",
+      "reading": "Zhōng guó Shí huà",
+      "subtitle": "Tập đoàn Dầu khí và Hóa chất Trung Quốc, Sinopec",
+      "detail": "Tập đoàn Dầu khí và Hóa chất Trung Quốc, Sinopec"
+    },
+    {
+      "title": "中国社会科学院",
+      "reading": "Zhōng guó Shè huì Kē xué yuàn",
+      "subtitle": "Viện Hàn lâm Khoa học Xã hội Trung Quốc (CASS)",
+      "detail": "Viện Hàn lâm Khoa học Xã hội Trung Quốc (CASS)"
+    },
+    {
+      "title": "中国科学院",
+      "reading": "Zhōng guó Kē xué yuàn",
+      "subtitle": "Viện Hàn lâm Khoa học Trung Quốc",
+      "detail": "Viện Hàn lâm Khoa học Trung Quốc"
+    },
+    {
+      "title": "中国移动通信",
+      "reading": "Zhōng guó Yí dòng Tōng xìn",
+      "subtitle": "China Mobile (công ty viễn thông nhà nước Trung Quốc)",
+      "detail": "China Mobile (công ty viễn thông nhà nước Trung Quốc)"
+    },
+    {
+      "title": "中国籍",
+      "reading": "Zhōng guó jí",
+      "subtitle": "quốc tịch Trung Quốc",
+      "detail": "quốc tịch Trung Quốc"
+    },
+    {
+      "title": "中国经营报",
+      "reading": "Zhōng guó Jīng yíng Bào",
+      "subtitle": "China Business (một tờ báo ở Bắc Kinh)",
+      "detail": "China Business (một tờ báo ở Bắc Kinh)"
+    },
+    {
+      "title": "中国美术馆",
+      "reading": "Zhōng guó Měi shù guǎn",
+      "subtitle": "Bảo tàng Nghệ thuật Quốc gia Trung Quốc",
+      "detail": "Bảo tàng Nghệ thuật Quốc gia Trung Quốc"
+    },
+    {
+      "title": "中国致公党",
+      "reading": "Zhōng guó Zhì gōng dǎng",
+      "subtitle": "Đảng Chí Công Trung Quốc (CHND Trung Hoa), một trong tám chính đảng nhỏ được công nhận hợp",
+      "detail": "Đảng Chí Công Trung Quốc (CHND Trung Hoa), một trong tám chính đảng nhỏ được công nhận hợp pháp theo sự lãnh đạo của ĐCSTQ"
+    },
+    {
+      "title": "中国航天工业公司",
+      "reading": "Zhōng guó Háng tiān Gōng yè Gōng sī",
+      "subtitle": "Tổng công ty Công nghiệp Hàng không Vũ trụ Trung Quốc, tiền thân của Tập đoàn Khoa học Côn",
+      "detail": "Tổng công ty Công nghiệp Hàng không Vũ trụ Trung Quốc, tiền thân của Tập đoàn Khoa học Công nghệ Hàng không Vũ trụ Trung Quốc (CASC) 中国航天科技集团公司"
+    },
+    {
+      "title": "中国航空工业公司",
+      "reading": "Zhōng guó Háng kōng Gōng yè Gōng sī",
+      "subtitle": "Tổng công ty Công nghiệp Hàng không Trung Quốc (AVIC)",
+      "detail": "Tổng công ty Công nghiệp Hàng không Trung Quốc (AVIC)"
+    },
+    {
+      "title": "中国航空运输协会",
+      "reading": "Zhōng guó Háng kōng Yùn shū Xié huì",
+      "subtitle": "Hiệp hội Vận tải Hàng không Trung Quốc (CATA)",
+      "detail": "Hiệp hội Vận tải Hàng không Trung Quốc (CATA)"
+    },
+    {
+      "title": "中国船舶工业集团",
+      "reading": "Zhōng guó Chuán bó Gōng yè Jí tuán",
+      "subtitle": "Tập đoàn Công nghiệp Đóng tàu Trung Quốc (CSSC)",
+      "detail": "Tập đoàn Công nghiệp Đóng tàu Trung Quốc (CSSC)"
+    },
+    {
+      "title": "中国船舶贸易公司",
+      "reading": "Zhōng guó Chuán bó Mào yì Gōng sī",
+      "subtitle": "Tổng Công ty Thương mại Đóng tàu Trung Quốc (CSTC)",
+      "detail": "Tổng Công ty Thương mại Đóng tàu Trung Quốc (CSTC)"
+    },
+    {
+      "title": "中国菜",
+      "reading": "Zhōng guó cài",
+      "subtitle": "Ẩm thực Trung Quốc",
+      "detail": "Ẩm thực Trung Quốc"
+    },
+    {
+      "title": "中国制造",
+      "reading": "Zhōng guó zhì zào",
+      "subtitle": "sản xuất tại Trung Quốc",
+      "detail": "sản xuất tại Trung Quốc"
+    },
+    {
+      "title": "中国制造2025",
+      "reading": "Zhōng guó Zhì zào èr líng èr wǔ",
+      "subtitle": "Made in China 2025, kế hoạch chiến lược nâng cấp ngành công nghiệp Trung Quốc, đặc biệt tr",
+      "detail": "Made in China 2025, kế hoạch chiến lược nâng cấp ngành công nghiệp Trung Quốc, đặc biệt trong các lĩnh vực công nghệ cao, được Quốc vụ viện Trung Quốc phê duyệt năm 2015"
+    },
+    {
+      "title": "中国话",
+      "reading": "Zhōng guó huà",
+      "subtitle": "ngôn ngữ Trung Quốc (nói)",
+      "detail": "ngôn ngữ Trung Quốc (nói)"
+    },
+    {
+      "title": "中国证券报",
+      "reading": "Zhōng guó Zhèng quàn bào",
+      "subtitle": "Nhật báo Chứng khoán Trung Quốc",
+      "detail": "Nhật báo Chứng khoán Trung Quốc"
+    },
+    {
+      "title": "中国农业银行",
+      "reading": "Zhōng guó Nóng yè Yín háng",
+      "subtitle": "Ngân hàng Nông nghiệp Trung Quốc",
+      "detail": "Ngân hàng Nông nghiệp Trung Quốc"
+    },
+    {
+      "title": "中国通",
+      "reading": "Zhōng guó tōng",
+      "subtitle": "nhà quan sát Trung Quốc",
+      "detail": "nhà quan sát Trung Quốc; chuyên gia về Trung Quốc; người am hiểu về Trung Quốc"
+    },
+    {
+      "title": "中国进出口银行",
+      "reading": "Zhōng guó Jìn chū kǒu Yín háng",
+      "subtitle": "Ngân hàng Xuất Nhập khẩu Trung Quốc (ngân hàng quốc doanh)",
+      "detail": "Ngân hàng Xuất Nhập khẩu Trung Quốc (ngân hàng quốc doanh)"
+    },
+    {
+      "title": "中国邮政",
+      "reading": "Zhōng guó Yóu zhèng",
+      "subtitle": "Bưu chính Trung Quốc (dịch vụ bưu điện Trung Quốc)",
+      "detail": "Bưu chính Trung Quốc (dịch vụ bưu điện Trung Quốc)"
+    },
+    {
+      "title": "中国钹",
+      "reading": "Zhōng guó bó",
+      "subtitle": "chũm chọe Trung Quốc (thành phần của bộ trống)",
+      "detail": "chũm chọe Trung Quốc (thành phần của bộ trống)"
+    },
+    {
+      "title": "中国银联",
+      "reading": "Zhōng guó Yín lián",
+      "subtitle": "China UnionPay (CUP), tổ chức thẻ ngân hàng nội địa duy nhất của Trung Quốc",
+      "detail": "China UnionPay (CUP), tổ chức thẻ ngân hàng nội địa duy nhất của Trung Quốc"
+    },
+    {
+      "title": "中国银行",
+      "reading": "Zhōng guó Yín háng",
+      "subtitle": "Ngân hàng Trung Quốc (BoC)",
+      "detail": "Ngân hàng Trung Quốc (BoC)"
+    },
+    {
+      "title": "中国长城工业公司",
+      "reading": "Zhōng guó Cháng chéng Gōng yè Gōng sī",
+      "subtitle": "Tổng công ty Công nghiệp Trường Thành Trung Quốc (CGWIC)",
+      "detail": "Tổng công ty Công nghiệp Trường Thành Trung Quốc (CGWIC)"
+    },
+    {
+      "title": "中国电信",
+      "reading": "Zhōng guó Diàn xìn",
+      "subtitle": "Công ty China Telecom (công ty Trung Quốc cung cấp dịch vụ điện thoại di động)",
+      "detail": "Công ty China Telecom (công ty Trung Quốc cung cấp dịch vụ điện thoại di động)"
+    },
+    {
+      "title": "中国电视公司",
+      "reading": "Zhōng guó Diàn shì Gōng sī",
+      "subtitle": "Đài Truyền hình Trung Quốc (CTV), Đài Loan",
+      "detail": "Đài Truyền hình Trung Quốc (CTV), Đài Loan"
+    },
+    {
+      "title": "中国青年报",
+      "reading": "Zhōng guó Qīng nián bào",
+      "subtitle": "Nhật báo Thanh Niên Trung Quốc, www.cyol.net",
+      "detail": "Nhật báo Thanh Niên Trung Quốc, www.cyol.net"
+    },
+    {
+      "title": "中国风",
+      "reading": "Zhōng guó fēng",
+      "subtitle": "Phong cách Trung Quốc",
+      "detail": "Phong cách Trung Quốc; phong cách hoa mỹ"
+    },
+    {
+      "title": "中国餐馆症候群",
+      "reading": "Zhōng guó cān guǎn zhèng hòu qún",
+      "subtitle": "Hội chứng nhà hàng Trung Quốc",
+      "detail": "Hội chứng nhà hàng Trung Quốc"
+    },
+    {
+      "title": "中国鸟类学会",
+      "reading": "Zhōng guó Niǎo lèi Xué huì",
+      "subtitle": "Hiệp hội Điểu học Trung Quốc",
+      "detail": "Hiệp hội Điểu học Trung Quốc"
+    },
+    {
+      "title": "中土",
+      "reading": "Zhōng Tǔ",
+      "subtitle": "Trung Quốc-Thổ Nhĩ Kỳ",
+      "detail": "Trung Quốc-Thổ Nhĩ Kỳ"
+    },
+    {
+      "title": "中场",
+      "reading": "zhōng chǎng",
+      "subtitle": "giai đoạn giữa của kỳ thi tỉnh ba phần (thời xưa)",
+      "detail": "giai đoạn giữa của kỳ thi tỉnh ba phần (thời xưa); trung tuyến; giữa sân (trong thể thao); giờ nghỉ giữa hiệp; nghỉ giữa chừng trong buổi biểu diễn"
+    },
+    {
+      "title": "中外",
+      "reading": "zhōng wài",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; Trung-Ngoại; Trung Quốc-nước ngoài; trong và ngoài nước"
+    },
+    {
+      "title": "中央企业",
+      "reading": "zhōng yāng qǐ yè",
+      "subtitle": "doanh nghiệp nhà nước do trung ương quản lý (Trung Quốc)",
+      "detail": "doanh nghiệp nhà nước do trung ương quản lý (Trung Quốc)"
+    },
+    {
+      "title": "中央汇金",
+      "reading": "zhōng yāng huì jīn",
+      "subtitle": "tài chính trung ương",
+      "detail": "tài chính trung ương; quỹ tiền tệ Trung Quốc"
+    },
+    {
+      "title": "中央海岭",
+      "reading": "zhōng yāng hǎi lǐng",
+      "subtitle": "sống núi giữa đại dương (địa chất)",
+      "detail": "sống núi giữa đại dương (địa chất)"
+    },
+    {
+      "title": "中央直辖市",
+      "reading": "zhōng yāng zhí xiá shì",
+      "subtitle": "thành phố trực thuộc trung ương, cụ thể là: Bắc Kinh 北京, Thiên Tân 天津, Thượng Hải 上海 và Tr",
+      "detail": "thành phố trực thuộc trung ương, cụ thể là: Bắc Kinh 北京, Thiên Tân 天津, Thượng Hải 上海 và Trùng Khánh 重庆, đơn vị hành chính cấp một; thành phố cấp tỉnh; cũng gọi là thành phố trực thuộc"
+    },
+    {
+      "title": "中央省",
+      "reading": "Zhōng yāng Shěng",
+      "subtitle": "tỉnh Töv (Töv Aimag) của Mông Cổ",
+      "detail": "tỉnh Töv (Töv Aimag) của Mông Cổ; tỉnh Trung ương (tên của các tỉnh ở nhiều quốc gia)"
+    },
+    {
+      "title": "中央财经大学",
+      "reading": "Zhōng yāng Cái jīng Dà xué",
+      "subtitle": "Đại học Tài chính và Kinh tế Trung ương, Bắc Kinh",
+      "detail": "Đại học Tài chính và Kinh tế Trung ương, Bắc Kinh"
+    },
+    {
+      "title": "中央军事委员会",
+      "reading": "Zhōng yāng Jūn shì Wěi yuán huì",
+      "subtitle": "(Trung Quốc) Quân ủy Trung ương",
+      "detail": "(Trung Quốc) Quân ủy Trung ương"
+    },
+    {
+      "title": "中央电视台",
+      "reading": "Zhōng yāng Diàn shì tái",
+      "subtitle": "Đài Truyền hình Trung ương Trung Quốc (CCTV), mạng lưới truyền hình quốc gia của Trung Quố",
+      "detail": "Đài Truyền hình Trung ương Trung Quốc (CCTV), mạng lưới truyền hình quốc gia của Trung Quốc"
+    },
+    {
+      "title": "中央党校",
+      "reading": "Zhōng yāng Dǎng xiào",
+      "subtitle": "Trường Đảng Trung ương, cơ quan cao nhất của Trung Quốc chuyên đào tạo cán bộ Đảng, thành ",
+      "detail": "Trường Đảng Trung ương, cơ quan cao nhất của Trung Quốc chuyên đào tạo cán bộ Đảng, thành lập năm 1933"
+    },
+    {
+      "title": "中宁",
+      "reading": "Zhōng níng",
+      "subtitle": "huyện Zhongning ở Zhongwei 中卫 (Zhōng wèi), Ninh Hạ",
+      "detail": "huyện Zhongning ở Zhongwei 中卫 (Zhōng wèi), Ninh Hạ"
+    },
+    {
+      "title": "中宁县",
+      "reading": "Zhōng níng Xiàn",
+      "subtitle": "huyện Zhongning ở Zhongwei 中卫 (Zhōng wèi), Ninh Hạ",
+      "detail": "huyện Zhongning ở Zhongwei 中卫 (Zhōng wèi), Ninh Hạ"
+    },
+    {
+      "title": "中尼",
+      "reading": "Zhōng Ní",
+      "subtitle": "Trung Quốc-Nepal",
+      "detail": "Trung Quốc-Nepal"
+    },
+    {
+      "title": "中山",
+      "reading": "Zhōng shān",
+      "subtitle": "tên tự của Tôn Dật Tiên",
+      "detail": "tên tự của Tôn Dật Tiên; Thành phố Trung Sơn, cấp địa khu, ở Quảng Đông, gần nơi sinh của Tôn Dật Tiên; Họ Nakayama (tiếng Nhật)"
+    },
+    {
+      "title": "中山公园",
+      "reading": "Zhōng shān Gōng yuán",
+      "subtitle": "Công viên Trung Sơn, tên của nhiều công viên ở Trung Quốc, tôn vinh Tôn Dật Tiên 孙中山 (Sūn ",
+      "detail": "Công viên Trung Sơn, tên của nhiều công viên ở Trung Quốc, tôn vinh Tôn Dật Tiên 孙中山 (Sūn Zhōng shān)"
+    },
+    {
+      "title": "中山区",
+      "reading": "Zhōng shān Qū",
+      "subtitle": "Khu Trung Sơn của thành phố Đài Bắc 台北市 (Tái běi Shì), Đài Loan",
+      "detail": "Khu Trung Sơn của thành phố Đài Bắc 台北市 (Tái běi Shì), Đài Loan; Khu Trung Sơn của Đại Liên 大连市 (Dà lián shì), Liêu Ninh; Khu Trung Sơn của thành phố Cơ Long 基隆市 (Jī lóng shì), Đài Loan"
+    },
+    {
+      "title": "中山大学",
+      "reading": "Zhōng shān Dà xué",
+      "subtitle": "Đại học Tôn Dật Tiên (Quảng Châu)",
+      "detail": "Đại học Tôn Dật Tiên (Quảng Châu); Đại học Tôn Dật Tiên (Cao Hùng); Đại học Tôn Dật Tiên (Moscow), thành lập năm 1925 để đào tạo cộng sản Trung Quốc"
+    },
+    {
+      "title": "中山市",
+      "reading": "Zhōng shān Shì",
+      "subtitle": "thành phố cấp địa khu Trung Sơn ở tỉnh Quảng Đông 广东省 (Guǎng dōng Shěng), miền nam Trung Q",
+      "detail": "thành phố cấp địa khu Trung Sơn ở tỉnh Quảng Đông 广东省 (Guǎng dōng Shěng), miền nam Trung Quốc, gần quê hương của Tôn Trung Sơn"
+    },
+    {
+      "title": "中山狼传",
+      "reading": "Zhōng shān Láng Zhuàn",
+      "subtitle": "Chuyện chó sói Trung Sơn, ngụ ngôn của Mã Trung Tích 马中锡 (Mǎ Zhōng xī)",
+      "detail": "Chuyện chó sói Trung Sơn, ngụ ngôn của Mã Trung Tích 马中锡 (Mǎ Zhōng xī)"
+    },
+    {
+      "title": "中岳",
+      "reading": "Zhōng yuè",
+      "subtitle": "Núi Tung 嵩山 ở Hà Nam, một trong Ngũ Nhạc 五岳 (Wǔ yuè)",
+      "detail": "Núi Tung 嵩山 ở Hà Nam, một trong Ngũ Nhạc 五岳 (Wǔ yuè)"
+    },
+    {
+      "title": "中巴",
+      "reading": "Zhōng Bā",
+      "subtitle": "Trung Quốc-Pakistan (quan hệ)",
+      "detail": "Trung Quốc-Pakistan (quan hệ); Trung Quốc-Bahamas"
+    },
+    {
+      "title": "中式",
+      "reading": "Zhōng shì",
+      "subtitle": "phong cách Trung Quốc",
+      "detail": "phong cách Trung Quốc"
+    },
+    {
+      "title": "中式英语",
+      "reading": "Zhōng shì Yīng yǔ",
+      "subtitle": "tiếng Anh kiểu Trung Quốc",
+      "detail": "tiếng Anh kiểu Trung Quốc"
+    },
+    {
+      "title": "中复电讯",
+      "reading": "Zhōng fù Diàn xùn",
+      "subtitle": "Công ty viễn thông Zoomflight (công ty Trung Quốc)",
+      "detail": "Công ty viễn thông Zoomflight (công ty Trung Quốc)"
+    },
+    {
+      "title": "中意",
+      "reading": "Zhōng Yì",
+      "subtitle": "Trung Quốc - Ý",
+      "detail": "Trung Quốc - Ý"
+    },
+    {
+      "title": "中文",
+      "reading": "Zhōng wén",
+      "subtitle": "[HSK4]",
+      "detail": "[HSK4]; ngôn ngữ Trung Quốc"
+    },
+    {
+      "title": "中文标准交换码",
+      "reading": "Zhōng wén biāo zhǔn jiāo huàn mǎ",
+      "subtitle": "CSIC, mã trao đổi tiêu chuẩn Trung Quốc sử dụng từ năm 1992",
+      "detail": "CSIC, mã trao đổi tiêu chuẩn Trung Quốc sử dụng từ năm 1992"
+    },
+    {
+      "title": "中新社",
+      "reading": "Zhōng xīn shè",
+      "subtitle": "Trung Quốc Tân Văn xã, viết tắt của 中国新闻社",
+      "detail": "Trung Quốc Tân Văn xã, viết tắt của 中国新闻社"
+    },
+    {
+      "title": "中新网",
+      "reading": "Zhōng xīn wǎng",
+      "subtitle": "ChinaNews (Trung Quốc Tân Văn xã)",
+      "detail": "ChinaNews (Trung Quốc Tân Văn xã)"
+    },
+    {
+      "title": "中方",
+      "reading": "Zhōng fāng",
+      "subtitle": "phía Trung Quốc (trong một liên doanh quốc tế)",
+      "detail": "phía Trung Quốc (trong một liên doanh quốc tế)"
+    },
+    {
+      "title": "中方县",
+      "reading": "Zhōng fāng Xiàn",
+      "subtitle": "huyện Zhongfang ở Huaihua 怀化 (Huái huà), Hồ Nam",
+      "detail": "huyện Zhongfang ở Huaihua 怀化 (Huái huà), Hồ Nam"
+    },
+    {
+      "title": "中旅社",
+      "reading": "Zhōng lǚ shè",
+      "subtitle": "Công ty Du lịch Trung Quốc (CTS), công ty du lịch thuộc sở hữu nhà nước",
+      "detail": "Công ty Du lịch Trung Quốc (CTS), công ty du lịch thuộc sở hữu nhà nước"
+    },
+    {
+      "title": "中日韩越",
+      "reading": "Zhōng Rì Hán Yuè",
+      "subtitle": "Trung Quốc, Nhật Bản, Hàn Quốc và Việt Nam",
+      "detail": "Trung Quốc, Nhật Bản, Hàn Quốc và Việt Nam"
+    },
+    {
+      "title": "中朝",
+      "reading": "Zhōng Cháo",
+      "subtitle": "Trung-Bắc Triều",
+      "detail": "Trung-Bắc Triều; Trung Quốc và Bắc Triều Tiên"
+    },
+    {
+      "title": "中杓鹬",
+      "reading": "zhōng sháo yù",
+      "subtitle": "(loài chim ở Trung Quốc) chim choắt mỏ cong (Numenius phaeopus)",
+      "detail": "(loài chim ở Trung Quốc) chim choắt mỏ cong (Numenius phaeopus)"
+    },
+    {
+      "title": "中校",
+      "reading": "zhōng xiào",
+      "subtitle": "sĩ quan trung cấp trong quân đội Trung Quốc",
+      "detail": "sĩ quan trung cấp trong quân đội Trung Quốc; thượng tá; tư lệnh"
+    },
+    {
+      "title": "中概股",
+      "reading": "zhōng gài gǔ",
+      "subtitle": "cổ phiếu khái niệm Trung Quốc (cổ phiếu của công ty Trung Quốc giao dịch trên sàn giao dịc",
+      "detail": "cổ phiếu khái niệm Trung Quốc (cổ phiếu của công ty Trung Quốc giao dịch trên sàn giao dịch ngoài Trung Quốc hoặc ở Hồng Kông) (viết tắt của 中国概念股 (Zhōng guó gài niàn gǔ))"
+    },
+    {
+      "title": "中欧",
+      "reading": "Zhōng Ōu",
+      "subtitle": "Trung Quốc và Châu Âu",
+      "detail": "Trung Quốc và Châu Âu"
+    },
+    {
+      "title": "中江",
+      "reading": "Zhōng jiāng",
+      "subtitle": "huyện Zhongjiang ở Deyang 德阳 (Dé yáng), Tứ Xuyên",
+      "detail": "huyện Zhongjiang ở Deyang 德阳 (Dé yáng), Tứ Xuyên"
+    },
+    {
+      "title": "中江县",
+      "reading": "Zhōng jiāng Xiàn",
+      "subtitle": "huyện Zhongjiang ở Đức Dương 德阳 (Dé yáng), Tứ Xuyên",
+      "detail": "huyện Zhongjiang ở Đức Dương 德阳 (Dé yáng), Tứ Xuyên"
+    },
+    {
+      "title": "中沙群岛",
+      "reading": "Zhōng shā Qún dǎo",
+      "subtitle": "bãi Macclesfield, chuỗi rạn san hô ở Biển Đông, đông nam đảo Hải Nam",
+      "detail": "bãi Macclesfield, chuỗi rạn san hô ở Biển Đông, đông nam đảo Hải Nam"
+    },
+    {
+      "title": "中法",
+      "reading": "Zhōng Fǎ",
+      "subtitle": "Trung Quốc-Pháp (hợp tác)",
+      "detail": "Trung Quốc-Pháp (hợp tác); Trung-Pháp"
+    },
+    {
+      "title": "中波",
+      "reading": "Zhōng Bō",
+      "subtitle": "Trung Quốc-Ba Lan",
+      "detail": "Trung Quốc-Ba Lan"
+    },
+    {
+      "title": "中洋脊",
+      "reading": "zhōng yáng jǐ",
+      "subtitle": "dãy núi giữa đại dương (địa chất)",
+      "detail": "dãy núi giữa đại dương (địa chất)"
+    },
+    {
+      "title": "中海油",
+      "reading": "zhōng hǎi yóu",
+      "subtitle": "Tổng công ty Dầu khí Hải dương Trung Quốc",
+      "detail": "Tổng công ty Dầu khí Hải dương Trung Quốc"
+    },
+    {
+      "title": "中港",
+      "reading": "Zhōng Gǎng",
+      "subtitle": "Trung Quốc và Hồng Kông",
+      "detail": "Trung Quốc và Hồng Kông"
+    },
+    {
+      "title": "中港台",
+      "reading": "Zhōng Gǎng Tái",
+      "subtitle": "Trung Quốc, Hồng Kông và Đài Loan (viết tắt)",
+      "detail": "Trung Quốc, Hồng Kông và Đài Loan (viết tắt)"
+    },
+    {
+      "title": "中澳",
+      "reading": "Zhōng Ào",
+      "subtitle": "Trung Quốc-Úc (quan hệ)",
+      "detail": "Trung Quốc-Úc (quan hệ)"
+    },
+    {
+      "title": "中爪哇",
+      "reading": "Zhōng Zhǎo wā",
+      "subtitle": "Trung Java, tỉnh của Indonesia",
+      "detail": "Trung Java, tỉnh của Indonesia"
+    },
+    {
+      "title": "中牟",
+      "reading": "Zhōng mù",
+      "subtitle": "huyện Zhongmu ở Trịnh Châu 郑州 (Zhèng zhōu), Hà Nam",
+      "detail": "huyện Zhongmu ở Trịnh Châu 郑州 (Zhèng zhōu), Hà Nam"
+    },
+    {
+      "title": "中环",
+      "reading": "Zhōng huán",
+      "subtitle": "Trung Hoàn, đảo Hồng Kông",
+      "detail": "Trung Hoàn, đảo Hồng Kông"
+    },
+    {
+      "title": "中白鹭",
+      "reading": "zhōng bái lù",
+      "subtitle": "(loài chim ở Trung Quốc) cò trung gian (Egretta intermedia)",
+      "detail": "(loài chim ở Trung Quốc) cò trung gian (Egretta intermedia)"
+    },
+    {
+      "title": "中石化",
+      "reading": "Zhōng shí huà",
+      "subtitle": "Tập đoàn Dầu khí và Hóa chất Trung Quốc, Sinopec",
+      "detail": "Tập đoàn Dầu khí và Hóa chất Trung Quốc, Sinopec; viết tắt của 中国石油化工股份有限公司"
+    },
+    {
+      "title": "中科院",
+      "reading": "Zhōng kē yuàn",
+      "subtitle": "viết tắt của 中国社会科学院 (Zhōng guó Shè huì Kē xué yuàn), Viện Khoa học Trung Quốc (CAS)",
+      "detail": "viết tắt của 中国社会科学院 (Zhōng guó Shè huì Kē xué yuàn), Viện Khoa học Trung Quốc (CAS)"
+    },
+    {
+      "title": "中站",
+      "reading": "Zhōng zhàn",
+      "subtitle": "quận Zhongzhan của thành phố Jiaozuo 焦作市 (Jiāo zuò shì), Hà Nam",
+      "detail": "quận Zhongzhan của thành phố Jiaozuo 焦作市 (Jiāo zuò shì), Hà Nam"
+    },
+    {
+      "title": "中站区",
+      "reading": "Zhōng zhàn Qū",
+      "subtitle": "quận Zhongzhan của thành phố Jiaozuo 焦作市 (Jiāo zuò shì), Hà Nam",
+      "detail": "quận Zhongzhan của thành phố Jiaozuo 焦作市 (Jiāo zuò shì), Hà Nam"
+    },
+    {
+      "title": "中联航",
+      "reading": "Zhōng lián háng",
+      "subtitle": "Hãng Hàng không Liên hợp Trung Quốc, viết tắt của 中国联合航空 (Zhōng guó Lián hé Háng kōng)",
+      "detail": "Hãng Hàng không Liên hợp Trung Quốc, viết tắt của 中国联合航空 (Zhōng guó Lián hé Háng kōng)"
+    },
+    {
+      "title": "中脊",
+      "reading": "zhōng jǐ",
+      "subtitle": "sống núi giữa đại dương (địa chất)",
+      "detail": "sống núi giữa đại dương (địa chất)"
+    },
+    {
+      "title": "中台",
+      "reading": "Zhōng Tái",
+      "subtitle": "Trung Quốc và Đài Loan",
+      "detail": "Trung Quốc và Đài Loan"
+    },
+    {
+      "title": "中英",
+      "reading": "Zhōng Yīng",
+      "subtitle": "Trung-Anh",
+      "detail": "Trung-Anh; Trung Quốc-Anh"
+    },
+    {
+      "title": "中草药",
+      "reading": "zhōng cǎo yào",
+      "subtitle": "thuốc thảo dược Trung Quốc",
+      "detail": "thuốc thảo dược Trung Quốc"
+    },
+    {
+      "title": "中华仙鹟",
+      "reading": "Zhōng huá xiān wēng",
+      "subtitle": "(loài chim ở Trung Quốc) đớp ruồi lam Trung Quốc (Cyornis glaucicomans)",
+      "detail": "(loài chim ở Trung Quốc) đớp ruồi lam Trung Quốc (Cyornis glaucicomans)"
+    },
+    {
+      "title": "中华攀雀",
+      "reading": "Zhōng huá pān què",
+      "subtitle": "(loài chim ở Trung Quốc) chim cành cạch Trung Hoa (Remiz consobrinus)",
+      "detail": "(loài chim ở Trung Quốc) chim cành cạch Trung Hoa (Remiz consobrinus)"
     }
   ]
 }
