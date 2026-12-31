@@ -1,0 +1,92 @@
+[
+  {
+    "id": "pack_business_trade",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung Thương mại & Xuất nhập khẩu",
+    "subtitle": "Hợp đồng, báo giá, hải quan, thanh toán L/C, vận chuyển container & đàm phán",
+    "itemCount": 18,
+    "sizeLabel": "~5 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_business_trade.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+  },
+  {
+    "id": "pack_factory",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung Công xưởng, Nhà máy & QC",
+    "subtitle": "Dây chuyền sản xuất, kiểm tra chất lượng (QC/QA), 5S, an toàn lao động & kho bãi",
+    "itemCount": 15,
+    "sizeLabel": "~4 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_factory.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+  },
+  {
+    "id": "pack_it_tech",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung IT, Lập trình & AI",
+    "subtitle": "Phát triển phần mềm, cơ sở dữ liệu, Cloud, Agile & trí tuệ nhân tạo",
+    "itemCount": 14,
+    "sizeLabel": "~4 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_it_tech.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+  },
+  {
+    "id": "pack_hospitality",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung Nhà hàng – Khách sạn – Du lịch",
+    "subtitle": "Lễ tân, đặt phòng, gọi món, chăm sóc khách hàng & hướng dẫn tour",
+    "itemCount": 10,
+    "sizeLabel": "~3 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_hospitality.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+  },
+  {
+    "id": "pack_ecommerce",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung TMĐT & Nhập hàng Taobao / 1688",
+    "subtitle": "Hỏi giá sỉ, kiểm tra hàng tồn, vận chuyển nội địa, đổi trả & đánh giá shop",
+    "itemCount": 10,
+    "sizeLabel": "~3 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_ecommerce.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+  },
+  {
+    "id": "pack_hsk_reading",
+    "category": "Đọc hiểu HSK",
+    "title": "Đọc hiểu song ngữ Trung – Việt (HSK 2–5)",
+    "subtitle": "Các bài đọc ngắn về văn hóa, công nghệ, sức khỏe & thói quen học tập",
+    "itemCount": 5,
+    "sizeLabel": "~3 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_hsk_reading.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+  },
+  {
+    "id": "pack_hsk_practice",
+    "category": "Đề luyện HSK",
+    "title": "Luyện đề trắc nghiệm HSK 1–5 có giải thích",
+    "subtitle": "Câu hỏi ngữ pháp & từ vựng HSK kèm phân tích đáp án chi tiết",
+    "itemCount": 8,
+    "sizeLabel": "~3 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_hsk_practice.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+  },
+  {
+    "id": "pack_sentences",
+    "category": "Gói mở rộng",
+    "title": "Câu giao tiếp thực chiến hàng ngày",
+    "subtitle": "Mẫu câu phản xạ tự nhiên hay dùng nhất trong đời sống & công việc",
+    "itemCount": 8,
+    "sizeLabel": "~2 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_sentences.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+  },
+  {
+    "id": "pack_places_names",
+    "category": "Gói mở rộng",
+    "title": "Địa danh, Thành phố & Danh thắng Trung Quốc",
+    "subtitle": "Cách đọc Pinyin, âm Hán-Việt và đặc trưng các địa danh nổi tiếng",
+    "itemCount": 10,
+    "sizeLabel": "~3 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_places_names.json",
+    "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)"
+  }
+]

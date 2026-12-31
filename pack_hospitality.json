@@ -1,0 +1,69 @@
+{
+  "id": "pack_hospitality",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Trung Nhà hàng – Khách sạn – Du lịch",
+  "subtitle": "Lễ tân, đặt phòng, gọi món, chăm sóc khách hàng & hướng dẫn tour",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)",
+  "items": [
+    {
+      "title": "预订",
+      "reading": "yùdìng",
+      "subtitle": "Đặt trước",
+      "detail": "请问您有提前预订房间或餐位吗？(Xin hỏi quý khách đã đặt phòng hay đặt bàn trước chưa ạ?)"
+    },
+    {
+      "title": "办理入住",
+      "reading": "bànlǐ rùzhù",
+      "subtitle": "Làm thủ tục nhận phòng (Check-in)",
+      "detail": "请出示您的护照，我为您办理入住。(Xin xuất trình hộ chiếu, tôi làm thủ tục nhận phòng cho ngài.)"
+    },
+    {
+      "title": "退房",
+      "reading": "tuìfáng",
+      "subtitle": "Trả phòng (Check-out)",
+      "detail": "酒店规定的退房时间是中午十二点前。(Giờ trả phòng quy định của khách sạn là trước 12 giờ trưa.)"
+    },
+    {
+      "title": "特色菜",
+      "reading": "tèsècài",
+      "subtitle": "Món đặc sản",
+      "detail": "请问你们餐厅最受欢迎的特色菜是什么？(Xin hỏi món đặc sản được ưa chuộng nhất của nhà hàng là gì?)"
+    },
+    {
+      "title": "买单",
+      "reading": "mǎidān",
+      "subtitle": "Thanh toán / Tính tiền",
+      "detail": "服务员，麻烦帮我们买单，谢谢。(Phục vụ ơi, làm ơn tính tiền giúp chúng tôi nhé.)"
+    },
+    {
+      "title": "忌口",
+      "reading": "jìkǒu",
+      "subtitle": "Kiêng ăn (dị ứng/không ăn được)",
+      "detail": "请问各位有什么忌口或者过敏的食物吗？(Xin hỏi quý khách có kiêng hay dị ứng món nào không ạ?)"
+    },
+    {
+      "title": "房卡",
+      "reading": "fángkǎ",
+      "subtitle": "Thẻ phòng",
+      "detail": "这是您的房卡，电梯在右手边。(Đây là thẻ phòng của ngài, thang máy ở bên tay phải.)"
+    },
+    {
+      "title": "寄存行李",
+      "reading": "jìcún xíngli",
+      "subtitle": "Gửi hành lý",
+      "detail": "退房后可以在前台免费寄存行李。(Sau khi trả phòng có thể gửi hành lý miễn phí tại lễ tân.)"
+    },
+    {
+      "title": "导游",
+      "reading": "dǎoyóu",
+      "subtitle": "Hướng dẫn viên du lịch",
+      "detail": "我们的中文导游非常热情而且专业。(Hướng dẫn viên tiếng Trung của chúng tôi rất nhiệt tình và chuyên nghiệp.)"
+    },
+    {
+      "title": "景点",
+      "reading": "jǐngdiǎn",
+      "subtitle": "Điểm tham quan",
+      "detail": "下龙湾和会安古镇是越南最著名的景点。(Vịnh Hạ Long và phố cổ Hội An là các điểm tham quan nổi tiếng nhất Việt Nam.)"
+    }
+  ]
+}

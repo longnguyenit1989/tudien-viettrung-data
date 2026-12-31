@@ -1,0 +1,57 @@
+{
+  "id": "pack_hsk_practice",
+  "category": "Đề luyện HSK",
+  "title": "Luyện đề trắc nghiệm HSK 1–5 có giải thích",
+  "subtitle": "Câu hỏi ngữ pháp & từ vựng HSK kèm phân tích đáp án chi tiết",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)",
+  "items": [
+    {
+      "title": "今天 ___ 昨天冷得多。",
+      "reading": "Đáp án: 比 (bǐ)",
+      "subtitle": "HSK 2 — Câu so sánh hơn",
+      "detail": "Giải thích: Cấu trúc A 比 B + Tính từ + 得多 dùng để so sánh hơn nhiều."
+    },
+    {
+      "title": "请 ___ 桌子上的书拿给我。",
+      "reading": "Đáp án: 把 (bǎ)",
+      "subtitle": "HSK 3 — Câu chữ 把",
+      "detail": "Giải thích: Tân ngữ xác định (桌子上的书) chịu tác động di chuyển nên dùng câu chữ 把."
+    },
+    {
+      "title": "___ 坚持努力，才能取得成功。",
+      "reading": "Đáp án: 只有 (zhǐyǒu)",
+      "subtitle": "HSK 4 — Điều kiện duy nhất",
+      "detail": "Giải thích: Vế sau có phó từ 才 nên vế trước bắt buộc đi với 只有."
+    },
+    {
+      "title": "___ 下大雨，我们也要按时出发。",
+      "reading": "Đáp án: 即使 (jíshǐ)",
+      "subtitle": "HSK 4 — Giả thiết nhượng bộ",
+      "detail": "Giải thích: Cặp liên từ 即使...也... nghĩa là 'cho dù... cũng...'."
+    },
+    {
+      "title": "他的汉语说得 ___ 流利了。",
+      "reading": "Đáp án: 越来越 (yuèláiyuè)",
+      "subtitle": "HSK 3 — Mức độ tăng dần",
+      "detail": "Giải thích: 越来越 + Tính từ biểu thị mức độ thay đổi tăng dần theo thời gian."
+    },
+    {
+      "title": "___ 你已经决定了，就勇敢去做吧。",
+      "reading": "Đáp án: 既然 (jìrán)",
+      "subtitle": "HSK 5 — Suy luận từ sự thật",
+      "detail": "Giải thích: Cặp 既然...就... (đã... thì...) dùng khi sự việc ở vế đầu đã rõ ràng."
+    },
+    {
+      "title": "与其抱怨问题，___ 想办法解决它。",
+      "reading": "Đáp án: 不如 (bùrú)",
+      "subtitle": "HSK 5 — So sánh lựa chọn",
+      "detail": "Giải thích: Cấu trúc 与其 A，不如 B nghĩa là 'thay vì A, thà B còn hơn'."
+    },
+    {
+      "title": "这本书我已经看 ___ 三遍了。",
+      "reading": "Đáp án: 过 (guò)",
+      "subtitle": "HSK 2 — Trợ từ động thái 过",
+      "detail": "Giải thích: Động từ + 过 diễn tả trải nghiệm đã từng làm việc gì đó."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "pack_places_names",
+  "category": "Gói mở rộng",
+  "title": "Địa danh, Thành phố & Danh thắng Trung Quốc",
+  "subtitle": "Cách đọc Pinyin, âm Hán-Việt và đặc trưng các địa danh nổi tiếng",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)",
+  "items": [
+    {
+      "title": "北京",
+      "reading": "Běijīng",
+      "subtitle": "Bắc Kinh",
+      "detail": "Thủ đô Trung Quốc, nổi tiếng với Tử Cấm Thành (故宫) và Vạn Lý Trường Thành (万里长城)."
+    },
+    {
+      "title": "上海",
+      "reading": "Shànghǎi",
+      "subtitle": "Thượng Hải",
+      "detail": "Trung tâm tài chính – thương mại hàng đầu với Bến Thượng Hải (外滩) và Tháp Minh Châu Phương Đông."
+    },
+    {
+      "title": "广州",
+      "reading": "Guǎngzhōu",
+      "subtitle": "Quảng Châu",
+      "detail": "Thủ phủ tỉnh Quảng Đông, nổi tiếng với Hội chợ Canton Fair và ẩm thực Quảng Đông."
+    },
+    {
+      "title": "深圳",
+      "reading": "Shēnzhèn",
+      "subtitle": "Thâm Quyến",
+      "detail": "Thung lũng Silicon của Trung Quốc, trung tâm công nghệ và điện tử lớn nhất châu Á."
+    },
+    {
+      "title": "杭州",
+      "reading": "Hángzhōu",
+      "subtitle": "Hàng Châu",
+      "detail": "Nổi tiếng với Tây Hồ (西湖), trà Long Tỉnh và trụ sở tập đoàn thương mại điện tử Alibaba."
+    },
+    {
+      "title": "成都",
+      "reading": "Chéngdū",
+      "subtitle": "Thành Đô",
+      "detail": "Thủ phủ tỉnh Tứ Xuyên, quê hương của gấu trúc khổng lồ (大熊猫) và lẩu cay Tứ Xuyên."
+    },
+    {
+      "title": "西安",
+      "reading": "Xī'ān",
+      "subtitle": "Tây An",
+      "detail": "Cố đô nghìn năm, điểm khởi đầu Con đường Tơ lụa và nơi có đội quân đất nung Binh Mã Dũng (兵马俑)."
+    },
+    {
+      "title": "云南",
+      "reading": "Yúnnán",
+      "subtitle": "Vân Nam",
+      "detail": "Tỉnh giáp biên giới Việt Nam, nổi tiếng với Lệ Giang cổ trấn (丽江) và Đại Lý (大理)."
+    },
+    {
+      "title": "重庆",
+      "reading": "Chóngqìng",
+      "subtitle": "Trùng Khánh",
+      "detail": "Thành phố núi 8D độc đáo với Hồng Nhai Động (洪崖洞) và đường sắt xuyên tòa nhà."
+    },
+    {
+      "title": "苏州",
+      "reading": "Sūzhōu",
+      "subtitle": "Tô Châu",
+      "detail": "Nổi tiếng với các khu vườn cổ điển tinh tế và câu ca 'Trên có thiên đàng, dưới có Tô Hàng'."
+    }
+  ]
+}

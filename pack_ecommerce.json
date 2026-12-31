@@ -1,0 +1,69 @@
+{
+  "id": "pack_ecommerce",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Trung TMĐT & Nhập hàng Taobao / 1688",
+  "subtitle": "Hỏi giá sỉ, kiểm tra hàng tồn, vận chuyển nội địa, đổi trả & đánh giá shop",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)",
+  "items": [
+    {
+      "title": "包邮",
+      "reading": "bāoyóu",
+      "subtitle": "Miễn phí vận chuyển (Freeship)",
+      "detail": "请问满多少件可以全国包邮？(Xin hỏi mua từ bao nhiêu chiếc được freeship nội địa?)"
+    },
+    {
+      "title": "现货",
+      "reading": "xiànhuò",
+      "subtitle": "Hàng có sẵn",
+      "detail": "这款黑色M码现在有现货吗？(Mẫu này màu đen size M hiện có sẵn hàng không?)"
+    },
+    {
+      "title": "批发价",
+      "reading": "pīfājià",
+      "subtitle": "Giá sỉ",
+      "detail": "我一次拿五十件，能给个最低批发价吗？(Tôi lấy một lần 50 chiếc, cho tôi giá sỉ tốt nhất được không?)"
+    },
+    {
+      "title": "发货",
+      "reading": "fāhuò",
+      "subtitle": "Gửi hàng / Xuất kho",
+      "detail": "今天下午五点前付款，当天就能发货。(Thanh toán trước 5 giờ chiều nay sẽ gửi hàng ngay trong ngày.)"
+    },
+    {
+      "title": "快递单号",
+      "reading": "kuàidì dānhào",
+      "subtitle": "Mã vận đơn chuyển phát nhanh",
+      "detail": "发完货请把快递单号发给我查物流。(Gửi hàng xong nhớ nhắn mã vận đơn để tôi theo dõi nhé.)"
+    },
+    {
+      "title": "退换货",
+      "reading": "tuìhuànhuò",
+      "subtitle": "Đổi trả hàng",
+      "detail": "本店支持七天无理由退换货。(Shop hỗ trợ đổi trả không cần lý do trong 7 ngày.)"
+    },
+    {
+      "title": "缺货",
+      "reading": "quēhuò",
+      "subtitle": "Hết hàng",
+      "detail": "不好意思，白色暂时缺货，预计三天后补货。(Xin lỗi, màu trắng tạm hết hàng, dự kiến 3 ngày nữa về thêm.)"
+    },
+    {
+      "title": "色差",
+      "reading": "sèchā",
+      "subtitle": "Lệch màu so với ảnh",
+      "detail": "实物和图片几乎没有色差，质量很好。(Hàng thật gần như không lệch màu so với ảnh, chất lượng rất tốt.)"
+    },
+    {
+      "title": "直播带货",
+      "reading": "zhíbō dàihuò",
+      "subtitle": "Livestream bán hàng",
+      "detail": "现在很多品牌通过直播带货迅速提升销量。(Hiện nhiều thương hiệu tăng doanh số nhanh nhờ livestream bán hàng.)"
+    },
+    {
+      "title": "好评",
+      "reading": "hǎopíng",
+      "subtitle": "Đánh giá tốt (5 sao)",
+      "detail": "收到货很满意，一定会给五星好评！(Nhận hàng rất ưng ý, chắc chắn sẽ đánh giá 5 sao!)"
+    }
+  ]
+}

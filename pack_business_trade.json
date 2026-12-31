@@ -1,0 +1,117 @@
+{
+  "id": "pack_business_trade",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Trung Thương mại & Xuất nhập khẩu",
+  "subtitle": "Hợp đồng, báo giá, hải quan, thanh toán L/C, vận chuyển container & đàm phán",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)",
+  "items": [
+    {
+      "title": "报价单",
+      "reading": "bàojiàdān",
+      "subtitle": "Bảng báo giá",
+      "detail": "请把最新的FOB报价单发给我们。(Xin gửi bảng báo giá FOB mới nhất cho chúng tôi.)"
+    },
+    {
+      "title": "合同",
+      "reading": "hétong",
+      "subtitle": "Hợp đồng",
+      "detail": "双方已经正式签署了购销合同。(Hai bên đã chính thức ký hợp đồng mua bán.)"
+    },
+    {
+      "title": "报关",
+      "reading": "bàoguān",
+      "subtitle": "Khai báo hải quan",
+      "detail": "这批货物明天上午开始报关。(Lô hàng này sáng mai bắt đầu khai báo hải quan.)"
+    },
+    {
+      "title": "清关",
+      "reading": "qīngguān",
+      "subtitle": "Thông quan",
+      "detail": "资料齐全的话，两天内就能完成清关。(Nếu đủ hồ sơ thì trong 2 ngày sẽ thông quan xong.)"
+    },
+    {
+      "title": "交货期",
+      "reading": "jiāohuòqī",
+      "subtitle": "Thời hạn giao hàng",
+      "detail": "请问这批订单的交货期是多久？(Xin hỏi thời hạn giao hàng của đơn này là bao lâu?)"
+    },
+    {
+      "title": "信用证",
+      "reading": "xìnyòngzhèng",
+      "subtitle": "Thư tín dụng (L/C)",
+      "detail": "我们接受即期不可撤销信用证付款。(Chúng tôi chấp nhận thanh toán bằng L/C trả ngay không hủy ngang.)"
+    },
+    {
+      "title": "提单",
+      "reading": "tídān",
+      "subtitle": "Vận đơn (B/L)",
+      "detail": "收到尾款后，我们立即寄出正本提单。(Sau khi nhận đủ tiền, chúng tôi gửi ngay vận đơn gốc.)"
+    },
+    {
+      "title": "装箱单",
+      "reading": "zhuāngxiāngdān",
+      "subtitle": "Phiếu đóng gói (Packing List)",
+      "detail": "请核对发票和装箱单上的毛重和净重。(Xin đối chiếu trọng lượng cả bì và trọng lượng tịnh trên hóa đơn và packing list.)"
+    },
+    {
+      "title": "原产地证",
+      "reading": "yuánchǎndìzhèng",
+      "subtitle": "Chứng nhận xuất xứ (C/O)",
+      "detail": "出口到越南需要办理Form E原产地证。(Xuất khẩu sang Việt Nam cần làm C/O Form E.)"
+    },
+    {
+      "title": "集装箱",
+      "reading": "jízhuāngxiāng",
+      "subtitle": "Container",
+      "detail": "这批货刚好装满一个40尺高柜集装箱。(Lô hàng này vừa đầy một container 40 feet cao.)"
+    },
+    {
+      "title": "起订量",
+      "reading": "qǐdìngliàng",
+      "subtitle": "Số lượng đặt hàng tối thiểu (MOQ)",
+      "detail": "请问这款产品的最小起订量是多少？(Xin hỏi MOQ của sản phẩm này là bao nhiêu?)"
+    },
+    {
+      "title": "定金",
+      "reading": "dìngjīn",
+      "subtitle": "Tiền đặt cọc",
+      "detail": "下单时需先付30%定金，出货前付清70%尾款。(Đặt hàng cọc 30%, thanh toán 70% còn lại trước khi xuất hàng.)"
+    },
+    {
+      "title": "样品",
+      "reading": "yàngpǐn",
+      "subtitle": "Hàng mẫu",
+      "detail": "我们可以免费提供样品，运费由贵司承担。(Chúng tôi cung cấp mẫu miễn phí, phí vận chuyển bên quý công ty chịu.)"
+    },
+    {
+      "title": "索赔",
+      "reading": "suǒpéi",
+      "subtitle": "Khiếu nại bồi thường",
+      "detail": "如果货物在运输中损坏，我们将向保险公司索赔。(Nếu hàng hỏng khi vận chuyển, chúng tôi sẽ yêu cầu bảo hiểm bồi thường.)"
+    },
+    {
+      "title": "关税",
+      "reading": "guānshuì",
+      "subtitle": "Thuế quan",
+      "detail": "凭借Form E证书可以享受关税减免。(Có C/O Form E sẽ được hưởng ưu đãi giảm thuế quan.)"
+    },
+    {
+      "title": "货代",
+      "reading": "huòdài",
+      "subtitle": "Công ty giao nhận (Forwarder)",
+      "detail": "请联系指定货代安排订舱。(Vui lòng liên hệ forwarder chỉ định để đặt chỗ tàu.)"
+    },
+    {
+      "title": "订舱",
+      "reading": "dìngcāng",
+      "subtitle": "Đặt chỗ tàu/máy bay (Booking)",
+      "detail": "旺季船期紧张，请提前一周订舱。(Mùa cao điểm lịch tàu căng, xin đặt chỗ trước 1 tuần.)"
+    },
+    {
+      "title": "汇率",
+      "reading": "huìlǜ",
+      "subtitle": "Tỷ giá hối đoái",
+      "detail": "近期汇率波动较大，报价有效期为七天。(Gần đây tỷ giá biến động mạnh, báo giá có hiệu lực 7 ngày.)"
+    }
+  ]
+}

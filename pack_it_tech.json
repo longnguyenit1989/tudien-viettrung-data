@@ -1,0 +1,93 @@
+{
+  "id": "pack_it_tech",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Trung IT, Lập trình & AI",
+  "subtitle": "Phát triển phần mềm, cơ sở dữ liệu, Cloud, Agile & trí tuệ nhân tạo",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)",
+  "items": [
+    {
+      "title": "源代码",
+      "reading": "yuándàimǎ",
+      "subtitle": "Mã nguồn (Source code)",
+      "detail": "请把最新的源代码提交到Git仓库。(Vui lòng commit mã nguồn mới nhất lên kho Git.)"
+    },
+    {
+      "title": "数据库",
+      "reading": "shùjùkù",
+      "subtitle": "Cơ sở dữ liệu (Database)",
+      "detail": "我们需要给高频查询字段添加数据库索引。(Chúng ta cần thêm index cho các cột truy vấn nhiều.)"
+    },
+    {
+      "title": "接口",
+      "reading": "jiēkǒu",
+      "subtitle": "Giao diện lập trình (API)",
+      "detail": "后端已经完成了登录和支付接口的开发。(Backend đã hoàn thành API đăng nhập và thanh toán.)"
+    },
+    {
+      "title": "人工智能",
+      "reading": "réngōng zhìnéng",
+      "subtitle": "Trí tuệ nhân tạo (AI)",
+      "detail": "人工智能大幅提升了软件测试效率。(AI giúp nâng cao mạnh mẽ hiệu suất kiểm thử phần mềm.)"
+    },
+    {
+      "title": "上线",
+      "reading": "shàngxiàn",
+      "subtitle": "Phát hành / Go-live",
+      "detail": "新版本预计下周一凌晨两点正式上线。(Phiên bản mới dự kiến go-live lúc 2 giờ sáng thứ Hai tới.)"
+    },
+    {
+      "title": "回滚",
+      "reading": "huígǔn",
+      "subtitle": "Khôi phục phiên bản cũ (Rollback)",
+      "detail": "如果监控发现异常，立即执行版本回滚。(Nếu giám sát thấy bất thường, lập tức rollback.)"
+    },
+    {
+      "title": "单元测试",
+      "reading": "dānyuán cèshì",
+      "subtitle": "Kiểm thử đơn vị (Unit Test)",
+      "detail": "核心模块的单元测试覆盖率不能低于80%。(Độ phủ unit test của module lõi không dưới 80%.)"
+    },
+    {
+      "title": "云计算",
+      "reading": "yún jìsuàn",
+      "subtitle": "Điện toán đám mây (Cloud)",
+      "detail": "我们把所有微服务都部署在云计算平台上。(Chúng tôi triển khai toàn bộ microservice lên nền tảng Cloud.)"
+    },
+    {
+      "title": "高并发",
+      "reading": "gāo bìngfā",
+      "subtitle": "Tải đồng thời cao (High concurrency)",
+      "detail": "大促期间系统需要支持十万级高并发访问。(Dịp sale lớn hệ thống cần chịu tải 100.000 truy cập đồng thời.)"
+    },
+    {
+      "title": "缓存",
+      "reading": "huǎncún",
+      "subtitle": "Bộ nhớ đệm (Cache)",
+      "detail": "合理使用缓存可以显著降低服务器压力。(Dùng cache hợp lý giúp giảm đáng kể tải máy chủ.)"
+    },
+    {
+      "title": "内存泄漏",
+      "reading": "nèicún xièlòu",
+      "subtitle": "Rò rỉ bộ nhớ (Memory leak)",
+      "detail": "排查后发现是未释放监听器导致的内存泄漏。(Kiểm tra ra là memory leak do chưa hủy listener.)"
+    },
+    {
+      "title": "需求评审",
+      "reading": "xūqiú píngshěn",
+      "subtitle": "Duyệt yêu cầu (Requirement review)",
+      "detail": "下午三点产品经理组织新版本需求评审。(3 giờ chiều PM tổ chức họp duyệt yêu cầu bản mới.)"
+    },
+    {
+      "title": "架构",
+      "reading": "jiàgòu",
+      "subtitle": "Kiến trúc hệ thống",
+      "detail": "良好的软件架构便于后期维护和扩展。(Kiến trúc phần mềm tốt giúp dễ bảo trì và mở rộng sau này.)"
+    },
+    {
+      "title": "算法",
+      "reading": "suànfǎ",
+      "subtitle": "Thuật toán",
+      "detail": "优化搜索算法后响应时间缩短了一半。(Sau khi tối ưu thuật toán tìm kiếm, thời gian phản hồi giảm một nửa.)"
+    }
+  ]
+}

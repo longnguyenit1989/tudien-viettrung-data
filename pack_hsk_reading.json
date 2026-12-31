@@ -1,0 +1,39 @@
+{
+  "id": "pack_hsk_reading",
+  "category": "Đọc hiểu HSK",
+  "title": "Đọc hiểu song ngữ Trung – Việt (HSK 2–5)",
+  "subtitle": "Các bài đọc ngắn về văn hóa, công nghệ, sức khỏe & thói quen học tập",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)",
+  "items": [
+    {
+      "title": "中国的茶文化",
+      "reading": "Zhōngguó de chá wénhuà",
+      "subtitle": "Văn hóa trà Trung Hoa (HSK 3)",
+      "detail": "中国是茶的故乡，喝茶不仅是一种生活习惯，更是一种待客之道。客人来访时，主人通常会泡上一壶热茶表示欢迎。\n(Trung Quốc là quê hương của trà, uống trà không chỉ là thói quen sống mà còn là đạo đãi khách. Khi khách đến thăm, chủ nhà thường pha một ấm trà nóng để bày tỏ sự chào đón.)"
+    },
+    {
+      "title": "坚持的力量",
+      "reading": "Jiānchí de lìliàng",
+      "subtitle": "Sức mạnh của sự kiên trì (HSK 3)",
+      "detail": "学习任何一门外语都不可能一蹴而就。每天积累十个词，一年就能掌握三千多个词，关键在于持之以恒。\n(Học bất kỳ ngoại ngữ nào cũng không thể thành công trong một sớm một chiều. Mỗi ngày tích lũy 10 từ, một năm sẽ nắm vững hơn 3.000 từ, mấu chốt nằm ở sự bền bỉ.)"
+    },
+    {
+      "title": "移动支付改变生活",
+      "reading": "Yídòng zhīfù gǎibiàn shēnghuó",
+      "subtitle": "Thanh toán di động thay đổi cuộc sống (HSK 4)",
+      "detail": "如今在中国的大街小巷，无论是大商场还是路边早餐摊，人们只需用手机扫一扫二维码就能轻松付款，出门几乎不用带现金。\n(Ngày nay trên khắp phố phường Trung Quốc, từ siêu thị lớn đến quán ăn sáng vỉa hè, mọi người chỉ cần dùng điện thoại quét mã QR là thanh toán dễ dàng, ra ngoài hầu như không cần mang tiền mặt.)"
+    },
+    {
+      "title": "早睡早起的好处",
+      "reading": "Zǎoshuì zǎoqǐ de hǎochù",
+      "subtitle": "Lợi ích của việc ngủ sớm dậy sớm (HSK 2)",
+      "detail": "很多年轻人喜欢晚上熬夜玩手机，结果第二天没有精神。养成早睡早起的好习惯，不仅对身体好，还能提高学习和工作效率。\n(Nhiều bạn trẻ thích thức khuya chơi điện thoại, kết quả hôm sau không có tinh thần. Hình thành thói quen ngủ sớm dậy sớm không chỉ tốt cho sức khỏe mà còn nâng cao hiệu suất học tập và làm việc.)"
+    },
+    {
+      "title": "人工智能与未来职业",
+      "reading": "Réngōng zhìnéng yǔ wèilái zhíyè",
+      "subtitle": "AI và nghề nghiệp tương lai (HSK 5)",
+      "detail": "随着人工智能技术的快速发展，许多重复性工作正在被自动化取代。但与此同时，具备创造力、跨文化沟通能力和复杂决策能力的人才将变得越来越稀缺。\n(Cùng với sự phát triển nhanh của công nghệ AI, nhiều công việc lặp lại đang được tự động hóa thay thế. Nhưng đồng thời, những nhân tài có óc sáng tạo, kỹ năng giao tiếp đa văn hóa và ra quyết định phức tạp sẽ ngày càng khan hiếm.)"
+    }
+  ]
+}

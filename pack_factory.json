@@ -1,0 +1,99 @@
+{
+  "id": "pack_factory",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Trung Công xưởng, Nhà máy & QC",
+  "subtitle": "Dây chuyền sản xuất, kiểm tra chất lượng (QC/QA), 5S, an toàn lao động & kho bãi",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)",
+  "items": [
+    {
+      "title": "生产线",
+      "reading": "shēngchǎnxiàn",
+      "subtitle": "Dây chuyền sản xuất",
+      "detail": "这条自动化生产线每小时可产五百件。(Dây chuyền tự động này sản xuất 500 chiếc mỗi giờ.)"
+    },
+    {
+      "title": "质量检验",
+      "reading": "zhìliàng jiǎnyàn",
+      "subtitle": "Kiểm tra chất lượng (QC)",
+      "detail": "所有成品出厂前必须通过严格的质量检验。(Mọi thành phẩm trước khi xuất xưởng phải qua kiểm tra QC nghiêm ngặt.)"
+    },
+    {
+      "title": "不良品",
+      "reading": "bùliángpǐn",
+      "subtitle": "Hàng lỗi (NG)",
+      "detail": "发现不良品请立即放入红色隔离箱。(Phát hiện hàng lỗi hãy bỏ ngay vào thùng cách ly màu đỏ.)"
+    },
+    {
+      "title": "良品率",
+      "reading": "liángpǐnlǜ",
+      "subtitle": "Tỷ lệ hàng đạt (Yield rate)",
+      "detail": "本月车间的良品率提升到了98.5%。(Tỷ lệ hàng đạt của xưởng tháng này tăng lên 98.5%.)"
+    },
+    {
+      "title": "返工",
+      "reading": "fǎngōng",
+      "subtitle": "Làm lại / Sửa hàng lỗi (Rework)",
+      "detail": "这批外观有划痕的产品需要全部返工。(Lô sản phẩm bị xước bề mặt này cần làm lại toàn bộ.)"
+    },
+    {
+      "title": "安全生产",
+      "reading": "ānquán shēngchǎn",
+      "subtitle": "Sản xuất an toàn",
+      "detail": "进入车间必须佩戴安全帽和防护眼镜。(Vào xưởng bắt buộc đội mũ bảo hộ và đeo kính bảo vệ.)"
+    },
+    {
+      "title": "原材料",
+      "reading": "yuáncáiliào",
+      "subtitle": "Nguyên vật liệu",
+      "detail": "请核对仓库里的原材料库存是否充足。(Hãy kiểm tra xem tồn kho nguyên vật liệu có đủ không.)"
+    },
+    {
+      "title": "工序",
+      "reading": "gōngxù",
+      "subtitle": "Công đoạn",
+      "detail": "这道焊接工序对温度控制要求很高。(Công đoạn hàn này yêu cầu kiểm soát nhiệt độ rất cao.)"
+    },
+    {
+      "title": "模具",
+      "reading": "mújù",
+      "subtitle": "Khuôn mẫu",
+      "detail": "新产品的注塑模具已经调试完成。(Khuôn ép nhựa của sản phẩm mới đã hiệu chỉnh xong.)"
+    },
+    {
+      "title": "班前会",
+      "reading": "bānqiánhuì",
+      "subtitle": "Họp đầu ca",
+      "detail": "每天早上八点准时召开十分钟班前会。(Mỗi sáng 8 giờ họp đầu ca đúng 10 phút.)"
+    },
+    {
+      "title": "加班",
+      "reading": "jiābān",
+      "subtitle": "Tăng ca",
+      "detail": "因为赶急单，本周六可能需要安排加班。(Vì gấp đơn hàng, thứ Bảy này có thể cần tăng ca.)"
+    },
+    {
+      "title": "设备维护",
+      "reading": "shèbèi wéihù",
+      "subtitle": "Bảo trì thiết bị",
+      "detail": "每月底停机进行一次全面设备维护。(Cuối mỗi tháng dừng máy bảo trì thiết bị toàn diện một lần.)"
+    },
+    {
+      "title": "标准作业书",
+      "reading": "biāozhǔn zuòyèshū",
+      "subtitle": "Hướng dẫn thao tác chuẩn (SOP)",
+      "detail": "新员工必须严格按照SOP标准作业书操作。(Nhân viên mới phải thao tác đúng theo bảng SOP.)"
+    },
+    {
+      "title": "抽检",
+      "reading": "chōujiǎn",
+      "subtitle": "Kiểm tra lấy mẫu",
+      "detail": "质检员按AQL标准对这批货进行抽检。(Nhân viên QC kiểm tra lấy mẫu lô hàng theo chuẩn AQL.)"
+    },
+    {
+      "title": "交接班",
+      "reading": "jiāojiēbān",
+      "subtitle": "Giao ca",
+      "detail": "交接班时请把异常情况写进记录本。(Khi giao ca nhớ ghi các bất thường vào sổ theo dõi.)"
+    }
+  ]
+}

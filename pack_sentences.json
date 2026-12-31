@@ -1,0 +1,57 @@
+{
+  "id": "pack_sentences",
+  "category": "Gói mở rộng",
+  "title": "Câu giao tiếp thực chiến hàng ngày",
+  "subtitle": "Mẫu câu phản xạ tự nhiên hay dùng nhất trong đời sống & công việc",
+  "source": "Biên soạn gốc (Từ Điển Ngữ Pháp Việt Trung Offline)",
+  "items": [
+    {
+      "title": "辛苦了！",
+      "reading": "Xīnkǔ le!",
+      "subtitle": "Vất vả cho bạn rồi!",
+      "detail": "Câu chào hỏi, cảm ơn cực kỳ thông dụng khi đồng nghiệp hoàn thành việc hoặc tan làm."
+    },
+    {
+      "title": "麻烦您了。",
+      "reading": "Máfan nín le.",
+      "subtitle": "Làm phiền ngài quá.",
+      "detail": "Dùng lịch sự khi nhờ ai đó giúp đỡ một việc gì."
+    },
+    {
+      "title": "没问题，包在我身上！",
+      "reading": "Méi wèntí, bāo zài wǒ shēnshang!",
+      "subtitle": "Không vấn đề gì, cứ để tôi lo!",
+      "detail": "Thể hiện sự tự tin và sẵn sàng gánh vác công việc."
+    },
+    {
+      "title": "稍等一下，我马上回来。",
+      "reading": "Shāoděng yíxià, wǒ mǎshàng huílái.",
+      "subtitle": "Đợi một chút nhé, tôi quay lại ngay.",
+      "detail": "Dùng trong giao tiếp văn phòng, điện thoại hoặc phục vụ khách hàng."
+    },
+    {
+      "title": "不好意思，让您久等了。",
+      "reading": "Bù hǎoyìsi, ràng nín jiǔděng le.",
+      "subtitle": "Xin lỗi đã để ngài đợi lâu.",
+      "detail": "Câu xin lỗi lịch sự khi đến muộn hoặc trả lời chậm."
+    },
+    {
+      "title": "我们保持联系吧！",
+      "reading": "Wǒmen bǎochí liánxì ba!",
+      "subtitle": "Chúng ta giữ liên lạc nhé!",
+      "detail": "Dùng khi kết thúc cuộc gặp với đối tác hoặc bạn mới quen."
+    },
+    {
+      "title": "祝您一路顺风！",
+      "reading": "Zhù nín yílù shùnfēng!",
+      "subtitle": "Chúc ngài thượng lộ bình an!",
+      "detail": "Câu chúc tiễn người đi công tác hoặc du lịch xa."
+    },
+    {
+      "title": "太感谢你的帮忙了！",
+      "reading": "Tài gǎnxiè nǐ de bāngmáng le!",
+      "subtitle": "Cảm ơn sự giúp đỡ của bạn rất nhiều!",
+      "detail": "Diễn đạt lòng biết ơn chân thành, tự nhiên."
+    }
+  ]
+}
