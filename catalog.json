@@ -158,5 +158,25 @@
     "sizeLabel": "~128 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_sports_entertainment.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
+  },
+  {
+    "id": "pack_agriculture_food",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung Nông nghiệp, Thực phẩm & Môi trường",
+    "subtitle": "Trồng trọt, chăn nuôi, nông sản, chế biến thực phẩm, sinh thái & bảo vệ môi trường",
+    "itemCount": 420,
+    "sizeLabel": "~108 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_agriculture_food.json",
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
+  },
+  {
+    "id": "pack_hr_office",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung Nhân sự, Văn phòng & Quản trị",
+    "subtitle": "Tuyển dụng, phỏng vấn, lương thưởng, họp hành, email công sở & quản lý dự án",
+    "itemCount": 420,
+    "sizeLabel": "~145 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_hr_office.json",
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   }
 ]

@@ -1,0 +1,2529 @@
+{
+  "id": "pack_hr_office",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Trung Nhân sự, Văn phòng & Quản trị",
+  "subtitle": "Tuyển dụng, phỏng vấn, lương thưởng, họp hành, email công sở & quản lý dự án",
+  "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)",
+  "items": [
+    {
+      "title": "效率",
+      "reading": "xiàolǜ",
+      "subtitle": "Hiệu suất, hiệu quả",
+      "detail": "Hán-Việt: HIỆU SUẤT • Cấp độ: HSK4 • Ví dụ: 合理的计划可以提高工作效率。 (Hélǐ de jìhuà kěyǐ tígāo gōngzuò xiàolǜ.) — Kế hoạch hợp lý có thể nâng cao hiệu suất công việc."
+    },
+    {
+      "title": "上游",
+      "reading": "shàng yóu",
+      "subtitle": "thượng nguồn (của sông); cấp trên; tầng lớp trên",
+      "detail": "Hán-Việt: THƯỢNG DU • Cấp độ: HSK6 • Ví dụ: 他在每一条大道上游泳，直到最后到达月台。 (Tā zài měi yī tiáo dà dào shàng yóu yǒng, zhí dào zuì hòu dào dá yuè tái.) — Nó bơi xuống từng cửa cho tới khi nó tìm đến được cái bệ."
+    },
+    {
+      "title": "上班族",
+      "reading": "shàng bān zú",
+      "subtitle": "nhân viên văn phòng (nhóm xã hội)",
+      "detail": "Hán-Việt: THƯỢNG BAN TỘC • Cấp độ: HSK6 • Ví dụ: 许多上班族与学生迟到。 (Xǔ duō shàng bān zú yǔ xué shēng chí dào.) — Học trò của ông có rất nhiều người đỗ đạt."
+    },
+    {
+      "title": "上级",
+      "reading": "shàng jí",
+      "subtitle": "cấp trên; cấp cao",
+      "detail": "Hán-Việt: THƯỢNG CẤP • Cấp độ: HSK6 • Ví dụ: 计划已经呈报上级了，等批示下来就动手。 (Jì huà yǐ jīng chéng bào shàng jí le, děng pī shì xià lái jiù dòng shǒu.) — kết hoạch đã được trình báo lên cấp trên, chờ ý kiến cấp trên rồi sẽ tiến hành làm."
+    },
+    {
+      "title": "中期",
+      "reading": "zhōng qī",
+      "subtitle": "giữa (một khoảng thời gian); trung hạn (kế hoạch, dự báo, v.v.)",
+      "detail": "Hán-Việt: TRUNG KỲ • Cấp độ: HSK6 • Ví dụ: 邮票的雏形最早出现于17世纪中期。 (Yóu piào de chú xíng zuì zǎo chū xiàn yú 17 shì jì zhōng qī.) — Hình thức ban đầu của tem xuất hiện sớm nhất vào giữa thế kỷ 17."
+    },
+    {
+      "title": "中奖",
+      "reading": "zhòng jiǎng",
+      "subtitle": "trúng thưởng (trong xổ số, v.v.)",
+      "detail": "Hán-Việt: TRÚNG TƯỞNG • Cấp độ: HSK4 • Ví dụ: 幸亏老张没买彩票，要不也无缘中奖。 (Xìng kuī lǎo zhāng méi mǎi cǎi piào, yào bù yě wú yuán zhòng jiǎng.) — May mà ông Trương không mua sổ xố, không thì cũng chẳng trúng thưởng."
+    },
+    {
+      "title": "中医",
+      "reading": "zhōng yī",
+      "subtitle": "y học cổ truyền Trung Quốc; bác sĩ được đào tạo về y học cổ truyền",
+      "detail": "Hán-Việt: TRUNG Y • Cấp độ: HSK2 • Ví dụ: 他对于中医的理论很有些新的见解。 (Tā duì yú zhōng yī de lǐ lùn hěn yǒu xiē xīn de jiàn jiě.) — cậu ta có nhiều cách nhìn mới về lí luận đông y."
+    },
+    {
+      "title": "主任",
+      "reading": "zhǔ rèn",
+      "subtitle": "giám đốc; trưởng",
+      "detail": "Hán-Việt: CHỦ NHIỆM • Cấp độ: HSK3 • Ví dụ: 车间主任鼓励大家努力完成增产指标。 (Chē jiān zhǔ rèn gǔ lì dà jiā nǔ lì wán chéng zēng chǎn zhǐ biāo.) — chủ nhiệm phân xưởng khuyến khích mọi người nỗ lực hoàn thành chỉ tiêu tăng gia sản xuất."
+    },
+    {
+      "title": "主意",
+      "reading": "zhǔ yi",
+      "subtitle": "kế hoạch; ý tưởng; quyết định",
+      "detail": "Hán-Việt: CHỦ Ý • Cấp độ: HSK4 • Ví dụ: 我知道。但是我改变主意了，我太累啦。 (Wǒ zhī dào. dàn shì wǒ gǎi biàn zhǔ yì le, wǒ tài lèi la.) — Tôi biết, nhưng tôi đổi ý rồi. Tôi mệt quá."
+    },
+    {
+      "title": "主持",
+      "reading": "zhǔ chí",
+      "subtitle": "phụ trách; quản lý hoặc điều hành; chủ trì",
+      "detail": "Hán-Việt: CHỦ TRÌ • Cấp độ: HSK5 • Ví dụ: 她第一次主持班会，但一点儿也不发慌。 (Tā dì yī cì zhǔ chí bān huì, dàn yì diǎn ér yě bù fā huāng.) — Lần đầu tiên cô ấy chủ trì cuộc họp nhưng không lo lắng chút nào."
+    },
+    {
+      "title": "主角",
+      "reading": "zhǔ jué",
+      "subtitle": "vai chính; vai trò lãnh đạo; nhân vật chính",
+      "detail": "Hán-Việt: CHỦ GIÁC • Cấp độ: HSK6 • Ví dụ: 小说的主角影射作者的一个同学。 (Xiǎo shuō de zhǔ jué yǐng shè zuò zhě de yí gè tóng xué.) — nhân vật chính trong tiểu thuyết ám chỉ một người bạn của tác giả"
+    },
+    {
+      "title": "主办",
+      "reading": "zhǔ bàn",
+      "subtitle": "tổ chức; đăng cai (một hội nghị hoặc sự kiện thể thao)",
+      "detail": "Hán-Việt: CHỦ BIỆN • Cấp độ: HSK6 • Ví dụ: 平福省人民委员会主办。 (Píng fú shěng rén mín wěi yuán huì zhǔ bàn.) — UBND tỉnh Bình Phước là đơn vị đăng cai tổ chức Lễ hội."
+    },
+    {
+      "title": "乘务员",
+      "reading": "chéng wù yuán",
+      "subtitle": "nhân viên phục vụ trên máy bay, tàu hỏa, thuyền, v.v.",
+      "detail": "Hán-Việt: THỪA VỤ VIÊN • Cấp độ: HSK6 • Ví dụ: 一路上乘务员对旅客照应的很好。 (Yī lù shàng chéng wù yuán duì lǚ kè zhào yìng de hěn hǎo.) — dọc đường đi, nhân viên phục vụ chăm sóc chúng tôi rất tốt."
+    },
+    {
+      "title": "事业",
+      "reading": "shì yè",
+      "subtitle": "công việc; dự án; hoạt động",
+      "detail": "Hán-Việt: SỰ NGHIỆP • Cấp độ: HSK6 • Ví dụ: 那就留下了问题，幸福的大事业是什么？ (Nà jiù liú xià le wèn tí, xìng fú de dà shì yè shì shén me?) — Nó khiến chúng ta đặt câu hỏi rằng, vậy thì cái gì mang đến hạnh phúc?"
+    },
+    {
+      "title": "交代",
+      "reading": "jiāo dài",
+      "subtitle": "bàn giao (nhiệm vụ cho người khác); dặn dò; bảo (ai làm gì); giải thích; báo cáo; tóm tắt",
+      "detail": "Hán-Việt: GIAO ĐẠI • Cấp độ: HSK6 • Ví dụ: 他估计半夜才能回来，交代家里给他留门。 (Tā gū jì bàn yè cái néng huí lái, jiāo dài jiā lǐ gěi tā liú mén.) — anh ấy dự tính đến nửa đêm mới về đến nhà, dặn người nhà để cửa cho anh ấy."
+    },
+    {
+      "title": "人事",
+      "reading": "rén shì",
+      "subtitle": "nhân sự; nguồn nhân lực; sự vụ con người",
+      "detail": "Hán-Việt: NHÂN SỰ • Cấp độ: HSK5 • Ví dụ: 幸亏抢救及时，要不他肯定不省人事了。 (Xìng kuī qiǎng jiù jí shí, yào bù tā kěn dìng bù xǐng rén shì le.) — May mà cấp cứu kịp thời, nếu không anh ấy nhất định bất tỉnh nhân sự rồi."
+    },
+    {
+      "title": "人员",
+      "reading": "rén yuán",
+      "subtitle": "nhân viên; đội ngũ; nhân sự",
+      "detail": "Hán-Việt: NHÂN VIÊN • Cấp độ: HSK5 • Ví dụ: 他们扮演的角色是真正伟大的销售人员。 (Tā men bàn yǎn de jué sè shì zhēn zhèng wěi dà de xiāo shòu rén yuán.) — Và minh hoạ những hình mẫu chính là những nhà bán hàng vĩ đại."
+    },
+    {
+      "title": "任务",
+      "reading": "rèn wu",
+      "subtitle": "nhiệm vụ; công việc; bổn phận; vai trò",
+      "detail": "Hán-Việt: NHIỆM VỤ • Cấp độ: HSK4 • Ví dụ: 你是他们唯一能找来执行任务的混球吗？ (Nǐ shì tā men wéi yī néng zhǎo lái zhí xíng rèn wù de hùn qiú ma?) — Anh là tên đần duy nhất họ có để thực hiện nhiệm vụ kiểu này à?"
+    },
+    {
+      "title": "份",
+      "reading": "fèn",
+      "subtitle": "lượng từ cho quà tặng, báo, tạp chí, giấy tờ, báo cáo, hợp đồng, v.v.",
+      "detail": "Hán-Việt: PHÂN • Cấp độ: HSK4 • Ví dụ: 他们共享一份完整的鸡和鱼的配餐餐点。 (Tā men gòng xiǎng yī fèn wán zhěng de jī hé yú de pèi cān cān diǎn.) — Họ chia sẻ một bữa ăn đầy đủ hương vị có gà và cá."
+    },
+    {
+      "title": "使命",
+      "reading": "shǐ mìng",
+      "subtitle": "sứ mệnh; nhiệm vụ lâu dài mà một người cống hiến; bổn phận",
+      "detail": "Hán-Việt: SỨ MỆNH • Cấp độ: HSK6 • Ví dụ: 每一次都有其特殊历史价值和使命。 (Měi yī cì dōu yǒu qí tè shū lì shǐ jià zhí hé shǐ mìng.) — Mỗi một lần như vậy đều có một giá trị và sứ mệnh lịch sử riêng."
+    },
+    {
+      "title": "局",
+      "reading": "jú",
+      "subtitle": "văn phòng; tình huống; lượng từ cho trò chơi: ván, sét, vòng, v.v.",
+      "detail": "Hán-Việt: CỤC • Cấp độ: HSK4 • Ví dụ: 这是在局部麻醉下做的，作为门诊病人。 (Zhè shì zài jú bù má zuì xià zuò de, zuò wéi mén zhěn bìng rén.) — Tất cả được làm khi gây tê cục bộ, người hiến không phải ở qua đêm."
+    },
+    {
+      "title": "信用",
+      "reading": "xìn yòng",
+      "subtitle": "sự đáng tin cậy; (thương mại) tín dụng; (văn học) tin tưởng và giao nhiệm vụ",
+      "detail": "Hán-Việt: TÍN DỤNG • Cấp độ: HSK6 • Ví dụ: 信用增长呈良好太势；利率、汇率稳定。 (Xìn yòng zēng zhǎng chéng liáng hǎo tài shì; lì lǜ, huì lǜ wěn dìng.) — Tăng trưởng tín dụng đạt khá; mặt bằng lãi suất, tỷ giá ổn định."
+    },
+    {
+      "title": "修养",
+      "reading": "xiū yǎng",
+      "subtitle": "sự rèn luyện; đào tạo; tự tu dưỡng",
+      "detail": "Hán-Việt: TU DƯỠNG • Cấp độ: HSK5 • Ví dụ: 与其说是别人让你痛苦,不如说自己的修养不够。 (Yǔ qí shuō shì bié rén ràng nǐ tòng kǔ, bù rú shuō zì jǐ de xiū yǎng bù gòu.) — Thà nói tu dưỡng của bản thân còn khiếm khuyết, hơn là nói người khác làm mình đau khổ."
+    },
+    {
+      "title": "俱乐部",
+      "reading": "jù lè bù",
+      "subtitle": "câu lạc bộ (tổ chức hoặc địa điểm) (từ mượn)",
+      "detail": "Hán-Việt: CÂU LẠC BỘ • Cấp độ: HSK5 • Ví dụ: 哲学早餐俱乐部帮助发明了现代科学家。 (Zhé xué zǎo cān jù lè bù bāng zhù fā míng le xiàn dài kē xué jiā.) — Chính nhờ câu lạc bộ bữa sáng triết học đã giúp sáng tạo ra các nhà khoa học hiện đại."
+    },
+    {
+      "title": "做",
+      "reading": "zuò",
+      "subtitle": "làm; sản xuất; viết; sáng tác; làm; tham gia; tổ chức (một bữa tiệc, v.v.)",
+      "detail": "Hán-Việt: TỐ • Cấp độ: HSK1 • Ví dụ: 看，建立世界变化的部落的人会这么做。 (Kàn, jiàn lì shì jiè biàn huà de bù luò de rén huì zhè me zuò.) — Nhìn mà xem, những người xây nên những bộ lạc làm thay đổi thế giới đã làm như vậy,."
+    },
+    {
+      "title": "公务员",
+      "reading": "gōng wù yuán",
+      "subtitle": "công chức; người làm việc văn phòng",
+      "detail": "Hán-Việt: CÔNG VỤ VIÊN • Cấp độ: HSK3 • Ví dụ: b)国家干部及公务员法规适用之对象。 (B) guó jiā gàn bù jí gōng wù yuán fǎ guī shì yòng zhī duì xiàng.) — b) Các đối tượng không được góp vốn vào doanh nghiệp theo quy định của pháp luật về cán bộ, công chức."
+    },
+    {
+      "title": "冷水",
+      "reading": "lěng shuǐ",
+      "subtitle": "nước lạnh; nước chưa đun; nghĩa bóng: chưa sẵn sàng (kế hoạch)",
+      "detail": "Hán-Việt: LÃNH THỦY • Cấp độ: HSK6 • Ví dụ: 不怕天气再冷，他也要用冷水洗脸。 (Bù pà tiān qì zài lěng, tā yě yào yòng lěng shuǐ xǐ liǎn.) — cho dù trời rét đến đâu, anh ta cũng rửa mặt bằng nước lạnh"
+    },
+    {
+      "title": "分成",
+      "reading": "fēn chéng",
+      "subtitle": "chia (thành); chia tiền thưởng; chia thành",
+      "detail": "Hán-Việt: PHÂN THÀNH • Cấp độ: HSK5 • Ví dụ: 事实上，我现在把这个世界分成两组了。 (Shì shí shàng, wǒ xiàn zài bǎ zhè ge shì jiè fēn chéng liǎng zǔ le.) — Thật ra, giờ đây tôi chia thế giới thành 2 loại người"
+    },
+    {
+      "title": "分红",
+      "reading": "fēn hóng",
+      "subtitle": "cổ tức; thưởng tiền",
+      "detail": "Hán-Việt: PHÂN HỒNG • Cấp độ: HSK6 • Ví dụ: 作者建议投资者关注公司表现及其分红，而不是市场的非理性行为。 (Zuò zhě jiàn yì tóu zī zhě guān zhù gōng sī biǎo xiàn jí qí fēn hóng, ér bú shì shì chǎng de fēi lǐ xìng xíng wèi.) — Tốt nhất, nhà đầu tư nên chú ý vào tình hình hoạt động của công ty và cổ tức nhận được, thay vì quá quan tâm đến những hành động bất thường của Ngài Thị trường."
+    },
+    {
+      "title": "功课",
+      "reading": "gōng kè",
+      "subtitle": "bài tập; giao bài; nhiệm vụ",
+      "detail": "Hán-Việt: CÔNG KHÓA • Cấp độ: HSK6 • Ví dụ: 这孩子很要好，从来不肯无故耽误功课。 (Zhè hái zi hěn yào hǎo, cóng lái bù kěn wú gù dān wù gōng kè.) — đứa bé này có chí cầu tiến, xưa nay không bao giờ bỏ học vô cớ."
+    },
+    {
+      "title": "动手",
+      "reading": "dòng shǒu",
+      "subtitle": "bắt đầu (một nhiệm vụ); đánh; đấm",
+      "detail": "Hán-Việt: ĐỘNG THỦ • Cấp độ: HSK6 • Ví dụ: 别急躁，大家商量好再动手。扩大生产。 (Bié jí zào, dà jiā shāng liáng hǎo zài dòng shǒu. kuò dà shēng chǎn.) — đừng hấp tấp, mọi người bàn bạc xong hãy làm. mở rộng sản xuất."
+    },
+    {
+      "title": "汇报",
+      "reading": "huì bào",
+      "subtitle": "báo cáo; trình bày; thu thập thông tin và báo cáo lại",
+      "detail": "Hán-Việt: HỐI BÁO • Cấp độ: HSK6 • Ví dụ: 财政部部长受政府总理委托向国会汇报工作。 (Cái zhèng bù bù zhǎng shòu zhèng fǔ zǒng lǐ wěi tuō xiàng guó huì huì bào gōng zuò.) — Bộ trưởng Bộ Tài chính thừa ủy quyền Thủ tướng Chính phủ, thay mặt Chính phủ, báo cáo Quốc hội khi có yêu cầu."
+    },
+    {
+      "title": "升",
+      "reading": "shēng",
+      "subtitle": "thăng lên; tăng lên chức; thăng chức",
+      "detail": "Hán-Việt: THĂNG • Cấp độ: HSK5 • Ví dụ: 地铁，这里直升机5，在垂直救援现场。 (Dì tiě, zhè lǐ zhí shēng jī 5, zài chuí zhí jiù yuán xiàn chǎng.) — Đội 05 - Sở Cứu Hộ L.A báo cáo ca cứu hộ FT chúng tôi đã thấy mục tiêu"
+    },
+    {
+      "title": "升学",
+      "reading": "shēng xué",
+      "subtitle": "lên lớp hoặc trường cấp trên",
+      "detail": "Hán-Việt: THĂNG HỌC • Cấp độ: HSK6 • Ví dụ: 这两种户口的居民在升学、就业、社会保障、居住等方面都有区别。 (Zhè liǎng zhǒng hù kǒu de jū mín zài shēng xué, jiù yè, shè huì bǎo zhàng, jū zhù děng fāng miàn dōu yǒu qū bié.) — Cư dân của hai loại hộ khẩu này đều có khác biệt về các phương diện học lên, nghề nghiệp, bảo hộ xã hội, cư trú v."
+    },
+    {
+      "title": "升级",
+      "reading": "shēng jí",
+      "subtitle": "lên một cấp; được thăng chức; tăng cấp (về cường độ); (máy tính) nâng cấp",
+      "detail": "Hán-Việt: THĂNG CẤP • Cấp độ: HSK6 • Ví dụ: 最近几个星期，伊拉克暴力活动升级。 (Zuì jìn jǐ gè xīng qī, yī lā kè bào lì huó dòng shēng jí.) — Vài tuần gần đây, bạo động ở Iraq tiếp tục leo thang."
+    },
+    {
+      "title": "召开",
+      "reading": "zhào kāi",
+      "subtitle": "triệu tập (hội nghị hoặc cuộc họp); triệu tập; mời họp",
+      "detail": "Hán-Việt: TRIỆU KHAI • Cấp độ: HSK5 • Ví dụ: 9.董事应參加董事会召开之所有会议。 (9. dǒng shì yīng參 jiā dǒng shì huì zhào kāi zhī suǒ yǒu huì yì.) — 9. Thành viên phải tham dự đầy đủ các cuộc họp của Hội đồng quản trị."
+    },
+    {
+      "title": "吃力",
+      "reading": "chī lì",
+      "subtitle": "đòi hỏi nỗ lực vất vả; lao lực ở một nhiệm vụ; vất vả",
+      "detail": "Hán-Việt: CẬT LỰC • Cấp độ: HSK6 • Ví dụ: 太高则上下吃力；太低则总是弯腰不方便。 (Tài gāo zé shàng xià chī lì; tài dī zé zǒng shì wān yāo bù fāng biàn.) — Giường quá cao sẽ mất sức, mà quá thấp lại phải gập người rất bất tiện."
+    },
+    {
+      "title": "各位",
+      "reading": "gè wèi",
+      "subtitle": "mọi người; tất cả (khách, đồng nghiệp, v.v.); các bạn",
+      "detail": "Hán-Việt: CÁC VỊ • Cấp độ: HSK3 • Ví dụ: 陪审团各位能看清我伸出多少根手指吗？ (Péi shěn tuán gè wèi néng kàn qīng wǒ shēn chū duō shǎo gēn shǒu zhǐ ma?) — Phản đối bị bác bỏ. Mọi người trong bồi thẩm đoàn thấy tôi đưa ra bao nhiêu ngón chứ?"
+    },
+    {
+      "title": "同事",
+      "reading": "tóng shì",
+      "subtitle": "đồng nghiệp; cộng sự",
+      "detail": "Hán-Việt: ĐỒNG SỰ • Cấp độ: HSK3 • Ví dụ: 她怀着激动的心情领受了同事们的慰问。 (Tā huái zhe jī dòng de xīn qíng lǐng shòu le tóng shì men de wèi wèn.) — cô ấy đón nhận sự an ủi của các bạn đồng nghiệp trong tâm trạng xúc động cảm kích."
+    },
+    {
+      "title": "名称",
+      "reading": "míng chēng",
+      "subtitle": "tên (của một sự vật); tên (của một tổ chức)",
+      "detail": "Hán-Việt: DANH XƯNG • Cấp độ: HSK2 • Ví dụ: 为此过滤器输入任何您喜欢的名称 。 (Wèi cǐ guò lǜ qì shū rù rèn hé nín xǐ huān de míng chēng.) — Nhập vào bất kỳ tên nào mà bạn thích cho bộ lọc này."
+    },
+    {
+      "title": "名额",
+      "reading": "míng é",
+      "subtitle": "chỉ tiêu; số lượng chỗ; chỗ (trong một tổ chức, một nhóm, v.v.)",
+      "detail": "Hán-Việt: DANH NGẠCH • Cấp độ: HSK6 • Ví dụ: 此外，叙政府也呼吁给予库尔德人武装力量更多名额。 (Cǐ wài, xù zhèng fǔ yě hū yù jǐ yǔ kù ěr dé rén wǔ zhuāng lì liàng gèng duō míng é.) — Bên cạnh đó, Chính phủ Syria kêu gọi mở rộng thành phần đại diện của phe đối lập cho các nhóm vũ trang người Kurd."
+    },
+    {
+      "title": "员工",
+      "reading": "yuán gōng",
+      "subtitle": "nhân viên; nhân sự; nhân công",
+      "detail": "Hán-Việt: VIÊN CÔNG • Cấp độ: HSK3 • Ví dụ: Rex酒店具有热情、周到的员工队伍。 (Rex jiǔ diàn jù yǒu rè qíng, zhōu dào de yuán gōng duì wǔ.) — Khách sạn Rex luôn có đội ngũ nhân viên phục vụ nhiệt tình, chu đáo."
+    },
+    {
+      "title": "售货员",
+      "reading": "shòu huò yuán",
+      "subtitle": "nhân viên bán hàng",
+      "detail": "Hán-Việt: THỤ HÓA VIÊN • Cấp độ: HSK4 • Ví dụ: 售货员：我看啊，还是唐装穿的机会多。 (Shòu huò yuán: wǒ kàn a, hái shì táng zhuāng chuān de jī huì duō.) — Nhân viên bán hàng: Theo tôi thấy, vẫn là Đường trang mặc được thường hơn."
+    },
+    {
+      "title": "当",
+      "reading": "dāng",
+      "subtitle": "làm; làm việc; quản lý",
+      "detail": "Hán-Việt: ĐƯƠNG • Cấp độ: HSK4 • Ví dụ: 当然，这是肮脏的，可怕，丑陋，昂贵。 (Dāng rán, zhè shì āng zāng de, kě pà, chǒu lòu, áng guì.) — Tất nhiên, nó dơ dáy, dễ sợ, xấu xí và tốn kém."
+    },
+    {
+      "title": "严密",
+      "reading": "yán mì",
+      "subtitle": "nghiêm ngặt; chặt chẽ (tổ chức, giám sát v.v.)",
+      "detail": "Hán-Việt: NGHIÊM MẬT • Cấp độ: HSK6 • Ví dụ: 严密管理预算支出，彻底节省、防止浪费。 (Yán mì guǎn lǐ yù suàn zhī chū, chè dǐ jié shěng, fáng zhǐ làng fèi.) — Quản lý chi ngân sách chặt chẽ, triệt để tiết kiệm, chống lãng phí."
+    },
+    {
+      "title": "团长",
+      "reading": "tuán zhǎng",
+      "subtitle": "chỉ huy trung đoàn; trưởng đoàn; người tổ chức mua chung; điều phối viên mua chung",
+      "detail": "Hán-Việt: ĐOÀN TRƯỞNG • Cấp độ: HSK5 • Ví dụ: 这个代表团由团长一人团员三人组成。 (Zhè ge dài biǎo tuán yóu tuán zhǎng yī rén tuán yuán sān rén zǔ chéng.) — đoàn đại biểu này do một đoàn trưởng có ba đoàn viên."
+    },
+    {
+      "title": "团体",
+      "reading": "tuán tǐ",
+      "subtitle": "nhóm; tổ chức; đội",
+      "detail": "Hán-Việt: ĐOÀN THỂ • Cấp độ: HSK6 • Ví dụ: 在团体比赛中，个人不能独享所有的荣誉。 (Zài tuán tǐ bǐ sài zhōng, gè rén bù néng dú xiǎng suǒ yǒu de róng yù.) — Trong thi đấu tập thể, cá nhân không thể độc hưởng tất cả vinh dự."
+    },
+    {
+      "title": "培育",
+      "reading": "péi yù",
+      "subtitle": "đào tạo; nuôi dưỡng",
+      "detail": "Hán-Việt: BỒI DỤC • Cấp độ: HSK6 • Ví dụ: 我们应继续在两国青年中培育友好情谊”。 (Wǒ men yīng jì xù zài liǎng guó qīng nián zhōng péi yù yǒu hǎo qíng yì”.) — \"Chúng ta phải vun đắp tình hữu nghị từ thế hệ trẻ hai nước, tôi cho rằng điều đó rất quan trọng\"\".\""
+    },
+    {
+      "title": "培训",
+      "reading": "péi xùn",
+      "subtitle": "nuôi dưỡng; đào tạo; bồi dưỡng",
+      "detail": "Hán-Việt: BỒI HUẤN • Cấp độ: HSK6 • Ví dụ: 越南纺织服装业拥有正规培训的劳动力。 (Yuè nán fǎng zhī fú zhuāng yè yōng yǒu zhèng guī péi xùn de láo dòng lì.) — Dệt May Việt Nam có nguồn nhân lực dồi dào và được đào tạo cơ bản"
+    },
+    {
+      "title": "培训班",
+      "reading": "péi xùn bān",
+      "subtitle": "lớp đào tạo",
+      "detail": "Hán-Việt: BỒI HUẤN BAN • Cấp độ: HSK4 • Ví dụ: 阮氏雪说：“我们将举办各级妇联妇女培训班。 (Ruǎn shì xuě shuō:“ wǒ men jiāng jǔ bàn gè jí fù lián fù nǚ péi xùn bān.) — Bà Nguyễn Thị Tuyết nêu rõ:“Chúng tôi sẽ có những lớp tập huấn cho các bộ Hội."
+    },
+    {
+      "title": "报",
+      "reading": "bào",
+      "subtitle": "thông báo; thông tin; báo cáo",
+      "detail": "Hán-Việt: BÁO • Cấp độ: HSK3 • Ví dụ: c)公司组管理及调度业务之综合报告。 (C) gōng sī zǔ guǎn理 jí diào度 yè wù zhī zōng hé bào gào.) — c) Báo cáo tổng hợp công tác quản lý, điều hành của nhóm công ty."
+    },
+    {
+      "title": "报到",
+      "reading": "bào dào",
+      "subtitle": "báo cáo có mặt; đăng ký; điểm danh",
+      "detail": "Hán-Việt: BÁO ĐÁO • Cấp độ: HSK6 • Ví dụ: 与会报到者将取得会议进行表决之议题之表决卡。 (Yù huì bào dào zhě jiāng qǔ dé huì yì jìn行 biǎo jué zhī yì tí zhī biǎo jué kǎ.) — Người đăng ký dự họp sẽ được cấp thẻ biểu quyết tương ứng với số vấn đề cần biểu quyết trong chương trình họp;"
+    },
+    {
+      "title": "报告",
+      "reading": "bào gào",
+      "subtitle": "thông báo; báo cáo; cho biết",
+      "detail": "Hán-Việt: BÁO CÁO • Cấp độ: HSK5 • Ví dụ: c)公司组管理及调度业务之综合报告。 (C) gōng sī zǔ guǎn理 jí diào度 yè wù zhī zōng hé bào gào.) — c) Báo cáo tổng hợp công tác quản lý, điều hành của nhóm công ty."
+    },
+    {
+      "title": "报酬",
+      "reading": "bào chou",
+      "subtitle": "phần thưởng; thù lao",
+      "detail": "Hán-Việt: BÁO THÙ • Cấp độ: HSK6 • Ví dụ: 作算你不给我报酬，我也会干好的。 (Zuò suàn nǐ bù gěi wǒ bào chóu, wǒ yě huì gàn hǎo de.) — Cho dù anh không báo thù cho tôi, tôi cũng có thể làm được."
+    },
+    {
+      "title": "报销",
+      "reading": "bào xiāo",
+      "subtitle": "nộp báo cáo chi tiêu; xin hoàn tiền; ghi sổ xoá sổ",
+      "detail": "Hán-Việt: BÁO TIÊU • Cấp độ: HSK6 • Ví dụ: 这就意味着，家庭宠物看病可由商业保险报销。 (Zhè jiù yì wèi zhe, jiā tíng chǒng wù kàn bìng kě yóu shāng yè bǎo xiǎn bào xiāo.) — Điều đó có nghĩa là thú cưng của các gia đình khám bệnh có thể do bảo hiểm thương mại thanh toán."
+    },
+    {
+      "title": "大人",
+      "reading": "dà ren",
+      "subtitle": "người lớn; trưởng thành; cách xưng hô tôn trọng với cấp trên",
+      "detail": "Hán-Việt: ĐẠI NHÂN • Cấp độ: HSK2 • Ví dụ: 这孩子学习很自觉，从不要大人来督促。 (Zhè hái zi xué xí hěn zì jué, cóng bù yào dà rén lái dū cù.) — Đứa bé này học hành tự giác, trước giờ không cần người lớn đôn đốc."
+    },
+    {
+      "title": "大会",
+      "reading": "dà huì",
+      "subtitle": "đại hội; cuộc họp chung; hội nghị",
+      "detail": "Hán-Việt: ĐẠI HỘI • Cấp độ: HSK4 • Ví dụ: 我们要把这次大会开成一个团结的大会。 (Wǒ men yào bǎ zhè cì dà huì kāi chéng yí gè tuán jié de dà huì.) — Chúng tôi phải biến đại hội lần này thành đại hội đoàn kết."
+    },
+    {
+      "title": "大奖赛",
+      "reading": "dà jiǎng sài",
+      "subtitle": "giải thưởng lớn",
+      "detail": "Hán-Việt: ĐẠI TƯỞNG TÁI • Cấp độ: HSK5 • Ví dụ: 这令赛事组织者不得不取消那年的大奖赛。 (Zhè lìng sài shì zǔ zhī zhě bù dé bù qǔ xiāo nà nián de dà jiǎng sài.) — Trần Công Minh giành được danh hiệu Quả bóng vàng năm đó."
+    },
+    {
+      "title": "安排",
+      "reading": "ān pái",
+      "subtitle": "sắp xếp; lên kế hoạch; tổ chức",
+      "detail": "Hán-Việt: AN BÀI • Cấp độ: HSK4 • Ví dụ: 你能给安排一张可以看到那里的桌子吗？ (Nǐ néng gěi ān pái yī zhāng kě yǐ kàn dào nà lǐ de zhuō zi ma?) — Tất nhiên rồi, anh có thể cho tôi bàn mà có thể nhìn toàn cảnh vị trí bàn kia không?"
+    },
+    {
+      "title": "审美",
+      "reading": "shěn měi",
+      "subtitle": "thẩm mỹ; thưởng thức nghệ thuật; gu thẩm mỹ",
+      "detail": "Hán-Việt: THẨM MỸ • Cấp độ: HSK6 • Ví dụ: 我们可以把审美判断留给作家和演讲者。 (Wǒ men kě yǐ bǎ shěn měi pàn duàn liú gěi zuò jiā hé yǎn jiǎng zhě.) — Chúng ta có thể để việc đánh giá thẩm mĩ cho người viết và người nói."
+    },
+    {
+      "title": "写字楼",
+      "reading": "xiě zì lóu",
+      "subtitle": "tòa nhà văn phòng",
+      "detail": "Hán-Việt: TẢ TỰ LÂU • Cấp độ: HSK6 • Ví dụ: 有更多的纺织厂房和办公楼被改建成居民楼和写字楼。 (Yǒu gèng duō de fǎng zhī chǎng fáng hé bàn gōng lóu bèi gǎi jiàn chéng jū mín lóu hé xiě zì lóu.) — Nhiều cung điện và hoa viên được cải tạo thành nhà ở, trường học và văn phòng."
+    },
+    {
+      "title": "专科",
+      "reading": "zhuān kē",
+      "subtitle": "môn chuyên ngành; ngành (y học); trường đào tạo chuyên ngành",
+      "detail": "Hán-Việt: CHUYÊN KHOA • Cấp độ: HSK6 • Ví dụ: 大学分为专科大学和本科大学。 (Dà xué fēn wéi zhuān kē dà xué hé běn kē dà xué.) — Đại học phân thành đại học cao đẳng và đại học chính quy."
+    },
+    {
+      "title": "就职",
+      "reading": "jiù zhí",
+      "subtitle": "nhậm chức; đảm nhiệm chức vụ",
+      "detail": "Hán-Việt: TỰU CHỨC • Cấp độ: HSK6 • Ví dụ: - 我们遇到了一天的就职典礼。 (- wǒ men yù dào le yī tiān de jiù zhí diǎn lǐ.) — - Ta đã gặp nhau ở, buổi khai trương khu nhà."
+    },
+    {
+      "title": "履行",
+      "reading": "lǚ xíng",
+      "subtitle": "thực hiện (nghĩa vụ của mình); tiến hành (một nhiệm vụ); thi hành (một thỏa thuận)",
+      "detail": "Hán-Việt: LÝ HÀNH • Cấp độ: HSK6 • Ví dụ: 作为欧盟成员国的英国有责任履行上述协议。 (Zuò wéi ōu méng chéng yuán guó de yīng guó yǒu zé rèn lǚ xíng shàng shù xié yì.) — Và với tư cách là thành viên, nước Anh có trách nhiệm thực thi các hiệp định này."
+    },
+    {
+      "title": "工程",
+      "reading": "gōng chéng",
+      "subtitle": "kỹ thuật; dự án kỹ thuật; dự án",
+      "detail": "Hán-Việt: CÔNG TRÌNH • Cấp độ: HSK4 • Ví dụ: 和其他地方， 正在寻找一个总工程师。 (Hé qí tā dì fāng, zhèng zài xún zhǎo yí gè zǒng gōng chéng shī.) — Nhân tiện, chỗ cháu vẫn đang tìm một trưởng nhóm kỹ thuật."
+    },
+    {
+      "title": "工资",
+      "reading": "gōng zī",
+      "subtitle": "tiền lương; lương",
+      "detail": "Hán-Việt: CÔNG TƯ • Cấp độ: HSK4 • Ví dụ: 因为你的工资涨了，你就把养老金你了。 (Yīn wèi nǐ de gōng zī zhǎng le, nǐ jiù bǎ yǎng lǎo jīn nǐ le.) — Bạn phải trả nhiều hơn để còn nộp vào quỹ lương hưu."
+    },
+    {
+      "title": "师范",
+      "reading": "shī fàn",
+      "subtitle": "đào tạo giáo viên; sư phạm; (trường, ví dụ: Đại học Sư phạm Bắc Kinh)",
+      "detail": "Hán-Việt: SƯ PHẠM • Cấp độ: HSK6 • Ví dụ: 桂林育才学校即为现在的广西师范大学育才校区。 (Guì lín yù cái xué xiào jí wèi xiàn zài de guǎng xī shī fàn dà xué yù cái xiào qū.) — Trường Dục Tài Quế Lâm nằm trong khuôn viên Trường Đại học Sư phạm Quảng Tây hiện nay."
+    },
+    {
+      "title": "带领",
+      "reading": "dài lǐng",
+      "subtitle": "dẫn dắt; lãnh đạo",
+      "detail": "Hán-Việt: ĐÁI LĨNH • Cấp độ: HSK6 • Ví dụ: 然后领袖带领他们部落内的人到下一个层次。 (Rán hòu lǐng xiù dài lǐng tā men bù luò nèi de rén dào xià yí gè céng cì.) — Và sau đó các nhà lãnh đạo thúc đẩy những người trong bộ lạc của mình tiến lên cấp độ kế tiếp."
+    },
+    {
+      "title": "厂长",
+      "reading": "chǎng zhǎng",
+      "subtitle": "giám đốc nhà máy",
+      "detail": "Hán-Việt: XƯỞNG TRƯỞNG • Cấp độ: HSK5 • Ví dụ: 在建设工地接见我们的是厂长阮文雅技师。 (Zài jiàn shè gōng dì jiē jiàn wǒ men de shì chǎng zhǎng ruǎn wén yǎ jì shī.) — Tiếp chúng tôi tại công trường Nhà máy là kĩ sư Nguyễn Văn Hùng"
+    },
+    {
+      "title": "厅",
+      "reading": "tīng",
+      "subtitle": "phòng (tiếp khách); phòng khách; văn phòng",
+      "detail": "Hán-Việt: THÍNH • Cấp độ: HSK5 • Ví dụ: 哦，我不喜欢那家餐厅，我不想去那儿。 (Ó, wǒ bù xǐ huān nà jiā cān tīng, wǒ bù xiǎng qù nà ér.) — Ồ, tôi không thích nhà hàng đó. Tôi không muốn đi tới đó."
+    },
+    {
+      "title": "弄",
+      "reading": "nòng",
+      "subtitle": "làm; quản lý; xử lý",
+      "detail": "Hán-Việt: LỘNG • Cấp độ: HSK4 • Ví dụ: 大伙儿都看着她，弄得她怪不得劲儿的。 (Dà huǒ ér dōu kàn zhe tā, nòng dé tā guài bù dé jìn er de.) — các chàng trai đều nhìn ngắm cô ấy, khiến nàng thẹn thùng quá"
+    },
+    {
+      "title": "待遇",
+      "reading": "dài yù",
+      "subtitle": "đãi ngộ; lương; mức lương",
+      "detail": "Hán-Việt: ĐÃI NGỘ • Cấp độ: HSK5 • Ví dụ: 其中越南一些优势商品享有较高优惠待遇。 (Qí zhōng yuè nán yī xiē yōu shì shāng pǐn xiǎng yǒu jiào gāo yōu huì dài yù.) — Trong đó, một số mặt hàng thế mạnh của Việt Nam được ưu đãi khá cao."
+    },
+    {
+      "title": "心血",
+      "reading": "xīn xuè",
+      "subtitle": "tâm huyết; sự đầu tư (cho một dự án); sự chăm sóc tỉ mỉ",
+      "detail": "Hán-Việt: TÂM HUYẾT • Cấp độ: HSK6 • Ví dụ: 她把心血全部灌注在孩子的身上。 (Tā bǎ xīn xuè quán bù guàn zhù zài hái zi de shēn shàng.) — toàn bộ tâm huyết của cô ấy đều dồn vào con cái."
+    },
+    {
+      "title": "性能",
+      "reading": "xìng néng",
+      "subtitle": "chức năng; hiệu suất; hành vi",
+      "detail": "Hán-Việt: TÍNH NĂNG • Cấp độ: HSK6 • Ví dụ: 每个人都提高了它的性能， 除了你。 (Měi gè rén dōu tí gāo le tā de xìng néng, chú le nǐ.) — Tất cả mọi người đều đạt thành tích tốt hơn, trừ hai cậu."
+    },
+    {
+      "title": "悬念",
+      "reading": "xuán niàn",
+      "subtitle": "sự hồi hộp trong phim, kịch v.v.; quan tâm đến phúc lợi của ai đó",
+      "detail": "Hán-Việt: HUYỀN NIỆM • Cấp độ: HSK6 • Ví dụ: 它只体现了所有这些故事和所有的悬念，因为黑暗和光明。 (Tā zhǐ tǐ xiàn le suǒ yǒu zhè xiē gù shì hé suǒ yǒu de xuán niàn, yīn wèi hēi àn hé guāng míng.) — Và nó thể hiện tất cả các câu chuyện đó và sự ngưng đọng đó chỉ bằng bóng tối và ánh sáng."
+    },
+    {
+      "title": "扛",
+      "reading": "káng",
+      "subtitle": "vác trên vai; (nghĩa bóng) gánh vác (gánh nặng, nhiệm vụ,...)",
+      "detail": "Hán-Việt: GIANG • Cấp độ: HSK6 • Ví dụ: 这包大米二百斤重，差不多的扛不起来。 (Zhè bāo dà mǐ èr bǎi jīn zhòng, chà bu duō de káng bù qǐ lái.) — bao gạo này đến hai trăm cân, người thường không sao vác nổi."
+    },
+    {
+      "title": "抽奖",
+      "reading": "chōu jiǎng",
+      "subtitle": "rút thăm trúng thưởng; xổ số; quay số trúng thưởng",
+      "detail": "Hán-Việt: TRỪU TƯỞNG • Cấp độ: HSK4 • Ví dụ: 比如，如果用银行卡买东西就可以参加抽奖活动，中奖的人有时可以得到一辆汽车。 (Bǐ rú, rú guǒ yòng yín háng kǎ mǎi dōng xī jiù kě yǐ cān jiā chōu jiǎng huó dòng, zhòng jiǎng de rén yǒu shí kě yǐ dé dào yī liàng qì chē.) — Như là dùng thẻ ngân hàng mua sắm thì được tham gia rút thăm rút thưởng, người trúng giải có khi được sở hữu một chiếc xe hơi."
+    },
+    {
+      "title": "招",
+      "reading": "zhāo",
+      "subtitle": "tuyển dụng; khiêu khích; vẫy",
+      "detail": "Hán-Việt: CHIÊU • Cấp độ: HSK6 • Ví dụ: 不过，这种招术别轻易使用，有损阴德。 (Bù guò, zhè zhǒng zhāo shù bié qīng yì shǐ yòng, yǒu sǔn yīn dé.) — Nhưng xảo thuật này đừng tuỳ tiện sử dụng thất đức lắm."
+    },
+    {
+      "title": "招待",
+      "reading": "zhāo dài",
+      "subtitle": "tổ chức tiệc; tiếp đãi; chiêu đãi (khách); phục vụ (khách hàng)",
+      "detail": "Hán-Việt: CHIÊU ĐÃI • Cấp độ: HSK5 • Ví dụ: 亲戚朋友来了，主人总要招待三道茶。 (Qīn qī péng yǒu lái le, zhǔ rén zǒng yào zhāo dài sān dào chá.) — người thân bạn bè đến, chủ nhà lúc nào cũng tiếp đãi ba chung trà."
+    },
+    {
+      "title": "招收",
+      "reading": "zhāo shōu",
+      "subtitle": "thuê; tuyển dụng",
+      "detail": "Hán-Việt: CHIÊU THU • Cấp độ: HSK6 • Ví dụ: 今年我校又招收了二百名新生。 (Jīn nián wǒ xiào yòu zhāo shōu le èr bǎi míng xīn shēng.) — Năm năy trường tôi tuyển 200 sinh viên mới."
+    },
+    {
+      "title": "招聘",
+      "reading": "zhāo pìn",
+      "subtitle": "mời ứng tuyển vào công việc; tuyển dụng",
+      "detail": "Hán-Việt: CHIÊU SÍNH • Cấp độ: HSK4 • Ví dụ: 阿智跟大贾子是在他们公司招聘时认识的。 (Ā zhì gēn dà jiǎ zi shì zài tā men gōng sī zhāo pìn shí rèn shí de.) — A Trí và Đại Giả Tử quen nhau khi cùng nộp đơn xin việc vào công ty của họ."
+    },
+    {
+      "title": "按时",
+      "reading": "àn shí",
+      "subtitle": "đúng giờ; trước thời hạn; đúng kế hoạch",
+      "detail": "Hán-Việt: ÁN THỜI • Cấp độ: HSK4 • Ví dụ: 我坚决应战，保证按时完成生产指标。 (Wǒ jiān jué yìng zhàn, bǎo zhèng àn shí wán chéng shēng chǎn zhǐ biāo.) — tôi kiên quyết chấp nhận điều kiện, bảo đảm hoàn thành chỉ tiêu sản xuất đúng thời hạn."
+    },
+    {
+      "title": "采访",
+      "reading": "cǎi fǎng",
+      "subtitle": "phỏng vấn; thu thập tin tức; tìm kiếm và thu thập",
+      "detail": "Hán-Việt: THÁI PHỎNG • Cấp độ: HSK5 • Ví dụ: 在我的前四年里，我没有采访过男人。 (Zài wǒ de qián sì nián lǐ, wǒ méi yǒu cǎi fǎng guò nán rén.) — Tôi đã không phỏng vấn nam giới trong suốt bốn năm đầu của nghiên cứu."
+    },
+    {
+      "title": "推动",
+      "reading": "tuī dòng",
+      "subtitle": "thúc đẩy (ví dụ: để chấp nhận một kế hoạch); khuyến khích; tạo động lực cho",
+      "detail": "Hán-Việt: THÔI ĐỘNG • Cấp độ: HSK3 • Ví dụ: 改善与美国的关系将推动古巴国内改革。 (Gǎi shàn yǔ měi guó de guān xì jiāng tuī dòng gǔ bā guó nèi gǎi gé.) — Cải thiện quan hệ với Mỹ sẽ giúp thúc đẩy cải cách trong nước Cuba."
+    },
+    {
+      "title": "提交",
+      "reading": "tí jiāo",
+      "subtitle": "nộp (báo cáo v.v.); chuyển (vấn đề) cho ai đó",
+      "detail": "Hán-Việt: ĐỀ GIAO • Cấp độ: HSK6 • Ví dụ: 他已向联邦议会提交了新政府部长名单。 (Tā yǐ xiàng lián bāng yì huì tí jiāo le xīn zhèng fǔ bù zhǎng míng dān.) — Ông đã trình danh sách các Bộ trưởng Chính phủ mới lên Quốc hội liên bang Mi-an-ma."
+    },
+    {
+      "title": "提升",
+      "reading": "tí shēng",
+      "subtitle": "thăng chức (lên vị trí cao hơn); nâng; kéo lên; (bóng) nâng cao; cải thiện",
+      "detail": "Hán-Việt: ĐỀ THĂNG • Cấp độ: HSK6 • Ví dụ: 经营环境指数得到改善，并提升10位。 (Jīng yíng huán jìng zhǐ shù dé dào gǎi shàn, bìng tí shēng 10 wèi.) — Chỉ số về Môi trường kinh doanh được cải thiện tăng 10 bậc."
+    },
+    {
+      "title": "提拔",
+      "reading": "tí bá",
+      "subtitle": "thăng chức lên vị trí cao hơn; lựa chọn để thăng chức",
+      "detail": "Hán-Việt: ĐỀ BẠT • Cấp độ: HSK6 • Ví dụ: 我因为工作表现出色被提拔为销售部经理。 (Wǒ yīn wèi gōng zuò biǎo xiàn chū sè bèi tí bá wèi xiāo shòu bù jīng lǐ.) — Vì thể hiện xuất sắc trong công việc nên tôi được đề bạt làm quản lý bộ phận bán hàng."
+    },
+    {
+      "title": "担任",
+      "reading": "dān rèn",
+      "subtitle": "giữ chức vụ trong cơ quan nhà nước; đảm nhiệm; phụ trách",
+      "detail": "Hán-Việt: ĐẢM NHIỆM • Cấp độ: HSK5 • Ví dụ: 2.监事会成员不可担任公司各项职务。 (2. jiān shì huì chéng yuán不 kě dān rèn gōng sī gè xiàng zhí wù.) — 2. Thành viên Ban kiểm soát không được giữ các chức vụ quản lý công ty."
+    },
+    {
+      "title": "据悉",
+      "reading": "jù xī",
+      "subtitle": "theo báo cáo; được đưa tin (rằng)",
+      "detail": "Hán-Việt: CỨ TẤT • Cấp độ: HSK6 • Ví dụ: 据悉，这个揭秘组织一直在协助斯诺登。 (Jù xī, zhè ge jiē mì zǔ zhī yì zhí zài xié zhù sī nuò dēng.) — Được biết, tổ chức bí mật này luôn giúp đỡ Snowden."
+    },
+    {
+      "title": "据说",
+      "reading": "jù shuō",
+      "subtitle": "nghe nói rằng; theo báo cáo",
+      "detail": "Hán-Việt: CỨ THUYẾT • Cấp độ: HSK5 • Ví dụ: 据说，古代统治天下的有七十二家圣贤。 (Jù shuō, gǔ dài tǒng zhì tiān xià de yǒu qī shí èr jiā shèng xián.) — Nghe nói có bảy mươi hai vị thánh hiền thống trị thiên hạ thời cổ đại."
+    },
+    {
+      "title": "拟定",
+      "reading": "nǐ dìng",
+      "subtitle": "soạn thảo; lên kế hoạch; xây dựng",
+      "detail": "Hán-Việt: NGHĨ ĐỊNH • Cấp độ: HSK6 • Ví dụ: 针对每个行业和领域拟定了季度增长计划。 (Zhēn duì měi gè háng yè hé lǐng yù nǐ dìng le jì dù zēng zhǎng jì huà.) — xây dựng kịch bản tăng trưởng theo quý đối với từng ngành, lĩnh vực."
+    },
+    {
+      "title": "效益",
+      "reading": "xiào yì",
+      "subtitle": "lợi ích; tính hiệu quả; hiệu suất",
+      "detail": "Hán-Việt: HIỆU ÍCH • Cấp độ: HSK6 • Ví dụ: 此外，也能给咖啡农带来良好经济效益。 (Cǐ wài, yě néng gěi kā fēi nóng dài lái liáng hǎo jīng jì xiào yì.) — Đồng thời, sự xuất hiện của cà phê đặc sản còn góp phần nâng cao hiệu quả kinh tế cho người trồng cà phê."
+    },
+    {
+      "title": "整顿",
+      "reading": "zhěng dùn",
+      "subtitle": "sắp xếp lại; tái tổ chức; củng cố",
+      "detail": "Hán-Việt: CHỈNH ĐỐN • Cấp độ: HSK6 • Ví dụ: 动员报告这家工厂经过整顿，已经进入了同类企业的先进行列。 (Dòng yuán bào gào zhè jiā gōng chǎng jīng guò zhěng dùn, yǐ jīng jìn rù le tóng lèi qǐ yè de xiān jìn háng liè.) — bài phát biểu động viên tinh thần nhà máy này qua chỉnh đốn đã nhập vào hàng ngũ những nhà máy tiên tiến cùng ngành."
+    },
+    {
+      "title": "文具",
+      "reading": "wén jù",
+      "subtitle": "văn phòng phẩm; dụng cụ văn phòng phẩm (bút, bút chì, tẩy, gọt bút chì, v.v.)",
+      "detail": "Hán-Việt: VĂN CỤ • Cấp độ: HSK5 • Ví dụ: 他的书房布置得十分简朴，除了必要的文具之外，没有一件附庸风雅的摆设。 (Tā de shū fáng bù zhì dé shí fēn jiǎn piáo, chú le bì yào de wén jù zhī wài, méi yǒu yī jiàn fù yōng fēng yǎ de bǎi shè.) — phòng đọc sách của anh ấy bày biện rất đơn giản, ngoài những văn phòng phẩm cần thiết ra không có bất kỳ món đồ xa hoa nào."
+    },
+    {
+      "title": "方案",
+      "reading": "fāng àn",
+      "subtitle": "kế hoạch; chương trình (hành động, v.v.); đề xuất",
+      "detail": "Hán-Việt: PHƯƠNG ÁN • Cấp độ: HSK5 • Ví dụ: 对各种方案进行优选，确定出最佳方案。 (Duì gè zhǒng fāng àn jìn xíng yōu xuǎn, què dìng chū zuì jiā fāng àn.) — đối với các phương án tiến hành lựa chọn phương án, xác định phương án nào tối ưu nhất."
+    },
+    {
+      "title": "晋升",
+      "reading": "jìn shēng",
+      "subtitle": "thăng chức lên vị trí cao hơn",
+      "detail": "Hán-Việt: TẤN THĂNG • Cấp độ: HSK6 • Ví dụ: 得知您晋升为忠信贸易公司总经理，十分欣喜。 (Dé zhī nín jìn shēng wèi zhōng xìn mào yì gōng sī zǒng jīng lǐ, shí fēn xīn xǐ.) — Với sự vui mừng khi được biết Ngài được thăng chức Tổng giám đốc Công ty thương mại Trung Tín."
+    },
+    {
+      "title": "书记",
+      "reading": "shū ji",
+      "subtitle": "thư ký (quan chức đứng đầu của một chi nhánh đảng xã hội chủ nghĩa hoặc cộng sản); nhân viên văn thư…",
+      "detail": "Hán-Việt: THƯ KÍ • Cấp độ: HSK6 • Ví dụ: 听了党委书记的报告，心里更敞亮了。 (Tīng le dǎng wěi shū jì de bào gào, xīn lǐ gèng chǎng liàng le.) — nghe xong báo cáo của bí thư đảng uỷ trong lòng càng thoải mái hơn."
+    },
+    {
+      "title": "会议",
+      "reading": "huì yì",
+      "subtitle": "cuộc họp; hội nghị",
+      "detail": "Hán-Việt: HỘI NGHỊ • Cấp độ: HSK3 • Ví dụ: 这刚刚在d.c的一个保健会议上提出。 (Zhè gāng gāng zài d. c de yí gè bǎo jiàn huì yì shàng tí chū.) — Và nó được trình bày tại một hội nghị chăm sóc y tế ở D. C."
+    },
+    {
+      "title": "服务员",
+      "reading": "fú wù yuán",
+      "subtitle": "bồi bàn; nhân viên phục vụ; nhân viên chăm sóc khách hàng",
+      "detail": "Hán-Việt: PHỤC VỤ VIÊN • Cấp độ: HSK2 • Ví dụ: 服务员：好的，我已经帮您预订好了房间。 (Fú wù yuán: hǎo de, wǒ yǐ jīng bāng nín yù dìng hǎo le fáng jiān.) — Nhân viên phục vụ: Vậy được, tôi đã giúp chị đặt phòng xong rồi."
+    },
+    {
+      "title": "东道主",
+      "reading": "dōng dào zhǔ",
+      "subtitle": "chủ nhà; chủ trì chính thức (ví dụ: địa điểm tổ chức trò chơi hoặc hội nghị)",
+      "detail": "Hán-Việt: ĐÔNG ĐẠO CHỦ • Cấp độ: HSK6 • Ví dụ: 堂妹：那当然了，我可是“东道主”啊。 (Táng mèi: nà dāng rán le, wǒ kě shì“ dōng dào zhǔ” a.) — Em họ: Đó là đương nhiên rồi, em chính là “chủ nhà ” mà."
+    },
+    {
+      "title": "栽培",
+      "reading": "zāi péi",
+      "subtitle": "trồng; trồng trọt; đào tạo",
+      "detail": "Hán-Việt: TÀI BỒI • Cấp độ: HSK6 • Ví dụ: Sago灵芝栽培全程受到严格的监督。 (Sago líng zhī zāi péi quán chéng shòu dào yán gé de jiān dū.) — Các công đoạn trồng nấm linh chi đều được kiểm soát chặt chẽ."
+    },
+    {
+      "title": "构思",
+      "reading": "gòu sī",
+      "subtitle": "thiết kế; dựng lên; lên kế hoạch",
+      "detail": "Hán-Việt: CẤU TƯ • Cấp độ: HSK6 • Ví dụ: 因为我起得太晚，我开始构思一项议案。 (Yīn wèi wǒ qǐ dé tài wǎn, wǒ kāi shǐ gòu sī yī xiàng yì àn.) — và vì tôi thức quá khuya, mà không suy nghĩ một cách hệ thống Thế là tôi bắt đầu viết ra một bản kiến nghị"
+    },
+    {
+      "title": "机构",
+      "reading": "jī gòu",
+      "subtitle": "cơ chế; kết cấu; tổ chức",
+      "detail": "Hán-Việt: CƠ CẤU • Cấp độ: HSK6 • Ví dụ: 但当然这些情报机构正在做他们的工作。 (Dàn dāng rán zhè xiē qíng bào jī gòu zhèng zài zuò tā men de gōng zuò.) — Nhưng, dĩ nhiên là các cục tình báo đang thực thi công việc của họ."
+    },
+    {
+      "title": "机关",
+      "reading": "jī guān",
+      "subtitle": "cơ chế; bánh răng; vận hành bằng máy; văn phòng; cơ quan; ban ngành; tổ chức; thiết lập; cơ sở",
+      "detail": "Hán-Việt: CƠ QUAN • Cấp độ: HSK6 • Ví dụ: 全国人民代表大会是最高国家权力机关。 (Quán guó rén mín dài biǎo dà huì shì zuì gāo guó jiā quán lì jī guān.) — đại hội đại biểu nhân dân toàn quốc là cơ quan quyền lực cao nhất của nhà nước."
+    },
+    {
+      "title": "欣赏",
+      "reading": "xīn shǎng",
+      "subtitle": "thưởng thức; tận hưởng; ngưỡng mộ",
+      "detail": "Hán-Việt: HÂN THƯỞNG • Cấp độ: HSK5 • Ví dụ: 晚上，住客可以欣赏越南民间音乐舞蹈。 (Wǎn shàng, zhù kè kě yǐ xīn shǎng yuè nán mín jiān yīn yuè wǔ dǎo.) — Buổi tối, khách nghỉ tại Rex còn được thưởng thức những khúc dân ca và điệu múa cổ truyền"
+    },
+    {
+      "title": "气候",
+      "reading": "qì hòu",
+      "subtitle": "(khí tượng) khí hậu; (bóng) bầu không khí; điều kiện thịnh hành (trong các vấn đề nhân sự)",
+      "detail": "Hán-Việt: KHÍ HẬU • Cấp độ: HSK4 • Ví dụ: 四季如春的昆明，气候温和，风景宜人。 (Sì jì rú chūn de kūn míng, qì hòu wēn hé, fēng jǐng yí rén.) — Côn Minh bốn mùa đều như mùa xuân, thời tiết ôn hoà, cảnh đẹp mê hồn."
+    },
+    {
+      "title": "治",
+      "reading": "zhì",
+      "subtitle": "quản lý; cai trị; kiểm soát",
+      "detail": "Hán-Việt: TRỊ • Cấp độ: HSK4 • Ví dụ: 因此，我们关注的是预防，而不是治疗。 (Yīn cǐ, wǒ men guān zhù de shì yù fáng, ér bú shì zhì liáo.) — Vì vậy, trước hết chúng ta cần tập trung vào phòng bệnh hơn là chữa bệnh."
+    },
+    {
+      "title": "治理",
+      "reading": "zhì lǐ",
+      "subtitle": "quản trị; quản lý; kiểm soát",
+      "detail": "Hán-Việt: TRỊ LÝ • Cấp độ: HSK6 • Ví dụ: 使银行治理发生根本变化、活动高效安全。 (Shǐ yín háng zhì lǐ fà shēng gēn běn biàn huà, huó dòng gāo xiào ān quán.) — tạo chuyển biến căn bản về quản trị ngân hàng, hiệu quả và an toàn hoạt động."
+    },
+    {
+      "title": "派遣",
+      "reading": "pài qiǎn",
+      "subtitle": "cử đi (làm nhiệm vụ); điều động",
+      "detail": "Hán-Việt: PHÁI KHIỂN • Cấp độ: HSK6 • Ví dụ: 公司也派遣人在田头指导农民施肥方法。 (Gōng sī yě pài qiǎn rén zài tián tóu zhǐ dǎo nóng mín shī féi fāng fǎ.) — Công ty cũng cử người đến hướng dẫn cho nông dân trên đồng."
+    },
+    {
+      "title": "清洁工",
+      "reading": "qīng jié gōng",
+      "subtitle": "nhân viên vệ sinh; lao công; người thu gom rác",
+      "detail": "Hán-Việt: THANH KHIẾT CÔNG • Cấp độ: HSK6 • Ví dụ: 啊哈，所以你就建议我把所有的清洁工都换成机器人？ (A hā, suǒ yǐ nǐ jiù jiàn yì wǒ bǎ suǒ yǒu de qīng jié gōng dōu huàn chéng jī qì rén?) — Vậy anh đề nghị nên thay thế tất cả nhân viên gác cổng bằng Robot."
+    },
+    {
+      "title": "为难",
+      "reading": "wéi nán",
+      "subtitle": "cảm thấy lúng túng hoặc khó xử; làm khó (cho ai đó); thấy khó khăn (để làm hoặc quản lý)",
+      "detail": "Hán-Việt: VI NAN • Cấp độ: HSK6 • Ví dụ: 听他的口气，好象对这件事感到为难。 (Tīng tā de kǒu qì, hǎo xiàng duì zhè jiàn shì gǎn dào wéi nán.) — nghe giọng điệu của anh ấy dường như đối với chuyện này cảm thấy khó đối phó."
+    },
+    {
+      "title": "物业",
+      "reading": "wù yè",
+      "subtitle": "tài sản; bất động sản; viết tắt của 物业管理 (wù yè guǎn lǐ), quản lý bất động sản",
+      "detail": "Hán-Việt: VẬT NGHIỆP • Cấp độ: HSK5 • Ví dụ: 还有，你出门总是忘带家里的钥匙，我交了一把钥匙在物业，下次再忘了就去那里取。 (Hái yǒu, nǐ chū mén zǒng shì wàng dài jiā lǐ de yào shi, wǒ jiāo le yī bǎ yào shi zài wù yè, xià cì zài wàng le jiù qù nà lǐ qǔ.) — Còn nữa, anh ra khỏi nhà thường quên mang chìa khóa, em đã đưa chìa khóa cho ban quản lý tài sản, lần sau có quên thì đến đó mà lấy."
+    },
+    {
+      "title": "奖",
+      "reading": "jiǎng",
+      "subtitle": "giải thưởng; phần thưởng; khích lệ",
+      "detail": "Hán-Việt: TƯỞNG • Cấp độ: HSK4 • Ví dụ: 宜山水泥品牌连续多年荣获“金龙”奖。 (Yí shān shuǐ ní pǐn pái lián xù duō nián róng huò“ jīn lóng” jiǎng.) — \"Xi măng Nghi Sơn nhiều năm liền được trao giải thưởng \"\"Rồng Vàng\"\"\""
+    },
+    {
+      "title": "奖励",
+      "reading": "jiǎng lì",
+      "subtitle": "thưởng; phần thưởng (như khích lệ)",
+      "detail": "Hán-Việt: TƯỞNG LỆ • Cấp độ: HSK6 • Ví dụ: 这样你就可以创造奖励大脑状态的应用程序。 (Zhè yàng nǐ jiù kě yǐ chuàng zào jiǎng lì dà nǎo zhuàng tài de yìng yòng chéng xù.) — Do đó bạn có thể tạo ra một ứng dụng có thể bù đắp lại sự tập trung của não."
+    },
+    {
+      "title": "奖赏",
+      "reading": "jiǎng shǎng",
+      "subtitle": "phần thưởng; giải thưởng; tặng thưởng",
+      "detail": "Hán-Việt: TƯỞNG THƯỞNG • Cấp độ: HSK6 • Ví dụ: 大脑正在决定与奖赏相关的质地是什么。 (Dà nǎo zhèng zài jué dìng yǔ jiǎng shǎng xiāng guān de zhì dì shì shén me.) — và bộ não quyết định kết cấu nào liên quan đến phần thưởng."
+    },
+    {
+      "title": "奖金",
+      "reading": "jiǎng jīn",
+      "subtitle": "tiền thưởng; tiền giải thưởng; tiền thưởng thêm",
+      "detail": "Hán-Việt: TƯỞNG KIM • Cấp độ: HSK4 • Ví dụ: 这笔奖金全部用来赞助农村教育事业。 (Zhè bǐ jiǎng jīn quán bù yòng lái zàn zhù nóng cūn jiào yù shì yè.) — toàn bộ tiền thưởng này được dùng để tài trợ cho sự nghiệp giáo dục ở nông thôn."
+    },
+    {
+      "title": "获奖",
+      "reading": "huò jiǎng",
+      "subtitle": "giành được giải thưởng",
+      "detail": "Hán-Việt: HOẠCH TƯỞNG • Cấp độ: HSK4 • Ví dụ: 获奖运动员站在领奖台上，个个容光焕发。 (Huò jiǎng yùn dòng yuán zhàn zài lǐng jiǎng tái shàng, gè gè róng guāng huàn fā.) — vận động viên đứng trên bục nhận thưởng, nét mặt ai cũng rạng ngời."
+    },
+    {
+      "title": "率领",
+      "reading": "shuài lǐng",
+      "subtitle": "dẫn dắt; chỉ huy; lãnh đạo",
+      "detail": "Hán-Việt: SUẤT LĨNH • Cấp độ: HSK6 • Ví dụ: 越南代表团由外交部副部长裴青山率领与会。 (Yuè nán dài biǎo tuán yóu wài jiāo bù fù bù zhǎng péi qīng shān shuài lǐng yù huì.) — Đoàn Việt Nam do Thứ trưởng Thường trực Bộ Ngoại giao Bùi Thanh Sơn dẫn đầu tham dự sự kiện này."
+    },
+    {
+      "title": "理财",
+      "reading": "lǐ cái",
+      "subtitle": "quản lý tài sản; quản lý tài chính; quản lý tiền bạc",
+      "detail": "Hán-Việt: LÝ TÀI • Cấp độ: HSK6 • Ví dụ: 怎么样理财才是最划算的？ (Zěn me yàng lǐ cái cái shì zuì huá suàn de?) — Quản lý tài vụ như thế nào mới là có lợi nhất?"
+    },
+    {
+      "title": "申报",
+      "reading": "shēn bào",
+      "subtitle": "báo cáo (với cơ quan chức năng); khai báo (với hải quan)",
+      "detail": "Hán-Việt: THÂN BÁO • Cấp độ: HSK6 • Ví dụ: 审批后，申请单位才能编制和申报检修计划。 (Shěn pī hòu, shēn qǐng dān wèi cái néng biān zhì hé shēn bào jiǎn xiū jì huà.) — Sau khi được phê duyện, đơn vị xin phép mới có thể lập và xin phép kế hoạch kiểm tu."
+    },
+    {
+      "title": "白酒",
+      "reading": "bái jiǔ",
+      "subtitle": "baijiu, một loại rượu thường được chưng cất từ cao lương…",
+      "detail": "Hán-Việt: BẠCH TỬU • Cấp độ: HSK5 • Ví dụ: 因此，喜欢喝白酒的主要是年龄较大的人。 (Yīn cǐ, xǐ huān hē bái jiǔ de zhǔ yào shì nián líng jiào dà de rén.) — Vì thế, người yêu thích loại rượu này chủ yếu là người có độ tuổi cao."
+    },
+    {
+      "title": "白领",
+      "reading": "bái lǐng",
+      "subtitle": "lao động trí óc; nhân viên văn phòng",
+      "detail": "Hán-Việt: BẠCH LĨNH • Cấp độ: HSK6 • Ví dụ: 裸婚族中，有不少是高学历、高收入的都市白领。 (Luǒ hūn zú zhōng, yǒu bù shǎo shì gāo xué lì, gāo shōu rù de dū shì bái lǐng.) — Trong kiểu Lõa Hôn, có không ít giới trí thức có trình độ học vấn cao, thu nhập cao."
+    },
+    {
+      "title": "督促",
+      "reading": "dū cù",
+      "subtitle": "giám sát và thúc đẩy hoàn thành nhiệm vụ; thúc giục",
+      "detail": "Hán-Việt: ĐỐC XÚC • Cấp độ: HSK6 • Ví dụ: 已经布置了的工作，应当认真督促检查。 (Yǐ jīng bù zhì le de gōng zuò, yīng dāng rèn zhēn dū cù jiǎn chá.) — đã bố trí công việc rồi, nhưng phải tích cực đốc thúc giám sát."
+    },
+    {
+      "title": "社",
+      "reading": "shè",
+      "subtitle": "(dạng kết hợp) xã hội; tổ chức; cơ quan; (cổ) thần đất đai",
+      "detail": "Hán-Việt: XÃ • Cấp độ: HSK5 • Ví dụ: 搞社会调查，不能浮光掠影，走马观花。 (Gǎo shè huì diào chá, bù néng fú guāng lüè yǐng, zǒu mǎ guān huā.) — Điều tra xã hội không thể sơ sài, cưỡi ngựa xem hoa."
+    },
+    {
+      "title": "福利",
+      "reading": "fú lì",
+      "subtitle": "lợi ích vật chất; lợi ích bằng hiện vật; phúc lợi (xã hội)",
+      "detail": "Hán-Việt: PHÚC LỢI • Cấp độ: HSK6 • Ví dụ: 50年前，压力是为了社会保障和福利的权利。 (50 nián qián, yā lì shì wèi le shè huì bǎo zhàng hé fú lì de quán lì.) — 50 năm trước, sức ép đặt lên an ninh và phúc lợi xã hội."
+    },
+    {
+      "title": "称赞",
+      "reading": "chēng zàn",
+      "subtitle": "khen ngợi; tán dương; tán thưởng",
+      "detail": "Hán-Việt: XƯNG TÁN • Cấp độ: HSK5 • Ví dụ: 还有很多人称赞詹妮弗的身材非常好。 (Hái yǒu hěn duō rén chēng zàn zhān nī fú de shēn cái fēi cháng hǎo.) — Còn có rất nhiều người khen ngợi vóc dáng của Jennifer quá đẹp."
+    },
+    {
+      "title": "笔记本",
+      "reading": "bǐ jì běn",
+      "subtitle": "sổ tay (văn phòng phẩm); máy tính xách tay",
+      "detail": "Hán-Việt: BÚT KÍ BẢN • Cấp độ: HSK4 • Ví dụ: 这是一个教育项目，不是笔记本电脑项目。 (Zhè shì yí gè jiào yù xiàng mù, bú shì bǐ jì běn diàn nǎo xiàng mù.) — Đây là dự án giáo dục, không phải là dự án laptop."
+    },
+    {
+      "title": "策划",
+      "reading": "cè huà",
+      "subtitle": "lập kế hoạch; âm mưu; dàn dựng",
+      "detail": "Hán-Việt: SÁCH HOẠCH • Cấp độ: HSK6 • Ví dụ: 看来这是一次经过仔细策划的袭击行动。 (Kàn lái zhè shì yī cì jīng guò zǐ xì cè huà de xí jī xíng dòng.) — Có vẻ vụ tấn công đã được lên kế hoạch cẩn thận."
+    },
+    {
+      "title": "管",
+      "reading": "guǎn",
+      "subtitle": "chăm sóc; kiểm soát; quản lý",
+      "detail": "Hán-Việt: QUẢN • Cấp độ: HSK3 • Ví dụ: c)公司组管理及调度业务之综合报告。 (C) gōng sī zǔ guǎn理 jí diào度 yè wù zhī zōng hé bào gào.) — c) Báo cáo tổng hợp công tác quản lý, điều hành của nhóm công ty."
+    },
+    {
+      "title": "管理",
+      "reading": "guǎn lǐ",
+      "subtitle": "giám sát; quản lý; quản trị",
+      "detail": "Hán-Việt: QUẢN LÝ • Cấp độ: HSK4 • Ví dụ: 无法从色彩管理文本文件中装入设置 。 (Wú fǎ cóng sè cǎi guǎn lǐ wén běn wén jiàn zhōng zhuāng rù shè zhì.) — Không thể nạp thiết lập từ tập tin văn bản Thiết lập Quản lý Màu."
+    },
+    {
+      "title": "管辖",
+      "reading": "guǎn xiá",
+      "subtitle": "quản lý; có thẩm quyền (đối với)",
+      "detail": "Hán-Việt: QUẢN HẠT • Cấp độ: HSK6 • Ví dụ: 今天我的管辖区到这里了，拣起我的帽子。 (Jīn tiān wǒ de guǎn xiá qū dào zhè lǐ le, jiǎn qǐ wǒ de mào zi.) — Hôm nay lãnh địa của tôi kết thúc tại đây. Lượm nón cho tôi."
+    },
+    {
+      "title": "精打细算",
+      "reading": "jīng dǎ xì suàn",
+      "subtitle": "lên kế hoạch tỉ mỉ và tính toán cẩn thận (thành ngữ)",
+      "detail": "Hán-Việt: TINH ĐẢ TẾ TOÁN • Cấp độ: HSK6 • Ví dụ: 过日子要是精打细算，就拉不了亏空。 (Guò rì zi yào shì jīng dǎ xì suàn, jiù lā bù liǎo kuī kōng.) — sinh hoạt hàng ngày nếu như tính toán kỹ càng, sẽ không đến nỗi thiếu hụt phải vay nợ."
+    },
+    {
+      "title": "粮食",
+      "reading": "liáng shi",
+      "subtitle": "lương thực; ngũ cốc",
+      "detail": "Hán-Việt: LƯƠNG THỰC • Cấp độ: HSK5 • Ví dụ: 与此同时，粮食生产已成为工业。工业。 (Yǔ cǐ tóng shí, liáng shí shēng chǎn yǐ chéng wéi gōng yè. gōng yè.) — Trong lúc đó, sản xuất lương thực trở thành một ngành công nghiệp. Công nghiệp."
+    },
+    {
+      "title": "纪要",
+      "reading": "jì yào",
+      "subtitle": "biên bản; tóm tắt bằng văn bản của cuộc họp",
+      "detail": "Hán-Việt: KỈ YẾU • Cấp độ: HSK6"
+    },
+    {
+      "title": "红包",
+      "reading": "hóng bāo",
+      "subtitle": "tiền mừng tuổi; bưu kiện thưởng; lại quả",
+      "detail": "Hán-Việt: HỒNG BAO • Cấp độ: HSK6 • Ví dụ: 奶奶：来来来，这是压岁钱，一人一个大红包！ (Nǎi nǎi: lái lái lái, zhè shì yā suì qián, yī rén yí gè dà hóng bāo!) — Bà nội: Nào nào, đây là tiền mừng tuổi, mỗi người một bao đỏ lớn nào!"
+    },
+    {
+      "title": "组",
+      "reading": "zǔ",
+      "subtitle": "hình thành; tổ chức; nhóm",
+      "detail": "Hán-Việt: TỔ • Cấp độ: HSK6"
+    },
+    {
+      "title": "组织",
+      "reading": "zǔ zhī",
+      "subtitle": "tổ chức; sự tổ chức; (sinh học) mô",
+      "detail": "Hán-Việt: TỔ CHỨC • Cấp độ: HSK4 • Ví dụ: 现在这个组织正在进行广泛的临床试验。 (Xiàn zài zhè ge zǔ zhī zhèng zài jìn xíng guǎng fàn de lín chuáng shì yàn.) — Và còn có 1 chương trình thử nghiệm mô cho bệnh nhân lớn hơn đang được quyết định."
+    },
+    {
+      "title": "统筹兼顾",
+      "reading": "tǒng chóu jiān gù",
+      "subtitle": "kế hoạch tổng thể, tính đến tất cả các yếu tố",
+      "detail": "Hán-Việt: THỐNG TRÙ KIÊM CỐ • Cấp độ: HSK6"
+    },
+    {
+      "title": "经理",
+      "reading": "jīng lǐ",
+      "subtitle": "quản lý; giám đốc",
+      "detail": "Hán-Việt: KINH LÝ • Cấp độ: HSK3 • Ví dụ: 经理们都是这么做的。是用来打扰别人的。 (Jīng lǐ men dōu shì zhè me zuò de. shì yòng lái dǎ rǎo bié rén de.) — Đây là những việc mà các sếp hay làm, làm phiền người khác."
+    },
+    {
+      "title": "纲领",
+      "reading": "gāng lǐng",
+      "subtitle": "chương trình (tức là kế hoạch hành động); nguyên tắc chỉ đạo",
+      "detail": "Hán-Việt: CƯƠNG LĨNH • Cấp độ: HSK6 • Ví dụ: 我们的纲领是优先赶走美帝国主义，使美军不能干涉我们的战争。 (Wǒ men de gāng lǐng shì yōu xiān gǎn zǒu měi dì guó zhǔ yì, shǐ měi jūn bù néng gān shè wǒ men de zhàn zhēng.) — \"Cương lĩnh của chúng ta là trước hết đánh cho Mỹ cút. Lúc ấy dùng chữ \"\"Cút\"\" là rất đúng, để Mỹ không can thiệp được vào cuộc chiến tranh này nữa.\""
+    },
+    {
+      "title": "编",
+      "reading": "biān",
+      "subtitle": "dệt; bện; tổ chức",
+      "detail": "Hán-Việt: BIÊN • Cấp độ: HSK4 • Ví dụ: 轿夫这部电影是由同名小说改编摄制的。 (Jiào fū zhè bù diàn yǐng shì yóu tóng míng xiǎo shuō gǎi biān shè zhì de.) — người khiêng kiệu bộ phim này được dàn dựng từ cuốn tiểu thuyết cùng tên."
+    },
+    {
+      "title": "总监",
+      "reading": "zǒng jiān",
+      "subtitle": "người đứng đầu; giám đốc (của một đơn vị tổ chức); ủy viên cảnh sát",
+      "detail": "Hán-Việt: TỔNG GIÁM • Cấp độ: HSK6 • Ví dụ: 你不想当警察总监了？ (Nǐ bù xiǎng dāng jǐng chá zǒng jiān le?) — Ông không muốn là Bộ trưởng Bộ cảnh sát nữa sao?"
+    },
+    {
+      "title": "总经理",
+      "reading": "zǒng jīng lǐ",
+      "subtitle": "tổng giám đốc; CEO",
+      "detail": "Hán-Việt: TỔNG KINH LÝ • Cấp độ: HSK6 • Ví dụ: 我回去以后，一定向总经理转达贵方的盛情。 (Wǒ huí qù yǐ hòu, yí dìng xiàng zǒng jīng lǐ zhuǎn dá guì fāng de shèng qíng.) — Sau khi về nước, nhất định tôi sẽ chuyển lại với tổng giám đốc về tấm thịnh tình của quí công ty."
+    },
+    {
+      "title": "总裁",
+      "reading": "zǒng cái",
+      "subtitle": "chủ tịch; tổng giám đốc (của một công ty, v.v.)",
+      "detail": "Hán-Việt: TỔNG TÀI • Cấp độ: HSK5 • Ví dụ: 我们的副总裁亲吻董事会。显然非常兴奋。 (Wǒ men de fù zǒng cái qīn wěn dǒng shì huì. xiǎn rán fēi cháng xīng fèn.) — Phó giám đốc điều hành của chúng tôi đang hôn nó. Rõ ràng anh ấy rất vui."
+    },
+    {
+      "title": "义务",
+      "reading": "yì wù",
+      "subtitle": "nhiệm vụ; nghĩa vụ (LT:项 (xiàng)); tình nguyện (công việc, v.v.)",
+      "detail": "Hán-Việt: NGHĨA VỤ • Cấp độ: HSK5 • Ví dụ: 守法是每一个公民应尽的最基本的义务。 (Shǒu fǎ shì měi yí gè gōng mín yīng jǐn de zuì jī běn de yì wù.) — tuân thủ pháp luật là nghĩa vụ cơ bản nhất của mỗi công dân."
+    },
+    {
+      "title": "联欢",
+      "reading": "lián huān",
+      "subtitle": "có buổi họp mặt; tổ chức liên hoan; bữa tiệc",
+      "detail": "Hán-Việt: LIÊN HOAN • Cấp độ: HSK6 • Ví dụ: 他唱歌真不错，每次联欢总要露一手。 (Tā chàng gē zhēn bù cuò, měi cì lián huān zǒng yào lòu yī shǒu.) — anh ấy hát rất hay, mỗi lần liên hoan đều thể hiện năng khiếu riêng của mình."
+    },
+    {
+      "title": "职位",
+      "reading": "zhí wèi",
+      "subtitle": "vị trí; chức vụ; công việc",
+      "detail": "Hán-Việt: CHỨC VỊ • Cấp độ: HSK6 • Ví dụ: 首长是较高的职位，应该与省级职位轮岗。 (Shǒu zhǎng shì jiào gāo de zhí wèi, yīng gāi yǔ shěng jí zhí wèi lún gǎng.) — Cấp trưởng ở cương vị cao rồi thì cấp trưởng cấp tỉnh."
+    },
+    {
+      "title": "职务",
+      "reading": "zhí wù",
+      "subtitle": "chức vụ; vị trí; công việc",
+      "detail": "Hán-Việt: CHỨC VỤ • Cấp độ: HSK6 • Ví dụ: 2.监事会成员不可担任公司各项职务。 (2. jiān shì huì chéng yuán不 kě dān rèn gōng sī gè xiàng zhí wù.) — 2. Thành viên Ban kiểm soát không được giữ các chức vụ quản lý công ty."
+    },
+    {
+      "title": "职工",
+      "reading": "zhí gōng",
+      "subtitle": "nhân viên; cán bộ nhân viên; công nhân",
+      "detail": "Hán-Việt: CHỨC CÔNG • Cấp độ: HSK3 • Ví dụ: 这是一个全职工作，但它是如何工作的。 (Zhè shì yí gè quán zhí gōng zuò, dàn tā shì rú hé gōng zuò de.) — Đó là một công việc toàn thời gian nhưng đó là cách nó hoạt động."
+    },
+    {
+      "title": "职责",
+      "reading": "zhí zé",
+      "subtitle": "nhiệm vụ; trách nhiệm; nghĩa vụ",
+      "detail": "Hán-Việt: CHỨC TRÁCH • Cấp độ: HSK6 • Ví dụ: 作为一名法官，我的职责就是守护公平秩序。 (Zuò wéi yī míng fǎ guān, wǒ de zhí zé jiù shì shǒu hù gōng píng zhì xù.) — Là một thẩm phán, trách nhiệm của tôi là giữ gìn trật tự công bằng."
+    },
+    {
+      "title": "举行",
+      "reading": "jǔ xíng",
+      "subtitle": "tổ chức (cuộc họp, buổi lễ, v.v.)",
+      "detail": "Hán-Việt: CỬ HÀNH • Cấp độ: HSK3 • Ví dụ: 这只是为了庆祝我的生日而举行的晚会。 (Zhè zhǐ shì wèi le qìng zhù wǒ de shēng rì ér jǔ xíng de wǎn huì.) — Đây là buổi tiệc tổ chức để chúc mừng sinh nhật tôi."
+    },
+    {
+      "title": "举办",
+      "reading": "jǔ bàn",
+      "subtitle": "tổ chức; tiến hành",
+      "detail": "Hán-Việt: CỬ BIỆN • Cấp độ: HSK4 • Ví dụ: 我们举办了有史以来最大的非法艺术展。 (Wǒ men jǔ bàn le yǒu shǐ yǐ lái zuì dà de fēi fǎ yì shù zhǎn.) — Chúng tôi bắt đầu triển lãm tranh bất hợp pháp lớn nhất từ trước tới nay."
+    },
+    {
+      "title": "良心",
+      "reading": "liáng xīn",
+      "subtitle": "lương tâm",
+      "detail": "Hán-Việt: LƯƠNG TÂM • Cấp độ: HSK6 • Ví dụ: 我们可是兄弟，你就没一点良心吗？ (Wǒ men kě shì xiōng dì, nǐ jiù méi yì diǎn liáng xīn ma?) — Tại vì mình là anh em! Lương tâm anh đâu rồi?"
+    },
+    {
+      "title": "艰巨",
+      "reading": "jiān jù",
+      "subtitle": "khó khăn gian khổ; (nhiệm vụ) kinh khủng; rất khó khăn",
+      "detail": "Hán-Việt: GIAN CỰ • Cấp độ: HSK5 • Ví dụ: 教育工作是一种艰巨复杂的脑力劳动。 (Jiào yù gōng zuò shì yī zhǒng jiān jù fù zá de nǎo lì láo dòng.) — công tác giáo dục là hoạt động trí óc cực kỳ phức tạp."
+    },
+    {
+      "title": "花瓶",
+      "reading": "huā píng",
+      "subtitle": "bình hoa; (bóng) nhân viên nữ chỉ có ngoại hình mà không có năng lực",
+      "detail": "Hán-Việt: HOA BÌNH • Cấp độ: HSK6 • Ví dụ: 其实不过是政治花瓶而已。 (Qí shí bù guò shì zhèng zhì huā píng ér yǐ.) — Tuy nhiên, không hẳn là một sự kiện chính trị."
+    },
+    {
+      "title": "落成",
+      "reading": "luò chéng",
+      "subtitle": "hoàn thành một dự án xây dựng",
+      "detail": "Hán-Việt: LẠC THÀNH • Cấp độ: HSK6 • Ví dụ: 大桥已经落成，日内即可正式通车。 (Dà qiáo yǐ jīng luò chéng, rì nèi jí kě zhèng shì tōng chē.) — cầu đã làm xong, trong vài ngày nữa thì có thể chính thức thông xe."
+    },
+    {
+      "title": "着手",
+      "reading": "zhuó shǒu",
+      "subtitle": "bắt tay vào làm; bắt đầu một nhiệm vụ; bắt đầu",
+      "detail": "Hán-Việt: TRỨ THỦ • Cấp độ: HSK6 • Ví dụ: 站台上的人群向渐渐远去的火车招着手。 (Zhàn tái shàng de rén qún xiàng jiàn jiàn yuǎn qù de huǒ chē zhāo zhuó shǒu.) — đám người đứng trên sân ga vẫy tay theo đoàn tàu chạy xa dần."
+    },
+    {
+      "title": "薪水",
+      "reading": "xīn shuǐ",
+      "subtitle": "lương; tiền công",
+      "detail": "Hán-Việt: TÂN THỦY • Cấp độ: HSK6 • Ví dụ: 他在找一份薪水更高的工作。 (Tā zài zhǎo yī fèn xīn shuǐ gèng gāo de gōng zuò.) — Anh ấy đang tìm một công việc lương cao."
+    },
+    {
+      "title": "表彰",
+      "reading": "biǎo zhāng",
+      "subtitle": "tuyên dương; khen ngợi; ghi nhận (trong báo cáo)",
+      "detail": "Hán-Việt: BIỂU CHƯƠNG • Cấp độ: HSK6 • Ví dụ: 做土地规划时，我们在乡广播站播出，然后公布好人好事，及时表彰”。 (Zuò tǔ dì guī huà shí, wǒ men zài xiāng guǎng bō zhàn bō chū, rán hòu gōng bù hǎo rén hǎo shì, jí shí biǎo zhāng”.) — Khi mà giải phóng mặt bằng rộng thì chúng tôi phát trên đài phát thanh, rồi công bốnhững gương người tốt việc tốt và sau đó tuyên dương khen thưởng kịp thời”."
+    },
+    {
+      "title": "裁员",
+      "reading": "cái yuán",
+      "subtitle": "cắt giảm nhân sự; sa thải nhân viên",
+      "detail": "Hán-Việt: TÀI VIÊN • Cấp độ: HSK6 • Ví dụ: A：你听说了吗？咱们公司最近要裁员了。 (A: nǐ tīng shuō le ma? zán men gōng sī zuì jìn yào cái yuán le.) — A: Anh đã nghe chưa? Công ty chúng ta gần đây muốn giảm biên chế đó."
+    },
+    {
+      "title": "西医",
+      "reading": "xī yī",
+      "subtitle": "y học phương Tây; bác sĩ được đào tạo theo y học phương Tây",
+      "detail": "Hán-Việt: TÂY Y • Cấp độ: HSK2"
+    },
+    {
+      "title": "规划",
+      "reading": "guī huà",
+      "subtitle": "lập kế hoạch; vạch ra chương trình; kế hoạch; chương trình",
+      "detail": "Hán-Việt: QUY HOẠCH • Cấp độ: HSK6 • Ví dụ: 因此，规划是重要的，所以也是灵活的。 (Yīn cǐ, guī huà shì zhòng yào de, suǒ yǐ yě shì líng huó de.) — Và quá trình lập kế hoạch quan trọng thế nào thì sự linh động cũng vậy"
+    },
+    {
+      "title": "计划",
+      "reading": "jì huà",
+      "subtitle": "kế hoạch; dự án; chương trình",
+      "detail": "Hán-Việt: KẾ HOẠCH • Cấp độ: HSK4 • Ví dụ: 我们计划向澳大利亚出口微生物有机肥。 (Wǒ men jì huà xiàng ào dà lì yà chū kǒu wēi shēng wù yǒu jī féi.) — Chúng tôi còn có dự án xuất khẩu phân bón hữu cơ vi sinh sang cả Úc"
+    },
+    {
+      "title": "训练",
+      "reading": "xùn liàn",
+      "subtitle": "huấn luyện; diễn tập; đào tạo",
+      "detail": "Hán-Việt: HUẤN LUYỆN • Cấp độ: HSK5 • Ví dụ: 为了下一场比赛，队员们正在进行训练。 (Wèi le xià yī cháng bǐ sài, duì yuán men zhèng zài jìn xíng xùn liàn.) — Vì cuộc thi đấu tiếp theo, các đội viên đang tiến hành huấn luyện."
+    },
+    {
+      "title": "访问",
+      "reading": "fǎng wèn",
+      "subtitle": "thăm; ghé thăm; phỏng vấn",
+      "detail": "Hán-Việt: PHỎNG VẤN • Cấp độ: HSK4 • Ví dụ: 除北京外，阮晋勇总理还赴海南省访问。 (Chú běi jīng wài, ruǎn jìn yǒng zǒng lǐ hái fù hǎi nán shěng fǎng wèn.) — Ngoài Bắc Kinh, Thủ tướng Nguyễn Tấn Dũng đã thăm tỉnh Hải Nam."
+    },
+    {
+      "title": "设计",
+      "reading": "shè jì",
+      "subtitle": "thiết kế; lập kế hoạch; thiết kế; kế hoạch",
+      "detail": "Hán-Việt: THIẾT KẾ • Cấp độ: HSK5 • Ví dụ: 我的设计目标不是当它和时完成的时候。 (Wǒ de shè jì mù biāo bú shì dāng tā hé shí wán chéng de shí hòu.) — Mục tiêu thiết kế của tôi không phải là khi toà nhà được hoàn thành."
+    },
+    {
+      "title": "课题",
+      "reading": "kè tí",
+      "subtitle": "nhiệm vụ; vấn đề; vấn đề cần giải quyết",
+      "detail": "Hán-Việt: KHÓA ĐỀ • Cấp độ: HSK6 • Ví dụ: 孙老师对学生们的研究课题很感兴趣。 (Sūn lǎo shī duì xué shēng men de yán jiū kè tí hěn gǎn xìng qù.) — Giáo viên Tôn rất có hứng thú với đề tài nghiên cứu của các em học sinh."
+    },
+    {
+      "title": "调动",
+      "reading": "diào dòng",
+      "subtitle": "điều chuyển; điều động (quân đội, v.v.); di chuyển nhân sự",
+      "detail": "Hán-Việt: ĐIỀU ĐỘNG • Cấp độ: HSK6 • Ví dụ: 确保他们得知我们的调动。 (Què bǎo tā men dé zhī wǒ men de diào dòng.) — Hãy bảo đảm họ hiểu được sự điều động của chúng ta."
+    },
+    {
+      "title": "请假",
+      "reading": "qǐng jià",
+      "subtitle": "xin nghỉ phép",
+      "detail": "Hán-Việt: THỈNH GIÁ • Cấp độ: HSK4 • Ví dụ: 老师：这次我批准你请假，但下不为例。 (Lǎo shī: zhè cì wǒ pī zhǔn nǐ qǐng jià, dàn xià bù wéi lì.) — Giáo viên: Lần này thầy duyệt cho em nghỉ, nhưng sẽ không có lần sau đâu đó."
+    },
+    {
+      "title": "赏",
+      "reading": "shǎng",
+      "subtitle": "ban tặng (phần thưởng); đưa cho (người cấp dưới); truyền lại",
+      "detail": "Hán-Việt: THƯỞNG • Cấp độ: HSK4 • Ví dụ: 晚上，住客可以欣赏越南民间音乐舞蹈。 (Wǎn shàng, zhù kè kě yǐ xīn shǎng yuè nán mín jiān yīn yuè wǔ dǎo.) — Buổi tối, khách nghỉ tại Rex còn được thưởng thức những khúc dân ca và điệu múa cổ truyền"
+    },
+    {
+      "title": "赋予",
+      "reading": "fù yǔ",
+      "subtitle": "giao phó; ủy thác (nhiệm vụ); trao tặng",
+      "detail": "Hán-Việt: PHÚ DỮ • Cấp độ: HSK6 • Ví dụ: 人们会赋予它应有一个天才像你的价值。 (Rén men huì fù yǔ tā yīng yǒu yí gè tiān cái xiàng nǐ de jià zhí.) — Một người đàn ông cho cô biết cô xứng là thiên tài."
+    },
+    {
+      "title": "起草",
+      "reading": "qǐ cǎo",
+      "subtitle": "phác thảo; lên kế hoạch",
+      "detail": "Hán-Việt: KHỞI THẢO • Cấp độ: HSK6 • Ví dụ: 这项由联合国起草的公约旨在改善移民和难民状况。 (Zhè xiàng yóu lián hé guó qǐ cǎo de gōng yuē zhǐ zài gǎi shàn yí mín hé nàn mín zhuàng kuàng.) — một hiệp ước của Liên hợp quốc nhằm cải thiện tình hình người di cư và tị nạn"
+    },
+    {
+      "title": "军人",
+      "reading": "jūn rén",
+      "subtitle": "quân nhân; lính; nhân sự quân đội",
+      "detail": "Hán-Việt: QUÂN NHÂN • Cấp độ: HSK5 • Ví dụ: 军人仪仗队鸣枪19响，一架战机掠过上空。 (Jūn rén yí zhàng duì míng qiāng 19 xiǎng, yī jià zhàn jī lüè guò shàng kōng.) — Đội quân danh dự đã bắn 19 phát đại bác và một máy bay phản lực bay trên bầu trời."
+    },
+    {
+      "title": "办",
+      "reading": "bàn",
+      "subtitle": "làm; quản lý; xử lý",
+      "detail": "Hán-Việt: BIỆN • Cấp độ: HSK2 • Ví dụ: 这就是我们通常如何照亮我们的办公室。 (Zhè jiù shì wǒ men tōng cháng rú hé zhào liàng wǒ men de bàn gōng shì.) — Chúng ta thường thắp sáng văn phòng như thế này."
+    },
+    {
+      "title": "办事处",
+      "reading": "bàn shì chù",
+      "subtitle": "văn phòng; cơ quan",
+      "detail": "Hán-Việt: BIỆN SỰ XỨ • Cấp độ: HSK6 • Ví dụ: 这是我们办事处的地址。有事情请随时联系。 (Zhè shì wǒ men bàn shì chù de dì zhǐ. yǒu shì qíng qǐng suí shí lián xì.) — Đây là địa chỉ văn phòng của chúng tôi. có việc gì ông liên lạc ngay."
+    },
+    {
+      "title": "办公",
+      "reading": "bàn gōng",
+      "subtitle": "xử lý công việc chính thức; làm việc (đặc biệt là trong văn phòng)",
+      "detail": "Hán-Việt: BIỆN CÔNG • Cấp độ: HSK6 • Ví dụ: 这就是我们通常如何照亮我们的办公室。 (Zhè jiù shì wǒ men tōng cháng rú hé zhào liàng wǒ men de bàn gōng shì.) — Chúng ta thường thắp sáng văn phòng như thế này."
+    },
+    {
+      "title": "办公室",
+      "reading": "bàn gōng shì",
+      "subtitle": "văn phòng; cơ sở kinh doanh; cục",
+      "detail": "Hán-Việt: BIỆN CÔNG THẤT • Cấp độ: HSK3 • Ví dụ: 这就是我们通常如何照亮我们的办公室。 (Zhè jiù shì wǒ men tōng cháng rú hé zhào liàng wǒ men de bàn gōng shì.) — Chúng ta thường thắp sáng văn phòng như thế này."
+    },
+    {
+      "title": "送行",
+      "reading": "sòng xíng",
+      "subtitle": "tiễn biệt; tổ chức tiệc chia tay",
+      "detail": "Hán-Việt: TỐNG HÀNH • Cấp độ: HSK6 • Ví dụ: 等到我们去送行，他们已经走了。 (Děng dào wǒ men qù sòng xíng, tā men yǐ jīng zǒu le.) — đến khi chúng tôi đi tiễn thì họ đã đi rồi."
+    },
+    {
+      "title": "遇",
+      "reading": "yù",
+      "subtitle": "(dạng kết hợp) gặp gỡ; tình cờ gặp; gặp không kế hoạch; (dạng kết hợp) đối xử; tiếp đón",
+      "detail": "Hán-Việt: NGỘ • Cấp độ: HSK4 • Ví dụ: 遇到难题别气馁，一定会有解决方案的。 (Yù dào nán tí bié qì něi, yí dìng huì yǒu jiě jué fāng àn de.) — Gặp phải vấn đề khó khăn chớ nản chí, nhất định sẽ có phương án giải quyết."
+    },
+    {
+      "title": "过来",
+      "reading": "guò lái",
+      "subtitle": "đến; quản lý; xử lý",
+      "detail": "Hán-Việt: QUÁ LAI • Cấp độ: HSK2 • Ví dụ: 我几乎没有看到那辆开过来的公共汽车。 (Wǒ jī hū méi yǒu kàn dào nà liàng kāi guò lái de gōng gòng qì chē.) — tôi dường như không nhìn thấy chiếc xe buýt đó chạy tới."
+    },
+    {
+      "title": "遥控",
+      "reading": "yáo kòng",
+      "subtitle": "quản lý hoạt động từ xa; điều khiển từ xa",
+      "detail": "Hán-Việt: DAO KHỐNG • Cấp độ: HSK6 • Ví dụ: 所以立刻告诉我:我需要一个遥控装置。 (Suǒ yǐ lì kè gào sù wǒ: wǒ xū yào yí gè yáo kòng zhuāng zhì.) — Thế nên, ngay lập tức cái sự đó báo rằng: tôi cần một thiết bị điều khiển từ xa."
+    },
+    {
+      "title": "重组",
+      "reading": "chóng zǔ",
+      "subtitle": "tái tổ chức; tái kết hợp; tái cơ cấu",
+      "detail": "Hán-Việt: TRÙNG TỔ • Cấp độ: HSK6 • Ví dụ: 这要求越南经济加快内部结构重组进程。 (Zhè yāo qiú yuè nán jīng jì jiā kuài nèi bù jié gòu chóng zǔ jìn chéng.) — Đòi hỏi nền kinh tế Việt Nam phải đẩy nhanh tái cấu trúc từ bên trong."
+    },
+    {
+      "title": "重点",
+      "reading": "zhòng diǎn",
+      "subtitle": "điểm quan trọng; điểm chính; trọng tâm; dự án quan trọng; tập trung vào; nhấn mạnh vào",
+      "detail": "Hán-Việt: TRỌNG ĐIỂM • Cấp độ: HSK4 • Ví dụ: 为了突出重点，老师用红色标注了内容。 (Wèi le tū chū zhòng diǎn, lǎo shī yòng hóng sè biāo zhù le nèi róng.) — Để nổi bật trọng điểm, giáo viên dùng màu đỏ đánh dấu nội dung."
+    },
+    {
+      "title": "录取",
+      "reading": "lù qǔ",
+      "subtitle": "chấp nhận ứng viên (sinh viên, nhân viên, v.v.) vượt kỳ thi đầu vào; nhận vào (một sinh viên)…",
+      "detail": "Hán-Việt: LỤC THỦ • Cấp độ: HSK5 • Ví dụ: 他在高考中成绩优异，已被清华大学录取。 (Tā zài gāo kǎo zhōng chéng jì yōu yì, yǐ bèi qīng huá dà xué lù qǔ.) — Thành tích thi vào trường cao đẳng của nó rất xuất sắc nên được đại học Thanh Hoa tuyển chọn."
+    },
+    {
+      "title": "闭幕",
+      "reading": "bì mù",
+      "subtitle": "hạ màn; hạ rèm; kết thúc (một cuộc họp)",
+      "detail": "Hán-Việt: BẾ MẠC • Cấp độ: HSK5 • Ví dụ: 第十届亚欧首脑会议１７日在意大利米兰闭幕。 (Dì shí jiè yà ōu shǒu nǎo huì yì１７ rì zài yì dà lì mǐ lán bì mù.) — Hội nghị Cấp cao A ́ -Âu lần thứ 10 ngày 17 / 10 đã bế mạc tại Mi-lan, I-ta-li-a."
+    },
+    {
+      "title": "开支",
+      "reading": "kāi zhī",
+      "subtitle": "chi tiêu; khoản chi (LT:笔 (bǐ), 项 (xiàng)); tiêu tiền; (khẩu ngữ) trả lương",
+      "detail": "Hán-Việt: KHAI CHI • Cấp độ: HSK6 • Ví dụ: 亚太地区国防开支增长速度为世界之最。 (Yà tài dì qū guó fáng kāi zhī zēng zhǎng sù dù wèi shì jiè zhī zuì.) — Khu vực Châu Á - Thái Bình Dương có mức tăng trưởng chi tiêu quốc phòng nhanh nhất thế giới"
+    },
+    {
+      "title": "开会",
+      "reading": "kāi huì",
+      "subtitle": "tổ chức cuộc họp; tham gia cuộc họp",
+      "detail": "Hán-Việt: KHAI HỘI • Cấp độ: HSK1 • Ví dụ: 周五-周一，通常人们会在星期一开会。 (Zhōu wǔ- zhōu yí, tòng cháng rén men huì zài xīng qī yī kāi huì.) — Ngày thứ Sáu - nên Thứ Hai, thường mọi người có cuộc họp vào thứ Hai."
+    },
+    {
+      "title": "开除",
+      "reading": "kāi chú",
+      "subtitle": "khai trừ (một thành viên của tổ chức); sa thải (nhân viên)",
+      "detail": "Hán-Việt: KHAI TRỪ • Cấp độ: HSK6 • Ví dụ: 由于他品行不端，被学校开除了。 (Yóu yú tā pǐn xíng bù duān, bèi xué xiào kāi chú le.) — Do phẩm hạnh không đàng hoàng nên nó bị trường đuổi học."
+    },
+    {
+      "title": "院",
+      "reading": "yuàn",
+      "subtitle": "sân; tổ chức",
+      "detail": "Hán-Việt: VIỆN • Cấp độ: HSK2 • Ví dụ: 当你偷了车，院长不再关心你的母亲说。 (Dāng nǐ tōu le chē, yuàn zhǎng bù zài guān xīn nǐ de mǔ qīn shuō.) — Sau khi mày chôm xe của thằng này, Dean bảo xử mày thoải mái. Đại ca éo quan tâm mẹ mày nói gì."
+    },
+    {
+      "title": "院长",
+      "reading": "yuàn zhǎng",
+      "subtitle": "người đứng đầu của một tổ chức có tên kết thúc bằng 院 (yuàn); chủ tịch hội đồng; hiệu trưởng đại học",
+      "detail": "Hán-Việt: VIỆN TRƯỞNG • Cấp độ: HSK2 • Ví dụ: 当你偷了车，院长不再关心你的母亲说。 (Dāng nǐ tōu le chē, yuàn zhǎng bù zài guān xīn nǐ de mǔ qīn shuō.) — Sau khi mày chôm xe của thằng này, Dean bảo xử mày thoải mái. Đại ca éo quan tâm mẹ mày nói gì."
+    },
+    {
+      "title": "阴谋",
+      "reading": "yīn móu",
+      "subtitle": "âm mưu; lập mưu; một âm mưu; một kế hoạch bí mật",
+      "detail": "Hán-Việt: ÂM MƯU • Cấp độ: HSK6 • Ví dụ: 它也是我们认为石油是一个阴谋的根源。 (Tā yě shì wǒ men rèn wéi shí yóu shì yí gè yīn móu de gēn yuán.) — Và nó là căn nguyên về việc chúng ta xem dầu như là 1 âm mưu như thế nào."
+    },
+    {
+      "title": "面试",
+      "reading": "miàn shì",
+      "subtitle": "được phỏng vấn (với tư cách ứng viên); phỏng vấn",
+      "detail": "Hán-Việt: DIỆN THÍ • Cấp độ: HSK4 • Ví dụ: 每位候选人的“面试”时间约为两小时。 (Měi wèi hòu xuǎn rén de“ miàn shì” shí jiān yuē wèi liǎng xiǎo shí.) — \"Thời gian trả lời \"\"phỏng vấn\"\" của mỗi ứng viên khoảng 2 tiếng đồng hồ.\""
+    },
+    {
+      "title": "项目",
+      "reading": "xiàng mù",
+      "subtitle": "mục; dự án; sự kiện (thể thao)",
+      "detail": "Hán-Việt: HẠNG MỤC • Cấp độ: HSK5 • Ví dụ: 一些了解这个项目的人会向其他人解释。 (Yī xiē liǎo jiě zhè ge xiàng mù dì rén huì xiàng qí tā rén jiě shì.) — Một số người hiểu về dự án sẽ giải thích cho những người khác."
+    },
+    {
+      "title": "预赛",
+      "reading": "yù sài",
+      "subtitle": "vòng thi sơ khảo; tổ chức vòng loại",
+      "detail": "Hán-Việt: DỰ TÁI • Cấp độ: HSK6 • Ví dụ: 十八个国家参加第一场预赛。 (Shí bā gè guó jiā cān jiā dì yī cháng yù sài.) — Mười tám quốc gia tham gia thi đấu ở bán kết 1."
+    },
+    {
+      "title": "颁发",
+      "reading": "bān fā",
+      "subtitle": "ban hành; công bố; tặng thưởng",
+      "detail": "Hán-Việt: BAN PHÁT • Cấp độ: HSK6 • Ví dụ: 安排干部检查和审核并向达标渔船船主颁发证书”。 (Ān pái gàn bù jiǎn chá hé shěn hé bìng xiàng dá biāo yú chuán chuán zhǔ bān fā zhèng shū”.) — \"Bố trí cán bộ giám sát, thẩm định hồ sơ cấp giấy chứng nhận cho các chủ tàu đủ điều kiện\"\".\""
+    },
+    {
+      "title": "领导",
+      "reading": "lǐng dǎo",
+      "subtitle": "dẫn dắt; dẫn đầu; lãnh đạo",
+      "detail": "Hán-Việt: LÃNH ĐẠO • Cấp độ: HSK5 • Ví dụ: 河边厂里停工待料，领导都忙着找辙呢。 (Hé biān chǎng lǐ tíng gōng dài liào, lǐng dǎo dōu máng zhe zhǎo zhé ne.) — bờ sông nhà máy đang ngừng việc đợi nguyên liệu, cấp lãnh đạo đang bận nghĩ cách."
+    },
+    {
+      "title": "领袖",
+      "reading": "lǐng xiù",
+      "subtitle": "lãnh đạo",
+      "detail": "Hán-Việt: LĨNH TỤ • Cấp độ: HSK6 • Ví dụ: 答案是，每一个瑞典的商业领袖都这样做。 (Dá àn shì, měi yí gè ruì diǎn de shāng yè lǐng xiù dōu zhè yàng zuò.) — Và sự thật là các nhà lãnh đạo thương mại của Thuỵ Điển dùng các dịch vụ này mỗi ngày"
+    },
+    {
+      "title": "食品",
+      "reading": "shí pǐn",
+      "subtitle": "thực phẩm; đồ ăn; lương thực",
+      "detail": "Hán-Việt: THỰC PHẨM • Cấp độ: HSK4 • Ví dụ: 我们如何到达这个地方是美国的食品史。 (Wǒ men rú hé dào dá zhè ge dì fāng shì měi guó de shí pǐn shǐ.) — Tình hình hiện nay là kết quả của lịch sử phát triển của thực phẩm ở Hoa Kỳ."
+    },
+    {
+      "title": "首脑",
+      "reading": "shǒu nǎo",
+      "subtitle": "người đứng đầu (nhà nước); hội nghị thượng đỉnh; lãnh đạo",
+      "detail": "Hán-Việt: THỦ NÃO • Cấp độ: HSK6 • Ví dụ: 第二次美朝首脑会晤上周末在河内结束。 (Dì èr cì měi cháo shǒu nǎo huì wù shàng zhōu mò zài hé nèi jié shù.) — Cuộc gặp Thượng đỉnh Hoa Kỳ-Triều Tiên lần 2 vừa kết thúc cuối tuần qua tại Hà Nội."
+    },
+    {
+      "title": "鼓掌",
+      "reading": "gǔ zhǎng",
+      "subtitle": "vỗ tay; tán thưởng",
+      "detail": "Hán-Việt: CỔ CHƯỞNG • Cấp độ: HSK4 • Ví dụ: 当地人热情的人。你鼓掌的那个人。 (Dāng dì rén rè qíng de rén. nǐ gǔ zhǎng de nà ge rén.) — Người bản địa, những con người khát khao. Đó là những người bạn đã vỗ tay tán thưởng."
+    },
+    {
+      "title": "PA",
+      "reading": "P A",
+      "subtitle": "nhân viên khu vực công cộng (phụ trách dọn dẹp các khu vực công cộng của khách sạn)",
+      "detail": "nhân viên khu vực công cộng (phụ trách dọn dẹp các khu vực công cộng của khách sạn); trợ lý marketing; trợ lý kinh doanh"
+    },
+    {
+      "title": "PA部",
+      "reading": "P A bù",
+      "subtitle": "bộ phận nhân viên khách sạn phụ trách giữ sạch sẽ các khu vực công cộng của khách sạn",
+      "detail": "bộ phận nhân viên khách sạn phụ trách giữ sạch sẽ các khu vực công cộng của khách sạn"
+    },
+    {
+      "title": "一二九运动",
+      "reading": "Yī èr jiǔ Yùn dòng",
+      "subtitle": "Phong trào 9 tháng 12 (1935), cuộc biểu tình do sinh viên lãnh đạo yêu cầu chính phủ Trung",
+      "detail": "Phong trào 9 tháng 12 (1935), cuộc biểu tình do sinh viên lãnh đạo yêu cầu chính phủ Trung Quốc kháng cự sự xâm lược của Nhật Bản"
+    },
+    {
+      "title": "一带一路",
+      "reading": "Yī dài Yī lù",
+      "subtitle": "Sáng kiến Vành đai và Con đường, kế hoạch của chính phủ Trung Quốc nhằm cung cấp tài chính",
+      "detail": "Sáng kiến Vành đai và Con đường, kế hoạch của chính phủ Trung Quốc nhằm cung cấp tài chính và chuyên môn kỹ thuật để xây dựng cơ sở hạ tầng khắp Âu-Á và đông bắc Phi, công bố năm 2013"
+    },
+    {
+      "title": "一年之计在于春",
+      "reading": "yī nián zhī jì zài yú chūn",
+      "subtitle": "cả năm phải lên kế hoạch vào mùa xuân (thành ngữ)",
+      "detail": "cả năm phải lên kế hoạch vào mùa xuân (thành ngữ); lập kế hoạch sớm là chìa khóa thành công"
+    },
+    {
+      "title": "一把抓",
+      "reading": "yī bǎ zhuā",
+      "subtitle": "cố gắng làm mọi việc cùng một lúc",
+      "detail": "cố gắng làm mọi việc cùng một lúc; quản lý mọi chi tiết bất kể tầm quan trọng"
+    },
+    {
+      "title": "一斑",
+      "reading": "yī bān",
+      "subtitle": "nghĩa đen: một đốm (trên con báo)",
+      "detail": "nghĩa đen: một đốm (trên con báo); nghĩa bóng: một mục nhỏ trong cả kế hoạch lớn"
+    },
+    {
+      "title": "一日之计在于晨",
+      "reading": "yī rì zhī jì zài yú chén",
+      "subtitle": "lập kế hoạch cho một ngày từ buổi sáng sớm (thành ngữ)",
+      "detail": "lập kế hoạch cho một ngày từ buổi sáng sớm (thành ngữ); buổi sáng là thời gian vàng trong ngày"
+    },
+    {
+      "title": "一朝天子一朝臣",
+      "reading": "yī cháo tiān zǐ yī cháo chén",
+      "subtitle": "vua mới quan mới (thành ngữ)",
+      "detail": "vua mới quan mới (thành ngữ); lãnh đạo mới mang theo trợ lý mới"
+    },
+    {
+      "title": "七事",
+      "reading": "qī shì",
+      "subtitle": "(cổ) bảy nhiệm vụ của quân vương",
+      "detail": "(cổ) bảy nhiệm vụ của quân vương"
+    },
+    {
+      "title": "三K党",
+      "reading": "Sān K dǎng",
+      "subtitle": "tổ chức Ku Klux Klan",
+      "detail": "tổ chức Ku Klux Klan; KKK"
+    },
+    {
+      "title": "三不管",
+      "reading": "sān bù guǎn",
+      "subtitle": "tình trạng không xác định",
+      "detail": "tình trạng không xác định; không được quản lý"
+    },
+    {
+      "title": "三官大帝",
+      "reading": "sān guān dà dì",
+      "subtitle": "tam quan đại đế, ba vị thần quản lý trời, đất và nước (Đạo giáo)",
+      "detail": "tam quan đại đế, ba vị thần quản lý trời, đất và nước (Đạo giáo)"
+    },
+    {
+      "title": "三无企业",
+      "reading": "sān wú qǐ yè",
+      "subtitle": "doanh nghiệp không có trụ sở, vốn hoặc nhân viên cố định",
+      "detail": "doanh nghiệp không có trụ sở, vốn hoặc nhân viên cố định"
+    },
+    {
+      "title": "三联式发票",
+      "reading": "sān lián shì fā piào",
+      "subtitle": "(Đài Loan) hóa đơn thống nhất ba liên, một loại biên lai 统一发票 (tǒng yī fā piào) được cấp c",
+      "detail": "(Đài Loan) hóa đơn thống nhất ba liên, một loại biên lai 统一发票 (tǒng yī fā piào) được cấp cho doanh nghiệp hoặc tổ chức có mã số thuế giá trị gia tăng hoặc 统一编号 (tǒng yī biān hào)"
+    },
+    {
+      "title": "上交",
+      "reading": "shàng jiāo",
+      "subtitle": "nộp cho",
+      "detail": "nộp cho; giao cho cấp trên; tìm kiếm quan hệ ở nơi cao"
+    },
+    {
+      "title": "上位",
+      "reading": "shàng wèi",
+      "subtitle": "ghế danh dự",
+      "detail": "ghế danh dự; người ở vị trí cao; thăng chức lên vai trò cao hơn; (di truyền) át chế"
+    },
+    {
+      "title": "上供",
+      "reading": "shàng gòng",
+      "subtitle": "cúng dường (cho thần linh hoặc tổ tiên)",
+      "detail": "cúng dường (cho thần linh hoặc tổ tiên); dâng quà cho cấp trên để cầu cạnh"
+    },
+    {
+      "title": "上司",
+      "reading": "shàng si",
+      "subtitle": "sếp",
+      "detail": "sếp; cấp trên"
+    },
+    {
+      "title": "上合",
+      "reading": "Shàng Hé",
+      "subtitle": "Tổ chức Hợp tác Thượng Hải (SCO) (viết tắt của 上海合作组织 (Shàng hǎi Hé zuò Zǔ zhī))",
+      "detail": "Tổ chức Hợp tác Thượng Hải (SCO) (viết tắt của 上海合作组织 (Shàng hǎi Hé zuò Zǔ zhī))"
+    },
+    {
+      "title": "上合组织",
+      "reading": "Shàng Hé Zǔ zhī",
+      "subtitle": "Tổ chức Hợp tác Thượng Hải (SCO)",
+      "detail": "Tổ chức Hợp tác Thượng Hải (SCO)"
+    },
+    {
+      "title": "上报",
+      "reading": "shàng bào",
+      "subtitle": "báo cáo lên cấp trên",
+      "detail": "báo cáo lên cấp trên; xuất hiện trên tin tức; phúc đáp thư"
+    },
+    {
+      "title": "上官",
+      "reading": "shàng guān",
+      "subtitle": "quan chức cấp cao",
+      "detail": "quan chức cấp cao; cấp trên"
+    },
+    {
+      "title": "上峰",
+      "reading": "shàng fēng",
+      "subtitle": "đỉnh",
+      "detail": "đỉnh; đỉnh núi; chóp; (cách gọi cũ) cấp trên; người có thẩm quyền cao hơn; người cao hơn"
+    },
+    {
+      "title": "上书",
+      "reading": "shàng shū",
+      "subtitle": "viết thư (gửi tới cấp trên)",
+      "detail": "viết thư (gửi tới cấp trên); trình đơn kiến nghị"
+    },
+    {
+      "title": "上梁不正下梁歪",
+      "reading": "shàng liáng bù zhèng xià liáng wāi",
+      "subtitle": "nghĩa đen: Xà trên không thẳng thì xà dưới sẽ cong (thành ngữ)",
+      "detail": "nghĩa đen: Xà trên không thẳng thì xà dưới sẽ cong (thành ngữ); nghĩa bóng: cấp dưới bắt chước thói hư tật xấu của cấp trên"
+    },
+    {
+      "title": "上海合作组织",
+      "reading": "Shàng hǎi Hé zuò Zǔ zhī",
+      "subtitle": "Tổ chức Hợp tác Thượng Hải (SCO)",
+      "detail": "Tổ chức Hợp tác Thượng Hải (SCO)"
+    },
+    {
+      "title": "上班",
+      "reading": "shàng bān",
+      "subtitle": "[HSK2]",
+      "detail": "[HSK2]; đi làm; đi trực; bắt đầu làm việc; đến văn phòng"
+    },
+    {
+      "title": "上级领导",
+      "reading": "shàng jí lǐng dǎo",
+      "subtitle": "lãnh đạo cấp cao",
+      "detail": "lãnh đạo cấp cao; thủ trưởng"
+    },
+    {
+      "title": "上缴",
+      "reading": "shàng jiǎo",
+      "subtitle": "chuyển giao (thu nhập, lợi nhuận, v.v.) cho cấp trên",
+      "detail": "chuyển giao (thu nhập, lợi nhuận, v.v.) cho cấp trên"
+    },
+    {
+      "title": "上行",
+      "reading": "shàng xíng",
+      "subtitle": "(tàu) hướng lên (tức là về hướng thủ đô)",
+      "detail": "(tàu) hướng lên (tức là về hướng thủ đô); (thuyền trên sông) đi ngược dòng; đệ trình (văn kiện) lên cấp trên"
+    },
+    {
+      "title": "上行下效",
+      "reading": "shàng xíng xià xiào",
+      "subtitle": "cấp dưới noi gương cấp trên (thành ngữ)",
+      "detail": "cấp dưới noi gương cấp trên (thành ngữ)"
+    },
+    {
+      "title": "上访",
+      "reading": "shàng fǎng",
+      "subtitle": "gặp cấp trên (đặc biệt là quan chức chính phủ) để thỉnh cầu việc gì đó",
+      "detail": "gặp cấp trên (đặc biệt là quan chức chính phủ) để thỉnh cầu việc gì đó"
+    },
+    {
+      "title": "上达",
+      "reading": "shàng dá",
+      "subtitle": "đạt đến cấp trên",
+      "detail": "đạt đến cấp trên"
+    },
+    {
+      "title": "上边",
+      "reading": "shàng bian",
+      "subtitle": "[HSK1]",
+      "detail": "[HSK1]; phía trên; bên trên; trên đầu; hướng lên; lề trên; đã đề cập; phía cấp trên"
+    },
+    {
+      "title": "下届",
+      "reading": "xià jiè",
+      "subtitle": "người giữ chức vụ tiếp theo",
+      "detail": "người giữ chức vụ tiếp theo; người phục vụ tiếp theo"
+    },
+    {
+      "title": "下台",
+      "reading": "xià tái",
+      "subtitle": "rời khỏi sân khấu",
+      "detail": "rời khỏi sân khấu; mất uy tín; từ chức (khỏi văn phòng, v.v.); thoát khỏi tình huống; thoát khỏi trách nhiệm"
+    },
+    {
+      "title": "下设",
+      "reading": "xià shè",
+      "subtitle": "(của một tổ chức) có đơn vị trực thuộc",
+      "detail": "(của một tổ chức) có đơn vị trực thuộc"
+    },
+    {
+      "title": "下调",
+      "reading": "xià tiáo",
+      "subtitle": "điều chỉnh giảm",
+      "detail": "điều chỉnh giảm; giảm xuống (giá cả, lương bổng, v.v.)"
+    },
+    {
+      "title": "下辖",
+      "reading": "xià xiá",
+      "subtitle": "quản lý",
+      "detail": "quản lý; có quyền tài phán đối với"
+    },
+    {
+      "title": "下野",
+      "reading": "xià yě",
+      "subtitle": "rời khỏi chức vụ",
+      "detail": "rời khỏi chức vụ; chuyển sang phe đối lập"
+    },
+    {
+      "title": "下马",
+      "reading": "xià mǎ",
+      "subtitle": "xuống ngựa",
+      "detail": "xuống ngựa; (ví) từ bỏ (một dự án)"
+    },
+    {
+      "title": "不务正业",
+      "reading": "bù wù zhèng yè",
+      "subtitle": "không làm công việc lương thiện",
+      "detail": "không làm công việc lương thiện; phớt lờ nghề nghiệp chính đáng; không chu toàn bổn phận"
+    },
+    {
+      "title": "不得其门而入",
+      "reading": "bù dé qí mén ér rù",
+      "subtitle": "không thể vào được (một ngôi nhà, một tổ chức, một lĩnh vực học tập, một loại sự nghiệp cụ",
+      "detail": "không thể vào được (một ngôi nhà, một tổ chức, một lĩnh vực học tập, một loại sự nghiệp cụ thể, v.v.)"
+    },
+    {
+      "title": "不怕官，只怕管",
+      "reading": "bù pà guān , zhǐ pà guǎn",
+      "subtitle": "nghĩa đen: không sợ quan, chỉ sợ người trực tiếp quản lý (tục ngữ)",
+      "detail": "nghĩa đen: không sợ quan, chỉ sợ người trực tiếp quản lý (tục ngữ); nghĩa bóng: phải tuân thủ người có thẩm quyền"
+    },
+    {
+      "title": "不敬",
+      "reading": "bù jìng",
+      "subtitle": "bất kính",
+      "detail": "bất kính; không tôn trọng; thô lỗ; thiếu tôn kính (với cấp trên)"
+    },
+    {
+      "title": "不欢而散",
+      "reading": "bù huān ér sàn",
+      "subtitle": "chia tay trong xung khắc",
+      "detail": "chia tay trong xung khắc; (cuộc họp v.v.) kết thúc trong bất hòa"
+    },
+    {
+      "title": "不求收获",
+      "reading": "bù qiú shōu huò",
+      "subtitle": "không mong đợi phần thưởng",
+      "detail": "không mong đợi phần thưởng; không yêu cầu ân huệ"
+    },
+    {
+      "title": "不为酒困",
+      "reading": "bù wéi jiǔ kùn",
+      "subtitle": "không bị rượu kiểm soát",
+      "detail": "không bị rượu kiểm soát; có thể thưởng thức rượu điều độ; có tửu lượng"
+    },
+    {
+      "title": "不当家不知柴米贵",
+      "reading": "bù dāng jiā bù zhī chái mǐ guì",
+      "subtitle": "người không quản lý gia đình thì không biết gạo củi đắt đỏ (thành ngữ)",
+      "detail": "người không quản lý gia đình thì không biết gạo củi đắt đỏ (thành ngữ)"
+    },
+    {
+      "title": "不逮捕特权",
+      "reading": "bù dài bǔ tè quán",
+      "subtitle": "quyền miễn bị bắt giữ theo Hiến pháp Đài Loan, Trung Hoa Dân Quốc, trong thời gian diễn ra",
+      "detail": "quyền miễn bị bắt giữ theo Hiến pháp Đài Loan, Trung Hoa Dân Quốc, trong thời gian diễn ra cuộc họp, trừ khi bị bắt quả tang phạm tội, dành cho thành viên của Quốc hội, Viện Lập pháp hoặc ủy ban giám sát"
+    },
+    {
+      "title": "世界旅游组织",
+      "reading": "Shì jiè Lǚ yóu Zǔ zhī",
+      "subtitle": "Tổ chức Du lịch Thế giới (UNWTO)",
+      "detail": "Tổ chức Du lịch Thế giới (UNWTO)"
+    },
+    {
+      "title": "世界气象组织",
+      "reading": "Shì jiè Qì xiàng Zǔ zhī",
+      "subtitle": "Tổ chức Khí tượng Thế giới (WMO)",
+      "detail": "Tổ chức Khí tượng Thế giới (WMO)"
+    },
+    {
+      "title": "世界海关组织",
+      "reading": "Shì jiè Hǎi guān Zǔ zhī",
+      "subtitle": "Tổ chức Hải quan Thế giới",
+      "detail": "Tổ chức Hải quan Thế giới"
+    },
+    {
+      "title": "世界知识产权组织",
+      "reading": "Shì jiè Zhī shí Chǎn quán Zǔ zhī",
+      "subtitle": "Tổ chức Sở hữu Trí tuệ Thế giới",
+      "detail": "Tổ chức Sở hữu Trí tuệ Thế giới"
+    },
+    {
+      "title": "世界粮食署",
+      "reading": "shì jiè liáng shi shǔ",
+      "subtitle": "Chương trình Lương thực Thế giới (cơ quan viện trợ của Liên Hợp Quốc)",
+      "detail": "Chương trình Lương thực Thế giới (cơ quan viện trợ của Liên Hợp Quốc)"
+    },
+    {
+      "title": "世界卫生组织",
+      "reading": "Shì jiè Wèi shēng Zǔ zhī",
+      "subtitle": "Tổ chức Y tế Thế giới (WHO)",
+      "detail": "Tổ chức Y tế Thế giới (WHO)"
+    },
+    {
+      "title": "世界贸易组织",
+      "reading": "Shì jiè Mào yì Zǔ zhī",
+      "subtitle": "Tổ chức Thương mại Thế giới (WTO)",
+      "detail": "Tổ chức Thương mại Thế giới (WTO)"
+    },
+    {
+      "title": "世职",
+      "reading": "shì zhí",
+      "subtitle": "chức vụ cha truyền con nối",
+      "detail": "chức vụ cha truyền con nối"
+    },
+    {
+      "title": "世卫",
+      "reading": "Shì wèi",
+      "subtitle": "Tổ chức Y tế Thế giới (WHO) (viết tắt của 世界卫生组织 (Shì jiè Wèi shēng Zǔ zhī))",
+      "detail": "Tổ chức Y tế Thế giới (WHO) (viết tắt của 世界卫生组织 (Shì jiè Wèi shēng Zǔ zhī))"
+    },
+    {
+      "title": "世卫组织",
+      "reading": "Shì wèi Zǔ zhī",
+      "subtitle": "Tổ chức Y tế Thế giới (WHO) (viết tắt của 世界卫生组织 (Shì jiè Wèi shēng Zǔ zhī))",
+      "detail": "Tổ chức Y tế Thế giới (WHO) (viết tắt của 世界卫生组织 (Shì jiè Wèi shēng Zǔ zhī))"
+    },
+    {
+      "title": "世贸",
+      "reading": "Shì mào",
+      "subtitle": "Tổ chức Thương mại Thế giới (WTO)",
+      "detail": "Tổ chức Thương mại Thế giới (WTO); viết tắt của 世界贸易组织"
+    },
+    {
+      "title": "世贸组织",
+      "reading": "Shì mào Zǔ zhī",
+      "subtitle": "WTO (Tổ chức Thương mại Thế giới)",
+      "detail": "WTO (Tổ chức Thương mại Thế giới)"
+    },
+    {
+      "title": "中共中央组织部",
+      "reading": "Zhōng gòng Zhōng yāng Zǔ zhī bù",
+      "subtitle": "Ban Tổ chức Trung ương Đảng Cộng sản Trung Quốc, giám sát việc bổ nhiệm đảng viên vào các ",
+      "detail": "Ban Tổ chức Trung ương Đảng Cộng sản Trung Quốc, giám sát việc bổ nhiệm đảng viên vào các vị trí chính thức trên toàn Trung Quốc; viết tắt 中组部 (Zhōng zǔ bù)"
+    },
+    {
+      "title": "中共中央办公厅",
+      "reading": "Zhōng gòng Zhōng yāng Bàn gōng tīng",
+      "subtitle": "Văn phòng Trung ương Đảng Cộng sản Trung Quốc, chịu trách nhiệm về các vấn đề kỹ thuật và ",
+      "detail": "Văn phòng Trung ương Đảng Cộng sản Trung Quốc, chịu trách nhiệm về các vấn đề kỹ thuật và hậu cần liên quan đến Trung ương Đảng; viết tắt 中办 (Zhōng Bàn)"
+    },
+    {
+      "title": "中国人权组织",
+      "reading": "Zhōng guó Rén quán Zǔ zhī",
+      "subtitle": "Tổ chức Nhân quyền Trung Quốc (tổ chức của người Trung Quốc ở nước ngoài, trụ sở tại New Y",
+      "detail": "Tổ chức Nhân quyền Trung Quốc (tổ chức của người Trung Quốc ở nước ngoài, trụ sở tại New York)"
+    },
+    {
+      "title": "中国国家航天局",
+      "reading": "Zhōng guó Guó jiā Háng tiān jú",
+      "subtitle": "Cơ quan Quản lý Không gian Quốc gia Trung Quốc (CNSA)",
+      "detail": "Cơ quan Quản lý Không gian Quốc gia Trung Quốc (CNSA)"
+    },
+    {
+      "title": "中国左翼作家联盟",
+      "reading": "Zhōng guó Zuǒ yì Zuò jiā Lián méng",
+      "subtitle": "Liên minh Nhà văn Cánh tả, một tổ chức của các nhà văn thành lập ở Trung Quốc năm 1930",
+      "detail": "Liên minh Nhà văn Cánh tả, một tổ chức của các nhà văn thành lập ở Trung Quốc năm 1930"
+    },
+    {
+      "title": "中国致公党",
+      "reading": "Zhōng guó Zhì gōng dǎng",
+      "subtitle": "Đảng Chí Công Trung Quốc (CHND Trung Hoa), một trong tám chính đảng nhỏ được công nhận hợp",
+      "detail": "Đảng Chí Công Trung Quốc (CHND Trung Hoa), một trong tám chính đảng nhỏ được công nhận hợp pháp theo sự lãnh đạo của ĐCSTQ"
+    },
+    {
+      "title": "中国制造2025",
+      "reading": "Zhōng guó Zhì zào èr líng èr wǔ",
+      "subtitle": "Made in China 2025, kế hoạch chiến lược nâng cấp ngành công nghiệp Trung Quốc, đặc biệt tr",
+      "detail": "Made in China 2025, kế hoạch chiến lược nâng cấp ngành công nghiệp Trung Quốc, đặc biệt trong các lĩnh vực công nghệ cao, được Quốc vụ viện Trung Quốc phê duyệt năm 2015"
+    },
+    {
+      "title": "中国银联",
+      "reading": "Zhōng guó Yín lián",
+      "subtitle": "China UnionPay (CUP), tổ chức thẻ ngân hàng nội địa duy nhất của Trung Quốc",
+      "detail": "China UnionPay (CUP), tổ chức thẻ ngân hàng nội địa duy nhất của Trung Quốc"
+    },
+    {
+      "title": "中央企业",
+      "reading": "zhōng yāng qǐ yè",
+      "subtitle": "doanh nghiệp nhà nước do trung ương quản lý (Trung Quốc)",
+      "detail": "doanh nghiệp nhà nước do trung ương quản lý (Trung Quốc)"
+    },
+    {
+      "title": "中央党校",
+      "reading": "Zhōng yāng Dǎng xiào",
+      "subtitle": "Trường Đảng Trung ương, cơ quan cao nhất của Trung Quốc chuyên đào tạo cán bộ Đảng, thành ",
+      "detail": "Trường Đảng Trung ương, cơ quan cao nhất của Trung Quốc chuyên đào tạo cán bộ Đảng, thành lập năm 1933"
+    },
+    {
+      "title": "中山大学",
+      "reading": "Zhōng shān Dà xué",
+      "subtitle": "Đại học Tôn Dật Tiên (Quảng Châu)",
+      "detail": "Đại học Tôn Dật Tiên (Quảng Châu); Đại học Tôn Dật Tiên (Cao Hùng); Đại học Tôn Dật Tiên (Moscow), thành lập năm 1925 để đào tạo cộng sản Trung Quốc"
+    },
+    {
+      "title": "中枢",
+      "reading": "zhōng shū",
+      "subtitle": "trung tâm",
+      "detail": "trung tâm; đầu mối; hệ thống quản lý trung ương"
+    },
+    {
+      "title": "中等师范学校",
+      "reading": "zhōng děng shī fàn xué xiào",
+      "subtitle": "trường sư phạm trung học (trường trung học đào tạo giáo viên mầm non và tiểu học)",
+      "detail": "trường sư phạm trung học (trường trung học đào tạo giáo viên mầm non và tiểu học)"
+    },
+    {
+      "title": "中纪委",
+      "reading": "Zhōng jì wěi",
+      "subtitle": "Ủy ban Kiểm tra Kỷ luật Trung ương (CCDI), tổ chức trong ĐCSTQ điều tra tham nhũng và sai ",
+      "detail": "Ủy ban Kiểm tra Kỷ luật Trung ương (CCDI), tổ chức trong ĐCSTQ điều tra tham nhũng và sai phạm khác của cán bộ Đảng; viết tắt của 中共中央纪律检查委员会"
+    },
+    {
+      "title": "中组部",
+      "reading": "Zhōng zǔ bù",
+      "subtitle": "Ban Tổ chức (viết tắt của 中共中央组织部 (Zhōng Gòng Zhōng yāng Zǔ zhī bù))",
+      "detail": "Ban Tổ chức (viết tắt của 中共中央组织部 (Zhōng Gòng Zhōng yāng Zǔ zhī bù))"
+    },
+    {
+      "title": "中联办",
+      "reading": "Zhōng lián bàn",
+      "subtitle": "Văn phòng Liên lạc của Chính phủ Nhân dân Trung ương tại Khu Hành chính Đặc biệt Hồng Kông",
+      "detail": "Văn phòng Liên lạc của Chính phủ Nhân dân Trung ương tại Khu Hành chính Đặc biệt Hồng Kông (viết tắt của 中央人民政府驻香港特别行政区联络办公室 (Zhōng yāng Rén mín Zhèng fǔ Zhù Xiāng gǎng Tè bié Xíng zhèng qū Lián luò Bàn gōng shì)) hoặc văn phòng tương đương"
+    },
+    {
+      "title": "中西医",
+      "reading": "zhōng xī yī",
+      "subtitle": "y học Trung Quốc và phương Tây",
+      "detail": "y học Trung Quốc và phương Tây; bác sĩ được đào tạo về y học Trung Quốc và phương Tây"
+    },
+    {
+      "title": "中办",
+      "reading": "Zhōng bàn",
+      "subtitle": "Văn phòng Trung ương của ĐCSTQ (viết tắt của 中共中央办公厅 (Zhōng gòng Zhōng yāng Bàn gōng tīng)",
+      "detail": "Văn phòng Trung ương của ĐCSTQ (viết tắt của 中共中央办公厅 (Zhōng gòng Zhōng yāng Bàn gōng tīng))"
+    },
+    {
+      "title": "串岗",
+      "reading": "chuàn gǎng",
+      "subtitle": "rời vị trí khi đang làm nhiệm vụ",
+      "detail": "rời vị trí khi đang làm nhiệm vụ"
+    },
+    {
+      "title": "丹瑞",
+      "reading": "Dān Ruì",
+      "subtitle": "Tướng Than Shwe (1933-), sĩ quan quân đội và chính trị gia Myanmar, lãnh đạo chính quyền q",
+      "detail": "Tướng Than Shwe (1933-), sĩ quan quân đội và chính trị gia Myanmar, lãnh đạo chính quyền quân sự 1992-2011"
+    },
+    {
+      "title": "主将",
+      "reading": "zhǔ jiàng",
+      "subtitle": "tổng tư lệnh (quân sự)",
+      "detail": "tổng tư lệnh (quân sự); cầu thủ ngôi sao (thể thao); nhân vật chủ chốt (trong một tổ chức)"
+    },
+    {
+      "title": "主导",
+      "reading": "zhǔ dǎo",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; dẫn dắt; vượt trội; thịnh hành; lãnh đạo; hướng dẫn; chi phối"
+    },
+    {
+      "title": "主导性",
+      "reading": "zhǔ dǎo xìng",
+      "subtitle": "khả năng lãnh đạo",
+      "detail": "khả năng lãnh đạo"
+    },
+    {
+      "title": "主导权",
+      "reading": "zhǔ dǎo quán",
+      "subtitle": "vai trò lãnh đạo",
+      "detail": "vai trò lãnh đạo"
+    },
+    {
+      "title": "主帅",
+      "reading": "zhǔ shuài",
+      "subtitle": "(quân sự) tổng tư lệnh",
+      "detail": "(quân sự) tổng tư lệnh; (thể thao) quản lý đội; huấn luyện viên"
+    },
+    {
+      "title": "主管",
+      "reading": "zhǔ guǎn",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; phụ trách; chịu trách nhiệm; người phụ trách; quản lý"
+    },
+    {
+      "title": "主脑",
+      "reading": "zhǔ nǎo",
+      "subtitle": "người lãnh đạo",
+      "detail": "người lãnh đạo; người kiểm soát; chính (phần, nhân vật, v.v.)"
+    },
+    {
+      "title": "主计",
+      "reading": "zhǔ jì",
+      "subtitle": "giám đốc kế toán",
+      "detail": "giám đốc kế toán; kiểm soát viên; kế toán trưởng; (thời Hán) quan thủ quỹ"
+    },
+    {
+      "title": "主计室",
+      "reading": "zhǔ jì shì",
+      "subtitle": "phòng kiểm toán",
+      "detail": "phòng kiểm toán; phòng kế toán; văn phòng kiểm soát tài chính"
+    },
+    {
+      "title": "主办权",
+      "reading": "zhǔ bàn quán",
+      "subtitle": "quyền đăng cai (một cuộc họp quốc tế)",
+      "detail": "quyền đăng cai (một cuộc họp quốc tế)"
+    },
+    {
+      "title": "主食",
+      "reading": "zhǔ shí",
+      "subtitle": "lương thực chính",
+      "detail": "lương thực chính"
+    },
+    {
+      "title": "干粮",
+      "reading": "gān liáng",
+      "subtitle": "lương khô (mang theo khi thám hiểm)",
+      "detail": "lương khô (mang theo khi thám hiểm)"
+    },
+    {
+      "title": "干粮袋",
+      "reading": "gān liáng dài",
+      "subtitle": "ba lô (đựng lương thực)",
+      "detail": "ba lô (đựng lương thực); túi hành lý"
+    },
+    {
+      "title": "事假",
+      "reading": "shì jià",
+      "subtitle": "nghỉ phép vì việc cá nhân",
+      "detail": "nghỉ phép vì việc cá nhân"
+    },
+    {
+      "title": "事务所",
+      "reading": "shì wù suǒ",
+      "subtitle": "văn phòng kinh doanh",
+      "detail": "văn phòng kinh doanh; công ty"
+    },
+    {
+      "title": "二把手",
+      "reading": "èr bǎ shǒu",
+      "subtitle": "phó lãnh đạo",
+      "detail": "phó lãnh đạo; người chỉ huy thứ hai"
+    },
+    {
+      "title": "二次革命",
+      "reading": "Èr cì Gé mìng",
+      "subtitle": "Cách mạng lần thứ hai, chiến dịch từ năm 1913 của chính phủ cách mạng lâm thời (dưới sự lã",
+      "detail": "Cách mạng lần thứ hai, chiến dịch từ năm 1913 của chính phủ cách mạng lâm thời (dưới sự lãnh đạo của Tôn Trung Sơn và Quốc dân đảng) chống lại Viên Thế Khải 袁世凯 (Yuán Shì kǎi) và các quân phiệt miền Bắc"
+    },
+    {
+      "title": "二联式发票",
+      "reading": "èr lián shì fā piào",
+      "subtitle": "(Đài Loan) hoá đơn liên hai, một loại biên lai 统一发票 (tǒng yī fā piào) cấp cho cá nhân hoặc",
+      "detail": "(Đài Loan) hoá đơn liên hai, một loại biên lai 统一发票 (tǒng yī fā piào) cấp cho cá nhân hoặc tổ chức không có mã số thuế VAT"
+    },
+    {
+      "title": "二锅头",
+      "reading": "èr guō tóu",
+      "subtitle": "erguotou (rượu cao lương)",
+      "detail": "erguotou (rượu cao lương)"
+    },
+    {
+      "title": "五凉",
+      "reading": "Wǔ Liáng",
+      "subtitle": "năm nước Lương thời Thập lục quốc, gồm: Tiền Lương 前凉 (314-376), Hậu Lương 后凉 (386-403), B",
+      "detail": "năm nước Lương thời Thập lục quốc, gồm: Tiền Lương 前凉 (314-376), Hậu Lương 后凉 (386-403), Bắc Lương 北凉 (398-439), Nam Lương 南凉 (Nán Liáng) (397-414), Tây Lương 西凉 (400-421)"
+    },
+    {
+      "title": "五谷丰登",
+      "reading": "wǔ gǔ fēng dēng",
+      "subtitle": "mùa màng bội thu của tất cả cây lương thực",
+      "detail": "mùa màng bội thu của tất cả cây lương thực; vụ mùa ngũ cốc bội thu"
+    },
+    {
+      "title": "五粮液",
+      "reading": "Wǔ liáng yè",
+      "subtitle": "rượu Ngũ Lương Dịch",
+      "detail": "rượu Ngũ Lương Dịch; rượu Năm Loại Ngũ Cốc"
+    },
+    {
+      "title": "亚太经合组织",
+      "reading": "Yà Tài Jīng Hé Zǔ zhī",
+      "subtitle": "tổ chức APEC",
+      "detail": "tổ chức APEC"
+    },
+    {
+      "title": "亚太经济合作组织",
+      "reading": "Yà Tài Jīng jì Hé zuò Zǔ zhī",
+      "subtitle": "Tổ chức Hợp tác Kinh tế Châu Á - Thái Bình Dương",
+      "detail": "Tổ chức Hợp tác Kinh tế Châu Á - Thái Bình Dương; APEC"
+    },
+    {
+      "title": "交卸",
+      "reading": "jiāo xiè",
+      "subtitle": "bàn giao cho người kế nhiệm",
+      "detail": "bàn giao cho người kế nhiệm; từ bỏ chức vụ"
+    },
+    {
+      "title": "交城",
+      "reading": "Jiāo chéng",
+      "subtitle": "huyện Giaothành ở Lữ Lương 吕梁 (Lǚ liáng), Sơn Tây 山西",
+      "detail": "huyện Giaothành ở Lữ Lương 吕梁 (Lǚ liáng), Sơn Tây 山西"
+    },
+    {
+      "title": "交城县",
+      "reading": "Jiāo chéng Xiàn",
+      "subtitle": "huyện Giaothành ở Lữ Lương 吕梁 (Lǚ liáng), Sơn Tây 山西",
+      "detail": "huyện Giaothành ở Lữ Lương 吕梁 (Lǚ liáng), Sơn Tây 山西"
+    },
+    {
+      "title": "交差",
+      "reading": "jiāo chāi",
+      "subtitle": "báo cáo sau khi hoàn thành nhiệm vụ",
+      "detail": "báo cáo sau khi hoàn thành nhiệm vụ"
+    },
+    {
+      "title": "交管所",
+      "reading": "jiāo guǎn suǒ",
+      "subtitle": "Sở quản lý xe cộ (viết tắt của 公安局交通管理局车辆管理所)",
+      "detail": "Sở quản lý xe cộ (viết tắt của 公安局交通管理局车辆管理所)"
+    },
+    {
+      "title": "交粮本",
+      "reading": "jiāo liáng běn",
+      "subtitle": "nộp phiếu lương thực",
+      "detail": "nộp phiếu lương thực; chết"
+    },
+    {
+      "title": "交办",
+      "reading": "jiāo bàn",
+      "subtitle": "giao phó (nhiệm vụ cho ai đó)",
+      "detail": "giao phó (nhiệm vụ cho ai đó)"
+    },
+    {
+      "title": "交通协管员",
+      "reading": "jiāo tōng xié guǎn yuán",
+      "subtitle": "nhân viên hỗ trợ giao thông",
+      "detail": "nhân viên hỗ trợ giao thông"
+    },
+    {
+      "title": "享用",
+      "reading": "xiǎng yòng",
+      "subtitle": "thưởng thức (tức là có quyền sử dụng hoặc hưởng lợi)",
+      "detail": "thưởng thức (tức là có quyền sử dụng hoặc hưởng lợi)"
+    },
+    {
+      "title": "人事管理",
+      "reading": "rén shì guǎn lǐ",
+      "subtitle": "quản lý nhân sự",
+      "detail": "quản lý nhân sự"
+    },
+    {
+      "title": "人事处",
+      "reading": "rén shì chù",
+      "subtitle": "phòng nhân sự",
+      "detail": "phòng nhân sự"
+    },
+    {
+      "title": "人事部",
+      "reading": "rén shì bù",
+      "subtitle": "văn phòng nhân sự",
+      "detail": "văn phòng nhân sự; phòng nhân sự (HR)"
+    },
+    {
+      "title": "人事部门",
+      "reading": "rén shì bù mén",
+      "subtitle": "văn phòng nhân sự",
+      "detail": "văn phòng nhân sự"
+    },
+    {
+      "title": "人人有责",
+      "reading": "rén rén yǒu zé",
+      "subtitle": "là nhiệm vụ của mọi người",
+      "detail": "là nhiệm vụ của mọi người"
+    },
+    {
+      "title": "人手",
+      "reading": "rén shǒu",
+      "subtitle": "nhân lực",
+      "detail": "nhân lực; nhân viên; bàn tay con người"
+    },
+    {
+      "title": "人权观察",
+      "reading": "Rén quán Guān chá",
+      "subtitle": "Tổ chức Theo dõi Nhân quyền (HRW), tổ chức phi chính phủ có trụ sở tại New York",
+      "detail": "Tổ chức Theo dõi Nhân quyền (HRW), tổ chức phi chính phủ có trụ sở tại New York"
+    },
+    {
+      "title": "人民团体",
+      "reading": "rén mín tuán tǐ",
+      "subtitle": "tổ chức quần chúng (ví dụ: công đoàn, hội nông dân, hội học giả v.v.)",
+      "detail": "tổ chức quần chúng (ví dụ: công đoàn, hội nông dân, hội học giả v.v.); tổ chức quần chúng"
+    },
+    {
+      "title": "人治",
+      "reading": "rén zhì",
+      "subtitle": "quản lý bằng con người",
+      "detail": "quản lý bằng con người"
+    },
+    {
+      "title": "人算不如天算",
+      "reading": "rén suàn bù rú tiān suàn",
+      "subtitle": "mưu sự tại nhân, thành sự tại thiên (thành ngữ)",
+      "detail": "mưu sự tại nhân, thành sự tại thiên (thành ngữ); kế hoạch của con người có thể bị cản trở bởi sự kiện không lường trước"
+    },
+    {
+      "title": "人蛇集团",
+      "reading": "rén shé jí tuán",
+      "subtitle": "tổ chức buôn lậu người",
+      "detail": "tổ chức buôn lậu người; băng nhóm đưa lậu người"
+    },
+    {
+      "title": "人财两空",
+      "reading": "rén cái liǎng kōng",
+      "subtitle": "(thành ngữ) mất cả người (nhân viên tài năng hoặc vợ",
+      "detail": "(thành ngữ) mất cả người (nhân viên tài năng hoặc vợ; chồng, v.v.) lẫn tiền bạc; tổn thất cả tình cảm và tài chính"
+    },
+    {
+      "title": "人类基因组计划",
+      "reading": "rén lèi jī yīn zǔ jì huà",
+      "subtitle": "Dự án Bộ gen Người",
+      "detail": "Dự án Bộ gen Người"
+    },
+    {
+      "title": "人马",
+      "reading": "rén mǎ",
+      "subtitle": "người và ngựa",
+      "detail": "người và ngựa; quân đội; nhóm người; đoàn quân; nhân sự; nhân mã"
+    },
+    {
+      "title": "今次",
+      "reading": "jīn cì",
+      "subtitle": "lần này",
+      "detail": "lần này; (cuộc họp hiện tại, v.v.); lần này; một lần này"
+    },
+    {
+      "title": "他律",
+      "reading": "tā lǜ",
+      "subtitle": "quy định bên ngoài (ví dụ: bằng cơ quan quản lý, trái với tự quy 自律 (zì lǜ))",
+      "detail": "quy định bên ngoài (ví dụ: bằng cơ quan quản lý, trái với tự quy 自律 (zì lǜ)); (đạo đức) dị luật"
+    },
+    {
+      "title": "代扣",
+      "reading": "dài kòu",
+      "subtitle": "khấu trừ thuế (từ lương nhân viên)",
+      "detail": "khấu trừ thuế (từ lương nhân viên)"
+    },
+    {
+      "title": "代管",
+      "reading": "dài guǎn",
+      "subtitle": "quản lý",
+      "detail": "quản lý; thay mặt quản lý; giữ dưới dạng tín thác hoặc ký quỹ"
+    },
+    {
+      "title": "代表处",
+      "reading": "dài biǎo chù",
+      "subtitle": "văn phòng đại diện",
+      "detail": "văn phòng đại diện"
+    },
+    {
+      "title": "令箭",
+      "reading": "lìng jiàn",
+      "subtitle": "cờ lệnh thời cổ đại (dùng làm biểu tượng của quyền chỉ huy quân sự)",
+      "detail": "cờ lệnh thời cổ đại (dùng làm biểu tượng của quyền chỉ huy quân sự); nghĩa bóng: mệnh lệnh từ cấp trên"
+    },
+    {
+      "title": "以下犯上",
+      "reading": "yǐ xià fàn shàng",
+      "subtitle": "không tôn trọng cấp trên",
+      "detail": "không tôn trọng cấp trên; xúc phạm người lớn tuổi"
+    },
+    {
+      "title": "以老大自居",
+      "reading": "yǐ lǎo dà zì jū",
+      "subtitle": "tự cho mình là số một về lãnh đạo, thâm niên hoặc địa vị",
+      "detail": "tự cho mình là số một về lãnh đạo, thâm niên hoặc địa vị"
+    },
+    {
+      "title": "任事",
+      "reading": "rèn shì",
+      "subtitle": "bổ nhiệm vào chức vụ quan trọng",
+      "detail": "bổ nhiệm vào chức vụ quan trọng"
+    },
+    {
+      "title": "任人",
+      "reading": "rèn rén",
+      "subtitle": "bổ nhiệm (ai đó vào một chức vụ)",
+      "detail": "bổ nhiệm (ai đó vào một chức vụ)"
+    },
+    {
+      "title": "任务管理器",
+      "reading": "rèn wu guǎn lǐ qì",
+      "subtitle": "(máy tính) trình quản lý tác vụ",
+      "detail": "(máy tính) trình quản lý tác vụ"
+    },
+    {
+      "title": "任所",
+      "reading": "rèn suǒ",
+      "subtitle": "nơi làm việc",
+      "detail": "nơi làm việc; nơi giữ chức vụ"
+    },
+    {
+      "title": "任教",
+      "reading": "rèn jiào",
+      "subtitle": "giữ chức vụ giảng dạy",
+      "detail": "giữ chức vụ giảng dạy"
+    },
+    {
+      "title": "任职",
+      "reading": "rèn zhí",
+      "subtitle": "giữ chức vụ",
+      "detail": "giữ chức vụ; nhậm chức"
+    },
+    {
+      "title": "任职期间",
+      "reading": "rèn zhí qī jiān",
+      "subtitle": "nhiệm kỳ",
+      "detail": "nhiệm kỳ; trong khi giữ chức vụ"
+    },
+    {
+      "title": "企划",
+      "reading": "qǐ huà",
+      "subtitle": "lên kế hoạch",
+      "detail": "lên kế hoạch; dàn ý; thiết kế"
+    },
+    {
+      "title": "企业管理",
+      "reading": "qǐ yè guǎn lǐ",
+      "subtitle": "quản lý kinh doanh",
+      "detail": "quản lý kinh doanh"
+    },
+    {
+      "title": "休整",
+      "reading": "xiū zhěng",
+      "subtitle": "nghỉ ngơi và tái tổ chức (quân đội)",
+      "detail": "nghỉ ngơi và tái tổ chức (quân đội)"
+    },
+    {
+      "title": "伙计",
+      "reading": "huǒ ji",
+      "subtitle": "đối tác",
+      "detail": "đối tác; người đồng hành; bạn; phục vụ; người hầu; nhân viên bán hàng"
+    },
+    {
+      "title": "低保",
+      "reading": "dī bǎo",
+      "subtitle": "trợ cấp sinh hoạt",
+      "detail": "trợ cấp sinh hoạt; phúc lợi (viết tắt của 城市居民最低生活保障 (chéng shì jū mín zuì dī shēng huó bǎo zhàng))"
+    },
+    {
+      "title": "低微",
+      "reading": "dī wēi",
+      "subtitle": "ít ỏi (tiền lương)",
+      "detail": "ít ỏi (tiền lương); thấp kém (địa vị xã hội); yếu ớt (giọng nói)"
+    },
+    {
+      "title": "住持",
+      "reading": "zhù chí",
+      "subtitle": "quản lý chùa tu hành Phật giáo hoặc Đạo giáo",
+      "detail": "quản lý chùa tu hành Phật giáo hoặc Đạo giáo; trụ trì; hoà thượng"
+    },
+    {
+      "title": "作业",
+      "reading": "zuò yè",
+      "subtitle": "[HSK3]",
+      "detail": "[HSK3]; bài tập về nhà; bài tập; công việc; nhiệm vụ; vận hành; thao tác"
+    },
+    {
+      "title": "你真行",
+      "reading": "nǐ zhēn xíng",
+      "subtitle": "bạn giỏi thật (thường là biểu hiện mỉa mai khi bực tức, nhưng cũng có thể biểu hiện sự tán",
+      "detail": "bạn giỏi thật (thường là biểu hiện mỉa mai khi bực tức, nhưng cũng có thể biểu hiện sự tán thưởng)"
+    },
+    {
+      "title": "例会",
+      "reading": "lì huì",
+      "subtitle": "cuộc họp định kỳ",
+      "detail": "cuộc họp định kỳ"
+    },
+    {
+      "title": "例行",
+      "reading": "lì xíng",
+      "subtitle": "công việc thường lệ (nhiệm vụ, thủ tục, v.v.)",
+      "detail": "công việc thường lệ (nhiệm vụ, thủ tục, v.v.); như thường lệ"
+    },
+    {
+      "title": "供职",
+      "reading": "gòng zhí",
+      "subtitle": "giữ chức vụ hoặc vị trí",
+      "detail": "giữ chức vụ hoặc vị trí"
+    },
+    {
+      "title": "依计行事",
+      "reading": "yī jì xíng shì",
+      "subtitle": "hành động theo kế hoạch",
+      "detail": "hành động theo kế hoạch"
+    },
+    {
+      "title": "侯景之乱",
+      "reading": "Hóu Jǐng zhī luàn",
+      "subtitle": "cuộc nổi loạn chống lại triều Lương Nam triều 南朝梁 năm 548",
+      "detail": "cuộc nổi loạn chống lại triều Lương Nam triều 南朝梁 năm 548"
+    },
+    {
+      "title": "侯赛因",
+      "reading": "Hóu sài yīn",
+      "subtitle": "Husain hoặc Hussein (tên)",
+      "detail": "Husain hoặc Hussein (tên); Hussein (khoảng 626-680), lãnh đạo Hồi giáo có cái chết được tưởng niệm trong lễ Ashura; Saddam Hussein al Tikriti (1937-2006), nhà độc tài Iraq 1979-2003"
+    },
+    {
+      "title": "便函",
+      "reading": "biàn hán",
+      "subtitle": "một bức thư không chính thức do tổ chức gửi",
+      "detail": "một bức thư không chính thức do tổ chức gửi"
+    },
+    {
+      "title": "便衣",
+      "reading": "biàn yī",
+      "subtitle": "quần áo thường",
+      "detail": "quần áo thường; thường phục; nhân viên cảnh sát mặc thường phục"
+    },
+    {
+      "title": "俘获",
+      "reading": "fú huò",
+      "subtitle": "bắt giữ (tài sản hoặc nhân sự địch)",
+      "detail": "bắt giữ (tài sản hoặc nhân sự địch); bắt giữ (vật lý: hấp thụ hạt hạ nguyên tử bởi nguyên tử hoặc hạt nhân)"
+    },
+    {
+      "title": "保全",
+      "reading": "bǎo quán",
+      "subtitle": "cứu khỏi tổn hại",
+      "detail": "cứu khỏi tổn hại; bảo tồn; duy trì; giữ gìn sửa chữa; (Đài Loan) nhân viên bảo vệ"
+    },
+    {
+      "title": "保全员",
+      "reading": "bǎo quán yuán",
+      "subtitle": "(Đài Loan) nhân viên bảo vệ",
+      "detail": "(Đài Loan) nhân viên bảo vệ"
+    },
+    {
+      "title": "保安",
+      "reading": "bǎo ān",
+      "subtitle": "[HSK3]",
+      "detail": "[HSK3]; bảo đảm an ninh công cộng; bảo đảm an toàn (cho công nhân tham gia sản xuất); công an; nhân viên bảo vệ"
+    },
+    {
+      "title": "保安人员",
+      "reading": "bǎo ān rén yuán",
+      "subtitle": "nhân viên an ninh",
+      "detail": "nhân viên an ninh; thành viên lực lượng cảnh sát"
+    },
+    {
+      "title": "保底",
+      "reading": "bǎo dǐ",
+      "subtitle": "hòa vốn",
+      "detail": "hòa vốn; đảm bảo mức tối thiểu (lương,...)"
+    },
+    {
+      "title": "保尔森",
+      "reading": "Bǎo ěr sēn",
+      "subtitle": "Paulson hoặc Powellson (tên)",
+      "detail": "Paulson hoặc Powellson (tên); Henry (Hank) Paulson (1946-), nhân viên ngân hàng Mỹ, Bộ trưởng Ngân khố Mỹ 2006-2009"
+    },
+    {
+      "title": "保监会",
+      "reading": "Bǎo Jiān huì",
+      "subtitle": "Ủy ban Quản lý Giám sát Bảo hiểm Trung Quốc (CIRC), viết tắt của 中国保险监督管理委员会 (Zhōng guó Bǎ",
+      "detail": "Ủy ban Quản lý Giám sát Bảo hiểm Trung Quốc (CIRC), viết tắt của 中国保险监督管理委员会 (Zhōng guó Bǎo xiǎn Jiān dū Guǎn lǐ Wěi yuán huì)"
+    },
+    {
+      "title": "保管",
+      "reading": "bǎo guǎn",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; giữ gìn; chăm sóc; đảm bảo; chắc chắn; người quản lý; người phụ trách"
+    },
+    {
+      "title": "保管员",
+      "reading": "bǎo guǎn yuán",
+      "subtitle": "người quản lý",
+      "detail": "người quản lý; nhân viên kho"
+    },
+    {
+      "title": "信息管理",
+      "reading": "xìn xī guǎn lǐ",
+      "subtitle": "quản lý thông tin",
+      "detail": "quản lý thông tin"
+    },
+    {
+      "title": "修禊",
+      "reading": "xiū xì",
+      "subtitle": "tổ chức nghi lễ thanh tẩy bán niên",
+      "detail": "tổ chức nghi lễ thanh tẩy bán niên"
+    },
+    {
+      "title": "修规",
+      "reading": "xiū guī",
+      "subtitle": "kế hoạch xây dựng",
+      "detail": "kế hoạch xây dựng"
+    },
+    {
+      "title": "俯仰无愧",
+      "reading": "fǔ yǎng wú kuì",
+      "subtitle": "lương tâm trong sáng",
+      "detail": "lương tâm trong sáng"
+    },
+    {
+      "title": "俯就",
+      "reading": "fǔ jiù",
+      "subtitle": "chịu lòng",
+      "detail": "chịu lòng; hạ mình làm; chịu theo (lời thỉnh cầu); phục tùng (ai đó); (lịch sự) vui lòng nhận (chức vụ)"
+    },
+    {
+      "title": "俸恤",
+      "reading": "fèng xù",
+      "subtitle": "lương và lương hưu",
+      "detail": "lương và lương hưu"
+    },
+    {
+      "title": "俸禄",
+      "reading": "fèng lù",
+      "subtitle": "lương của quan chức (thời phong kiến)",
+      "detail": "lương của quan chức (thời phong kiến)"
+    },
+    {
+      "title": "俸给",
+      "reading": "fèng jǐ",
+      "subtitle": "tiền lương",
+      "detail": "tiền lương; lương"
+    },
+    {
+      "title": "俸银",
+      "reading": "fèng yín",
+      "subtitle": "lương chính thức",
+      "detail": "lương chính thức"
+    },
+    {
+      "title": "俸钱",
+      "reading": "fèng qián",
+      "subtitle": "lương",
+      "detail": "lương"
+    },
+    {
+      "title": "借支",
+      "reading": "jiè zhī",
+      "subtitle": "nhận tạm ứng lương",
+      "detail": "nhận tạm ứng lương"
+    },
+    {
+      "title": "借箸",
+      "reading": "jiè zhù",
+      "subtitle": "nghĩa đen: mượn đũa",
+      "detail": "nghĩa đen: mượn đũa; lên kế hoạch cho người khác"
+    },
+    {
+      "title": "借调",
+      "reading": "jiè diào",
+      "subtitle": "điều chuyển tạm thời (nhân sự)",
+      "detail": "điều chuyển tạm thời (nhân sự)"
+    },
+    {
+      "title": "倪柝声",
+      "reading": "Ní Tuò shēng",
+      "subtitle": "Ni Tuosheng hay Watchman Nee (1903-1972), nhà lãnh đạo Cơ đốc giáo có ảnh hưởng của Trung ",
+      "detail": "Ni Tuosheng hay Watchman Nee (1903-1972), nhà lãnh đạo Cơ đốc giáo có ảnh hưởng của Trung Quốc"
+    },
+    {
+      "title": "假公济私",
+      "reading": "jiǎ gōng jì sī",
+      "subtitle": "mượn quyền công để làm lợi riêng (thành ngữ)",
+      "detail": "mượn quyền công để làm lợi riêng (thành ngữ); lợi dụng chức vụ công để đạt mục đích cá nhân"
+    },
+    {
+      "title": "假别",
+      "reading": "jià bié",
+      "subtitle": "loại nghỉ phép (nghỉ thai sản, nghỉ ốm v.v.)",
+      "detail": "loại nghỉ phép (nghỉ thai sản, nghỉ ốm v.v.)"
+    },
+    {
+      "title": "假报告",
+      "reading": "jiǎ bào gào",
+      "subtitle": "báo cáo sai",
+      "detail": "báo cáo sai; làm giả; tờ khai bịa đặt (ví dụ: tờ khai thuế thu nhập)"
+    },
+    {
+      "title": "假条",
+      "reading": "jià tiáo",
+      "subtitle": "đơn xin nghỉ phép (khỏi công việc hoặc trường học)",
+      "detail": "đơn xin nghỉ phép (khỏi công việc hoặc trường học); giấy xin phép"
+    },
+    {
+      "title": "偏低",
+      "reading": "piān dī",
+      "subtitle": "ở mức thấp",
+      "detail": "ở mức thấp; không đủ (ví dụ: lương)"
+    },
+    {
+      "title": "做完",
+      "reading": "zuò wán",
+      "subtitle": "hoàn thành",
+      "detail": "hoàn thành; làm xong nhiệm vụ"
+    },
+    {
+      "title": "做官",
+      "reading": "zuò guān",
+      "subtitle": "nhậm chức trở thành quan chức",
+      "detail": "nhậm chức trở thành quan chức; trở thành nhân viên chính phủ"
+    },
+    {
+      "title": "做生日",
+      "reading": "zuò shēng rì",
+      "subtitle": "tổ chức sinh nhật",
+      "detail": "tổ chức sinh nhật; mở tiệc sinh nhật"
+    },
+    {
+      "title": "做贼心虚",
+      "reading": "zuò zéi xīn xū",
+      "subtitle": "cảm thấy tội lỗi như kẻ trộm (thành ngữ)",
+      "detail": "cảm thấy tội lỗi như kẻ trộm (thành ngữ); có gì đó cắn rứt lương tâm"
+    },
+    {
+      "title": "停俸",
+      "reading": "tíng fèng",
+      "subtitle": "đình chỉ trả lương",
+      "detail": "đình chỉ trả lương"
+    },
+    {
+      "title": "停薪留职",
+      "reading": "tíng xīn liú zhí",
+      "subtitle": "nghỉ không lương bảo lưu chức vụ",
+      "detail": "nghỉ không lương bảo lưu chức vụ"
+    },
+    {
+      "title": "备办",
+      "reading": "bèi bàn",
+      "subtitle": "chuẩn bị (đồ cho sự kiện)",
+      "detail": "chuẩn bị (đồ cho sự kiện); phục vụ; lên kế hoạch"
+    },
+    {
+      "title": "备选",
+      "reading": "bèi xuǎn",
+      "subtitle": "phương án thay thế (kế hoạch, sắp xếp, chiến lược, v.v.)",
+      "detail": "phương án thay thế (kế hoạch, sắp xếp, chiến lược, v.v.)"
+    },
+    {
+      "title": "传见",
+      "reading": "chuán jiàn",
+      "subtitle": "triệu tập để phỏng vấn",
+      "detail": "triệu tập để phỏng vấn"
+    },
+    {
+      "title": "传达员",
+      "reading": "chuán dá yuán",
+      "subtitle": "nhân viên tiếp tân",
+      "detail": "nhân viên tiếp tân; lễ tân"
+    },
+    {
+      "title": "伤残人员",
+      "reading": "shāng cán rén yuán",
+      "subtitle": "nhân viên bị thương",
+      "detail": "nhân viên bị thương; người bị thương"
+    },
+    {
+      "title": "优厚",
+      "reading": "yōu hòu",
+      "subtitle": "hậu hĩnh, rộng rãi (lương, đãi ngộ)",
+      "detail": "hậu hĩnh, rộng rãi (lương, đãi ngộ)"
+    },
+    {
+      "title": "优渥",
+      "reading": "yōu wò",
+      "subtitle": "hậu hĩnh (tiền lương,...)",
+      "detail": "hậu hĩnh (tiền lương,...); hào phóng; rộng rãi"
+    },
+    {
+      "title": "优异奖",
+      "reading": "yōu yì jiǎng",
+      "subtitle": "giải xuất sắc",
+      "detail": "giải xuất sắc; giải thưởng công trạng"
+    },
+    {
+      "title": "储备粮",
+      "reading": "chǔ bèi liáng",
+      "subtitle": "dự trữ lương thực",
+      "detail": "dự trữ lương thực"
+    },
+    {
+      "title": "充任",
+      "reading": "chōng rèn",
+      "subtitle": "đảm nhiệm chức vụ",
+      "detail": "đảm nhiệm chức vụ; làm"
+    },
+    {
+      "title": "先斩后奏",
+      "reading": "xiān zhǎn hòu zòu",
+      "subtitle": "nghĩa đen: đầu tiên chém tội phạm, sau đó báo cáo lên hoàng đế (thành ngữ)",
+      "detail": "nghĩa đen: đầu tiên chém tội phạm, sau đó báo cáo lên hoàng đế (thành ngữ); nghĩa bóng: thực hiện hành động quyết liệt mà không có sự chấp thuận trước của cấp trên"
+    },
+    {
+      "title": "先睹为快",
+      "reading": "xiān dǔ wéi kuài",
+      "subtitle": "(thành ngữ) coi là niềm vui khi được đọc (xem hoặc thưởng thức) sớm nhất",
+      "detail": "(thành ngữ) coi là niềm vui khi được đọc (xem hoặc thưởng thức) sớm nhất"
+    },
+    {
+      "title": "先进先出",
+      "reading": "xiān jìn xiān chū",
+      "subtitle": "(tin học, quản lý hàng tồn kho, v.v.) nhập trước, xuất trước",
+      "detail": "(tin học, quản lý hàng tồn kho, v.v.) nhập trước, xuất trước"
+    },
+    {
+      "title": "光复会",
+      "reading": "Guāng fù huì",
+      "subtitle": "đảng cách mạng phản Thanh thành lập năm 1904 dưới sự lãnh đạo của Thái Nguyên Bồi 蔡元培 (Cài",
+      "detail": "đảng cách mạng phản Thanh thành lập năm 1904 dưới sự lãnh đạo của Thái Nguyên Bồi 蔡元培 (Cài Yuán péi); còn gọi là 复古会 (Fù gǔ huì)"
+    },
+    {
+      "title": "光腚肿菊",
+      "reading": "Guāng dìng Zhǒng jú",
+      "subtitle": "(tiếng lóng Internet) cách chơi chữ ám chỉ 广电总局 (Guǎng diàn Zǒng jú), Cục Quản lý Phát tha",
+      "detail": "(tiếng lóng Internet) cách chơi chữ ám chỉ 广电总局 (Guǎng diàn Zǒng jú), Cục Quản lý Phát thanh và Truyền hình Quốc gia (NRTA)"
+    },
+    {
+      "title": "克勒",
+      "reading": "Kè lè",
+      "subtitle": "Keller hoặc Köhler (tên)",
+      "detail": "Keller hoặc Köhler (tên); Horst Köhler (1943-), nhà kinh tế và chính trị gia CDU của Đức, lãnh đạo IMF 2000-2004, tổng thống Đức 2004-2010"
+    },
+    {
+      "title": "克己奉公",
+      "reading": "kè jǐ fèng gōng",
+      "subtitle": "tự kiềm chế và tận tụy với nhiệm vụ công (thành ngữ)",
+      "detail": "tự kiềm chế và tận tụy với nhiệm vụ công (thành ngữ); cống hiến quên mình; phục vụ lợi ích công một cách tận tâm"
+    },
+    {
+      "title": "兔死狗烹",
+      "reading": "tù sǐ gǒu pēng",
+      "subtitle": "nghĩa đen: nấu chó săn khi đã bắt được thỏ (thành ngữ)",
+      "detail": "nghĩa đen: nấu chó săn khi đã bắt được thỏ (thành ngữ); nghĩa bóng: loại bỏ người khi họ đã hoàn thành nhiệm vụ"
+    },
+    {
+      "title": "兜揽",
+      "reading": "dōu lǎn",
+      "subtitle": "chào mời (khách hàng)",
+      "detail": "chào mời (khách hàng); thu hút; quảng cáo; kêu gọi; chào hàng; đảm nhận (một nhiệm vụ)"
+    },
+    {
+      "title": "入主",
+      "reading": "rù zhǔ",
+      "subtitle": "xâm chiếm và kiểm soát (một lãnh thổ)",
+      "detail": "xâm chiếm và kiểm soát (một lãnh thổ); nắm quyền lãnh đạo (một tổ chức); (công ty) thâu tóm (công ty khác)"
+    },
+    {
+      "title": "入场",
+      "reading": "rù chǎng",
+      "subtitle": "vào địa điểm cho một cuộc họp",
+      "detail": "vào địa điểm cho một cuộc họp; vào phòng thi; vào sân vận động, nhà thi đấu, v.v."
+    },
+    {
+      "title": "内容管理系统",
+      "reading": "nèi róng guǎn lǐ xì tǒng",
+      "subtitle": "hệ thống quản lý nội dung (CMS) (Internet)",
+      "detail": "hệ thống quản lý nội dung (CMS) (Internet)"
+    },
+    {
+      "title": "内推",
+      "reading": "nèi tuī",
+      "subtitle": "(toán) nội suy",
+      "detail": "(toán) nội suy; (nhân sự) giới thiệu nội bộ; nhân viên giới thiệu (nhân viên hiện tại hoặc khách hàng giới thiệu ứng viên tiềm năng)"
+    }
+  ]
+}
