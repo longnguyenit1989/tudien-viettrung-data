@@ -1,0 +1,2529 @@
+{
+  "id": "pack_education_study",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Trung Giáo dục, Trường học & Du học",
+  "subtitle": "Đại học, học bổng, ký túc xá, môn học, thi cử, nghiên cứu & đời sống du học sinh",
+  "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)",
+  "items": [
+    {
+      "title": "老师",
+      "reading": "lǎoshī",
+      "subtitle": "Giáo viên, thầy/cô giáo",
+      "detail": "Hán-Việt: LÃO SƯ • Cấp độ: HSK1 • Ví dụ: 王老师教我们中文。 (Wáng lǎoshī jiāo wǒmen Zhōngwén.) — Thầy Vương dạy chúng tôi tiếng Trung."
+    },
+    {
+      "title": "学生",
+      "reading": "xuésheng",
+      "subtitle": "Học sinh, sinh viên",
+      "detail": "Hán-Việt: HỌC SINH • Cấp độ: HSK1 • Ví dụ: 我是越南留学生。 (Wǒ shì Yuènán liúxuéshēng.) — Tôi là du học sinh Việt Nam."
+    },
+    {
+      "title": "学校",
+      "reading": "xuéxiào",
+      "subtitle": "Trường học",
+      "detail": "Hán-Việt: HỌC HIỆU • Cấp độ: HSK1 • Ví dụ: 学校离我家很近。 (Xuéxiào lí wǒ jiā hěn jìn.) — Trường học rất gần nhà tôi."
+    },
+    {
+      "title": "考试",
+      "reading": "kǎoshì",
+      "subtitle": "Thi cử, kỳ thi",
+      "detail": "Hán-Việt: KHẢO THÍ • Cấp độ: HSK2 • Ví dụ: 下个月有汉语考试。 (Xià ge yuè yǒu Hànyǔ kǎoshì.) — Tháng sau có kỳ thi tiếng Trung."
+    },
+    {
+      "title": "中学生",
+      "reading": "zhōng xué shēng",
+      "subtitle": "học sinh trung học; học sinh cấp ba",
+      "detail": "Hán-Việt: TRUNG HỌC SINH • Cấp độ: HSK1 • Ví dụ: 现在的中学生条件好多了，想必吃泡面的不多了。 (Xiàn zài de zhōng xué shēng tiáo jiàn hǎo duō le, xiǎng bì chī pào miàn de bù duō le.) — Bây giờ điều kiện của học sinh trung học khá hơn, chắc hẳn ăn mì ăn liền không nhiều nữa."
+    },
+    {
+      "title": "中医",
+      "reading": "zhōng yī",
+      "subtitle": "y học cổ truyền Trung Quốc; bác sĩ được đào tạo về y học cổ truyền",
+      "detail": "Hán-Việt: TRUNG Y • Cấp độ: HSK2 • Ví dụ: 他对于中医的理论很有些新的见解。 (Tā duì yú zhōng yī de lǐ lùn hěn yǒu xiē xīn de jiàn jiě.) — cậu ta có nhiều cách nhìn mới về lí luận đông y."
+    },
+    {
+      "title": "作文",
+      "reading": "zuò wén",
+      "subtitle": "viết bài văn; bài làm văn (bài luận của học sinh)",
+      "detail": "Hán-Việt: TÁC VĂN • Cấp độ: HSK5 • Ví dụ: 他的作文先是被大宝抄了，后来又被小林抄了。 (Tā de zuò wén xiān shì bèi dà bǎo chāo le, hòu lái yòu bèi xiǎo lín chāo le.) — Bài văn của nó đầu tiên bị Đại Bảo sao chép, sau đó lại bị Tiểu Lâm chép."
+    },
+    {
+      "title": "作业",
+      "reading": "zuò yè",
+      "subtitle": "bài tập về nhà; bài tập; công việc",
+      "detail": "Hán-Việt: TÁC NGHIỆP • Cấp độ: HSK3 • Ví dụ: 那些混蛋现在还给你布置了家庭作业 ？ (Nà xiē hùn dàn xiàn zài huán gěi nǐ bù zhì le jiā tíng zuò yè?) — Giờ lũ khốn đó còn cho anh bài tập về nhà sao?"
+    },
+    {
+      "title": "修养",
+      "reading": "xiū yǎng",
+      "subtitle": "sự rèn luyện; đào tạo; tự tu dưỡng",
+      "detail": "Hán-Việt: TU DƯỠNG • Cấp độ: HSK5 • Ví dụ: 与其说是别人让你痛苦,不如说自己的修养不够。 (Yǔ qí shuō shì bié rén ràng nǐ tòng kǔ, bù rú shuō zì jǐ de xiū yǎng bù gòu.) — Thà nói tu dưỡng của bản thân còn khiếm khuyết, hơn là nói người khác làm mình đau khổ."
+    },
+    {
+      "title": "充电",
+      "reading": "chōng diàn",
+      "subtitle": "sạc (pin); (ví von) nạp lại năng lượng (qua nghỉ ngơi); cập nhật kỹ năng và kiến thức",
+      "detail": "Hán-Việt: SUNG ĐIỆN • Cấp độ: HSK4 • Ví dụ: 它会让你的车安全高效地充电。 (Tā huì ràng nǐ de chē ān quán gāo xiào dì chōng diàn.) — Và nó sạc điện cho xe của bạn một cách an toàn và năng suất."
+    },
+    {
+      "title": "先生",
+      "reading": "xiān sheng",
+      "subtitle": "giáo viên; quý ông; ngài; ông (Mr.); chồng",
+      "detail": "Hán-Việt: TIÊN SINH • Cấp độ: HSK1 • Ví dụ: 年轻的先生，我可以要一些你的面包吗？ (Nián qīng de xiān shēng, wǒ kě yǐ yào yī xiē nǐ de miàn bāo ma?) — Anh bạn nhỏ, làm ơn cho tôi một ít bánh mỳ."
+    },
+    {
+      "title": "入门",
+      "reading": "rù mén",
+      "subtitle": "cửa vào; bước vào cửa; nhập môn (một môn học)",
+      "detail": "Hán-Việt: NHẬP MÔN • Cấp độ: HSK5 • Ví dụ: 你为什么不从草地移到入门径上来？ (Nǐ wèi shén me bù cóng cǎo dì yí dào rù mén jìng shàng lái?) — Vậy sao con không bước từ cỏ lên đường đi nào?"
+    },
+    {
+      "title": "功课",
+      "reading": "gōng kè",
+      "subtitle": "bài tập; giao bài; nhiệm vụ",
+      "detail": "Hán-Việt: CÔNG KHÓA • Cấp độ: HSK6 • Ví dụ: 这孩子很要好，从来不肯无故耽误功课。 (Zhè hái zi hěn yào hǎo, cóng lái bù kěn wú gù dān wù gōng kè.) — đứa bé này có chí cầu tiến, xưa nay không bao giờ bỏ học vô cớ."
+    },
+    {
+      "title": "及格",
+      "reading": "jí gé",
+      "subtitle": "đậu kỳ thi hoặc bài kiểm tra; đạt tiêu chuẩn tối thiểu",
+      "detail": "Hán-Việt: CẬP CÁCH • Cấp độ: HSK5 • Ví dụ: 小明：我这回考砸了，差一点就没及格。 (Xiǎo míng: wǒ zhè huí kǎo zá le, chà yì diǎn jiù méi jí gé.) — Tiểu Minh: Mình lần này thi tệ lắm, xem chút là không đủ điểm."
+    },
+    {
+      "title": "受到",
+      "reading": "shòu dào",
+      "subtitle": "nhận được (lời khen ngợi, sự giáo dục, hình phạt, v.v.); bị (khen ngợi, giáo dục, trừng phạt, v.v.)",
+      "detail": "Hán-Việt: THỤ ĐÁO • Cấp độ: HSK4 • Ví dụ: 这与我所能感受到的比我所能做的更多。 (Zhè yǔ wǒ suǒ néng gǎn shòu dào de bǐ wǒ suǒ néng zuò de gèng duō.) — Nó liên quan nhiều đến cái tôi có thể nhận thức được hơn là cái tôi có thể làm đươc."
+    },
+    {
+      "title": "图书",
+      "reading": "tú shū",
+      "subtitle": "sách (trong thư viện hoặc hiệu sách)",
+      "detail": "Hán-Việt: ĐỒ THƯ • Cấp độ: HSK6 • Ví dụ: 我前段时间在旧金山做了一个图书签名。 (Wǒ qián duàn shí jiān zài jiù jīn shān zuò le yí gè tú shū qiān míng.) — Có một lần tôi đến San Francisco để kí tặng sách."
+    },
+    {
+      "title": "图书馆",
+      "reading": "tú shū guǎn",
+      "subtitle": "thư viện",
+      "detail": "Hán-Việt: ĐỒ THƯ QUÁN • Cấp độ: HSK3 • Ví dụ: 我要去图书馆学习，我明天有一场考试。 (Wǒ yào qù tú shū guǎn xué xí, wǒ míng tiān yǒu yī cháng kǎo shì.) — Tôi sẽ đi học ở thư viện. Ngày mai tôi phải dự một kỳ thi."
+    },
+    {
+      "title": "培育",
+      "reading": "péi yù",
+      "subtitle": "đào tạo; nuôi dưỡng",
+      "detail": "Hán-Việt: BỒI DỤC • Cấp độ: HSK6 • Ví dụ: 我们应继续在两国青年中培育友好情谊”。 (Wǒ men yīng jì xù zài liǎng guó qīng nián zhōng péi yù yǒu hǎo qíng yì”.) — \"Chúng ta phải vun đắp tình hữu nghị từ thế hệ trẻ hai nước, tôi cho rằng điều đó rất quan trọng\"\".\""
+    },
+    {
+      "title": "培训",
+      "reading": "péi xùn",
+      "subtitle": "nuôi dưỡng; đào tạo; bồi dưỡng",
+      "detail": "Hán-Việt: BỒI HUẤN • Cấp độ: HSK6 • Ví dụ: 越南纺织服装业拥有正规培训的劳动力。 (Yuè nán fǎng zhī fú zhuāng yè yōng yǒu zhèng guī péi xùn de láo dòng lì.) — Dệt May Việt Nam có nguồn nhân lực dồi dào và được đào tạo cơ bản"
+    },
+    {
+      "title": "培训班",
+      "reading": "péi xùn bān",
+      "subtitle": "lớp đào tạo",
+      "detail": "Hán-Việt: BỒI HUẤN BAN • Cấp độ: HSK4 • Ví dụ: 阮氏雪说：“我们将举办各级妇联妇女培训班。 (Ruǎn shì xuě shuō:“ wǒ men jiāng jǔ bàn gè jí fù lián fù nǚ péi xùn bān.) — Bà Nguyễn Thị Tuyết nêu rõ:“Chúng tôi sẽ có những lớp tập huấn cho các bộ Hội."
+    },
+    {
+      "title": "多少",
+      "reading": "duō shao",
+      "subtitle": "bao nhiêu?; mấy?; (số điện thoại, mã sinh viên, v.v.) số bao nhiêu?",
+      "detail": "Hán-Việt: ĐA THIỂU • Cấp độ: HSK1 • Ví dụ: 出于好奇，你觉得他的收藏可以值多少？ (Chū yú hào qí, nǐ jué de tā de shōu cáng kě yǐ zhí duō shǎo?) — Chỉ là tò mò, ông nghĩ bộ sưu tập của bố tôi có giá trị bao nhiêu?"
+    },
+    {
+      "title": "夜间",
+      "reading": "yè jiān",
+      "subtitle": "ban đêm; tối hoặc đêm (ví dụ: lớp học)",
+      "detail": "Hán-Việt: DẠ GIAN • Cấp độ: HSK5 • Ví dụ: 每逢清明时节，人们不仅白天放，夜间也放。 (Měi féng qīng míng shí jié, rén men bù jǐn bái tiān fàng, yè jiān yě fàng.) — Hằng năm đến tiết Thanh Minh, mọi người không chỉ thả diều vào ban ngày mà thả cả ban đêm."
+    },
+    {
+      "title": "大学",
+      "reading": "dà xué",
+      "subtitle": "trường đại học; trường cao đẳng",
+      "detail": "Hán-Việt: ĐẠI HỌC • Cấp độ: HSK1 • Ví dụ: 我被人类所拥有的这两大学科并列而来。 (Wǒ bèi rén lèi suǒ yōng yǒu de zhè liǎng dà xué kē bìng liè ér lái.) — tôi ngỡ ngàng trước sự xếp đặt của hai chuyên ngành vĩ mô của nhân loại."
+    },
+    {
+      "title": "大学生",
+      "reading": "dà xué shēng",
+      "subtitle": "sinh viên đại học; sinh viên cao đẳng",
+      "detail": "Hán-Việt: ĐẠI HỌC SINH • Cấp độ: HSK1 • Ví dụ: 大学生活给我留下了一些最美好的回忆。 (Dà xué shēng huó gěi wǒ liú xià le yī xiē zuì měi hǎo de huí yì.) — cuộc sống sinh viên để lại trong tôi những kỷ niệm đẹp nhất."
+    },
+    {
+      "title": "太极拳",
+      "reading": "tài jí quán",
+      "subtitle": "thái cực quyền; hình thức truyền thống của bài tập thể chất hoặc thư giãn; một môn võ thuật",
+      "detail": "Hán-Việt: THÁI CỰC QUYỀN • Cấp độ: HSK5 • Ví dụ: 于是，我开始跟他学习太极拳。 (Yú shì, wǒ kāi shǐ gēn tā xué xí tài jí quán.) — Vì thế tôi bắt đầu học Thái Cực Quyền với ông."
+    },
+    {
+      "title": "女生",
+      "reading": "nǚ shēng",
+      "subtitle": "nữ sinh; học sinh nữ; cô gái",
+      "detail": "Hán-Việt: NỮ SINH • Cấp độ: HSK1 • Ví dụ: 兰兰：是啊，我们女生都特别喜欢这首歌。 (Lán lán: shì a, wǒ men nǚ shēng dōu tè bié xǐ huān zhè shǒu gē.) — Lan Lan: Đúng đó, mấy đứa con gái bọn mình rất thích bài này."
+    },
+    {
+      "title": "学位",
+      "reading": "xué wèi",
+      "subtitle": "bằng cấp học thuật; chỗ trong trường",
+      "detail": "Hán-Việt: HỌC VỊ • Cấp độ: HSK6 • Ví dụ: 在大学期间，这位学霸同时读两个学位。 (Zài dà xué qī jiān, zhè wèi xué bà tóng shí dú liǎng gè xué wèi.) — Trong thời kỳ đại học, vị học bá này đồng thời học hai lĩnh vực."
+    },
+    {
+      "title": "学员",
+      "reading": "xué yuán",
+      "subtitle": "học viên; thành viên của một cơ sở giáo dục; học viên sĩ quan",
+      "detail": "Hán-Việt: HỌC VIÊN • Cấp độ: HSK6 • Ví dụ: 你的学员面对压力时反应如何？ (Nǐ de xué yuán miàn duì yā lì shí fǎn yìng rú hé?) — Spock, học viên của anh thế nào hả ? Họ sẽ đáp ứng thế nào dưới áp lực thực tế ?"
+    },
+    {
+      "title": "学问",
+      "reading": "xué wèn",
+      "subtitle": "học vấn; kiến thức",
+      "detail": "Hán-Việt: HỌC VẤN • Cấp độ: HSK5 • Ví dụ: 做学问要老老实实，不能有半点虚假。 (Zuò xué wèn yào lǎo lǎo shí shí, bù néng yǒu bàn diǎn xū jiǎ.) — công tác giáo dục phải thành thật, không thể có sự giả dối"
+    },
+    {
+      "title": "学历",
+      "reading": "xué lì",
+      "subtitle": "nền tảng giáo dục; trình độ học vấn",
+      "detail": "Hán-Việt: HỌC LỊCH • Cấp độ: HSK6 • Ví dụ: 你可能会认为这些人是有硕士学历的人。 (Nǐ kě néng huì rèn wéi zhè xiē rén shì yǒu shuò shì xué lì de rén.) — Bạn có thể nghĩ rằng những giáo viên thuộc hàng top có bằng thạc sĩ."
+    },
+    {
+      "title": "学科",
+      "reading": "xué kē",
+      "subtitle": "môn học; ngành học; khóa học",
+      "detail": "Hán-Việt: HỌC KHOA • Cấp độ: HSK5 • Ví dụ: 它是非常困难的，因为它是高度的跨学科。 (Tā shì fēi cháng kùn nán de, yīn wèi tā shì gāo dù de kuà xué kē.) — Nó khó khăn một cách không tin nổi vì nó liên quan đến nhiều lĩnh vực học thuật"
+    },
+    {
+      "title": "学费",
+      "reading": "xué fèi",
+      "subtitle": "học phí; tiền học",
+      "detail": "Hán-Việt: HỌC PHÍ • Cấp độ: HSK3 • Ví dụ: 这个年轻人为苦难的课程付出的学费是很有益的。 (Zhè ge nián qīng rén wéi kǔ nàn de kè chéng fù chū de xué fèi shì hěn yǒu yì de.) — Học phí chàng trai trẻ bỏ ra để theo đuổi những lớp học đã không uổng phí."
+    },
+    {
+      "title": "宿舍",
+      "reading": "sù shè",
+      "subtitle": "ký túc xá; phòng ký túc; chỗ ở",
+      "detail": "Hán-Việt: TÚC XÁ • Cấp độ: HSK5 • Ví dụ: 她嫌宿舍太嘈杂，常到图书馆去学习。 (Tā xián sù shè tài cáo zá, cháng dào tú shū guǎn qù xué xí.) — Cô ấy ghét ký túc xá ồn ào nên thường đến thư viện học."
+    },
+    {
+      "title": "专业",
+      "reading": "zhuān yè",
+      "subtitle": "chuyên môn; lĩnh vực chuyên ngành; ngành học chính (ở đại học)",
+      "detail": "Hán-Việt: CHUYÊN NGHIỆP • Cấp độ: HSK4 • Ví dụ: 他们似乎有足够的专业知识让汽车工作。 (Tā men sì hū yǒu zú gòu de zhuān yè zhī shí ràng qì chē gōng zuò.) — Dường như là họ có những chuyên gia về xe cộ."
+    },
+    {
+      "title": "专科",
+      "reading": "zhuān kē",
+      "subtitle": "môn chuyên ngành; ngành (y học); trường đào tạo chuyên ngành",
+      "detail": "Hán-Việt: CHUYÊN KHOA • Cấp độ: HSK6 • Ví dụ: 大学分为专科大学和本科大学。 (Dà xué fēn wéi zhuān kē dà xué hé běn kē dà xué.) — Đại học phân thành đại học cao đẳng và đại học chính quy."
+    },
+    {
+      "title": "专长",
+      "reading": "zhuān cháng",
+      "subtitle": "chuyên môn; kiến thức hoặc kỹ năng đặc biệt",
+      "detail": "Hán-Việt: CHUYÊN TRƯỜNG • Cấp độ: HSK6 • Ví dụ: 现在我的专长是数码技术和魔术。 (Xiàn zài wǒ de zhuān cháng shì shù mǎ jì shù hé mó shù.) — Bây giờ sự đặc biệt của tôi là sự kết hợp của công nghệ kĩ thuật số và ảo thuật."
+    },
+    {
+      "title": "小学生",
+      "reading": "xiǎo xué shēng",
+      "subtitle": "học sinh tiểu học; trẻ em đi học; (nghĩa bóng) người mới bắt đầu",
+      "detail": "Hán-Việt: TIỂU HỌC SINH • Cấp độ: HSK1 • Ví dụ: 他们在学校放火，然后向试图逃跑的小学生开枪。 (Tā men zài xué xiào fàng huǒ, rán hòu xiàng shì tú táo pǎo de xiǎo xué shēng kāi qiāng.) — Bọn chúng phóng hoả trường học sau đó bắn vào những học sinh có ý định bỏ chạy."
+    },
+    {
+      "title": "师生",
+      "reading": "shī shēng",
+      "subtitle": "giáo viên và học sinh",
+      "detail": "Hán-Việt: SƯ SINH • Cấp độ: HSK6 • Ví dụ: 守卫边界，保护师生，为我学校，尽职尽责！ (Shǒu wèi biān jiè, bǎo hù shī shēng, wèi wǒ xué xiào, jìn zhí jìn zé!) — Canh giữ đường biên, bảo vệ chúng ta! Hãy thực hiện bổn phận... với ngôi trường này."
+    },
+    {
+      "title": "师范",
+      "reading": "shī fàn",
+      "subtitle": "đào tạo giáo viên; sư phạm; (trường, ví dụ: Đại học Sư phạm Bắc Kinh)",
+      "detail": "Hán-Việt: SƯ PHẠM • Cấp độ: HSK6 • Ví dụ: 桂林育才学校即为现在的广西师范大学育才校区。 (Guì lín yù cái xué xiào jí wèi xiàn zài de guǎng xī shī fàn dà xué yù cái xiào qū.) — Trường Dục Tài Quế Lâm nằm trong khuôn viên Trường Đại học Sư phạm Quảng Tây hiện nay."
+    },
+    {
+      "title": "常识",
+      "reading": "cháng shí",
+      "subtitle": "kiến thức chung; tri thức phổ thông",
+      "detail": "Hán-Việt: THƯỜNG THỨC • Cấp độ: HSK5 • Ví dụ: 按照常识，美国人知道这是骆驼在找水喝。 (Àn zhào cháng shí, měi guó rén zhī dào zhè shì luò tuó zài zhǎo shuǐ hē.) — Theo kiến thức thông thường, người Mỹ biết lạc đà đang tìm nước uống."
+    },
+    {
+      "title": "年级",
+      "reading": "nián jí",
+      "subtitle": "lớp; năm (trong trường học, đại học, v.v.)",
+      "detail": "Hán-Việt: NIÊN CẤP • Cấp độ: HSK3 • Ví dụ: 世界银行行长是一年级的三年级学生。 (Shì jiè yín háng háng zhǎng shì yì nián jí de sān nián jí xué shēng.) — Chủ tịch ngân hàng thế giới đã là từng là học sinh lớp 3"
+    },
+    {
+      "title": "库",
+      "reading": "kù",
+      "subtitle": "nhà kho; kho lưu trữ; thư viện (tập tin)",
+      "detail": "Hán-Việt: KHỐ • Cấp độ: HSK5 • Ví dụ: 他不能被踢出局，谁来负责开金库的门？ (Tā bù néng bèi tī chū jú, shuí lái fù zé kāi jīn kù de mén?) — Không loại anh ta được, ai sẽ lo cái hầm đây?"
+    },
+    {
+      "title": "心得",
+      "reading": "xīn dé",
+      "subtitle": "những gì người ta học được (qua kinh nghiệm, đọc sách, v.v.); kiến thức; hiểu biết",
+      "detail": "Hán-Việt: TÂM ĐẮC • Cấp độ: HSK6 • Ví dụ: 他来信说读了不少新书，很有心得云云。 (Tā lái xìn shuō dú le bù shǎo xīn shū, hěn yǒu xīn dé yún yún.) — anh ấy viết thơ nói dạo này đọc nhiều sách mới, có nhiều điều tâm đắc..."
+    },
+    {
+      "title": "打工",
+      "reading": "dǎ gōng",
+      "subtitle": "làm công việc tạm thời hoặc không chính thức; (đối với học sinh, sinh viên) đi làm ngoài giờ học, hoặc trong k…",
+      "detail": "Hán-Việt: ĐẢ CÔNG • Cấp độ: HSK5 • Ví dụ: 我的孩子要去平阳省打工，养活家庭”。 (Wǒ de hái zi yào qù píng yáng shěng dǎ gōng, yǎng huó jiā tíng”.) — mấy đứa con tôi phải đi tỉnh Bình Dương làm thuê để nuôi gia đình”."
+    },
+    {
+      "title": "招生",
+      "reading": "zhāo shēng",
+      "subtitle": "tuyển sinh học sinh mới; nhận học sinh",
+      "detail": "Hán-Việt: CHIÊU SINH • Cấp độ: HSK5 • Ví dụ: 高考的全称是普通高等学校招生考试。 (Gāo kǎo de quán chēng shì pǔ tōng gāo děng xué xiào zhāo shēng kǎo shì.) — Tên gọi đầy đủ của thi đại học là cuộc thi tuyển sinh của các trường đại học thông thường."
+    },
+    {
+      "title": "教学楼",
+      "reading": "jiào xué lóu",
+      "subtitle": "tòa nhà trường học; tòa nhà học thuật",
+      "detail": "Hán-Việt: GIÁO HỌC LÂU • Cấp độ: HSK1 • Ví dụ: 教学楼外有大草坪和操场。 (Jiào xué lóu wài yǒu dà cǎo píng hé cāo chǎng.) — Trong trường có nhiều bãi và sân tập."
+    },
+    {
+      "title": "教师",
+      "reading": "jiào shī",
+      "subtitle": "giáo viên",
+      "detail": "Hán-Việt: GIÁO SƯ • Cấp độ: HSK2 • Ví dụ: 数学专业的数学教师是一个可测量的效果。 (Shù xué zhuān yè de shù xué jiào shī shì yí gè kě cè liáng de xiào guǒ.) — Đối với những giáo viên chuyên toán, hiệu quả ở mức vừa phải."
+    },
+    {
+      "title": "教育",
+      "reading": "jiào yù",
+      "subtitle": "giáo dục; dạy học",
+      "detail": "Hán-Việt: GIÁO DỤC • Cấp độ: HSK4 • Ví dụ: 在中国大部分地区，义务教育是免费的。 (Zài zhōng guó dà bù fèn dì qū, yì wù jiào yù shì miǎn fèi de.) — Trong phần lớn khu vực Trung Quốc, giáo dục nghĩa vụ được miễn phí."
+    },
+    {
+      "title": "教育部",
+      "reading": "Jiào yù bù",
+      "subtitle": "Bộ Giáo dục",
+      "detail": "Hán-Việt: GIÁO DỤC BỘ • Cấp độ: HSK6 • Ví dụ: 对此，中国教育部长陈宝生表示，现在中国还不具有这样的社会基础、社会共识。 (Duì cǐ, zhōng guó jiào yù bù zhǎng chén bǎo shēng biǎo shì, xiàn zài zhōng guó hái bù jù yǒu zhè yàng de shè huì jī chǔ, shè huì gòng shí.) — Về việc này, Bộ trưởng Giáo dục Trung Quốc Trần Bảo Sinh cho biết, hiện nay Trung Quốc còn chưa đạt được nền tảng xã hội, nhận thức chung trong xã hội."
+    },
+    {
+      "title": "教养",
+      "reading": "jiào yǎng",
+      "subtitle": "giáo dục; nuôi dưỡng; bồi dưỡng; sự giáo dục; sự nuôi dưỡng; văn hóa",
+      "detail": "Hán-Việt: GIÁO DƯỠNG • Cấp độ: HSK6 • Ví dụ: 小王动作粗野，语言卑俗，实在缺乏教养。 (Xiǎo wáng dòng zuò cū yě, yǔ yán bēi sú, shí zài quē fá jiào yǎng.) — Hành động của Tiểu Vương lỗ mãng, lời nói thì thô tục, thật là thiếu giáo dục."
+    },
+    {
+      "title": "本科",
+      "reading": "běn kē",
+      "subtitle": "khóa học đại học; đại học (tính từ)",
+      "detail": "Hán-Việt: BẢN KHOA • Cấp độ: HSK5 • Ví dụ: 大学分为专科大学和本科大学。 (Dà xué fēn wéi zhuān kē dà xué hé běn kē dà xué.) — Đại học phân thành đại học cao đẳng và đại học chính quy."
+    },
+    {
+      "title": "查",
+      "reading": "chá",
+      "subtitle": "nghiên cứu; kiểm tra; điều tra",
+      "detail": "Hán-Việt: TRA • Cấp độ: HSK2 • Ví dụ: 上次透视发现肺部有阴影，今天去复查。 (Shàng cì tòu shì fā xiàn fèi bù yǒu yīn yǐng, jīn tiān qù fù chá.) — lần trước chụp X quang phát hiện phổi có vết nám, hôm nay đi kiểm tra lại."
+    },
+    {
+      "title": "校长",
+      "reading": "xiào zhǎng",
+      "subtitle": "(trường cao đẳng, đại học) hiệu trưởng",
+      "detail": "Hán-Việt: HIỆU TRƯỞNG • Cấp độ: HSK3 • Ví dụ: 斯内普现在是校长，我们不能走正门啊！ (Sī nèi pǔ xiàn zài shì xiào zhǎng, wǒ men bù néng zǒu zhèng mén a!) — Snape giờ đã là hiệu trưởng, ta không thể cứ đường đường vào bằng cổng chính được!"
+    },
+    {
+      "title": "栽培",
+      "reading": "zāi péi",
+      "subtitle": "trồng; trồng trọt; đào tạo",
+      "detail": "Hán-Việt: TÀI BỒI • Cấp độ: HSK6 • Ví dụ: Sago灵芝栽培全程受到严格的监督。 (Sago líng zhī zāi péi quán chéng shòu dào yán gé de jiān dū.) — Các công đoạn trồng nấm linh chi đều được kiểm soát chặt chẽ."
+    },
+    {
+      "title": "奖学金",
+      "reading": "jiǎng xué jīn",
+      "subtitle": "học bổng",
+      "detail": "Hán-Việt: TƯỞNG HỌC KIM • Cấp độ: HSK4 • Ví dụ: 两周后我拿到军事奖学金后他们就让我走了。 (Liǎng zhōu hòu wǒ ná dào jūn shì jiǎng xué jīn hòu tā men jiù ràng wǒ zǒu le.) — Khi nhận được học bổng quân sự 2 tuần sau đó, tôi đã thành công!"
+    },
+    {
+      "title": "班主任",
+      "reading": "bān zhǔ rèn",
+      "subtitle": "giáo viên chủ nhiệm",
+      "detail": "Hán-Việt: BAN CHỦ NHIỆM • Cấp độ: HSK5"
+    },
+    {
+      "title": "班级",
+      "reading": "bān jí",
+      "subtitle": "lớp học (nhóm học sinh); khối lớp (trong trường)",
+      "detail": "Hán-Việt: BAN CẤP • Cấp độ: HSK3 • Ví dụ: 班级的利益要服从学校的整体利益。 (Bān jí de lì yì yào fú cóng xué xiào de zhěng tǐ lì yì.) — Lợi ích của lớp phải phụ thuộc vào lợi ích toàn trường."
+    },
+    {
+      "title": "男生",
+      "reading": "nán shēng",
+      "subtitle": "nam sinh; học sinh nam; con trai",
+      "detail": "Hán-Việt: NAM SINH • Cấp độ: HSK1 • Ví dụ: 记得在海滩跟我起冲突的那个男生？ (Jì de zài hǎi tān gēn wǒ qǐ chōng tū de nà ge nán shēng?) — Nhớ cái gã cậu gặp rắc rối trên bãi biển không?"
+    },
+    {
+      "title": "留学",
+      "reading": "liú xué",
+      "subtitle": "du học",
+      "detail": "Hán-Việt: LƯU HỌC • Cấp độ: HSK4 • Ví dụ: 为了出国留学，小文昨天递交了签证材料。 (Wèi le chū guó liú xué, xiǎo wén zuó tiān dì jiāo le qiān zhèng cái liào.) — Vì đi nước ngoài lưu học, Tiểu Văn hôm qua đã nộp giấy tờ xin thị thực."
+    },
+    {
+      "title": "留学生",
+      "reading": "liú xué shēng",
+      "subtitle": "du học sinh; sinh viên trao đổi (nước ngoài)",
+      "detail": "Hán-Việt: LƯU HỌC SINH • Cấp độ: HSK2 • Ví dụ: 我们学校的留学生都来自美国。 (Wǒ men xué xiào de liú xué shēng dōu lái zì měi guó.) — Du học sinh của trường chúng tôi đều đến từ Mỹ."
+    },
+    {
+      "title": "毕业",
+      "reading": "bì yè",
+      "subtitle": "tốt nghiệp; hoàn thành khóa học",
+      "detail": "Hán-Việt: TẤT NGHIỆP • Cấp độ: HSK4 • Ví dụ: 你想跟我去... 跟我去毕业舞会吗？ (Nǐ xiǎng gēn wǒ qù... gēn wǒ qù bì yè wǔ huì ma?) — Cậu có muốn đi cùng tớ tới buổi kihêu vũ không?"
+    },
+    {
+      "title": "毕业生",
+      "reading": "bì yè shēng",
+      "subtitle": "sinh viên tốt nghiệp",
+      "detail": "Hán-Việt: TẤT NGHIỆP SINH • Cấp độ: HSK4 • Ví dụ: 大学毕业生做个体户一年免五项收费。 (Dà xué bì yè shēng zuò gè tǐ hù yī nián miǎn wǔ xiàng shōu fèi.) — Sinh viên tốt nghiệp đăng ký kinh doanh hộ cá thể được miễn thu phí hạng mục trong một năm."
+    },
+    {
+      "title": "知识",
+      "reading": "zhī shi",
+      "subtitle": "kiến thức; trí thức",
+      "detail": "Hán-Việt: TRI THỨC • Cấp độ: HSK4 • Ví dụ: 虽则多费了些工夫，但是长了不少知识。 (Suī zé duō fèi le xiē gōng fu, dàn shì zhǎng le bù shǎo zhī shí.) — tuy tốn nhiều công sức nhưng đã thu thập thêm được nhiều kiến thức."
+    },
+    {
+      "title": "研发",
+      "reading": "yán fā",
+      "subtitle": "nghiên cứu và phát triển; phát triển",
+      "detail": "Hán-Việt: NGHIÊN PHÁT • Cấp độ: HSK6 • Ví dụ: 美国最近研发的导弹不受该条约的限制。 (Měi guó zuì jìn yán fā de dǎo dàn bù shòu gāi tiáo yuē de xiàn zhì.) — Mỹ gần đây không có tên lửa tầm trung nào vì bị hạn chế bởi INF."
+    },
+    {
+      "title": "研究",
+      "reading": "yán jiū",
+      "subtitle": "nghiên cứu; một nghiên cứu; tìm hiểu kỹ lưỡng",
+      "detail": "Hán-Việt: NGHIÊN CỨU • Cấp độ: HSK4 • Ví dụ: 听着，因为这项研究也能拯救一条生命。 (Tīng zhe, yīn wèi zhè xiàng yán jiū yě néng zhěng jiù yī tiáo shēng mìng.) — Và hãy nghe kĩ nhé, vì có thể nghiên cứu này cũng sẽ cứu một mạng sống."
+    },
+    {
+      "title": "研究所",
+      "reading": "yán jiū suǒ",
+      "subtitle": "viện nghiên cứu; học cao học; trường cao học",
+      "detail": "Hán-Việt: NGHIÊN CỨU SỞ • Cấp độ: HSK5 • Ví dụ: 他们在研究所所做的每一步都在公布。 (Tā men zài yán jiū suǒ suǒ zuò de měi yī bù dōu zài gōng bù.) — Và tại Viện, họ đã xuất bản từng bước trong quá trình."
+    },
+    {
+      "title": "研究生",
+      "reading": "yán jiū shēng",
+      "subtitle": "học viên cao học; sinh viên sau đại học; nghiên cứu sinh",
+      "detail": "Hán-Việt: NGHIÊN CỨU SINH • Cấp độ: HSK4 • Ví dụ: 对于一个研究生来说，这是很难卖的。 (Duì yú yí gè yán jiū shēng lái shuō, zhè shì hěn nán mài de.) — Và đề tài này hơi khó bán cho các nghiên cứu sinh."
+    },
+    {
+      "title": "研制",
+      "reading": "yán zhì",
+      "subtitle": "nghiên cứu và sản xuất; nghiên cứu và phát triển",
+      "detail": "Hán-Việt: NGHIÊN CHẾ • Cấp độ: HSK4 • Ví dụ: 这是我研制的微流控芯片。 (Zhè shì wǒ yán zhì de wēi liú kòng xīn piàn.) — Đây là một con chip siêu vi lỏng mà tôi đã phát triển."
+    },
+    {
+      "title": "科学",
+      "reading": "kē xué",
+      "subtitle": "khoa học; kiến thức khoa học; mang tính khoa học",
+      "detail": "Hán-Việt: KHOA HỌC • Cấp độ: HSK4 • Ví dụ: 那不就证明你是一个真正的科学家了吗！ (Nà bù jiù zhèng míng nǐ shì yí gè zhēn zhèng de kē xué jiā le ma!) — Điều đó có nghĩa là ông trở thành một nhà khoa học thực sự!"
+    },
+    {
+      "title": "科目",
+      "reading": "kē mù",
+      "subtitle": "môn học; lĩnh vực nghiên cứu",
+      "detail": "Hán-Việt: KHOA MỤC • Cấp độ: HSK6 • Ví dụ: 包括与你的职业生涯有关的学位或证书，专业或主修科目，校名和课程。 (Bāo kuò yǔ nǐ de zhí yè shēng yá yǒu guān de xué wèi huò zhèng shū, zhuān yè huò zhǔ xiū kē mù, xiào míng hé kè chéng.) — Bao gồm cả giấy chứng nhận và bằng cấp liên quan đến nghề nghiệp việc làm, chuyên ngành, chuyên môn, tên trường và khóa học."
+    },
+    {
+      "title": "科研",
+      "reading": "kē yán",
+      "subtitle": "nghiên cứu (khoa học)",
+      "detail": "Hán-Việt: KHOA NGHIÊN • Cấp độ: HSK6 • Ví dụ: 这个科研小组是他们几个人自发地组织起来的。 (Zhè ge kē yán xiǎo zǔ shì tā men jǐ gè rén zì fā dì zǔ zhī qǐ lái de.) — nhóm nghiên cứu khoa học này do họ tự tổ chức lấy."
+    },
+    {
+      "title": "笔试",
+      "reading": "bǐ shì",
+      "subtitle": "kỳ thi viết; bài kiểm tra viết (cho ứng viên)",
+      "detail": "Hán-Việt: BÚT THÍ • Cấp độ: HSK6 • Ví dụ: 专升本考试主要以笔试为主。 (Zhuān shēng běn kǎo shì zhǔ yào yǐ bǐ shì wéi zhǔ.) — PISA được thực hiện phần lớn bằng bài thi trên giấy."
+    },
+    {
+      "title": "精通",
+      "reading": "jīng tōng",
+      "subtitle": "thành thạo; làm chủ (một môn học)",
+      "detail": "Hán-Việt: TINH THÔNG • Cấp độ: HSK6 • Ví dụ: 挑选政治上进步并精通农业技术的人充任生产队长。 (Tiāo xuǎn zhèng zhì shàng jìn bù bìng jīng tōng nóng yè jì shù de rén chōng rèn shēng chǎn duì zhǎng.) — chọn người tiến bộ về mặt chính trị đồng thời tinh thông các kỹ thuật nông nghiệp giữ chức đội trưởng đội sản xuất."
+    },
+    {
+      "title": "练习",
+      "reading": "liàn xí",
+      "subtitle": "luyện tập; bài tập; rèn luyện",
+      "detail": "Hán-Việt: LUYỆN TẬP • Cấp độ: HSK3 • Ví dụ: 从此，桓景就开始跟着师傅刻苦练习起来。 (Cóng cǐ, huán jǐng jiù kāi shǐ gēn zhe shī fù kè kǔ liàn xí qǐ lái.) — Từ đó, Hoằng Cảnh bắt đầu theo sư phụ khổ công luyện tập."
+    },
+    {
+      "title": "考察",
+      "reading": "kǎo chá",
+      "subtitle": "kiểm tra; quan sát và nghiên cứu; điều tra thực địa",
+      "detail": "Hán-Việt: KHẢO SÁT • Cấp độ: HSK6 • Ví dụ: 前不久，他坐火车去北京考察清洗市场。 (Qián bù jiǔ, tā zuò huǒ chē qù běi jīng kǎo chá qīng xǐ shì chǎng.) — Hôm vừa rồi, anh ta đáp tàu đến Bắc Kinh để tìm hiểu thị trường."
+    },
+    {
+      "title": "考生",
+      "reading": "kǎo shēng",
+      "subtitle": "thí sinh; học sinh được đề cử tham gia kỳ thi",
+      "detail": "Hán-Việt: KHẢO SINH • Cấp độ: HSK2 • Ví dụ: ”考生有70分钟的时间来完成这部分。 (” kǎo shēng yǒu 70 fēn zhōng de shí jiān lái wán chéng zhè bù fèn.) — Thời gian một trận đấu chỉ còn 70 phút."
+    },
+    {
+      "title": "听写",
+      "reading": "tīng xiě",
+      "subtitle": "(của học sinh) viết chính tả; bài chính tả; (âm nhạc) chép lại bằng tai",
+      "detail": "Hán-Việt: THÍNH TẢ • Cấp độ: HSK1 • Ví dụ: 兰兰：那怎么办啊！我们班早自习要听写，老师说谁都不能迟到。 (Lán lán: nà zěn me bàn a! wǒ men bān zǎo zì xí yào tīng xiě, lǎo shī shuō shéi dōu bù néng chí dào.) — Lan Lan: Thế phải làm sao đây! Tiết tự học buổi sáng của lớp mình là viết chính tả, cô bảo không ai được đến trễ cả."
+    },
+    {
+      "title": "补考",
+      "reading": "bǔ kǎo",
+      "subtitle": "thi bổ sung; thi lại; kỳ thi bổ sung",
+      "detail": "Hán-Việt: BỔ KHẢO • Cấp độ: HSK6"
+    },
+    {
+      "title": "西医",
+      "reading": "xī yī",
+      "subtitle": "y học phương Tây; bác sĩ được đào tạo theo y học phương Tây",
+      "detail": "Hán-Việt: TÂY Y • Cấp độ: HSK2"
+    },
+    {
+      "title": "见闻",
+      "reading": "jiàn wén",
+      "subtitle": "những gì người ta đã nhìn thấy và nghe được; kiến thức; kinh nghiệm của một người",
+      "detail": "Hán-Việt: KIẾN VĂN • Cấp độ: HSK6 • Ví dụ: 金山寺主持法海大师见闻，带领门下弟子能忍下山除妖灭怪，替天行道。 (Jīn shān sì zhǔ chí fǎ hǎi dà shī jiàn wén, dài lǐng mén xià dì zǐ néng rěn xià shān chú yāo miè guài, tì tiān xíng dào.) — Trụ trì chùa Kim Sơn là Pháp Hải đại sư biết được, mang theo đệ tử là Năng Nhẫn xuống núi trừ diệt yêu quái, thay trời hành đạo."
+    },
+    {
+      "title": "训练",
+      "reading": "xùn liàn",
+      "subtitle": "huấn luyện; diễn tập; đào tạo",
+      "detail": "Hán-Việt: HUẤN LUYỆN • Cấp độ: HSK5 • Ví dụ: 为了下一场比赛，队员们正在进行训练。 (Wèi le xià yī cháng bǐ sài, duì yuán men zhèng zài jìn xíng xùn liàn.) — Vì cuộc thi đấu tiếp theo, các đội viên đang tiến hành huấn luyện."
+    },
+    {
+      "title": "课",
+      "reading": "kè",
+      "subtitle": "môn học; khoá học; lớp",
+      "detail": "Hán-Việt: KHÓA • Cấp độ: HSK2 • Ví dụ: 这孩子很要好，从来不肯无故耽误功课。 (Zhè hái zi hěn yào hǎo, cóng lái bù kěn wú gù dān wù gōng kè.) — đứa bé này có chí cầu tiến, xưa nay không bao giờ bỏ học vô cớ."
+    },
+    {
+      "title": "课堂",
+      "reading": "kè táng",
+      "subtitle": "lớp học",
+      "detail": "Hán-Việt: KHÓA ĐƯỜNG • Cấp độ: HSK2 • Ví dụ: 他因在课堂上发出喧哗声而向老师道歉。 (Tā yīn zài kè táng shàng fā chū xuān huá shēng ér xiàng lǎo shī dào qiàn.) — Vì trong giờ học gây ồn ào, cho nên anh ấy đã nhận lỗi với giáo viên."
+    },
+    {
+      "title": "调研",
+      "reading": "diào yán",
+      "subtitle": "điều tra và nghiên cứu; nghiên cứu; điều tra",
+      "detail": "Hán-Việt: ĐIỀU NGHIÊN • Cấp độ: HSK6 • Ví dụ: 政府总理阮晋勇赴海关总局调研。 (Zhèng fǔ zǒng lǐ ruǎn jìn yǒng fù hǎi guān zǒng jú diào yán.) — Thủ tướng Nguyễn Tấn Dũng đến làm việc với Tổng cục Hải quan."
+    },
+    {
+      "title": "论文",
+      "reading": "lùn wén",
+      "subtitle": "bài báo; nghiên cứu; luận văn",
+      "detail": "Hán-Việt: LUẬN VĂN • Cấp độ: HSK5 • Ví dụ: 写这篇论文，参阅了大量的图书资料。 (Xiě zhè piān lùn wén, cān yuè le dà liàng de tú shū zī liào.) — viết bài luận văn này, tôi đã tham khảo rất nhiều tư liệu sách báo"
+    },
+    {
+      "title": "识",
+      "reading": "shí",
+      "subtitle": "biết; kiến thức; tiếng Đài Loan đọc là shì",
+      "detail": "Hán-Việt: THỨC • Cấp độ: HSK6 • Ví dụ: 它们是关于有意识的生物的幸福的事实。 (Tā men shì guān yú yǒu yì shí de shēng wù de xìng fú de shì shí.) — Chúng là các cơ sở thực tế của các loài vật có ý thức về sự hạnh phúc."
+    },
+    {
+      "title": "办学",
+      "reading": "bàn xué",
+      "subtitle": "điều hành một trường học",
+      "detail": "Hán-Việt: BIỆN HỌC • Cấp độ: HSK6 • Ví dụ: 他踊跃拿出部分经营所得捐给社区修道路，办学校、建情义房，帮助贫困居民和学生。 (Tā yǒng yuè ná chū bù fèn jīng yíng suǒ de juān gěi shè qū xiū dào lù, bàn xué xiào, jiàn qíng yì fáng, bāng zhù pín kùn jū mín hé xué shēng.) — Điều quan trọng là “vua tôm ” Sáu Ngoãn đã dùng số tiền đáng kể thu được từ con tôm để đóng góp làm đường giao thông, xây trường học, nhà tình thương, đồ dùng học tập cho những học sinh nghèo hiếu học và giúp đỡ các gia đình khó khăn trong vùng."
+    },
+    {
+      "title": "通过",
+      "reading": "tōng guò",
+      "subtitle": "đi qua; vượt qua; thông qua (một nghị quyết); thông qua (luật pháp); vượt qua (một kỳ thi)",
+      "detail": "Hán-Việt: THÔNG QUA • Cấp độ: HSK4 • Ví dụ: 一大群人通过这种方式交流，这样说话。 (Yī dà qún rén tōng guò zhè zhǒng fāng shì jiāo liú, zhè yàng shuō huà.) — Và cả nhóm người giao tiếp như vậy, nói kiểu như vậy."
+    },
+    {
+      "title": "选修",
+      "reading": "xuǎn xiū",
+      "subtitle": "(ở trường) học tự chọn; môn tự chọn; tự chọn (môn học)",
+      "detail": "Hán-Việt: TUYỂN TU • Cấp độ: HSK5 • Ví dụ: 这个学期我额外选修了一些课程。 (Zhè ge xué qī wǒ é wài xuǎn xiū le yī xiē kè chéng.) — Học kỳ này tôi muốn đăng ký thêm vài môn."
+    },
+    {
+      "title": "医学",
+      "reading": "yī xué",
+      "subtitle": "y học; khoa học y khoa; nghiên cứu y học",
+      "detail": "Hán-Việt: Y HỌC • Cấp độ: HSK4 • Ví dụ: 因此，我们称之为再生医学领域的领域。 (Yīn cǐ, wǒ men chēng zhī wèi zài shēng yī xué lǐng yù de lǐng yù.) — Đây là lúc lĩnh vực này được đưa vào ứng dụng, ngành mà chúng tôi gọi là y học tái sinh."
+    },
+    {
+      "title": "录取",
+      "reading": "lù qǔ",
+      "subtitle": "chấp nhận ứng viên (sinh viên, nhân viên, v.v.) vượt kỳ thi đầu vào; nhận vào (một sinh viên)…",
+      "detail": "Hán-Việt: LỤC THỦ • Cấp độ: HSK5 • Ví dụ: 他在高考中成绩优异，已被清华大学录取。 (Tā zài gāo kǎo zhōng chéng jì yōu yì, yǐ bèi qīng huá dà xué lù qǔ.) — Thành tích thi vào trường cao đẳng của nó rất xuất sắc nên được đại học Thanh Hoa tuyển chọn."
+    },
+    {
+      "title": "钻研",
+      "reading": "zuān yán",
+      "subtitle": "nghiên cứu tỉ mỉ; đi sâu vào",
+      "detail": "Hán-Việt: TOẢN NGHIÊN • Cấp độ: HSK6 • Ví dụ: 这项技术革新还不够理想，要进一步钻研。 (Zhè xiàng jì shù gé xīn hái bù gòu lǐ xiǎng, yào jìn yí bù zuān yán.) — kỹ thuật đổi mới này vẫn không lý tưởng mấy, phải nghiên cứu thêm một bước nữa."
+    },
+    {
+      "title": "开学",
+      "reading": "kāi xué",
+      "subtitle": "(đối với học sinh) bắt đầu đi học; (đối với học kỳ) bắt đầu; (cũ) sáng lập trường",
+      "detail": "Hán-Việt: KHAI HỌC • Cấp độ: HSK2 • Ví dụ: 开学那天，我和她一起送小宝去了学校。 (Kāi xué nà tiān, wǒ hé tā yì qǐ sòng xiǎo bǎo qù le xué xiào.) — Ngày nhập học, tôi cùng bà đưa Tiểu Bảo đến trường."
+    },
+    {
+      "title": "关闭",
+      "reading": "guān bì",
+      "subtitle": "đóng; khép (cửa sổ, v.v.); (cửa hàng, trường học, v.v.) đóng cửa",
+      "detail": "Hán-Việt: QUAN BẾ • Cấp độ: HSK5 • Ví dụ: 电极现在关闭了，你可以看到她有震颤。 (Diàn jí xiàn zài guān bì le, nǐ kě yǐ kàn dào tā yǒu zhèn chàn.) — Bây giờ điện đã được tắt, chúng ta có thể thấy bà run rẩy."
+    },
+    {
+      "title": "院长",
+      "reading": "yuàn zhǎng",
+      "subtitle": "người đứng đầu của một tổ chức có tên kết thúc bằng 院 (yuàn); chủ tịch hội đồng; hiệu trưởng đại học",
+      "detail": "Hán-Việt: VIỆN TRƯỞNG • Cấp độ: HSK2 • Ví dụ: 当你偷了车，院长不再关心你的母亲说。 (Dāng nǐ tōu le chē, yuàn zhǎng bù zài guān xīn nǐ de mǔ qīn shuō.) — Sau khi mày chôm xe của thằng này, Dean bảo xử mày thoải mái. Đại ca éo quan tâm mẹ mày nói gì."
+    },
+    {
+      "title": "题目",
+      "reading": "tí mù",
+      "subtitle": "chủ đề; tiêu đề; đề tài (LT:个 (gè)); câu hỏi bài tập hoặc thi cử (LT:道 (dào))",
+      "detail": "Hán-Việt: ĐỀ MỤC • Cấp độ: HSK5 • Ví dụ: 我会改变-这取决于我要去的地方-展览的题目。 (Wǒ huì gǎi biàn- zhè qǔ jué yú wǒ yào qù de dì fāng- zhǎn lǎn de tí mù.) — Tôi sẽ thay đổi phụ thuộc vào những nơi tôi đi tên của triển lãm."
+    },
+    {
+      "title": "体育",
+      "reading": "tǐ yù",
+      "subtitle": "thể thao; giáo dục thể chất",
+      "detail": "Hán-Việt: THỂ DỤC • Cấp độ: HSK3 • Ví dụ: 兴隆。由工会出面，组织这次体育比赛。 (Xīng lóng. yóu gōng huì chū miàn, zǔ zhī zhè cì tǐ yù bǐ sài.) — hưng thịnh. cuộc thi đấu thể thao này do công đoàn đứng ra tổ chức."
+    },
+    {
+      "title": "高等",
+      "reading": "gāo děng",
+      "subtitle": "cấp cao; (động vật, giáo dục, v.v.) bậc cao; toán cao cấp, v.v.",
+      "detail": "Hán-Việt: CAO ĐẲNG • Cấp độ: HSK6 • Ví dụ: 高等法院的法官撤销了下级法院的裁决。 (Gāo děng fǎ yuàn de fǎ guān chè xiāo le xià jí fǎ yuàn de cái jué.) — Thẩm phán toà án cấp trên huỷ bỏ phán quyết của toà cấp dưới."
+    },
+    {
+      "title": "高考",
+      "reading": "gāo kǎo",
+      "subtitle": "kỳ thi tuyển sinh đại học (đặc biệt là viết tắt của 普通高等学校招生全国统一考试 (Pǔ tōng Gāo děng Xué xiào Zhāo shēng Quán…",
+      "detail": "Hán-Việt: CAO KHẢO • Cấp độ: HSK6 • Ví dụ: 这位学霸就曾经是一位省高考“状元”。 (Zhè wèi xué bà jiù céng jīng shì yī wèi shěng gāo kǎo“ zhuàng yuán”.) — Vị học bá này từng là “trạng nguyên ” của kỳ thi đại học của tỉnh."
+    },
+    {
+      "title": "一二九运动",
+      "reading": "Yī èr jiǔ Yùn dòng",
+      "subtitle": "Phong trào 9 tháng 12 (1935), cuộc biểu tình do sinh viên lãnh đạo yêu cầu chính phủ Trung",
+      "detail": "Phong trào 9 tháng 12 (1935), cuộc biểu tình do sinh viên lãnh đạo yêu cầu chính phủ Trung Quốc kháng cự sự xâm lược của Nhật Bản"
+    },
+    {
+      "title": "一甲",
+      "reading": "yī jiǎ",
+      "subtitle": "xếp hạng nhất hoặc ba người đứng đầu kỳ thi đình (tức là: 状元 (zhuàng yuán), 榜眼 (bǎng yǎn),",
+      "detail": "xếp hạng nhất hoặc ba người đứng đầu kỳ thi đình (tức là: 状元 (zhuàng yuán), 榜眼 (bǎng yǎn), và 探花 (tàn huā), tương ứng)"
+    },
+    {
+      "title": "一知半解",
+      "reading": "yī zhī bàn jiě",
+      "subtitle": "biết một hiểu nửa (thành ngữ)",
+      "detail": "biết một hiểu nửa (thành ngữ); kiến thức nông cạn; nghiệp dư; không chuyên sâu"
+    },
+    {
+      "title": "一般见识",
+      "reading": "yī bān jiàn shi",
+      "subtitle": "hiểu biết bình thường",
+      "detail": "hiểu biết bình thường; (thành ngữ) không muốn hạ thấp bản thân để ngang hàng với người có kiến thức kém"
+    },
+    {
+      "title": "丁韪良",
+      "reading": "Dīng Wěi liáng",
+      "subtitle": "William A.P. Martin (1827-1916), nhà truyền giáo người Mỹ sống 62 năm ở Trung Quốc từ 1850",
+      "detail": "William A.P. Martin (1827-1916), nhà truyền giáo người Mỹ sống 62 năm ở Trung Quốc từ 1850 đến 1916, và giúp thành lập nhiều trường đại học Trung Quốc, hiệu trưởng đầu tiên của Đại học Bắc Kinh"
+    },
+    {
+      "title": "三元",
+      "reading": "sān yuán",
+      "subtitle": "(xưa) giải nhất kỳ thi khoa bảng ba cấp: tỉnh 解元 (jiè yuán), hội 会元 (huì yuán) và đình 状元 ",
+      "detail": "(xưa) giải nhất kỳ thi khoa bảng ba cấp: tỉnh 解元 (jiè yuán), hội 会元 (huì yuán) và đình 状元 (zhuàng yuán)"
+    },
+    {
+      "title": "三甲",
+      "reading": "sān jiǎ",
+      "subtitle": "hạng ba của thí sinh đỗ kỳ thi đình",
+      "detail": "hạng ba của thí sinh đỗ kỳ thi đình; (xếp hạng bệnh viện) hạng ba cấp A (cấp cao nhất) (viết tắt của 三级甲等 (sān jí jiǎ děng))"
+    },
+    {
+      "title": "上山下乡",
+      "reading": "shàng shān xià xiāng",
+      "subtitle": "làm việc ngoài đồng (đặc biệt là thanh niên mới tốt nghiệp)",
+      "detail": "làm việc ngoài đồng (đặc biệt là thanh niên mới tốt nghiệp); trải nghiệm nông nghiệp cưỡng bức đối với trí thức thành phố"
+    },
+    {
+      "title": "上榜",
+      "reading": "shàng bǎng",
+      "subtitle": "có tên trong danh sách công khai của thí sinh đậu (tức là đậu kỳ thi)",
+      "detail": "có tên trong danh sách công khai của thí sinh đậu (tức là đậu kỳ thi); lọt vào danh sách; (bài hát) lọt vào bảng xếp hạng"
+    },
+    {
+      "title": "上海交通大学",
+      "reading": "Shàng hǎi Jiāo tōng Dà xué",
+      "subtitle": "Đại học Giao thông Thượng Hải",
+      "detail": "Đại học Giao thông Thượng Hải"
+    },
+    {
+      "title": "上海外国语大学",
+      "reading": "Shàng hǎi Wài guó yǔ Dà xué",
+      "subtitle": "Đại học Ngoại ngữ Thượng Hải (SISU)",
+      "detail": "Đại học Ngoại ngữ Thượng Hải (SISU)"
+    },
+    {
+      "title": "上海大学",
+      "reading": "Shàng hǎi Dà xué",
+      "subtitle": "Đại học Thượng Hải",
+      "detail": "Đại học Thượng Hải"
+    },
+    {
+      "title": "上海财经大学",
+      "reading": "Shàng hǎi Cái jīng Dà xué",
+      "subtitle": "Đại học Tài chính và Kinh tế Thượng Hải (SUFE)",
+      "detail": "Đại học Tài chính và Kinh tế Thượng Hải (SUFE)"
+    },
+    {
+      "title": "不悱不发",
+      "reading": "bù fěi bù fā",
+      "subtitle": "một học sinh không nên được hướng dẫn cho đến khi tự nỗ lực diễn đạt suy nghĩ của mình (th",
+      "detail": "một học sinh không nên được hướng dẫn cho đến khi tự nỗ lực diễn đạt suy nghĩ của mình (thành ngữ)"
+    },
+    {
+      "title": "不愤不启",
+      "reading": "bù fèn bù qǐ",
+      "subtitle": "học sinh phải tự nỗ lực trước khi được khai sáng (thành ngữ)",
+      "detail": "học sinh phải tự nỗ lực trước khi được khai sáng (thành ngữ)"
+    },
+    {
+      "title": "不第",
+      "reading": "bù dì",
+      "subtitle": "trượt kỳ thi khoa cử (thời Trung Quốc phong kiến)",
+      "detail": "trượt kỳ thi khoa cử (thời Trung Quốc phong kiến)"
+    },
+    {
+      "title": "中北大学",
+      "reading": "Zhōng běi Dà xué",
+      "subtitle": "Đại học Bắc Trung Quốc (Sơn Tây)",
+      "detail": "Đại học Bắc Trung Quốc (Sơn Tây)"
+    },
+    {
+      "title": "中原大学",
+      "reading": "Zhōng yuán Dà xué",
+      "subtitle": "Đại học Chung Nguyên, ở Đài Loan",
+      "detail": "Đại học Chung Nguyên, ở Đài Loan"
+    },
+    {
+      "title": "中国人民大学",
+      "reading": "Zhōng guó Rén mín Dà xué",
+      "subtitle": "Đại học Nhân dân Trung Quốc",
+      "detail": "Đại học Nhân dân Trung Quốc"
+    },
+    {
+      "title": "中国传媒大学",
+      "reading": "Zhōng guó Chuán méi Dà xué",
+      "subtitle": "Đại học Truyền thông Trung Quốc (CUC), học viện cao nhất về giáo dục phát thanh, điện ảnh ",
+      "detail": "Đại học Truyền thông Trung Quốc (CUC), học viện cao nhất về giáo dục phát thanh, điện ảnh và truyền hình ở Trung Quốc"
+    },
+    {
+      "title": "中国地质大学",
+      "reading": "Zhōng guó Dì zhì Dà xué",
+      "subtitle": "Đại học Địa chất Trung Quốc",
+      "detail": "Đại học Địa chất Trung Quốc"
+    },
+    {
+      "title": "中国政法大学",
+      "reading": "Zhōng guó Zhèng fǎ Dà xué",
+      "subtitle": "Đại học Khoa học Chính trị và Pháp luật Trung Quốc, Bắc Kinh, với cơ sở đại học tại Xương ",
+      "detail": "Đại học Khoa học Chính trị và Pháp luật Trung Quốc, Bắc Kinh, với cơ sở đại học tại Xương Bình 昌平 (Chāng píng), và cơ sở sau đại học ở quận Hải Điến 海淀区 (Hǎi diàn Qū)"
+    },
+    {
+      "title": "中场",
+      "reading": "zhōng chǎng",
+      "subtitle": "giai đoạn giữa của kỳ thi tỉnh ba phần (thời xưa)",
+      "detail": "giai đoạn giữa của kỳ thi tỉnh ba phần (thời xưa); trung tuyến; giữa sân (trong thể thao); giờ nghỉ giữa hiệp; nghỉ giữa chừng trong buổi biểu diễn"
+    },
+    {
+      "title": "中央民族大学",
+      "reading": "Zhōng yāng Mín zú Dà xué",
+      "subtitle": "Đại học Dân tộc Trung ương",
+      "detail": "Đại học Dân tộc Trung ương"
+    },
+    {
+      "title": "中央研究院",
+      "reading": "Zhōng yāng Yán jiū yuàn",
+      "subtitle": "Viện Nghiên cứu Trung ương, cơ quan nghiên cứu có trụ sở tại Đài Bắc",
+      "detail": "Viện Nghiên cứu Trung ương, cơ quan nghiên cứu có trụ sở tại Đài Bắc"
+    },
+    {
+      "title": "中央财经大学",
+      "reading": "Zhōng yāng Cái jīng Dà xué",
+      "subtitle": "Đại học Tài chính và Kinh tế Trung ương, Bắc Kinh",
+      "detail": "Đại học Tài chính và Kinh tế Trung ương, Bắc Kinh"
+    },
+    {
+      "title": "中央党校",
+      "reading": "Zhōng yāng Dǎng xiào",
+      "subtitle": "Trường Đảng Trung ương, cơ quan cao nhất của Trung Quốc chuyên đào tạo cán bộ Đảng, thành ",
+      "detail": "Trường Đảng Trung ương, cơ quan cao nhất của Trung Quốc chuyên đào tạo cán bộ Đảng, thành lập năm 1933"
+    },
+    {
+      "title": "中山大学",
+      "reading": "Zhōng shān Dà xué",
+      "subtitle": "Đại học Tôn Dật Tiên (Quảng Châu)",
+      "detail": "Đại học Tôn Dật Tiên (Quảng Châu); Đại học Tôn Dật Tiên (Cao Hùng); Đại học Tôn Dật Tiên (Moscow), thành lập năm 1925 để đào tạo cộng sản Trung Quốc"
+    },
+    {
+      "title": "中式",
+      "reading": "zhòng shì",
+      "subtitle": "đỗ kỳ thi khoa cử",
+      "detail": "đỗ kỳ thi khoa cử"
+    },
+    {
+      "title": "中研院",
+      "reading": "Zhōng yán yuàn",
+      "subtitle": "Viện nghiên cứu Trung ương (viết tắt của 中央研究院 (Zhōng yāng Yán jiū yuàn))",
+      "detail": "Viện nghiên cứu Trung ương (viết tắt của 中央研究院 (Zhōng yāng Yán jiū yuàn))"
+    },
+    {
+      "title": "中等专业教育",
+      "reading": "zhōng děng zhuān yè jiào yù",
+      "subtitle": "giáo dục trung cấp chuyên nghiệp",
+      "detail": "giáo dục trung cấp chuyên nghiệp"
+    },
+    {
+      "title": "中等师范学校",
+      "reading": "zhōng děng shī fàn xué xiào",
+      "subtitle": "trường sư phạm trung học (trường trung học đào tạo giáo viên mầm non và tiểu học)",
+      "detail": "trường sư phạm trung học (trường trung học đào tạo giáo viên mầm non và tiểu học)"
+    },
+    {
+      "title": "中等教育",
+      "reading": "zhōng děng jiào yù",
+      "subtitle": "giáo dục trung học",
+      "detail": "giáo dục trung học; giáo dục cấp hai"
+    },
+    {
+      "title": "中美文化研究中心",
+      "reading": "Zhōng Měi Wén huà Yán jiū Zhōng xīn",
+      "subtitle": "Trung tâm Nghiên cứu Văn hóa Trung-Mỹ",
+      "detail": "Trung tâm Nghiên cứu Văn hóa Trung-Mỹ"
+    },
+    {
+      "title": "中考",
+      "reading": "zhōng kǎo",
+      "subtitle": "kỳ thi tuyển sinh vào trung học phổ thông",
+      "detail": "kỳ thi tuyển sinh vào trung học phổ thông"
+    },
+    {
+      "title": "中举",
+      "reading": "zhòng jǔ",
+      "subtitle": "đỗ kỳ thi hương thời phong kiến",
+      "detail": "đỗ kỳ thi hương thời phong kiến"
+    },
+    {
+      "title": "中西医",
+      "reading": "zhōng xī yī",
+      "subtitle": "y học Trung Quốc và phương Tây",
+      "detail": "y học Trung Quốc và phương Tây; bác sĩ được đào tạo về y học Trung Quốc và phương Tây"
+    },
+    {
+      "title": "中试",
+      "reading": "zhòng shì",
+      "subtitle": "vượt qua kỳ thi",
+      "detail": "vượt qua kỳ thi"
+    },
+    {
+      "title": "中财",
+      "reading": "Zhōng Cái",
+      "subtitle": "Đại học Tài chính và Kinh tế Trung ương, Bắc Kinh (viết tắt của 中央财经大学 (Zhōng yāng Cái jīn",
+      "detail": "Đại học Tài chính và Kinh tế Trung ương, Bắc Kinh (viết tắt của 中央财经大学 (Zhōng yāng Cái jīng Dà xué))"
+    },
+    {
+      "title": "中关村",
+      "reading": "Zhōng guān cūn",
+      "subtitle": "khu Zhongguancun ở Bắc Kinh, nơi có Đại học Bắc Kinh, nổi tiếng với các cửa hàng điện tử v",
+      "detail": "khu Zhongguancun ở Bắc Kinh, nơi có Đại học Bắc Kinh, nổi tiếng với các cửa hàng điện tử và hiệu sách"
+    },
+    {
+      "title": "中体西用",
+      "reading": "Zhōng tǐ Xī yòng",
+      "subtitle": "tiếp thu kiến thức phương Tây để ứng dụng thực tiễn trong khi giữ gìn giá trị Trung Quốc l",
+      "detail": "tiếp thu kiến thức phương Tây để ứng dụng thực tiễn trong khi giữ gìn giá trị Trung Quốc làm cốt lõi"
+    },
+    {
+      "title": "主修",
+      "reading": "zhǔ xiū",
+      "subtitle": "(giáo dục) học chuyên ngành",
+      "detail": "(giáo dục) học chuyên ngành; chuyên ngành"
+    },
+    {
+      "title": "主科",
+      "reading": "zhǔ kē",
+      "subtitle": "môn học bắt buộc trong ngành chính",
+      "detail": "môn học bắt buộc trong ngành chính"
+    },
+    {
+      "title": "九校联盟",
+      "reading": "Jiǔ Xiào Lián méng",
+      "subtitle": "Liên minh C9, liên minh chín trường đại học danh tiếng ở Trung Quốc, thành lập năm 1998",
+      "detail": "Liên minh C9, liên minh chín trường đại học danh tiếng ở Trung Quốc, thành lập năm 1998"
+    },
+    {
+      "title": "干货",
+      "reading": "gān huò",
+      "subtitle": "thực phẩm khô (bao gồm trái cây sấy, nấm và hải sản như tôm và bào ngư)",
+      "detail": "thực phẩm khô (bao gồm trái cây sấy, nấm và hải sản như tôm và bào ngư); (ví von) (thông tục) kiến thức được trình bày súc tích; đúng thứ bạn muốn biết: không hơn, không kém (không có 水分 (shuǐ fēn))"
+    },
+    {
+      "title": "二甲",
+      "reading": "èr jiǎ",
+      "subtitle": "hạng thứ hai của thí sinh đỗ kỳ thi đình (tức là từ hạng 4 trở lên)",
+      "detail": "hạng thứ hai của thí sinh đỗ kỳ thi đình (tức là từ hạng 4 trở lên)"
+    },
+    {
+      "title": "二部制",
+      "reading": "èr bù zhì",
+      "subtitle": "hệ thống hai ca (trong trường học)",
+      "detail": "hệ thống hai ca (trong trường học)"
+    },
+    {
+      "title": "于丹",
+      "reading": "Yú Dān",
+      "subtitle": "Yu Dan (1965-), học giả, nhà văn, nhà giáo dục và người dẫn chương trình TV",
+      "detail": "Yu Dan (1965-), học giả, nhà văn, nhà giáo dục và người dẫn chương trình TV"
+    },
+    {
+      "title": "五角场",
+      "reading": "Wǔ jiǎo chǎng",
+      "subtitle": "khu Wujiaochang ở Thượng Hải, gần Đại học Phúc Đán",
+      "detail": "khu Wujiaochang ở Thượng Hải, gần Đại học Phúc Đán"
+    },
+    {
+      "title": "交叉学科",
+      "reading": "jiāo chā xué kē",
+      "subtitle": "liên ngành",
+      "detail": "liên ngành; môn học liên ngành (trong khoa học)"
+    },
+    {
+      "title": "交大",
+      "reading": "Jiāo dà",
+      "subtitle": "Đại học Giao thông",
+      "detail": "Đại học Giao thông; Đại học Giao thông Vận tải; viết tắt của 交通大学 (Jiāo tōng Dà xué)"
+    },
+    {
+      "title": "交通大学",
+      "reading": "Jiāo tōng Dà xué",
+      "subtitle": "viết tắt của 上海交通大学 Đại học Giao thông Thượng Hải, 西安交通大学 Đại học Giao thông Tây An, 国立交通大",
+      "detail": "viết tắt của 上海交通大学 Đại học Giao thông Thượng Hải, 西安交通大学 Đại học Giao thông Tây An, 国立交通大学 Đại học Giao thông Quốc lập (Đài Loan) v.v."
+    },
+    {
+      "title": "人口统计学",
+      "reading": "rén kǒu tǒng jì xué",
+      "subtitle": "nghiên cứu dân số",
+      "detail": "nghiên cứu dân số; thống kê dân số"
+    },
+    {
+      "title": "人大",
+      "reading": "Rén dà",
+      "subtitle": "Quốc hội Nhân dân Toàn quốc (viết tắt của 全国人民代表大会 (Quán guó Rén mín Dài biǎo Dà huì))",
+      "detail": "Quốc hội Nhân dân Toàn quốc (viết tắt của 全国人民代表大会 (Quán guó Rén mín Dài biǎo Dà huì)); Đại học Nhân dân Trung Quốc (viết tắt của 中国人民大学 (Zhōng guó Rén mín Dà xué))"
+    },
+    {
+      "title": "人体工学",
+      "reading": "rén tǐ gōng xué",
+      "subtitle": "nghiên cứu sự tương tác giữa con người và các yếu tố khác (công thái học)",
+      "detail": "nghiên cứu sự tương tác giữa con người và các yếu tố khác (công thái học)"
+    },
+    {
+      "title": "今古文",
+      "reading": "jīn gǔ wén",
+      "subtitle": "Nghiên cứu hoặc viết lại văn bản cổ điển thời nhà Hán trước, như sáu kinh điển Nho giáo 六经",
+      "detail": "Nghiên cứu hoặc viết lại văn bản cổ điển thời nhà Hán trước, như sáu kinh điển Nho giáo 六经 (Liù jīng)"
+    },
+    {
+      "title": "代课",
+      "reading": "dài kè",
+      "subtitle": "dạy thay cho giáo viên vắng mặt",
+      "detail": "dạy thay cho giáo viên vắng mặt"
+    },
+    {
+      "title": "仰卧起坐",
+      "reading": "yǎng wò qǐ zuò",
+      "subtitle": "bài tập gập bụng",
+      "detail": "bài tập gập bụng"
+    },
+    {
+      "title": "任课",
+      "reading": "rèn kè",
+      "subtitle": "dạy học",
+      "detail": "dạy học; làm giáo viên"
+    },
+    {
+      "title": "仿生学",
+      "reading": "fǎng shēng xué",
+      "subtitle": "kỹ thuật mô phỏng sinh học",
+      "detail": "kỹ thuật mô phỏng sinh học; nhà nghiên cứu mô phỏng sinh học"
+    },
+    {
+      "title": "伊萨卡",
+      "reading": "Yī sà kǎ",
+      "subtitle": "Ithaca, một hòn đảo Hy Lạp",
+      "detail": "Ithaca, một hòn đảo Hy Lạp; Ithaca NY, nơi có Đại học Cornell 康奈尔 (Kāng nài ěr)"
+    },
+    {
+      "title": "伏地挺身",
+      "reading": "fú dì tǐng shēn",
+      "subtitle": "bài tập chống đẩy",
+      "detail": "bài tập chống đẩy"
+    },
+    {
+      "title": "低年级",
+      "reading": "dī nián jí",
+      "subtitle": "lớp dưới (trong trường học) (ví dụ: năm 1 hoặc năm 2)",
+      "detail": "lớp dưới (trong trường học) (ví dụ: năm 1 hoặc năm 2); cấp dưới (của trường học, v.v.)"
+    },
+    {
+      "title": "低空飞过",
+      "reading": "dī kōng fēi guò",
+      "subtitle": "vừa đủ qua (trong kỳ thi)",
+      "detail": "vừa đủ qua (trong kỳ thi)"
+    },
+    {
+      "title": "佛学",
+      "reading": "Fó xué",
+      "subtitle": "giáo lý Phật giáo",
+      "detail": "giáo lý Phật giáo; nghiên cứu Phật học"
+    },
+    {
+      "title": "佳木斯大学",
+      "reading": "Jiā mù sī Dà xué",
+      "subtitle": "Đại học Jiamusi (Hắc Long Giang)",
+      "detail": "Đại học Jiamusi (Hắc Long Giang)"
+    },
+    {
+      "title": "例题",
+      "reading": "lì tí",
+      "subtitle": "bài tập hoặc câu hỏi giải để minh họa trong lớp",
+      "detail": "bài tập hoặc câu hỏi giải để minh họa trong lớp; câu hỏi luyện tập (dùng để chuẩn bị cho kỳ thi); câu hỏi mẫu"
+    },
+    {
+      "title": "保健操",
+      "reading": "bǎo jiàn cāo",
+      "subtitle": "bài tập thể dục sức khỏe",
+      "detail": "bài tập thể dục sức khỏe"
+    },
+    {
+      "title": "修真",
+      "reading": "xiū zhēn",
+      "subtitle": "tu luyện Đạo giáo",
+      "detail": "tu luyện Đạo giáo; tu dưỡng chân ngã qua các bài tập tinh thần"
+    },
+    {
+      "title": "俯卧撑",
+      "reading": "fǔ wò chēng",
+      "subtitle": "động tác chống đẩy",
+      "detail": "động tác chống đẩy; hít đất (bài tập)"
+    },
+    {
+      "title": "借书证",
+      "reading": "jiè shū zhèng",
+      "subtitle": "thẻ thư viện",
+      "detail": "thẻ thư viện"
+    },
+    {
+      "title": "伦敦大学亚非学院",
+      "reading": "Lún dūn Dà xué Yà Fēi Xué yuàn",
+      "subtitle": "Trường Nghiên cứu Phương Đông và Châu Phi, Đại học Luân Đôn (SOAS)",
+      "detail": "Trường Nghiên cứu Phương Đông và Châu Phi, Đại học Luân Đôn (SOAS)"
+    },
+    {
+      "title": "伦敦大学学院",
+      "reading": "Lún dūn Dà xué Xué yuàn",
+      "subtitle": "Trường Đại học University College, Luân Đôn",
+      "detail": "Trường Đại học University College, Luân Đôn"
+    },
+    {
+      "title": "值日生",
+      "reading": "zhí rì shēng",
+      "subtitle": "học sinh trực nhật",
+      "detail": "học sinh trực nhật; lớp trưởng"
+    },
+    {
+      "title": "假想敌",
+      "reading": "jiǎ xiǎng dí",
+      "subtitle": "lực lượng đối kháng (trong trò chơi chiến tranh)",
+      "detail": "lực lượng đối kháng (trong trò chơi chiến tranh); kẻ thù giả định (trong nghiên cứu chiến lược)"
+    },
+    {
+      "title": "假条",
+      "reading": "jià tiáo",
+      "subtitle": "đơn xin nghỉ phép (khỏi công việc hoặc trường học)",
+      "detail": "đơn xin nghỉ phép (khỏi công việc hoặc trường học); giấy xin phép"
+    },
+    {
+      "title": "做学问",
+      "reading": "zuò xué wèn",
+      "subtitle": "học tập",
+      "detail": "học tập; nghiên cứu học thuật"
+    },
+    {
+      "title": "停课",
+      "reading": "tíng kè",
+      "subtitle": "ngừng lớp",
+      "detail": "ngừng lớp; học sinh nghỉ học"
+    },
+    {
+      "title": "备考",
+      "reading": "bèi kǎo",
+      "subtitle": "chuẩn bị cho kỳ thi",
+      "detail": "chuẩn bị cho kỳ thi; (của phụ lục, ghi chú, v.v.) để tham khảo"
+    },
+    {
+      "title": "备课",
+      "reading": "bèi kè",
+      "subtitle": "(giáo viên) soạn bài",
+      "detail": "(giáo viên) soạn bài"
+    },
+    {
+      "title": "优待票",
+      "reading": "yōu dài piào",
+      "subtitle": "vé giảm giá (ví dụ: cho sinh viên)",
+      "detail": "vé giảm giá (ví dụ: cho sinh viên)"
+    },
+    {
+      "title": "优生",
+      "reading": "yōu shēng",
+      "subtitle": "học sinh xuất sắc",
+      "detail": "học sinh xuất sắc; sinh con khỏe mạnh (thường liên quan đến sàng lọc trước sinh và phá thai những trường hợp dị tật nặng); nâng cao chất lượng di truyền của dân số; ưu sinh"
+    },
+    {
+      "title": "先天与后天",
+      "reading": "xiān tiān yǔ hòu tiān",
+      "subtitle": "bẩm sinh và giáo dục",
+      "detail": "bẩm sinh và giáo dục"
+    },
+    {
+      "title": "内蒙古大学",
+      "reading": "Nèi měng gǔ Dà xué",
+      "subtitle": "Đại học Nội Mông",
+      "detail": "Đại học Nội Mông"
+    },
+    {
+      "title": "全民英检",
+      "reading": "Quán mín Yīng jiǎn",
+      "subtitle": "Kỳ thi Năng lực Anh ngữ Toàn dân (GEPT), do Bộ Giáo dục Đài Loan ủy nhiệm năm 1999",
+      "detail": "Kỳ thi Năng lực Anh ngữ Toàn dân (GEPT), do Bộ Giáo dục Đài Loan ủy nhiệm năm 1999"
+    },
+    {
+      "title": "全额",
+      "reading": "quán é",
+      "subtitle": "toàn bộ số tiền",
+      "detail": "toàn bộ số tiền; đầy đủ (bồi thường, học bổng, sản xuất, v.v.)"
+    },
+    {
+      "title": "八段锦",
+      "reading": "bā duàn jǐn",
+      "subtitle": "bát đoạn cẩm, một chuỗi bài tập khí công truyền thống gồm tám phần",
+      "detail": "bát đoạn cẩm, một chuỗi bài tập khí công truyền thống gồm tám phần"
+    },
+    {
+      "title": "八股文",
+      "reading": "bā gǔ wén",
+      "subtitle": "bài luận tám đoạn phải thành thạo để vượt kỳ thi khoa cử thời Minh và Thanh",
+      "detail": "bài luận tám đoạn phải thành thạo để vượt kỳ thi khoa cử thời Minh và Thanh"
+    },
+    {
+      "title": "公学",
+      "reading": "gōng xué",
+      "subtitle": "trường độc lập thu học phí danh giá ở Anh hoặc Wales (ví dụ: Eton College)",
+      "detail": "trường độc lập thu học phí danh giá ở Anh hoặc Wales (ví dụ: Eton College)"
+    },
+    {
+      "title": "公房",
+      "reading": "gōng fáng",
+      "subtitle": "nhà ở công cộng",
+      "detail": "nhà ở công cộng; ký túc xá, đặc biệt cho người chưa kết hôn"
+    },
+    {
+      "title": "公立",
+      "reading": "gōng lì",
+      "subtitle": "công lập (ví dụ: trường học, bệnh viện)",
+      "detail": "công lập (ví dụ: trường học, bệnh viện)"
+    },
+    {
+      "title": "共享函数库",
+      "reading": "gòng xiǎng hán shù kù",
+      "subtitle": "thư viện dùng chung (máy tính)",
+      "detail": "thư viện dùng chung (máy tính)"
+    },
+    {
+      "title": "共享库",
+      "reading": "gòng xiǎng kù",
+      "subtitle": "thư viện dùng chung (máy tính)",
+      "detail": "thư viện dùng chung (máy tính)"
+    },
+    {
+      "title": "共享程序库",
+      "reading": "gòng xiǎng chéng xù kù",
+      "subtitle": "thư viện dùng chung (máy tính)",
+      "detail": "thư viện dùng chung (máy tính)"
+    },
+    {
+      "title": "兼顾",
+      "reading": "jiān gù",
+      "subtitle": "giải quyết đồng thời nhiều việc",
+      "detail": "giải quyết đồng thời nhiều việc; cân bằng (sự nghiệp và gia đình, gia đình và giáo dục, v.v.)"
+    },
+    {
+      "title": "冷知识",
+      "reading": "lěng zhī shi",
+      "subtitle": "kiến thức thường ngày",
+      "detail": "kiến thức thường ngày; kiến thức vụn vặt"
+    },
+    {
+      "title": "出勤",
+      "reading": "chū qín",
+      "subtitle": "đi làm",
+      "detail": "đi làm; có mặt (ở nơi làm việc, trường học, v.v.); đi công tác"
+    },
+    {
+      "title": "出师",
+      "reading": "chū shī",
+      "subtitle": "hoàn thành học nghề",
+      "detail": "hoàn thành học nghề; tốt nghiệp; phái quân (dưới sự chỉ huy)"
+    },
+    {
+      "title": "函大",
+      "reading": "hán dà",
+      "subtitle": "viết tắt của 函授大学 (hán shòu dà xué), đại học hàm thụ",
+      "detail": "viết tắt của 函授大学 (hán shòu dà xué), đại học hàm thụ"
+    },
+    {
+      "title": "函式库",
+      "reading": "hán shì kù",
+      "subtitle": "thư viện (phân vùng trên đĩa cứng máy tính)",
+      "detail": "thư viện (phân vùng trên đĩa cứng máy tính)"
+    },
+    {
+      "title": "函授大学",
+      "reading": "hán shòu dà xué",
+      "subtitle": "đại học từ xa",
+      "detail": "đại học từ xa"
+    },
+    {
+      "title": "分校",
+      "reading": "fēn xiào",
+      "subtitle": "chi nhánh của trường học",
+      "detail": "chi nhánh của trường học"
+    },
+    {
+      "title": "分流",
+      "reading": "fēn liú",
+      "subtitle": "phân ra",
+      "detail": "phân ra; chuyển hướng; chia thành dòng riêng biệt (dòng sông, giao thông, v.v.); phân luồng (học sinh vào các chương trình khác nhau); điều chuyển (nhân viên dư thừa)"
+    },
+    {
+      "title": "初中生",
+      "reading": "chū zhōng shēng",
+      "subtitle": "học sinh trung học cơ sở",
+      "detail": "học sinh trung học cơ sở"
+    },
+    {
+      "title": "初学者",
+      "reading": "chū xué zhě",
+      "subtitle": "học sinh mới bắt đầu",
+      "detail": "học sinh mới bắt đầu"
+    },
+    {
+      "title": "初探",
+      "reading": "chū tàn",
+      "subtitle": "tiến hành thăm dò (một lĩnh vực nghiên cứu, thị trường, v.v.)",
+      "detail": "tiến hành thăm dò (một lĩnh vực nghiên cứu, thị trường, v.v.); nghiên cứu sơ bộ"
+    },
+    {
+      "title": "初等教育",
+      "reading": "chū děng jiào yù",
+      "subtitle": "giáo dục tiểu học",
+      "detail": "giáo dục tiểu học; giáo dục cấp một"
+    },
+    {
+      "title": "初试",
+      "reading": "chū shì",
+      "subtitle": "kỳ thi sơ bộ",
+      "detail": "kỳ thi sơ bộ; thi đủ điều kiện; lần thử đầu tiên; kiểm tra sơ bộ"
+    },
+    {
+      "title": "制服",
+      "reading": "zhì fú",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; chế ngự; kiểm soát; đưa vào tầm kiểm soát; (thời trước) trang phục tùy theo địa vị xã hội; đồng phục (quân đội, đảng phái, trường học v.v.); trang phục công ty"
+    },
+    {
+      "title": "刷题",
+      "reading": "shuā tí",
+      "subtitle": "làm nhiều câu hỏi luyện tập (để chuẩn bị cho kỳ thi)",
+      "detail": "làm nhiều câu hỏi luyện tập (để chuẩn bị cho kỳ thi)"
+    },
+    {
+      "title": "副教授",
+      "reading": "fù jiào shòu",
+      "subtitle": "phó giáo sư (chức vụ đại học)",
+      "detail": "phó giáo sư (chức vụ đại học)"
+    },
+    {
+      "title": "副院长",
+      "reading": "fù yuàn zhǎng",
+      "subtitle": "phó chủ tịch hội đồng",
+      "detail": "phó chủ tịch hội đồng; phó hiệu trưởng (của trường đại học, v.v.)"
+    },
+    {
+      "title": "剑桥大学",
+      "reading": "Jiàn qiáo Dà xué",
+      "subtitle": "Đại học Cambridge",
+      "detail": "Đại học Cambridge"
+    },
+    {
+      "title": "功名",
+      "reading": "gōng míng",
+      "subtitle": "vinh dự học thuật (trong kỳ thi imperial)",
+      "detail": "vinh dự học thuật (trong kỳ thi imperial); cấp bậc; thành tích; danh tiếng; vinh quang"
+    },
+    {
+      "title": "功底",
+      "reading": "gōng dǐ",
+      "subtitle": "rèn luyện kỹ năng cơ bản",
+      "detail": "rèn luyện kỹ năng cơ bản; kiến thức nền tảng"
+    },
+    {
+      "title": "功能集",
+      "reading": "gōng néng jí",
+      "subtitle": "thư viện hàm",
+      "detail": "thư viện hàm"
+    },
+    {
+      "title": "加州大学",
+      "reading": "Jiā zhōu Dà xué",
+      "subtitle": "Đại học California (viết tắt của 加利福尼亚大学 (Jiā lì fú ní yà Dà xué))",
+      "detail": "Đại học California (viết tắt của 加利福尼亚大学 (Jiā lì fú ní yà Dà xué))"
+    },
+    {
+      "title": "加试",
+      "reading": "jiā shì",
+      "subtitle": "thêm nội dung vào kỳ thi",
+      "detail": "thêm nội dung vào kỳ thi; thi bổ sung"
+    },
+    {
+      "title": "助学贷款",
+      "reading": "zhù xué dài kuǎn",
+      "subtitle": "khoản vay sinh viên",
+      "detail": "khoản vay sinh viên"
+    },
+    {
+      "title": "助学金",
+      "reading": "zhù xué jīn",
+      "subtitle": "trợ cấp sinh viên",
+      "detail": "trợ cấp sinh viên; trợ cấp giáo dục; học bổng"
+    },
+    {
+      "title": "动态链接库",
+      "reading": "dòng tài liàn jiē kù",
+      "subtitle": "thư viện liên kết động (DLL)",
+      "detail": "thư viện liên kết động (DLL); thư viện dùng chung (máy tính)"
+    },
+    {
+      "title": "北京中医药大学",
+      "reading": "Běi jīng Zhōng yī yào Dà xué",
+      "subtitle": "Đại học Y dược cổ truyền Bắc Kinh",
+      "detail": "Đại học Y dược cổ truyền Bắc Kinh"
+    },
+    {
+      "title": "北京外国语大学",
+      "reading": "Běi jīng Wài guó yǔ Dà xué",
+      "subtitle": "Đại học Ngoại ngữ Bắc Kinh (BFSU)",
+      "detail": "Đại học Ngoại ngữ Bắc Kinh (BFSU)"
+    },
+    {
+      "title": "北京大学",
+      "reading": "Běi jīng Dà xué",
+      "subtitle": "Đại học Bắc Kinh",
+      "detail": "Đại học Bắc Kinh"
+    },
+    {
+      "title": "北京工业大学",
+      "reading": "Běi jīng Gōng yè Dà xué",
+      "subtitle": "Đại học Công nghiệp Bắc Kinh",
+      "detail": "Đại học Công nghiệp Bắc Kinh"
+    },
+    {
+      "title": "北京师范大学",
+      "reading": "Běi jīng Shī fàn Dà xué",
+      "subtitle": "Đại học Sư phạm Bắc Kinh",
+      "detail": "Đại học Sư phạm Bắc Kinh"
+    },
+    {
+      "title": "北京广播学院",
+      "reading": "Běi jīng Guǎng bō Xué yuàn",
+      "subtitle": "Học viện Phát thanh Bắc Kinh, tên cũ của Đại học Truyền thông Trung Quốc 中国传媒大学 (Zhōng guó",
+      "detail": "Học viện Phát thanh Bắc Kinh, tên cũ của Đại học Truyền thông Trung Quốc 中国传媒大学 (Zhōng guó Chuán méi Dà xué)"
+    },
+    {
+      "title": "北京教育学院",
+      "reading": "Běi jīng Jiào yù Xué yuàn",
+      "subtitle": "Học viện Giáo dục Bắc Kinh",
+      "detail": "Học viện Giáo dục Bắc Kinh"
+    },
+    {
+      "title": "北京林业大学",
+      "reading": "Běi jīng Lín yè Dà xué",
+      "subtitle": "Đại học Lâm nghiệp Bắc Kinh",
+      "detail": "Đại học Lâm nghiệp Bắc Kinh"
+    },
+    {
+      "title": "北京科技大学",
+      "reading": "Běi jīng Kē jì Dà xué",
+      "subtitle": "Đại học Khoa học và Công nghệ Bắc Kinh",
+      "detail": "Đại học Khoa học và Công nghệ Bắc Kinh"
+    },
+    {
+      "title": "北京航空航天大学",
+      "reading": "Běi jīng Háng kōng Háng tiān Dà xué",
+      "subtitle": "Đại học Hàng không và Vũ trụ Bắc Kinh",
+      "detail": "Đại học Hàng không và Vũ trụ Bắc Kinh"
+    },
+    {
+      "title": "北京语言大学",
+      "reading": "Běi jīng Yǔ yán Dà xué",
+      "subtitle": "Đại học Ngôn ngữ Bắc Kinh (BLCU)",
+      "detail": "Đại học Ngôn ngữ Bắc Kinh (BLCU)"
+    },
+    {
+      "title": "北京语言学院",
+      "reading": "Běi jīng Yǔ yán Xué yuàn",
+      "subtitle": "Học viện Ngôn ngữ Bắc Kinh",
+      "detail": "Học viện Ngôn ngữ Bắc Kinh; tên gọi trước đây của 北京语言大学 (Běi jīng Yǔ yán Dà xué) Đại học Ngôn ngữ Bắc Kinh (BLCU)"
+    },
+    {
+      "title": "北大",
+      "reading": "Běi Dà",
+      "subtitle": "Đại học Bắc Kinh (viết tắt của 北京大学)",
+      "detail": "Đại học Bắc Kinh (viết tắt của 北京大学)"
+    },
+    {
+      "title": "北师大",
+      "reading": "Běi Shī Dà",
+      "subtitle": "Đại học Sư phạm Bắc Kinh",
+      "detail": "Đại học Sư phạm Bắc Kinh; viết tắt của 北京师范大学 (Běi jīng Shī fàn Dà xué)"
+    },
+    {
+      "title": "北方民族大学",
+      "reading": "Běi fāng Mín zú Dà xué",
+      "subtitle": "Đại học Dân tộc Phương Bắc tại Ngân Xuyên, Ninh Hạ (trước đây là Trường Cao đẳng Dân tộc T",
+      "detail": "Đại học Dân tộc Phương Bắc tại Ngân Xuyên, Ninh Hạ (trước đây là Trường Cao đẳng Dân tộc Tây Bắc số 2)"
+    },
+    {
+      "title": "升上",
+      "reading": "shēng shàng",
+      "subtitle": "(nhân viên) được thăng chức lên",
+      "detail": "(nhân viên) được thăng chức lên; (học sinh) lên lớp (cao hơn) ở trường"
+    },
+    {
+      "title": "半日制学校",
+      "reading": "bàn rì zhì xué xiào",
+      "subtitle": "trường học nửa ngày (hoặc hai ca)",
+      "detail": "trường học nửa ngày (hoặc hai ca)"
+    },
+    {
+      "title": "半桶水",
+      "reading": "bàn tǒng shuǐ",
+      "subtitle": "(khẩu ngữ) (về kỹ năng, kiến thức, v.v.) hạn chế",
+      "detail": "(khẩu ngữ) (về kỹ năng, kiến thức, v.v.) hạn chế; qua loa; nửa vời; người biết một ít về (gì đó); nghiệp dư"
+    },
+    {
+      "title": "半瓶水响叮当",
+      "reading": "bàn píng shuǐ xiǎng dīng dāng",
+      "subtitle": "nghĩa đen: gõ vào chai nước vơi thì kêu (thành ngữ)",
+      "detail": "nghĩa đen: gõ vào chai nước vơi thì kêu (thành ngữ); nghĩa bóng: thùng rỗng kêu to; người có chút hiểu biết thì thích thể hiện, nhưng người thực sự có kiến thức thì khiêm tốn"
+    },
+    {
+      "title": "卒业",
+      "reading": "zú yè",
+      "subtitle": "hoàn thành khóa học (cũ)",
+      "detail": "hoàn thành khóa học (cũ); tốt nghiệp"
+    },
+    {
+      "title": "南京大学",
+      "reading": "Nán jīng Dà xué",
+      "subtitle": "Đại học Nam Kinh, NJU",
+      "detail": "Đại học Nam Kinh, NJU"
+    },
+    {
+      "title": "南京理工大学",
+      "reading": "Nán jīng Lǐ gōng Dà xué",
+      "subtitle": "Đại học Khoa học và Công nghệ Nam Kinh",
+      "detail": "Đại học Khoa học và Công nghệ Nam Kinh"
+    },
+    {
+      "title": "南京农业大学",
+      "reading": "Nán jīng Nóng yè Dà xué",
+      "subtitle": "Đại học Nông nghiệp Nam Kinh",
+      "detail": "Đại học Nông nghiệp Nam Kinh"
+    },
+    {
+      "title": "南京邮电大学",
+      "reading": "Nán jīng Yóu diàn Dà xué",
+      "subtitle": "Đại học Bưu điện Nam Kinh",
+      "detail": "Đại học Bưu điện Nam Kinh"
+    },
+    {
+      "title": "南大",
+      "reading": "Nán Dà",
+      "subtitle": "Đại học Nam Kinh, NJU (viết tắt của 南京大学 (Nán jīng Dà xué))",
+      "detail": "Đại học Nam Kinh, NJU (viết tắt của 南京大学 (Nán jīng Dà xué))"
+    },
+    {
+      "title": "南洋理工大学",
+      "reading": "Nán yáng Lǐ gōng Dà xué",
+      "subtitle": "Đại học Công nghệ Nanyang, Singapore",
+      "detail": "Đại học Công nghệ Nanyang, Singapore"
+    },
+    {
+      "title": "南开大学",
+      "reading": "Nán kāi Dà xué",
+      "subtitle": "Đại học Nam Khai (Thiên Tân)",
+      "detail": "Đại học Nam Khai (Thiên Tân)"
+    },
+    {
+      "title": "博古",
+      "reading": "Bó Gǔ",
+      "subtitle": "Bác Cổ (1907-1946), nhà báo và tuyên truyền viên của Đảng Cộng sản Trung Quốc được đào tạo",
+      "detail": "Bác Cổ (1907-1946), nhà báo và tuyên truyền viên của Đảng Cộng sản Trung Quốc được đào tạo tại Liên Xô, nhà mạo hiểm tả khuynh những năm 1930, sau đó được phục hồi, thiệt mạng trong tai nạn máy bay"
+    },
+    {
+      "title": "博士后",
+      "reading": "bó shì hòu",
+      "subtitle": "hậu tiến sĩ",
+      "detail": "hậu tiến sĩ; vị trí nghiên cứu sau tiến sĩ"
+    },
+    {
+      "title": "博士生",
+      "reading": "bó shì shēng",
+      "subtitle": "nghiên cứu sinh tiến sĩ",
+      "detail": "nghiên cứu sinh tiến sĩ; nghiên cứu sinh bậc tiến sĩ"
+    },
+    {
+      "title": "博德利图书馆",
+      "reading": "Bó dé lì Tú shū guǎn",
+      "subtitle": "Thư viện Bodleian (Oxford)",
+      "detail": "Thư viện Bodleian (Oxford)"
+    },
+    {
+      "title": "博物多闻",
+      "reading": "bó wù duō wén",
+      "subtitle": "hiểu biết rộng và có kiến thức",
+      "detail": "hiểu biết rộng và có kiến thức; thông thạo và có kinh nghiệm"
+    },
+    {
+      "title": "博物洽闻",
+      "reading": "bó wù qià wén",
+      "subtitle": "có kiến thức rộng về nhiều chủ đề (thành ngữ)",
+      "detail": "có kiến thức rộng về nhiều chủ đề (thành ngữ)"
+    },
+    {
+      "title": "博闻强记",
+      "reading": "bó wén qiáng jì",
+      "subtitle": "học rộng và nhớ dai",
+      "detail": "học rộng và nhớ dai; có kiến thức bách khoa"
+    },
+    {
+      "title": "博识",
+      "reading": "bó shí",
+      "subtitle": "hiểu biết uyên thâm",
+      "detail": "hiểu biết uyên thâm; uyên bác; kiến thức uyên thâm; thành thạo"
+    },
+    {
+      "title": "卡内基梅隆大学",
+      "reading": "Kǎ nèi jī Méi lóng Dà xué",
+      "subtitle": "Đại học Carnegie Mellon, Pittsburgh",
+      "detail": "Đại học Carnegie Mellon, Pittsburgh"
+    },
+    {
+      "title": "厚积薄发",
+      "reading": "hòu jī bó fā",
+      "subtitle": "nghĩa đen: tích lũy kiến thức và phát huy chậm rãi (thành ngữ)",
+      "detail": "nghĩa đen: tích lũy kiến thức và phát huy chậm rãi (thành ngữ); chuẩn bị tốt là chìa khóa thành công; chuẩn bị kỹ lưỡng"
+    },
+    {
+      "title": "及格线",
+      "reading": "jí gé xiàn",
+      "subtitle": "điểm hoặc vạch đạt (trong một kỳ thi)",
+      "detail": "điểm hoặc vạch đạt (trong một kỳ thi)"
+    },
+    {
+      "title": "及第",
+      "reading": "jí dì",
+      "subtitle": "đậu kỳ thi khoa cử",
+      "detail": "đậu kỳ thi khoa cử"
+    },
+    {
+      "title": "受业",
+      "reading": "shòu yè",
+      "subtitle": "học",
+      "detail": "học; học từ thầy; (đại từ ngôi thứ nhất của học sinh) em, học trò của thầy"
+    },
+    {
+      "title": "受训",
+      "reading": "shòu xùn",
+      "subtitle": "được đào tạo",
+      "detail": "được đào tạo"
+    },
+    {
+      "title": "古文",
+      "reading": "gǔ wén",
+      "subtitle": "ngôn ngữ cổ",
+      "detail": "ngôn ngữ cổ; các tác phẩm kinh điển; tiếng Trung cổ điển như một hình mẫu văn học, đặc biệt trong văn xuôi Đường và Tống; tiếng Trung cổ điển như một môn học"
+    },
+    {
+      "title": "古文字学",
+      "reading": "gǔ wén zì xué",
+      "subtitle": "nghiên cứu chữ cổ",
+      "detail": "nghiên cứu chữ cổ"
+    },
+    {
+      "title": "古文运动",
+      "reading": "gǔ wén yùn dòng",
+      "subtitle": "phong trào văn hóa mong muốn nghiên cứu và noi gương các tác phẩm kinh điển, trong các gia",
+      "detail": "phong trào văn hóa mong muốn nghiên cứu và noi gương các tác phẩm kinh điển, trong các giai đoạn lịch sử khác nhau, đặc biệt là Đường và Tống"
+    },
+    {
+      "title": "史丹佛",
+      "reading": "Shǐ dān fó",
+      "subtitle": "Đại học Stanford",
+      "detail": "Đại học Stanford; cũng viết 斯坦福 (Sī tǎn fú)"
+    },
+    {
+      "title": "史丹福大学",
+      "reading": "Shǐ dān fú Dà xué",
+      "subtitle": "Đại học Stanford",
+      "detail": "Đại học Stanford"
+    },
+    {
+      "title": "司徒雷登",
+      "reading": "Sī tú Léi dēng",
+      "subtitle": "John Leighton Stuart (1876-1962), nhà truyền giáo người Mỹ thế hệ thứ hai tại Trung Quốc, ",
+      "detail": "John Leighton Stuart (1876-1962), nhà truyền giáo người Mỹ thế hệ thứ hai tại Trung Quốc, hiệu trưởng đầu tiên của Đại học Yenching và sau này là đại sứ Hoa Kỳ tại Trung Quốc"
+    },
+    {
+      "title": "合肥工业大学",
+      "reading": "Hé féi Gōng yè Dà xué",
+      "subtitle": "Đại học Công nghiệp Hợp Phì",
+      "detail": "Đại học Công nghiệp Hợp Phì"
+    },
+    {
+      "title": "吉林大学",
+      "reading": "Jí lín Dà xué",
+      "subtitle": "Đại học Cát Lâm",
+      "detail": "Đại học Cát Lâm"
+    },
+    {
+      "title": "吊车尾",
+      "reading": "diào chē wěi",
+      "subtitle": "(khẩu ngữ) xếp hạng thấp nhất (học sinh, người tham gia, v.v.)",
+      "detail": "(khẩu ngữ) xếp hạng thấp nhất (học sinh, người tham gia, v.v.); xếp cuối danh sách; về cuối cùng"
+    },
+    {
+      "title": "同文馆",
+      "reading": "Tóng wén guǎn",
+      "subtitle": "Đồng Văn Quán, trường cao đẳng thế kỷ 19 đào tạo phiên dịch cho ngành ngoại giao Trung Quố",
+      "detail": "Đồng Văn Quán, trường cao đẳng thế kỷ 19 đào tạo phiên dịch cho ngành ngoại giao Trung Quốc, thành lập ở Bắc Kinh năm 1862 và sáp nhập vào Đại học Hoàng gia năm 1902"
+    },
+    {
+      "title": "同济大学",
+      "reading": "Tóng jì Dà xué",
+      "subtitle": "Đại học Đồng Tế",
+      "detail": "Đại học Đồng Tế"
+    },
+    {
+      "title": "名师",
+      "reading": "míng shī",
+      "subtitle": "bậc thầy nổi tiếng",
+      "detail": "bậc thầy nổi tiếng; giáo viên tuyệt vời"
+    },
+    {
+      "title": "名师出高徒",
+      "reading": "míng shī chū gāo tú",
+      "subtitle": "Thầy giỏi đào tạo trò giỏi (thành ngữ). Người có văn hóa sẽ ảnh hưởng sâu sắc đến người kế",
+      "detail": "Thầy giỏi đào tạo trò giỏi (thành ngữ). Người có văn hóa sẽ ảnh hưởng sâu sắc đến người kế thừa."
+    },
+    {
+      "title": "名校",
+      "reading": "míng xiào",
+      "subtitle": "trường học nổi tiếng",
+      "detail": "trường học nổi tiếng"
+    },
+    {
+      "title": "名落孙山",
+      "reading": "míng luò Sūn Shān",
+      "subtitle": "nghĩa đen: rớt sau Sun Shan 孙山 (Sūn Shān) (người đỗ cuối trong kỳ thi imperial) (thành ngữ",
+      "detail": "nghĩa đen: rớt sau Sun Shan 孙山 (Sūn Shān) (người đỗ cuối trong kỳ thi imperial) (thành ngữ); nghĩa bóng: trượt kỳ thi; tụt lại phía sau (trong cuộc thi)"
+    },
+    {
+      "title": "名重识暗",
+      "reading": "míng zhòng shí àn",
+      "subtitle": "danh tiếng lớn nhưng kiến thức nông cạn (thành ngữ)",
+      "detail": "danh tiếng lớn nhưng kiến thức nông cạn (thành ngữ)"
+    },
+    {
+      "title": "吴玉章",
+      "reading": "Wú Yù zhāng",
+      "subtitle": "Wu Yuzhang (1878-1966), nhà văn, nhà giáo dục và chính trị gia cộng sản",
+      "detail": "Wu Yuzhang (1878-1966), nhà văn, nhà giáo dục và chính trị gia cộng sản"
+    },
+    {
+      "title": "吾尔开希",
+      "reading": "Wú ěr kāi xī",
+      "subtitle": "Örkesh Dölet (1968-), một trong những lãnh đạo chính của phong trào sinh viên đòi dân chủ ",
+      "detail": "Örkesh Dölet (1968-), một trong những lãnh đạo chính của phong trào sinh viên đòi dân chủ ở Bắc Kinh năm 1989"
+    },
+    {
+      "title": "告状",
+      "reading": "gào zhuàng",
+      "subtitle": "mách",
+      "detail": "mách; phàn nàn (với giáo viên, cấp trên, v.v.); khởi kiện"
+    },
+    {
+      "title": "周作人",
+      "reading": "Zhōu Zuò rén",
+      "subtitle": "Chu Tác Nhân (1885-1967), em trai của Lỗ Tấn 鲁迅 (Lǔ Xùn), học giả nghiên cứu về Nhật Bản v",
+      "detail": "Chu Tác Nhân (1885-1967), em trai của Lỗ Tấn 鲁迅 (Lǔ Xùn), học giả nghiên cứu về Nhật Bản và Hy Lạp, bị tù ngắn sau chiến tranh vì cộng tác với người Nhật, bị bức hại và qua đời do nguyên nhân không rõ trong Cách mạng Văn hóa"
+    },
+    {
+      "title": "哈佛大学",
+      "reading": "Hā fó Dà xué",
+      "subtitle": "Đại học Harvard",
+      "detail": "Đại học Harvard"
+    },
+    {
+      "title": "哈尔滨工业大学",
+      "reading": "Hā ěr bīn Gōng yè Dà xué",
+      "subtitle": "Đại học Công nghiệp Harbin",
+      "detail": "Đại học Công nghiệp Harbin"
+    },
+    {
+      "title": "哥伦比亚",
+      "reading": "Gē lún bǐ yà",
+      "subtitle": "Colombia",
+      "detail": "Colombia; Columbia (Quận, hoặc Đại học, v.v.)"
+    },
+    {
+      "title": "哥伦比亚大学",
+      "reading": "Gē lún bǐ yà Dà xué",
+      "subtitle": "Đại học Columbia",
+      "detail": "Đại học Columbia"
+    },
+    {
+      "title": "哥大",
+      "reading": "Gē Dà",
+      "subtitle": "Đại học Columbia (viết tắt)",
+      "detail": "Đại học Columbia (viết tắt)"
+    },
+    {
+      "title": "商务汉语考试",
+      "reading": "Shāng wù Hàn yǔ Kǎo shì",
+      "subtitle": "Kỳ thi Tiếng Hoa Thương mại (BCT)",
+      "detail": "Kỳ thi Tiếng Hoa Thương mại (BCT)"
+    },
+    {
+      "title": "商学",
+      "reading": "shāng xué",
+      "subtitle": "nghiên cứu kinh doanh",
+      "detail": "nghiên cứu kinh doanh; thương mại như một môn học"
+    },
+    {
+      "title": "商学院",
+      "reading": "shāng xué yuàn",
+      "subtitle": "trường kinh doanh",
+      "detail": "trường kinh doanh; đại học nghiên cứu kinh doanh"
+    },
+    {
+      "title": "喇沙",
+      "reading": "Lǎ shā",
+      "subtitle": "La Salle (dùng trong tên trường học, v.v.)",
+      "detail": "La Salle (dùng trong tên trường học, v.v.); Jean-Baptiste de La Salle (1651-1719), linh mục người Pháp, người sáng lập Dòng La San"
+    },
+    {
+      "title": "乔治城大学",
+      "reading": "Qiáo zhì chéng Dà xué",
+      "subtitle": "Đại học Georgetown ở Washington D.C., nổi tiếng là đại học Dòng Tên chất lượng và đội bóng",
+      "detail": "Đại học Georgetown ở Washington D.C., nổi tiếng là đại học Dòng Tên chất lượng và đội bóng rổ của trường"
+    },
+    {
+      "title": "四川外国语大学",
+      "reading": "Sì chuān Wài guó yǔ Dà xué",
+      "subtitle": "Đại học Ngoại ngữ Tứ Xuyên (SISU)",
+      "detail": "Đại học Ngoại ngữ Tứ Xuyên (SISU)"
+    },
+    {
+      "title": "四川大学",
+      "reading": "Sì chuān Dà xué",
+      "subtitle": "Đại học Tứ Xuyên",
+      "detail": "Đại học Tứ Xuyên"
+    },
+    {
+      "title": "四书",
+      "reading": "Sì shū",
+      "subtitle": "Bốn cuốn sách, cụ thể là: Đại Học 大学, Trung Dung 中庸, Luận Ngữ 论语, và Mạnh Tử 孟子",
+      "detail": "Bốn cuốn sách, cụ thể là: Đại Học 大学, Trung Dung 中庸, Luận Ngữ 论语, và Mạnh Tử 孟子"
+    },
+    {
+      "title": "因材施教",
+      "reading": "yīn cái shī jiào",
+      "subtitle": "(thành ngữ) dạy theo năng lực của học sinh",
+      "detail": "(thành ngữ) dạy theo năng lực của học sinh"
+    },
+    {
+      "title": "国企",
+      "reading": "guó qǐ",
+      "subtitle": "doanh nghiệp nhà nước",
+      "detail": "doanh nghiệp nhà nước; (Đài Loan) viết tắt của 国际企业管理, quản trị kinh doanh quốc tế (một môn học)"
+    },
+    {
+      "title": "国大",
+      "reading": "Guó Dà",
+      "subtitle": "viết tắt của 国民大会, Quốc hội Trung Hoa Dân Quốc (tồn tại trong các giai đoạn khác nhau từ 1",
+      "detail": "viết tắt của 国民大会, Quốc hội Trung Hoa Dân Quốc (tồn tại trong các giai đoạn khác nhau từ 1913 đến 2005); viết tắt của 新加坡国立大学, Đại học Quốc gia Singapore (NUS); viết tắt của 印度国民大会党, Đảng Quốc Đại Ấn Độ (INC); viết tắt của 马来西亚印度国民大会党, Đại "
+    },
+    {
+      "title": "国子监",
+      "reading": "Guó zǐ jiàn",
+      "subtitle": "Quốc Tử Giám, cơ quan giáo dục cao nhất thời Trung Quốc hoàng triều",
+      "detail": "Quốc Tử Giám, cơ quan giáo dục cao nhất thời Trung Quốc hoàng triều"
+    },
+    {
+      "title": "国学",
+      "reading": "guó xué",
+      "subtitle": "văn hóa quốc gia Trung Quốc",
+      "detail": "văn hóa quốc gia Trung Quốc; nghiên cứu nền văn minh cổ đại Trung Quốc; Quốc Tử Giám (lịch sử)"
+    },
+    {
+      "title": "国家图书馆",
+      "reading": "guó jiā tú shū guǎn",
+      "subtitle": "thư viện quốc gia",
+      "detail": "thư viện quốc gia"
+    },
+    {
+      "title": "国家重点实验室",
+      "reading": "Guó jiā Zhòng diǎn Shí yàn shì",
+      "subtitle": "Các Phòng thí nghiệm Chủ chốt Quốc gia (phòng thí nghiệm đại học ở Trung Quốc được chính p",
+      "detail": "Các Phòng thí nghiệm Chủ chốt Quốc gia (phòng thí nghiệm đại học ở Trung Quốc được chính phủ trung ương hỗ trợ)"
+    },
+    {
+      "title": "国立台北科技大学",
+      "reading": "Guó lì Tái běi Kē jì Dà xué",
+      "subtitle": "Đại học Công nghệ Quốc gia Đài Bắc",
+      "detail": "Đại học Công nghệ Quốc gia Đài Bắc"
+    },
+    {
+      "title": "国立西南联合大学",
+      "reading": "Guó lì Xī nán Lián hé Dà xué",
+      "subtitle": "Đại học Liên hợp Tây Nam Quốc gia (Đại học Bắc Kinh, Thanh Hoa và Nam Khai di tản đến Côn ",
+      "detail": "Đại học Liên hợp Tây Nam Quốc gia (Đại học Bắc Kinh, Thanh Hoa và Nam Khai di tản đến Côn Minh 1937-1945)"
+    },
+    {
+      "title": "国语",
+      "reading": "Guó yǔ",
+      "subtitle": "ngôn ngữ Trung Quốc (Quan Thoại), nhấn mạnh tính chất quốc gia",
+      "detail": "ngôn ngữ Trung Quốc (Quan Thoại), nhấn mạnh tính chất quốc gia; tiếng Trung là môn học tiểu học hoặc trung học; tiếng Trung trong bối cảnh Chính phủ Quốc dân; Quốc ngữ, sách tường thuật lịch sử khoảng thế kỷ 10-5 TCN"
+    },
+    {
+      "title": "国关",
+      "reading": "Guó Guān",
+      "subtitle": "viết tắt của 国际关系学院 (Guó jì Guān xì Xué yuàn), Đại học Quan hệ Quốc tế, Bắc Kinh",
+      "detail": "viết tắt của 国际关系学院 (Guó jì Guān xì Xué yuàn), Đại học Quan hệ Quốc tế, Bắc Kinh"
+    },
+    {
+      "title": "国际肿瘤研究机构",
+      "reading": "Guó jì Zhǒng liú Yán jiū Jī gòu",
+      "subtitle": "Cơ quan Nghiên cứu Ung thư Quốc tế (IARC)",
+      "detail": "Cơ quan Nghiên cứu Ung thư Quốc tế (IARC)"
+    },
+    {
+      "title": "国际关系学院",
+      "reading": "Guó jì Guān xì Xué yuàn",
+      "subtitle": "Đại học Quan hệ Quốc tế, Bắc Kinh, thành lập năm 1949",
+      "detail": "Đại học Quan hệ Quốc tế, Bắc Kinh, thành lập năm 1949"
+    },
+    {
+      "title": "土鳖",
+      "reading": "tǔ biē",
+      "subtitle": "bọ cánh cứng trên mặt đất",
+      "detail": "bọ cánh cứng trên mặt đất; (thông tục) người chuyên nghiệp hoặc doanh nhân, không giống như 海归 (hǎi guī), chưa từng du học; (phương ngữ) người nhà quê"
+    },
+    {
+      "title": "在校",
+      "reading": "zài xiào",
+      "subtitle": "(định ngữ) đang theo học tại một trường (hoặc đại học, v.v.)",
+      "detail": "(định ngữ) đang theo học tại một trường (hoặc đại học, v.v.)"
+    },
+    {
+      "title": "在职训练",
+      "reading": "zài zhí xùn liàn",
+      "subtitle": "đào tạo tại chức",
+      "detail": "đào tạo tại chức"
+    },
+    {
+      "title": "在读",
+      "reading": "zài dú",
+      "subtitle": "đang học (tại một trường hoặc viện nghiên cứu)",
+      "detail": "đang học (tại một trường hoặc viện nghiên cứu)"
+    },
+    {
+      "title": "地震学家",
+      "reading": "dì zhèn xué jiā",
+      "subtitle": "nhà địa chấn học",
+      "detail": "nhà địa chấn học; nhà khoa học nghiên cứu động đất"
+    },
+    {
+      "title": "培植",
+      "reading": "péi zhí",
+      "subtitle": "nuôi dưỡng",
+      "detail": "nuôi dưỡng; đào tạo; sự nuôi dưỡng; sự đào tạo"
+    },
+    {
+      "title": "培养",
+      "reading": "péi yǎng",
+      "subtitle": "[HSK5]",
+      "detail": "[HSK5]; nuôi dưỡng; phát triển; bồi dưỡng; ươm mầm; giáo dục; đào tạo (cho một vị trí); cấy (sinh học)"
+    },
+    {
+      "title": "基测",
+      "reading": "Jī cè",
+      "subtitle": "Kỳ thi Năng lực Cơ bản cho Học sinh THCS (Đài Loan), viết tắt của 国民中学学生基本学力测验",
+      "detail": "Kỳ thi Năng lực Cơ bản cho Học sinh THCS (Đài Loan), viết tắt của 国民中学学生基本学力测验"
+    },
+    {
+      "title": "基础教育",
+      "reading": "jī chǔ jiào yù",
+      "subtitle": "giáo dục tiểu học",
+      "detail": "giáo dục tiểu học"
+    },
+    {
+      "title": "报子",
+      "reading": "bào zi",
+      "subtitle": "người báo tin vui (đặc biệt là báo tin đỗ đạt trong kỳ thi đình)",
+      "detail": "người báo tin vui (đặc biệt là báo tin đỗ đạt trong kỳ thi đình)"
+    },
+    {
+      "title": "报班",
+      "reading": "bào bān",
+      "subtitle": "đăng ký lớp học",
+      "detail": "đăng ký lớp học"
+    },
+    {
+      "title": "报录",
+      "reading": "bào lù",
+      "subtitle": "vé vào kỳ thi hoàng gia",
+      "detail": "vé vào kỳ thi hoàng gia"
+    },
+    {
+      "title": "报录人",
+      "reading": "bào lù rén",
+      "subtitle": "người mang tin vui (đặc biệt là báo tin đỗ đạt trong kỳ thi hoàng gia)",
+      "detail": "người mang tin vui (đặc biệt là báo tin đỗ đạt trong kỳ thi hoàng gia)"
+    },
+    {
+      "title": "增收",
+      "reading": "zēng shōu",
+      "subtitle": "tăng thu",
+      "detail": "tăng thu; tăng thu nhập thêm (một khoản); thu (phụ phí, tăng thuế v.v.); (trường học) tăng số lượng tuyển sinh"
+    },
+    {
+      "title": "外事处",
+      "reading": "wài shì chù",
+      "subtitle": "Văn phòng Ngoại sự (tại một trường đại học)",
+      "detail": "Văn phòng Ngoại sự (tại một trường đại học); Sở Ngoại vụ"
+    },
+    {
+      "title": "外交学院",
+      "reading": "Wài jiāo Xué yuàn",
+      "subtitle": "Đại học Ngoại giao Trung Quốc",
+      "detail": "Đại học Ngoại giao Trung Quốc"
+    },
+    {
+      "title": "外展训练",
+      "reading": "wài zhǎn xùn liàn",
+      "subtitle": "chương trình giáo dục ngoài trời",
+      "detail": "chương trình giáo dục ngoài trời"
+    },
+    {
+      "title": "外教",
+      "reading": "wài jiào",
+      "subtitle": "giáo viên nước ngoài (viết tắt của 外国教师)",
+      "detail": "giáo viên nước ngoài (viết tắt của 外国教师); người mới; chưa có kinh nghiệm; nghiệp dư; tôn giáo ngoài Phật giáo (thuật ngữ Phật giáo)"
+    },
+    {
+      "title": "外文系",
+      "reading": "wài wén xì",
+      "subtitle": "khoa ngữ văn nước ngoài",
+      "detail": "khoa ngữ văn nước ngoài; ngôn ngữ hiện đại (khoa đại học)"
+    },
+    {
+      "title": "夜大",
+      "reading": "yè dà",
+      "subtitle": "đại học buổi tối (viết tắt của 夜大学 (yè dà xué))",
+      "detail": "đại học buổi tối (viết tắt của 夜大学 (yè dà xué))"
+    },
+    {
+      "title": "夜大学",
+      "reading": "yè dà xué",
+      "subtitle": "trường đại học buổi tối",
+      "detail": "trường đại học buổi tối"
+    },
+    {
+      "title": "夜校",
+      "reading": "yè xiào",
+      "subtitle": "trường học buổi tối",
+      "detail": "trường học buổi tối; trường tối"
+    },
+    {
+      "title": "夜间部",
+      "reading": "yè jiān bù",
+      "subtitle": "(Đài Loan) chương trình học buổi tối (ở trường đại học)",
+      "detail": "(Đài Loan) chương trình học buổi tối (ở trường đại học); trường học ban đêm"
+    },
+    {
+      "title": "大一",
+      "reading": "dà yī",
+      "subtitle": "sinh viên năm nhất đại học",
+      "detail": "sinh viên năm nhất đại học"
+    },
+    {
+      "title": "大三",
+      "reading": "dà sān",
+      "subtitle": "sinh viên năm ba đại học",
+      "detail": "sinh viên năm ba đại học"
+    },
+    {
+      "title": "大中学生",
+      "reading": "dà zhōng xué sheng",
+      "subtitle": "sinh viên đại học và học sinh trung học",
+      "detail": "sinh viên đại học và học sinh trung học"
+    },
+    {
+      "title": "大二",
+      "reading": "dà èr",
+      "subtitle": "sinh viên năm hai đại học",
+      "detail": "sinh viên năm hai đại học"
+    },
+    {
+      "title": "大四",
+      "reading": "dà sì",
+      "subtitle": "sinh viên đại học năm thứ tư",
+      "detail": "sinh viên đại học năm thứ tư"
+    },
+    {
+      "title": "大外",
+      "reading": "Dà Wài",
+      "subtitle": "viết tắt của Đại học Ngoại ngữ Đại Liên 大连外国语大学 (Dà lián Wài guó yǔ Dà xué)",
+      "detail": "viết tắt của Đại học Ngoại ngữ Đại Liên 大连外国语大学 (Dà lián Wài guó yǔ Dà xué)"
+    },
+    {
+      "title": "大学城",
+      "reading": "dà xué chéng",
+      "subtitle": "thành phố đại học",
+      "detail": "thành phố đại học"
+    },
+    {
+      "title": "大学学科能力测验",
+      "reading": "Dà xué Xué kē Néng lì Cè yàn",
+      "subtitle": "Kỳ thi Năng lực Học tập Tổng quát (kỳ thi tuyển sinh đại học ở Đài Loan)",
+      "detail": "Kỳ thi Năng lực Học tập Tổng quát (kỳ thi tuyển sinh đại học ở Đài Loan)"
+    },
+    {
+      "title": "大学本科",
+      "reading": "dà xué běn kē",
+      "subtitle": "khóa học đại học bậc cử nhân",
+      "detail": "khóa học đại học bậc cử nhân"
+    },
+    {
+      "title": "大学部",
+      "reading": "dà xué bù",
+      "subtitle": "khóa học đại học (Đài Loan)",
+      "detail": "khóa học đại học (Đài Loan)"
+    },
+    {
+      "title": "大学预科",
+      "reading": "dà xué yù kē",
+      "subtitle": "khóa học dự bị đại học",
+      "detail": "khóa học dự bị đại học"
+    },
+    {
+      "title": "大专",
+      "reading": "dà zhuān",
+      "subtitle": "cao đẳng ba năm",
+      "detail": "cao đẳng ba năm; trường cao đẳng; trường đào tạo chuyên nghiệp"
+    },
+    {
+      "title": "大智慧",
+      "reading": "dà zhì huì",
+      "subtitle": "trí tuệ và kiến thức lớn (Phật giáo)",
+      "detail": "trí tuệ và kiến thức lớn (Phật giáo)"
+    },
+    {
+      "title": "大生",
+      "reading": "dà shēng",
+      "subtitle": "sinh viên đại học, viết tắt của 大学生 (dà xué shēng)",
+      "detail": "sinh viên đại học, viết tắt của 大学生 (dà xué shēng)"
+    },
+    {
+      "title": "大考",
+      "reading": "dà kǎo",
+      "subtitle": "kỳ thi cuối kỳ",
+      "detail": "kỳ thi cuối kỳ; thi cuối kỳ; (Đài Loan) kỳ thi tuyển sinh đại học (viết tắt của 大学入学考试 (dà xué rù xué kǎo shì))"
+    },
+    {
+      "title": "大连外国语大学",
+      "reading": "Dà lián Wài guó yǔ Dà xué",
+      "subtitle": "Đại học Ngoại ngữ Đại Liên",
+      "detail": "Đại học Ngoại ngữ Đại Liên"
+    },
+    {
+      "title": "大连理工大学",
+      "reading": "Dà lián Lǐ gōng Dà xué",
+      "subtitle": "Đại học Công nghệ Đại Liên",
+      "detail": "Đại học Công nghệ Đại Liên"
+    },
+    {
+      "title": "大运",
+      "reading": "dà yùn",
+      "subtitle": "một vận may",
+      "detail": "một vận may; Đại hội Thể thao Sinh viên Thế giới (trước đây gọi là \"Universiade\") (viết tắt của 大学生运动会 (dà xué shēng yùn dòng huì))"
+    },
+    {
+      "title": "大体",
+      "reading": "dà tǐ",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; nói chung; hơn kém; về đại thể; cơ bản; nhìn chung; tình hình tổng thể; bức tranh toàn cảnh; tử thi để giải phẫu trong đào tạo sinh viên y khoa"
+    },
+    {
+      "title": "大体老师",
+      "reading": "dà tǐ lǎo shī",
+      "subtitle": "tử thi dùng để giải phẫu trong đào tạo sinh viên y khoa",
+      "detail": "tử thi dùng để giải phẫu trong đào tạo sinh viên y khoa"
+    },
+    {
+      "title": "天津外国语大学",
+      "reading": "Tiān jīn Wài guó yǔ Dà xué",
+      "subtitle": "Đại học Ngoại ngữ Thiên Tân",
+      "detail": "Đại học Ngoại ngữ Thiên Tân"
+    },
+    {
+      "title": "天津大学",
+      "reading": "Tiān jīn Dà xué",
+      "subtitle": "Đại học Thiên Tân",
+      "detail": "Đại học Thiên Tân"
+    },
+    {
+      "title": "太学",
+      "reading": "Tài xué",
+      "subtitle": "Đại Học Tối Cao, thành lập năm 124 TCN, là cơ quan giáo dục cao nhất ở Trung Quốc cổ đại c",
+      "detail": "Đại Học Tối Cao, thành lập năm 124 TCN, là cơ quan giáo dục cao nhất ở Trung Quốc cổ đại cho đến triều đại nhà Tùy"
+    },
+    {
+      "title": "夫子",
+      "reading": "fū zǐ",
+      "subtitle": "Thầy (cách xưng hô cũ cho giáo viên, học giả)",
+      "detail": "Thầy (cách xưng hô cũ cho giáo viên, học giả); (dùng mỉa mai) mọt sách"
+    },
+    {
+      "title": "央财",
+      "reading": "Yāng Cái",
+      "subtitle": "Đại học Tài chính và Kinh tế Trung ương, Bắc Kinh",
+      "detail": "Đại học Tài chính và Kinh tế Trung ương, Bắc Kinh; viết tắt của 中央财经大学 (Zhōng yāng Cái jīng Dà xué)"
+    },
+    {
+      "title": "女舍监",
+      "reading": "nǚ shè jiān",
+      "subtitle": "quản lý ký túc xá nữ",
+      "detail": "quản lý ký túc xá nữ"
+    },
+    {
+      "title": "妙智慧",
+      "reading": "miào zhì huì",
+      "subtitle": "trí tuệ và kiến thức tuyệt vời (Phật giáo)",
+      "detail": "trí tuệ và kiến thức tuyệt vời (Phật giáo)"
+    },
+    {
+      "title": "嫏嬛",
+      "reading": "Láng huán",
+      "subtitle": "nơi thần thoại nơi Thiên Đế cất giữ sách",
+      "detail": "nơi thần thoại nơi Thiên Đế cất giữ sách; (bóng) thư viện"
+    },
+    {
+      "title": "孔融让梨",
+      "reading": "Kǒng Róng ràng lí",
+      "subtitle": "Khổng Vinh nhường lê, câu chuyện đạo đức kinh điển về Khổng Vinh 孔融 (Kǒng Róng) chọn những",
+      "detail": "Khổng Vinh nhường lê, câu chuyện đạo đức kinh điển về Khổng Vinh 孔融 (Kǒng Róng) chọn những quả lê nhỏ hơn và nhường quả to cho anh trai, vẫn được dùng ngày nay để giáo dục trẻ về lễ phép và khiêm tốn"
+    },
+    {
+      "title": "孤证不立",
+      "reading": "gū zhèng bù lì",
+      "subtitle": "không chấp nhận nếu bằng chứng không được chứng thực (trong pháp luật hoặc nghiên cứu văn ",
+      "detail": "không chấp nhận nếu bằng chứng không được chứng thực (trong pháp luật hoặc nghiên cứu văn bản)"
+    },
+    {
+      "title": "学位论文",
+      "reading": "xué wèi lùn wén",
+      "subtitle": "luận văn",
+      "detail": "luận văn; luận án"
+    },
+    {
+      "title": "学位证书",
+      "reading": "xué wèi zhèng shū",
+      "subtitle": "bằng tốt nghiệp (cho một học vị)",
+      "detail": "bằng tốt nghiệp (cho một học vị); chứng chỉ học vị"
+    },
+    {
+      "title": "学分制",
+      "reading": "xué fēn zhì",
+      "subtitle": "hệ thống tín chỉ",
+      "detail": "hệ thống tín chỉ; hệ thống chấm điểm (trong trường học, đại học, v.v.)"
+    },
+    {
+      "title": "学制",
+      "reading": "xué zhì",
+      "subtitle": "hệ thống giáo dục",
+      "detail": "hệ thống giáo dục; thời gian học"
+    },
+    {
+      "title": "学前教育",
+      "reading": "xué qián jiào yù",
+      "subtitle": "giáo dục mầm non",
+      "detail": "giáo dục mầm non; giáo dục thời thơ ấu"
+    },
+    {
+      "title": "学名",
+      "reading": "xué míng",
+      "subtitle": "tên khoa học",
+      "detail": "tên khoa học; tên Latin (của thực vật hoặc động vật); (theo hệ thống danh pháp cũ) tên cá nhân trang trọng được đặt cho học sinh mới nhập học"
+    },
+    {
+      "title": "学堂",
+      "reading": "xué táng",
+      "subtitle": "trường học",
+      "detail": "trường học; trường (cũ)"
+    },
+    {
+      "title": "学士",
+      "reading": "xué shì",
+      "subtitle": "bằng cử nhân",
+      "detail": "bằng cử nhân; người có bằng đại học"
+    },
+    {
+      "title": "学子",
+      "reading": "xué zǐ",
+      "subtitle": "(văn học) học sinh",
+      "detail": "(văn học) học sinh; học giả"
+    },
+    {
+      "title": "学府",
+      "reading": "xué fǔ",
+      "subtitle": "cơ sở giáo dục",
+      "detail": "cơ sở giáo dục"
+    },
+    {
+      "title": "学渣",
+      "reading": "xué zhā",
+      "subtitle": "(khẩu ngữ) học sinh không nhiệt tình, trung bình",
+      "detail": "(khẩu ngữ) học sinh không nhiệt tình, trung bình; người học kém"
+    },
+    {
+      "title": "学潮",
+      "reading": "xué cháo",
+      "subtitle": "biểu tình sinh viên",
+      "detail": "biểu tình sinh viên; bất ổn trong khuôn viên trường"
+    },
+    {
+      "title": "学生会",
+      "reading": "xué sheng huì",
+      "subtitle": "hội sinh viên",
+      "detail": "hội sinh viên"
+    },
+    {
+      "title": "学生证",
+      "reading": "xué sheng zhèng",
+      "subtitle": "thẻ sinh viên",
+      "detail": "thẻ sinh viên"
+    },
+    {
+      "title": "学生运动",
+      "reading": "xué sheng yùn dòng",
+      "subtitle": "phong trào sinh viên",
+      "detail": "phong trào sinh viên"
+    },
+    {
+      "title": "学监",
+      "reading": "xué jiān",
+      "subtitle": "quan chức nhà trường chịu trách nhiệm giám sát học sinh (cũ)",
+      "detail": "quan chức nhà trường chịu trách nhiệm giám sát học sinh (cũ)"
+    },
+    {
+      "title": "学籍",
+      "reading": "xué jí",
+      "subtitle": "ghi danh là học sinh hiện tại",
+      "detail": "ghi danh là học sinh hiện tại"
+    },
+    {
+      "title": "学级",
+      "reading": "xué jí",
+      "subtitle": "lớp học",
+      "detail": "lớp học"
+    },
+    {
+      "title": "学舍",
+      "reading": "xué shè",
+      "subtitle": "tòa nhà trường",
+      "detail": "tòa nhà trường; học đường; ký túc xá (Đài Loan)"
+    },
+    {
+      "title": "学号",
+      "reading": "xué hào",
+      "subtitle": "mã số sinh viên",
+      "detail": "mã số sinh viên"
+    },
+    {
+      "title": "学识",
+      "reading": "xué shí",
+      "subtitle": "học vấn",
+      "detail": "học vấn; kiến thức uyên thâm"
+    },
+    {
+      "title": "学运",
+      "reading": "xué yùn",
+      "subtitle": "phong trào sinh viên",
+      "detail": "phong trào sinh viên"
+    },
+    {
+      "title": "学门",
+      "reading": "xué mén",
+      "subtitle": "(Đài Loan) lĩnh vực kiến thức",
+      "detail": "(Đài Loan) lĩnh vực kiến thức; ngành học"
+    },
+    {
+      "title": "学霸",
+      "reading": "xué bà",
+      "subtitle": "(tiếng lóng) học sinh đứng đầu mọt sách",
+      "detail": "(tiếng lóng) học sinh đứng đầu mọt sách"
+    },
+    {
+      "title": "学风",
+      "reading": "xué fēng",
+      "subtitle": "phong cách học tập",
+      "detail": "phong cách học tập; không khí học thuật; kỷ luật trường học; truyền thống của trường"
+    },
+    {
+      "title": "安徽大学",
+      "reading": "Ān huī Dà xué",
+      "subtitle": "Đại học Anhui",
+      "detail": "Đại học Anhui"
+    },
+    {
+      "title": "安捷伦科技",
+      "reading": "Ān jié lún Kē jì",
+      "subtitle": "Agilent Technologies (công ty nghiên cứu và sản xuất)",
+      "detail": "Agilent Technologies (công ty nghiên cứu và sản xuất)"
+    },
+    {
+      "title": "完型填空",
+      "reading": "wán xíng tián kòng",
+      "subtitle": "bài tập điền khuyết (giáo dục)",
+      "detail": "bài tập điền khuyết (giáo dục)"
+    },
+    {
+      "title": "完形填空",
+      "reading": "wán xíng tián kòng",
+      "subtitle": "bài tập điền khuyết (giáo dục)",
+      "detail": "bài tập điền khuyết (giáo dục)"
+    },
+    {
+      "title": "宗教学",
+      "reading": "zōng jiào xué",
+      "subtitle": "nghiên cứu tôn giáo",
+      "detail": "nghiên cứu tôn giáo"
+    },
+    {
+      "title": "官学",
+      "reading": "guān xué",
+      "subtitle": "trường học hoặc cơ quan học thuật (cũ)",
+      "detail": "trường học hoặc cơ quan học thuật (cũ)"
+    },
+    {
+      "title": "家庭作业",
+      "reading": "jiā tíng zuò yè",
+      "subtitle": "bài tập về nhà",
+      "detail": "bài tập về nhà"
+    },
+    {
+      "title": "家教",
+      "reading": "jiā jiào",
+      "subtitle": "giáo dục gia đình",
+      "detail": "giáo dục gia đình; sự dạy dỗ; dạy dỗ ai; gia sư riêng"
+    },
+    {
+      "title": "寄宿生",
+      "reading": "jì sù shēng",
+      "subtitle": "học sinh nội trú",
+      "detail": "học sinh nội trú"
+    },
+    {
+      "title": "密歇根大学",
+      "reading": "Mì xiē gēn Dà xué",
+      "subtitle": "Đại học Michigan",
+      "detail": "Đại học Michigan"
+    },
+    {
+      "title": "富布赖特",
+      "reading": "fù bù lài tè",
+      "subtitle": "Fulbright (học bổng)",
+      "detail": "Fulbright (học bổng)"
+    },
+    {
+      "title": "寓教于乐",
+      "reading": "yù jiào yú lè",
+      "subtitle": "khiến việc học trở nên thú vị",
+      "detail": "khiến việc học trở nên thú vị; kết hợp giáo dục và giải trí"
+    },
+    {
+      "title": "寡陋",
+      "reading": "guǎ lòu",
+      "subtitle": "ít kiến thức",
+      "detail": "ít kiến thức; không hiểu biết nhiều"
+    },
+    {
+      "title": "寝室",
+      "reading": "qǐn shì",
+      "subtitle": "phòng ngủ",
+      "detail": "phòng ngủ; ký túc xá"
+    },
+    {
+      "title": "实验所",
+      "reading": "shí yàn suǒ",
+      "subtitle": "phòng thí nghiệm",
+      "detail": "phòng thí nghiệm; viện nghiên cứu"
+    },
+    {
+      "title": "将今论古",
+      "reading": "jiāng jīn lùn gǔ",
+      "subtitle": "quan sát hiện tại để nghiên cứu quá khứ",
+      "detail": "quan sát hiện tại để nghiên cứu quá khứ"
+    },
+    {
+      "title": "专八",
+      "reading": "zhuān bā",
+      "subtitle": "TEM-8 hoặc Kỳ thi chuyên ngành tiếng Anh cấp 8, kỳ thi trình độ cao nhất cho sinh viên chu",
+      "detail": "TEM-8 hoặc Kỳ thi chuyên ngành tiếng Anh cấp 8, kỳ thi trình độ cao nhất cho sinh viên chuyên ngành tiếng Anh tại Trung Quốc (viết tắt của 英语专业八级考试 (Yīng yǔ Zhuān yè Bā jí Kǎo shì))"
+    },
+    {
+      "title": "专业教育",
+      "reading": "zhuān yè jiào yù",
+      "subtitle": "giáo dục chuyên nghiệp",
+      "detail": "giáo dục chuyên nghiệp; trường kỹ thuật"
+    },
+    {
+      "title": "专科学校",
+      "reading": "zhuān kē xué xiào",
+      "subtitle": "trường chuyên nghiệp",
+      "detail": "trường chuyên nghiệp; trường cao đẳng đào tạo chuyên môn; bách khoa"
+    },
+    {
+      "title": "对外经济贸易大学",
+      "reading": "Duì wài Jīng jì Mào yì Dà xué",
+      "subtitle": "Đại học Kinh tế và Thương mại Quốc tế",
+      "detail": "Đại học Kinh tế và Thương mại Quốc tế"
+    },
+    {
+      "title": "对症下药",
+      "reading": "duì zhèng xià yào",
+      "subtitle": "nghĩa đen: kê đúng thuốc cho bệnh (thành ngữ)",
+      "detail": "nghĩa đen: kê đúng thuốc cho bệnh (thành ngữ); nghĩa bóng: nghiên cứu vấn đề để tìm cách giải quyết đúng; phải có bước đi thích hợp"
+    },
+    {
+      "title": "对话课",
+      "reading": "duì huà kè",
+      "subtitle": "lớp học hội thoại",
+      "detail": "lớp học hội thoại"
+    },
+    {
+      "title": "对课",
+      "reading": "duì kè",
+      "subtitle": "đưa ra cụm từ đối ứng (bài tập ghi nhớ hoặc sáng tác)",
+      "detail": "đưa ra cụm từ đối ứng (bài tập ghi nhớ hoặc sáng tác)"
+    },
+    {
+      "title": "导师",
+      "reading": "dǎo shī",
+      "subtitle": "gia sư",
+      "detail": "gia sư; giáo viên; cố vấn học tập"
+    },
+    {
+      "title": "导引",
+      "reading": "dǎo yǐn",
+      "subtitle": "giống như 引导 (yǐn dǎo)",
+      "detail": "giống như 引导 (yǐn dǎo); Đạo Dẫn, bài tập Đạo gia bao gồm thở, căng duỗi và tự xoa bóp"
+    },
+    {
+      "title": "尖子生",
+      "reading": "jiān zi shēng",
+      "subtitle": "học sinh giỏi nhất",
+      "detail": "học sinh giỏi nhất"
+    },
+    {
+      "title": "尼特族",
+      "reading": "ní tè zú",
+      "subtitle": "(Đài Loan) (từ mới khoảng năm 2007) người trẻ không học hành, không làm việc hoặc không đư",
+      "detail": "(Đài Loan) (từ mới khoảng năm 2007) người trẻ không học hành, không làm việc hoặc không được đào tạo nghề (từ mượn NEET: not in education, employment or training)"
+    },
+    {
+      "title": "屯特大学",
+      "reading": "Tún tè Dà xué",
+      "subtitle": "Đại học Twente",
+      "detail": "Đại học Twente"
+    },
+    {
+      "title": "山东大学",
+      "reading": "Shān dōng Dà xué",
+      "subtitle": "Đại học Sơn Đông",
+      "detail": "Đại học Sơn Đông"
+    },
+    {
+      "title": "山东科技大学",
+      "reading": "Shān dōng Kē jì Dà xué",
+      "subtitle": "Đại học Khoa học và Công nghệ Sơn Đông",
+      "detail": "Đại học Khoa học và Công nghệ Sơn Đông"
+    },
+    {
+      "title": "山西大学",
+      "reading": "Shān xī Dà xué",
+      "subtitle": "Đại học Sơn Tây",
+      "detail": "Đại học Sơn Tây"
+    },
+    {
+      "title": "岩石学",
+      "reading": "yán shí xué",
+      "subtitle": "thạch học",
+      "detail": "thạch học; nham thạch học; nghiên cứu đá"
+    },
+    {
+      "title": "岗位培训",
+      "reading": "gǎng wèi péi xùn",
+      "subtitle": "đào tạo tại chỗ",
+      "detail": "đào tạo tại chỗ"
+    },
+    {
+      "title": "州立大学",
+      "reading": "Zhōu lì Dà xué",
+      "subtitle": "Đại học Bang (Mỹ)",
+      "detail": "Đại học Bang (Mỹ)"
+    },
+    {
+      "title": "工友",
+      "reading": "gōng yǒu",
+      "subtitle": "nhân viên làm việc lặt vặt (lao công, người làm vườn, v.v.) tại trường học hoặc cơ quan ch",
+      "detail": "nhân viên làm việc lặt vặt (lao công, người làm vườn, v.v.) tại trường học hoặc cơ quan chính phủ; (cũ) công nhân; đồng nghiệp"
+    }
+  ]
+}

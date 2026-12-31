@@ -1,0 +1,2529 @@
+{
+  "id": "pack_sports_entertainment",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Trung Thể thao, Giải trí & Mạng xã hội",
+  "subtitle": "Bóng đá, gym, âm nhạc, phim ảnh, trò chơi điện tử, idol & ngôn ngữ mạng Trung Quốc",
+  "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)",
+  "items": [
+    {
+      "title": "运动",
+      "reading": "yùndòng",
+      "subtitle": "Vận động, thể thao",
+      "detail": "Hán-Việt: VẬN ĐỘNG • Cấp độ: HSK2 • Ví dụ: 每天运动对身体很好。 (Měitiān yùndòng duì shēntǐ hěn hǎo.) — Tập thể dục mỗi ngày rất tốt cho sức khỏe."
+    },
+    {
+      "title": "词",
+      "reading": "cí",
+      "subtitle": "từ; ngôn từ; lời nói; lời bài hát; một thể thơ trữ tình, thịnh hành thời Tống 宋朝 (Sòng cháo) (LT:首 (shǒu))",
+      "detail": "Hán-Việt: TỪ • Cấp độ: HSK2 • Ví dụ: 他的话简直就是强词夺理，你不要信他。 (Tā de huà jiǎn zhí jiù shì qiǎng cí duó lǐ, nǐ bú yào xìn tā.) — lời của anh ta luôn cưỡng từ đoạt lí, bạn không cần tin anh ta."
+    },
+    {
+      "title": "上台",
+      "reading": "shàng tái",
+      "subtitle": "lên nắm quyền (trong chính trị); lên sân khấu (trong nhà hát)",
+      "detail": "Hán-Việt: THƯỢNG ĐÀI • Cấp độ: HSK6 • Ví dụ: 你让我上台表演，这不是要我的好看吗？ (Nǐ ràng wǒ shàng tái biǎo yǎn, zhè bú shì yào wǒ de hǎo kàn ma?) — anh bắt tôi lên sân khấu biểu diễn, đó là làm khổ tôi chứ còn gì ？"
+    },
+    {
+      "title": "上演",
+      "reading": "shàng yǎn",
+      "subtitle": "chiếu (phim); diễn (vở kịch); một buổi chiếu",
+      "detail": "Hán-Việt: THƯỢNG DIỄN • Cấp độ: HSK6 • Ví dụ: 影片一经上演，观众动以万计。 (Yǐng piàn yī jīng shàng yǎn, guān zhòng dòng yǐ wàn jì.) — bộ phim hễ đưa ra chiếu, khán giả thường có đến hàng vạn."
+    },
+    {
+      "title": "下课",
+      "reading": "xià kè",
+      "subtitle": "tan học; ra khỏi lớp; (nghĩa bóng) (đặc biệt là huấn luyện viên thể thao) bị sa thải",
+      "detail": "Hán-Việt: HẠ KHÓA • Cấp độ: HSK1 • Ví dụ: 今天下课后，我感到很累,身心疲惫，一个人坐公车回。 (Jīn tiān xià kè hòu, wǒ gǎn dào hěn lèi, shēn xīn pí bèi, yí gè rén zuò gōng chē huí.) — Sau buổi học hôm nay, tôi cảm thấy mệt mỏi, cả thể chất lẫn tinh thần, đón xe buýt về nhà."
+    },
+    {
+      "title": "主办",
+      "reading": "zhǔ bàn",
+      "subtitle": "tổ chức; đăng cai (một hội nghị hoặc sự kiện thể thao)",
+      "detail": "Hán-Việt: CHỦ BIỆN • Cấp độ: HSK6 • Ví dụ: 平福省人民委员会主办。 (Píng fú shěng rén mín wěi yuán huì zhǔ bàn.) — UBND tỉnh Bình Phước là đơn vị đăng cai tổ chức Lễ hội."
+    },
+    {
+      "title": "亚军",
+      "reading": "yà jūn",
+      "subtitle": "vị trí thứ hai (trong một cuộc thi thể thao); á quân",
+      "detail": "Hán-Việt: Á QUÂN • Cấp độ: HSK6 • Ví dụ: 这起事件发生在美国和澳大利亚军方人员联合举行两年一次的训练的第二天。 (Zhè qǐ shì jiàn fā shēng zài měi guó hé ào dà lì yà jūn fāng rén yuán lián hé jǔ xíng liǎng nián yī cì de xùn liàn de dì èr tiān.) — Vụ việc này xảy ra vào ngày thứ hai của cuộc tập trận chung 2 năm một lần giữa thành viên quân đội Hoa Kỳ và U ́ c."
+    },
+    {
+      "title": "亚运会",
+      "reading": "Yà yùn huì",
+      "subtitle": "Đại hội Thể thao châu Á",
+      "detail": "Hán-Việt: Á VẬN HỘI • Cấp độ: HSK4 • Ví dụ: 省人大常委会主任夏宝龙与国家体育总局局长刘鹏共同为第１９届亚运会组委会揭牌。 (Shěng rén dà cháng wěi huì zhǔ rèn xià bǎo lóng yǔ guó jiā tǐ yù zǒng jú jú zhǎng liú péng gòng tóng wèi dì１９ jiè yà yùn huì zǔ wěi huì jiē pái.) — Cục trưởng Tổng Cục Thể thao Lưu Bằng và Chủ tịch tỉnh Chiết Giang Lý Cường nhậm chức Chủ tịch Ban tổ chức."
+    },
+    {
+      "title": "休闲",
+      "reading": "xiū xián",
+      "subtitle": "giải trí; thư giãn; không làm việc",
+      "detail": "Hán-Việt: HƯU NHÀN • Cấp độ: HSK5 • Ví dụ: 现在，中国人的休闲方式变得很丰富了。 (Xiàn zài, zhōng guó rén de xiū xián fāng shì biàn dé hěn fēng fù le.) — Hiện nay, phương thức nghỉ ngơi giải trí của người Trung Quốc đã trở nên rất phong phú."
+    },
+    {
+      "title": "局",
+      "reading": "jú",
+      "subtitle": "văn phòng; tình huống; lượng từ cho trò chơi: ván, sét, vòng, v.v.",
+      "detail": "Hán-Việt: CỤC • Cấp độ: HSK4 • Ví dụ: 这是在局部麻醉下做的，作为门诊病人。 (Zhè shì zài jú bù má zuì xià zuò de, zuò wéi mén zhěn bìng rén.) — Tất cả được làm khi gây tê cục bộ, người hiến không phải ở qua đêm."
+    },
+    {
+      "title": "健身",
+      "reading": "jiàn shēn",
+      "subtitle": "tập thể dục; giữ dáng; tập luyện",
+      "detail": "Hán-Việt: KIỆN THÂN • Cấp độ: HSK4 • Ví dụ: 我一个星期扔了我的健身房的衣服在那里。 (Wǒ yí gè xīng qī rēng le wǒ de jiàn shēn fáng de yī fú zài nà lǐ.) — Tôi ném quần áo thể dục vào đấy cả tuần lễ."
+    },
+    {
+      "title": "偶像",
+      "reading": "ǒu xiàng",
+      "subtitle": "thần tượng",
+      "detail": "Hán-Việt: NGẪU TƯỢNG • Cấp độ: HSK5 • Ví dụ: 你的神是偶像；他的神是真神。 (Nǐ de shén shì ǒu xiàng; tā de shén shì zhēn shén.) — Chúa của bạn chỉ giống như thần tượng thôi, Chúa tôi mới đúng nè."
+    },
+    {
+      "title": "公园",
+      "reading": "gōng yuán",
+      "subtitle": "công viên (dành cho công chúng giải trí)",
+      "detail": "Hán-Việt: CÔNG VIÊN • Cấp độ: HSK3 • Ví dụ: 他们在公园里过着非常简陋的塑料床单。 (Tā men zài gōng yuán lǐ guò zhe fēi cháng jiǎn lòu de sù liào chuáng dān.) — Họ đã sống như thế này với những tấm bạt tồi tàn trong công viên."
+    },
+    {
+      "title": "出场",
+      "reading": "chū chǎng",
+      "subtitle": "(biểu diễn viên) ra sân khấu biểu diễn; (vận động viên) vào sân thi đấu…",
+      "detail": "Hán-Việt: XUẤT TRƯỜNG • Cấp độ: HSK6 • Ví dụ: 首先出场的是歌手刘欢，其次出场的是指挥和乐队。 (Shǒu xiān chū chǎng de shì gē shǒu liú huān, qí cì chū chǎng de shì zhǐ huī hé lè duì.) — Trước tiên ra sân khấu là ca sĩ Lưu Hoan, sau đó là Người chỉ huy và dàn nhạc."
+    },
+    {
+      "title": "出台",
+      "reading": "chū tái",
+      "subtitle": "chính thức ra mắt (chính sách, chương trình,...); xuất hiện trên sân khấu; xuất hiện trước công chúng",
+      "detail": "Hán-Việt: XUẤT ĐÀI • Cấp độ: HSK6 • Ví dụ: 上述新决定的出台表明，美古紧张关系没有缓和。 (Shàng shù xīn jué dìng de chū tái biǎo míng, měi gǔ jǐn zhāng guān xì méi yǒu huǎn hé.) — Với việc ban hành quyết định mới, rõ ràng mức độ căng thẳng trong quan hệ Mỹ - Cuba không hề được giảm nhiệt."
+    },
+    {
+      "title": "剧",
+      "reading": "jù",
+      "subtitle": "tác phẩm sân khấu (kịch, opera, phim truyền hình, v.v.); kịch tính (thay đổi, gia tăng, v.v.); cấp tính",
+      "detail": "Hán-Việt: KỊCH • Cấp độ: HSK6 • Ví dụ: 他把剧本的故事向大家概括地说了一遍。 (Tā bǎ jù běn de gù shì xiàng dà jiā gài kuò dì shuō le yī biàn.) — anh ấy đã nói tóm tắt một lượt câu chuyện của vở kịch này."
+    },
+    {
+      "title": "剧本",
+      "reading": "jù běn",
+      "subtitle": "kịch bản cho vở kịch, opera, phim,...; kịch bản; phương án",
+      "detail": "Hán-Việt: KỊCH BẢN • Cấp độ: HSK6 • Ví dụ: 他把剧本的故事向大家概括地说了一遍。 (Tā bǎ jù běn de gù shì xiàng dà jiā gài kuò dì shuō le yī biàn.) — anh ấy đã nói tóm tắt một lượt câu chuyện của vở kịch này."
+    },
+    {
+      "title": "动画",
+      "reading": "dòng huà",
+      "subtitle": "hoạt hình; phim hoạt hình",
+      "detail": "Hán-Việt: ĐỘNG HỌA • Cấp độ: HSK6 • Ví dụ: 山寨音乐、山寨动画片、山寨电视剧。 (Shān zhài yīn yuè, shān zhài dòng huà piàn, shān zhài diàn shì jù.) — Âm nhạc dạo lại, phim họa hình bắt chước, phim truyền hình đạo lại."
+    },
+    {
+      "title": "动画片",
+      "reading": "dòng huà piàn",
+      "subtitle": "phim hoạt hình",
+      "detail": "Hán-Việt: ĐỘNG HỌA PHIẾN • Cấp độ: HSK5 • Ví dụ: 山寨音乐、山寨动画片、山寨电视剧。 (Shān zhài yīn yuè, shān zhài dòng huà piàn, shān zhài diàn shì jù.) — Âm nhạc dạo lại, phim họa hình bắt chước, phim truyền hình đạo lại."
+    },
+    {
+      "title": "卷",
+      "reading": "juǎn",
+      "subtitle": "cuộn lại; cuộn; Lượng từ cho vật nhỏ được cuộn (cuộn tiền, cuộn phim, v.v.)",
+      "detail": "Hán-Việt: QUYỂN • Cấp độ: HSK5 • Ví dụ: 绣像小说(卷首插有绣像的通俗小说)。 (Xiù xiàng xiǎo shuō( juǎn shǒu chā yǒu xiù xiàng de tōng sú xiǎo shuō).) — tiểu thuyết tú tượng (loại tiểu thuyết thông tục ngoài bìa vẽ hình người)"
+    },
+    {
+      "title": "参赛",
+      "reading": "cān sài",
+      "subtitle": "thi đấu; tham gia một cuộc thi",
+      "detail": "Hán-Việt: THAM TÁI • Cấp độ: HSK6 • Ví dụ: 参赛者也不辜负拉拉队的期望，奋勇划桨，并以最快的速度到达终点。 (Cān sài zhě yě bù gū fù lā lā duì de qī wàng, fèn yǒng huá jiǎng, bìng yǐ zuì kuài de sù dù dào dá zhōng diǎn.) — Người thi đấu cũng chẳng phụ lòng người cổ vũ mà hăm hở khua chèo để về đích một cách nhanh nhất."
+    },
+    {
+      "title": "台",
+      "reading": "tái",
+      "subtitle": "bục; sân khấu; sân",
+      "detail": "Hán-Việt: ĐÀI • Cấp độ: HSK4 • Ví dụ: 坚决反对任何形式的“台独”分裂活动。 (Jiān jué fǎn duì rèn hé xíng shì de“ tái dú” fēn liè huó dòng.) — kiên quyết phản đối hoạt động chia rẽ “Đài Loan độc lập ” dưới mọi hình thức."
+    },
+    {
+      "title": "唱歌",
+      "reading": "chàng gē",
+      "subtitle": "hát một bài hát",
+      "detail": "Hán-Việt: XƯỚNG CA • Cấp độ: HSK2 • Ví dụ: 她不仅会用粤语，还会用日语和英语唱歌。 (Tā bù jǐn huì yòng yuè yǔ, hái huì yòng rì yǔ hé yīng yǔ chàng gē.) — Cô không chỉ có thể hát nhạc tiếng Quảng Đông mà còn hát cả nhạc tiếng Nhật và tiếng Anh."
+    },
+    {
+      "title": "单打",
+      "reading": "dān dǎ",
+      "subtitle": "đánh đơn (trong thể thao)",
+      "detail": "Hán-Việt: ĐƠN ĐẢ • Cấp độ: HSK6 • Ví dụ: 而靠一个人或一个团队的单打独斗是不行的。 (Ér kào yí gè rén huò yí gè tuán duì de dān dǎ dú dòu shì bù xíng de.) — Từng con người riêng lẻ, từng nhóm người không thể tạo nên nguồn lực."
+    },
+    {
+      "title": "园",
+      "reading": "yuán",
+      "subtitle": "đất dùng để trồng cây; nơi công cộng để giải trí; viết tắt của nơi có đuôi 园, như vườn bách thảo 植物园, trường m…",
+      "detail": "Hán-Việt: VIÊN • Cấp độ: HSK6 • Ví dụ: 周围的风景正在围绕着建一个私人花园。 (Zhōu wéi de fēng jǐng zhèng zài wéi rào zhe jiàn yí gè sī rén huā yuán.) — cảnh vật được xây dựng xung quanh để tạo 1 khu vườn riêng tư."
+    },
+    {
+      "title": "场馆",
+      "reading": "chǎng guǎn",
+      "subtitle": "địa điểm thể thao; đấu trường",
+      "detail": "Hán-Việt: TRƯỜNG QUÁN • Cấp độ: HSK6 • Ví dụ: 有些场馆要等好几个小时才能进去。 (Yǒu xiē chǎng guǎn yào děng hǎo jǐ gè xiǎo shí cái néng jìn qù.) — Có nhiều nơi phải chờ đợi mấy tiếng đồng hồ mới có thể vào."
+    },
+    {
+      "title": "大众",
+      "reading": "dà zhòng",
+      "subtitle": "quần chúng; phần lớn dân số; đại chúng (về âm nhạc, khoa học, v.v.)",
+      "detail": "Hán-Việt: ĐẠI CHÚNG • Cấp độ: HSK4 • Ví dụ: 大众集团日前陷入尾气“排放门”事件。 (Dà zhòng jí tuán rì qián xiàn rù wěi qì“ pái fàng mén” shì jiàn.) — Mới đây, tập đoàn Volkswagen dính vào vụ bê bối “Khí thải ”."
+    },
+    {
+      "title": "好友",
+      "reading": "hǎo yǒu",
+      "subtitle": "bạn thân; người bạn; (trên mạng xã hội) bạn",
+      "detail": "Hán-Việt: HẢO HỮU • Cấp độ: HSK4 • Ví dụ: 后来他们还有在这天划着独木舟拜访亲朋好友的做法。 (Hòu lái tā men hái yǒu zài zhè tiān huà zhe dú mù zhōu bài fǎng qīn péng hǎo yǒu de zuò fǎ.) — Sau này họ còn chèo thuyền độc mộc đi thăm viếng người thân trong ngày này."
+    },
+    {
+      "title": "好看",
+      "reading": "hǎo kàn",
+      "subtitle": "ưa nhìn; xinh đẹp; hay (phim, sách, chương trình TV, v.v.)",
+      "detail": "Hán-Việt: HẢO KHÁN • Cấp độ: HSK1 • Ví dụ: 你让我上台表演，这不是要我的好看吗？ (Nǐ ràng wǒ shàng tái biǎo yǎn, zhè bú shì yào wǒ de hǎo kàn ma?) — anh bắt tôi lên sân khấu biểu diễn, đó là làm khổ tôi chứ còn gì ？"
+    },
+    {
+      "title": "娱乐",
+      "reading": "yú lè",
+      "subtitle": "giải trí; tiêu khiển; giải khuây",
+      "detail": "Hán-Việt: NGU LẠC • Cấp độ: HSK5 • Ví dụ: 调度大厅内严禁带入手机或其它娱乐物品。 (Diào dù dà tīng nèi yán jìn dài rù shǒu jī huò qí tā yú lè wù pǐn.) — Cấm mang điện thoại và các thiết bị giải trí vào trong sảnh điều độ."
+    },
+    {
+      "title": "季度",
+      "reading": "jì dù",
+      "subtitle": "quý của một năm; mùa (thể thao)",
+      "detail": "Hán-Việt: QUÝ ĐỘ • Cấp độ: HSK6 • Ví dụ: 国家银行有依据保持第一季度利率稳定。 (Guó jiā yín háng yǒu yī jù bǎo chí dì yī jì dù lì lǜ wěn dìng.) — Ngân hàng Nhà nước đang có cơ sở để giữ mức lãi suất ổn định trong quý 1 / 2014."
+    },
+    {
+      "title": "导演",
+      "reading": "dǎo yǎn",
+      "subtitle": "đạo diễn; đạo diễn (phim, v.v.)",
+      "detail": "Hán-Việt: ĐẠO DIỄN • Cấp độ: HSK5 • Ví dụ: 去年我们没有一个卡塔尔女性电影导演。 (Qù nián wǒ men méi yǒu yí gè kǎ tǎ ěr nǚ xìng diàn yǐng dǎo yǎn.) — năm ngoái chúng tôi không có một người phụ nữ làm phim người Qatari nào"
+    },
+    {
+      "title": "屏幕",
+      "reading": "píng mù",
+      "subtitle": "màn hình (TV, máy tính hoặc phim)",
+      "detail": "Hán-Việt: BÌNH MẠC • Cấp độ: HSK6 • Ví dụ: 设定屏幕保护程序在多少秒后启动 。 (Shè dìng píng mù bǎo hù chéng xù zài duō shǎo miǎo hòu qǐ dòng.) — Đặt số giây sau đó trình bảo vệ màn hình khởi chạy."
+    },
+    {
+      "title": "幽默",
+      "reading": "yōu mò",
+      "subtitle": "(từ mượn) hài hước; hài hước",
+      "detail": "Hán-Việt: U MẶC • Cấp độ: HSK4 • Ví dụ: 他幽默而风趣的演讲，博得听众的好评。 (Tā yōu mò ér fēng qù de yǎn jiǎng, bó dé tīng zhòng de hǎo píng.) — Bài diễn thuyết của anh ấy vừa hài vừa thú vị được thính giả đánh giá cao."
+    },
+    {
+      "title": "影星",
+      "reading": "yǐng xīng",
+      "subtitle": "ngôi sao điện ảnh",
+      "detail": "Hán-Việt: ẢNH TINH • Cấp độ: HSK6 • Ví dụ: 龚雪，中国著名影星，金鸡百花奖影后。 (Gōng xuě, zhōng guó zhù míng yǐng xīng, jīn jī bǎi huā jiǎng yǐng hòu.) — Tô Vũ, nhân vật đời Hán của Trung Quốc, nổi tiếng với điển tích Tô Vũ chăn dê."
+    },
+    {
+      "title": "影片",
+      "reading": "yǐng piàn",
+      "subtitle": "bản sao của phim; phim; điện ảnh; bộ phim",
+      "detail": "Hán-Việt: ẢNH PHIẾN • Cấp độ: HSK2 • Ví dụ: 这些影片在所有的分歧中提供了共同性。 (Zhè xiē yǐng piàn zài suǒ yǒu de fēn qí zhōng tí gōng le gòng tóng xìng.) — Những bộ phim đem lại sự liên kết ở tất cả những dạng bị chia cắt."
+    },
+    {
+      "title": "影视",
+      "reading": "yǐng shì",
+      "subtitle": "phim và truyền hình",
+      "detail": "Hán-Việt: ẢNH THỊ • Cấp độ: HSK3 • Ví dụ: 聊新闻、聊影视、聊文化、聊社会、聊男女关系、聊两岸三地。 (Liáo xīn wén, liáo yǐng shì, liáo wén huà, liáo shè huì, liáo nán nǚ guān xì, liáo liǎng àn sān dì.) — Nói về tin tức, điện ảnh truyền hình, văn hóa, xã hội, quan hệ nam nữ, tình hình Trung Quốc, Đài Loan, Hồng Kông,."
+    },
+    {
+      "title": "影迷",
+      "reading": "yǐng mí",
+      "subtitle": "người hâm mộ phim; fan điện ảnh",
+      "detail": "Hán-Việt: ẢNH MÊ • Cấp độ: HSK6 • Ví dụ: 两万多名影迷自发参加了他的葬礼。 (Liǎng wàn duō míng yǐng mí zì fā cān jiā le tā de zàng lǐ.) — Hơn hai mươi ngàn người yêu thích điện ảnh tự phát tham gia lễ tang của ông."
+    },
+    {
+      "title": "悬念",
+      "reading": "xuán niàn",
+      "subtitle": "sự hồi hộp trong phim, kịch v.v.; quan tâm đến phúc lợi của ai đó",
+      "detail": "Hán-Việt: HUYỀN NIỆM • Cấp độ: HSK6 • Ví dụ: 它只体现了所有这些故事和所有的悬念，因为黑暗和光明。 (Tā zhǐ tǐ xiàn le suǒ yǒu zhè xiē gù shì hé suǒ yǒu de xuán niàn, yīn wèi hēi àn hé guāng míng.) — Và nó thể hiện tất cả các câu chuyện đó và sự ngưng đọng đó chỉ bằng bóng tối và ánh sáng."
+    },
+    {
+      "title": "戏剧",
+      "reading": "xì jù",
+      "subtitle": "một vở kịch; một vở diễn; sân khấu; kịch bản của một vở kịch",
+      "detail": "Hán-Việt: HÍ KỊCH • Cấp độ: HSK5 • Ví dụ: 为什么这是一个特别戏剧化的挑战呢？ (Wèi shén me zhè shì yí gè tè bié xì jù huà de tiǎo zhàn ne?) — Và tại sao thử thách này lại đặc biệt được chú ý hiện nay?"
+    },
+    {
+      "title": "拍摄",
+      "reading": "pāi shè",
+      "subtitle": "chụp (ảnh); quay (phim)",
+      "detail": "Hán-Việt: PHÁCH NHIẾP • Cấp độ: HSK5 • Ví dụ: 男人必须知道拍摄和吹起来的东西，而。 (Nán rén bì xū zhī dào pāi shè hé chuī qǐ lái de dōng xī, ér.) — Đàn ông phải biết bắn súng và làm nổ tung mọi thứ chứ."
+    },
+    {
+      "title": "操场",
+      "reading": "cāo chǎng",
+      "subtitle": "sân chơi; sân thể thao; sân tập luyện",
+      "detail": "Hán-Việt: THAO TRƯỜNG • Cấp độ: HSK5 • Ví dụ: 队伍解散后，大家都在操场上休息喝水。 (Duì wǔ jiě sàn hòu, dà jiā dōu zài cāo chǎng shàng xiū xī hē shuǐ.) — sau khi giải tán đội ngũ, mọi người nghỉ ngơi uống nước trên thao trường."
+    },
+    {
+      "title": "摄像",
+      "reading": "shè xiàng",
+      "subtitle": "quay video",
+      "detail": "Hán-Việt: NHIẾP TƯỢNG • Cấp độ: HSK5 • Ví dụ: 杀害她的猫和设置摄像头有什么作用？ (Shā hài tā de māo hé shè zhì shè xiàng tóu yǒu shén me zuò yòng?) — Bọn chúng giết con mèo của Lissa và chỉnh lại máy quay để làm gì?"
+    },
+    {
+      "title": "摄像机",
+      "reading": "shè xiàng jī",
+      "subtitle": "máy quay video",
+      "detail": "Hán-Việt: NHIẾP TƯỢNG CƠ • Cấp độ: HSK5 • Ví dụ: 经理想做的一件事就是追踪我们的摄像机。 (Jīng lǐ xiǎng zuò de yī jiàn shì jiù shì zhuī zōng wǒ men de shè xiàng jī.) — Một điều mà mấy người quản lý cố làm là tìm lấy những chiếc máy quay của chúng tôi."
+    },
+    {
+      "title": "摄影",
+      "reading": "shè yǐng",
+      "subtitle": "chụp ảnh; nhiếp ảnh; quay phim",
+      "detail": "Hán-Việt: NHIẾP ẢNH • Cấp độ: HSK5 • Ví dụ: 除了阅读和旅行，“文青”还喜欢摄影。 (Chú le yuè dú hé lǚ xíng,“ wén qīng” hái xǐ huān shè yǐng.) — Ngoài việc đọc sách và du lịch, “văn thanh ” còn thích chụp ảnh."
+    },
+    {
+      "title": "摄影师",
+      "reading": "shè yǐng shī",
+      "subtitle": "nhiếp ảnh gia; nhà quay phim; thợ quay phim",
+      "detail": "Hán-Việt: NHIẾP ẢNH SƯ • Cấp độ: HSK5 • Ví dụ: 在我看来，它不是拍照片的摄影师，而是你。 (Zài wǒ kàn lái, tā bú shì pāi zhào piān de shè yǐng shī, ér shì nǐ.) — Quan điểm của tôi không phải người chụp hình làm nên bức hình, đó là bạn."
+    },
+    {
+      "title": "教练",
+      "reading": "jiào liàn",
+      "subtitle": "người hướng dẫn; huấn luyện viên thể thao; huấn luyện viên",
+      "detail": "Hán-Việt: GIÁO LUYỆN • Cấp độ: HSK5 • Ví dụ: 在教练的耐心指教下，运动员的进步很快。 (Zài jiào liàn de nài xīn zhǐ jiào xià, yùn dòng yuán de jìn bù hěn kuài.) — dưới sự huấn luyện tận tình của huấn luyện viên, vận động viên tiến bộ rất nhanh."
+    },
+    {
+      "title": "文娱",
+      "reading": "wén yú",
+      "subtitle": "giải trí văn hóa; giải trí",
+      "detail": "Hán-Việt: VĂN NGU • Cấp độ: HSK6 • Ví dụ: 我们准备组织文娱活动，来热闹一下。 (Wǒ men zhǔn bèi zǔ zhī wén yú huó dòng, lái rè nào yī xià.) — chúng tôi chuẩn bị tổ chức hoạt động văn nghệ cho sôi nổi một tý."
+    },
+    {
+      "title": "暂停",
+      "reading": "zàn tíng",
+      "subtitle": "tạm dừng; hội ý (ví dụ: trong thể thao); ngừng",
+      "detail": "Hán-Việt: TẠM ĐÌNH • Cấp độ: HSK5 • Ví dụ: 哦，我可以尝一个吗？（暂停）真甜。 (Ó, wǒ kě yǐ cháng yí gè ma?( zàn tíng) zhēn tián.) — Ô. Tôi ăn thử một trái được không? Nó rất ngọt."
+    },
+    {
+      "title": "曲子",
+      "reading": "qǔ zi",
+      "subtitle": "bài thơ để hát; giai điệu; âm nhạc",
+      "detail": "Hán-Việt: KHÚC TỬ • Cấp độ: HSK6 • Ví dụ: 请你弹一个曲子，让我们领教一下。 (Qǐng nǐ dàn yí gè qǔ zi, ràng wǒ men lǐng jiào yī xià.) — xin anh hãy đàn một bài để chúng tôi được học hỏi."
+    },
+    {
+      "title": "有趣",
+      "reading": "yǒu qù",
+      "subtitle": "thú vị; hấp dẫn; hài hước",
+      "detail": "Hán-Việt: HỮU THÚ • Cấp độ: HSK4 • Ví dụ: 嗯，首先，我责怪女王，因为它很有趣。 (Ń, shǒu xiān, wǒ zé guài nǚ wáng, yīn wèi tā hěn yǒu qù.) — Ừm, đầu tiên, tôi trách Nữ hoàng vì điều đó thật buồn cười."
+    },
+    {
+      "title": "东道主",
+      "reading": "dōng dào zhǔ",
+      "subtitle": "chủ nhà; chủ trì chính thức (ví dụ: địa điểm tổ chức trò chơi hoặc hội nghị)",
+      "detail": "Hán-Việt: ĐÔNG ĐẠO CHỦ • Cấp độ: HSK6 • Ví dụ: 堂妹：那当然了，我可是“东道主”啊。 (Táng mèi: nà dāng rán le, wǒ kě shì“ dōng dào zhǔ” a.) — Em họ: Đó là đương nhiên rồi, em chính là “chủ nhà ” mà."
+    },
+    {
+      "title": "枚",
+      "reading": "méi",
+      "subtitle": "lượng từ cho tiền xu, nhẫn, huy hiệu, ngọc trai, huy chương thể thao, tên lửa, vệ tinh, v.v.; thân cây…",
+      "detail": "Hán-Việt: MAI • Cấp độ: HSK6 • Ví dụ: 一枚VX毒气导弹的潜在杀伤力有多大？ (Yī méi VX dú qì dǎo dàn de qián zài shā shāng lì yǒu duō dà?) — Thiệt hại sẽ là bao nhiêu... nếu quả tên lửa có hơi độc VX được phóng, Tướng Peterson?"
+    },
+    {
+      "title": "梅花",
+      "reading": "méi huā",
+      "subtitle": "hoa mai; chất tép ♣ (một chất trong trò chơi bài); hoa mai mùa đông (tiếng địa phương)",
+      "detail": "Hán-Việt: MAI HOA • Cấp độ: HSK6 • Ví dụ: 寿阳公主这种打扮被人称为“梅花妆”。 (Shòu yáng gōng zhǔ zhè zhǒng dǎ bàn bèi rén chēng wèi“ méi huā zhuāng”.) — \"Cách trang điểm này của nàng công chúa Thọ Dương được người ta gọi là \"\"trang điểm hoa mai\"\".\""
+    },
+    {
+      "title": "乐曲",
+      "reading": "yuè qǔ",
+      "subtitle": "tác phẩm âm nhạc",
+      "detail": "Hán-Việt: NHẠC KHÚC • Cấp độ: HSK6 • Ví dụ: 但是在这里，我被告知这首乐曲很快。 (Dàn shì zài zhè lǐ, wǒ bèi gào zhī zhè shǒu yuè qǔ hěn kuài.) — Nhưng ở đây, tôi dạy là bản nhạc thường rất nhanh."
+    },
+    {
+      "title": "歌",
+      "reading": "gē",
+      "subtitle": "bài hát; hát",
+      "detail": "Hán-Việt: CA • Cấp độ: HSK1 • Ví dụ: 他慢慢往前走，一边儿唱着歌儿。座次。 (Tā màn màn wǎng qián zǒu, yī biān ér chàng zhe gē ér. zuò cì.) — anh ấy chầm chậm đi về phía trước, vừa đi vừa hát. số ghế (thứ tự chỗ ngồi)."
+    },
+    {
+      "title": "歌手",
+      "reading": "gē shǒu",
+      "subtitle": "ca sĩ",
+      "detail": "Hán-Việt: CA THỦ • Cấp độ: HSK3 • Ví dụ: 彭丽媛曾经是中国最有名的民歌歌手。 (Péng lì yuàn céng jīng shì zhōng guó zuì yǒu míng de mín gē gē shǒu.) — Bành Lệ Viện từng là ca sĩ dân ca nổi tiếng bậc nhất ở Trung Quốc."
+    },
+    {
+      "title": "歌星",
+      "reading": "gē xīng",
+      "subtitle": "ngôi sao ca nhạc; ca sĩ nổi tiếng",
+      "detail": "Hán-Việt: CA TINH • Cấp độ: HSK6 • Ví dụ: 老挝歌星激情演唱《一带一路》，听完让人热血沸腾！ (Lǎo wō gē xīng jī qíng yǎn chàng< yī dài yī lù>, tīng wán ràng rén rè xuè fèi téng!) — \"Ca sĩ Lào trình bày bài hát mang tên \"\"Một vành đai, một con đường\"\".\""
+    },
+    {
+      "title": "歌曲",
+      "reading": "gē qǔ",
+      "subtitle": "bài hát",
+      "detail": "Hán-Việt: CA KHÚC • Cấp độ: HSK5 • Ví dụ: 他们的歌曲旋律很优美，歌词也很诗意。 (Tā men de gē qǔ xuán lǜ hěn yōu měi, gē cí yě hěn shī yì.) — Hoà âm ca khúc của họ rất tuyệt, ca từ cũng rất có chất thơ."
+    },
+    {
+      "title": "歌词",
+      "reading": "gē cí",
+      "subtitle": "lời bài hát; ca từ; lyrics",
+      "detail": "Hán-Việt: CA TỪ • Cấp độ: HSK6 • Ví dụ: 他们的歌曲旋律很优美，歌词也很诗意。 (Tā men de gē qǔ xuán lǜ hěn yōu měi, gē cí yě hěn shī yì.) — Hoà âm ca khúc của họ rất tuyệt, ca từ cũng rất có chất thơ."
+    },
+    {
+      "title": "歌迷",
+      "reading": "gē mí",
+      "subtitle": "người hâm mộ ca sĩ",
+      "detail": "Hán-Việt: CA MÊ • Cấp độ: HSK3 • Ví dụ: 见到明星，歌迷们觉得“激动死了”。 (Jiàn dào míng xīng, gē mí men jué de“ jī dòng sǐ le”.) — Gặp được minh tinh, fan hâm mộ cảm thấy “phấn khích chết được ”."
+    },
+    {
+      "title": "武侠",
+      "reading": "wǔ xiá",
+      "subtitle": "hiệp sĩ võ thuật (thể loại văn học, sân khấu và điện ảnh Trung Quốc); hiệp khách",
+      "detail": "Hán-Việt: VŨ HIỆP • Cấp độ: HSK6"
+    },
+    {
+      "title": "武术",
+      "reading": "wǔ shù",
+      "subtitle": "kỹ năng hoặc kỹ thuật quân sự (thời xưa); các môn thể thao võ thuật (một số tuyên bố phát triển tâm linh)…",
+      "detail": "Hán-Việt: VÕ THUẬT • Cấp độ: HSK5 • Ví dụ: 你是为了自己，还是为了中国武术而战？ (Nǐ shì wèi le zì jǐ, hái shì wèi le zhōng guó wǔ shù ér zhàn?) — Ông hãy đánh vì bản thân hay vì võ thuật Trung Quốc, chúng tôi ủng hộ ông."
+    },
+    {
+      "title": "母鸡",
+      "reading": "mǔ jī",
+      "subtitle": "gà mái; không biết (tiếng lóng hài hước bắt chước tiếng Quảng Đông 唔知, Jyutping: m4 zi1)",
+      "detail": "Hán-Việt: MẪU KÊ • Cấp độ: HSK6 • Ví dụ: 你这亚洲口音太逊了。 真的对母鸡啊。 (Nǐ zhè yà zhōu kǒu yīn tài xùn le. zhēn de duì mǔ jī a.) — \"Anh định chọc tôi bằng cái giọng châu Á đó hả thôi \"\"sin nỗi\"\" nhé.\""
+    },
+    {
+      "title": "比赛",
+      "reading": "bǐ sài",
+      "subtitle": "cuộc thi (thể thao, v.v.); trận đấu; thi đấu",
+      "detail": "Hán-Việt: BỈ TÁI • Cấp độ: HSK3 • Ví dụ: 兴隆。由工会出面，组织这次体育比赛。 (Xīng lóng. yóu gōng huì chū miàn, zǔ zhī zhè cì tǐ yù bǐ sài.) — hưng thịnh. cuộc thi đấu thể thao này do công đoàn đứng ra tổ chức."
+    },
+    {
+      "title": "民歌",
+      "reading": "mín gē",
+      "subtitle": "bài hát dân gian",
+      "detail": "Hán-Việt: DÂN CA • Cấp độ: HSK6 • Ví dụ: 彭丽媛曾经是中国最有名的民歌歌手。 (Péng lì yuàn céng jīng shì zhōng guó zuì yǒu míng de mín gē gē shǒu.) — Bành Lệ Viện từng là ca sĩ dân ca nổi tiếng bậc nhất ở Trung Quốc."
+    },
+    {
+      "title": "活动",
+      "reading": "huó dòng",
+      "subtitle": "tập thể dục; di chuyển; vận hành",
+      "detail": "Hán-Việt: HOẠT ĐỘNG • Cấp độ: HSK4 • Ví dụ: 所以，舞蹈是人类活动中最活跃的一个。 (Suǒ yǐ, wǔ dǎo shì rén lèi huó dòng zhōng zuì huó yuè de yí gè.) — Vâng, nhảy múa là một trong những hoạt động mà con người thường làm"
+    },
+    {
+      "title": "流行",
+      "reading": "liú xíng",
+      "subtitle": "(về bệnh truyền nhiễm, v.v.) lan truyền; lây lan; (về phong cách quần áo, bài hát, v.v.) phổ biến",
+      "detail": "Hán-Việt: LƯU HÀNH • Cấp độ: HSK4 • Ví dụ: 我喜欢穿舒适的衣服，而不是流行的衣服。 (Wǒ xǐ huān chuān shū shì de yī fú, ér bú shì liú xíng de yī fú.) — tôi thích ăn mặc thoải mái hơn là ăn mặc thời trang."
+    },
+    {
+      "title": "游泳",
+      "reading": "yóu yǒng",
+      "subtitle": "bơi lội; bơi",
+      "detail": "Hán-Việt: DU VỊNH • Cấp độ: HSK2 • Ví dụ: 我开始游泳，哦，我的天，它是玻璃的。 (Wǒ kāi shǐ yóu yǒng, ó, wǒ de tiān, tā shì bō lí de.) — Và tôi bắt đầu bơi. và, ôi trời ơi, nước trong vắt."
+    },
+    {
+      "title": "演",
+      "reading": "yǎn",
+      "subtitle": "biểu diễn (vở kịch, v.v.); dàn dựng (một buổi diễn); (hình thức kết hợp) phát triển; diễn ra…",
+      "detail": "Hán-Việt: DIỄN • Cấp độ: HSK3 • Ví dụ: 他幽默而风趣的演讲，博得听众的好评。 (Tā yōu mò ér fēng qù de yǎn jiǎng, bó dé tīng zhòng de hǎo píng.) — Bài diễn thuyết của anh ấy vừa hài vừa thú vị được thính giả đánh giá cao."
+    },
+    {
+      "title": "演出",
+      "reading": "yǎn chū",
+      "subtitle": "diễn (trong một vở kịch); biểu diễn; dàn dựng (một buổi diễn)",
+      "detail": "Hán-Việt: DIỄN XUẤT • Cấp độ: HSK4 • Ví dụ: 就这场演出来说，最精彩的部分是杂技。 (Jiù zhè chǎng yǎn chū lái shuō, zuì jīng cǎi de bù fèn shì zá jì.) — Về buổi biểu diễn này mà nói, phần đặc sắc nhất là xiếc."
+    },
+    {
+      "title": "演员",
+      "reading": "yǎn yuán",
+      "subtitle": "diễn viên; diễn viên nam; diễn viên nữ; người biểu diễn",
+      "detail": "Hán-Việt: DIỄN VIÊN • Cấp độ: HSK4 • Ví dụ: 说起京剧，就会让人想到京剧演员的脸。 (Shuō qǐ jīng jù, jiù huì ràng rén xiǎng dào jīng jù yǎn yuán de liǎn.) — Nhắc đến Kinh kịch, sẽ khiến cho người ta nghĩ ngay đến gương mặt của diễn viên Kinh kịch."
+    },
+    {
+      "title": "演唱",
+      "reading": "yǎn chàng",
+      "subtitle": "hát (trước khán giả); biểu diễn thanh nhạc",
+      "detail": "Hán-Việt: DIỄN XƯỚNG • Cấp độ: HSK3 • Ví dụ: 那么，你听到我们在演唱新的硬摇滚？ (Nà me, nǐ tīng dào wǒ men zài yǎn chàng xīn de yìng yáo gǔn?) — - Vậy, em đã nghe chuyện bọn anh được biểu diễn ở Hard Rock chưa?"
+    },
+    {
+      "title": "演唱会",
+      "reading": "yǎn chàng huì",
+      "subtitle": "buổi hòa nhạc hoặc buổi biểu diễn",
+      "detail": "Hán-Việt: DIỄN XƯỚNG HỘI • Cấp độ: HSK3 • Ví dụ: 我有几张演唱会的门票，你想和我一起去吗？ (Wǒ yǒu jǐ zhāng yǎn chàng huì de mén piào, nǐ xiǎng hé wǒ yì qǐ qù ma?) — Tôi có vé để đi xem một buổi trình diễn. Bạn muốn đi với tôi không?"
+    },
+    {
+      "title": "演奏",
+      "reading": "yǎn zòu",
+      "subtitle": "biểu diễn nhạc cụ",
+      "detail": "Hán-Việt: DIỄN TẤU • Cấp độ: HSK6 • Ví dụ: 但是我愿意为你演奏我们所预测的声音。 (Dàn shì wǒ yuàn yì wèi nǐ yǎn zòu wǒ men suǒ yù cè de shēng yīn.) — Nhưng tôi sẽ chơi cho bạn âm thanh mà chúng tôi dự đoán."
+    },
+    {
+      "title": "漫画",
+      "reading": "màn huà",
+      "subtitle": "tranh biếm họa; phim hoạt hình; manga Nhật Bản",
+      "detail": "Hán-Việt: MẠN HỌA • Cấp độ: HSK6 • Ví dụ: 所以我们也可以消除丑陋的或者漫画。 (Suǒ yǐ wǒ men yě kě yǐ xiāo chú chǒu lòu de huò zhě màn huà.) — Nên chúng ta cũng loại bỏ được những tác phẩm biếm hoạ và những bức chân dung xấu xí."
+    },
+    {
+      "title": "灯光",
+      "reading": "dēng guāng",
+      "subtitle": "(sân khấu) chiếu sáng; ánh sáng",
+      "detail": "Hán-Việt: ĐĂNG QUANG • Cấp độ: HSK4 • Ví dụ: 你会同意我的观点，我们在医院有灯光。 (Nǐ huì tóng yì wǒ de guān diǎn, wǒ men zài yī yuàn yǒu dēng guāng.) — Các bạn sẽ đồng ý với tôi rằng chúng ta có ánh sáng trong bệnh viện."
+    },
+    {
+      "title": "球场",
+      "reading": "qiú chǎng",
+      "subtitle": "sân vận động; sân thể thao; sân bóng",
+      "detail": "Hán-Việt: CẦU TRƯỜNG • Cấp độ: HSK2 • Ví dụ: 这个广场有两个足球场那么大。 (Zhè ge guǎng chǎng yǒu liǎng gè zú qiú chǎng nà me dà.) — Quảng trường này rộng như 2 sân bóng đá ấy."
+    },
+    {
+      "title": "球星",
+      "reading": "qiú xīng",
+      "subtitle": "ngôi sao thể thao (môn bóng)",
+      "detail": "Hán-Việt: CẦU TINH • Cấp độ: HSK6 • Ví dụ: 许多球队签下了“执行者”来保护队内的球星和攻击对方的防守主力。 (Xǔ duō qiú duì qiān xià le“ zhí xíng zhě” lái bǎo hù duì nèi de qiú xīng hé gōng jī duì fāng de fáng shǒu zhǔ lì.) — Thực tế này cho phép một số tên lửa vượt qua hệ thống phòng thủ của đối phương mạnh hơn, và đe dọa các mục tiêu bảo vệ."
+    },
+    {
+      "title": "球迷",
+      "reading": "qiú mí",
+      "subtitle": "người hâm mộ (thể thao bóng)",
+      "detail": "Hán-Việt: CẦU MÊ • Cấp độ: HSK5 • Ví dụ: 热情的球迷们拼命地敲着锣鼓为我队加油。 (Rè qíng de qiú mí men pīn mìng dì qiāo zhe luó gǔ wèi wǒ duì jiā yóu.) — những người hâm mộ bóng đá nhiệt tình khua chiêng trống cổ vũ đội tôi."
+    },
+    {
+      "title": "球队",
+      "reading": "qiú duì",
+      "subtitle": "đội thể thao (bóng rổ, bóng đá, bóng bầu dục, v.v.)",
+      "detail": "Hán-Việt: CẦU ĐỘI • Cấp độ: HSK2 • Ví dụ: 两国排球队五次对阵，主队三胜二负。 (Liǎng guó pái qiú duì wǔ cì duì zhèn, zhǔ duì sān shèng èr fù.) — đội bóng chuyền hai nước đã giao đấu với nhau 5 lần, đội chủ nhà thắng 3 thua 2."
+    },
+    {
+      "title": "球鞋",
+      "reading": "qiú xié",
+      "subtitle": "giày thể thao",
+      "detail": "Hán-Việt: CẦU HÀI • Cấp độ: HSK2 • Ví dụ: 斗篷、球鞋和足球据称都具备这孩子的超能力。 (Dǒu péng, qiú xié hé zú qiú jù chēng dōu jù bèi zhè hái zi de chāo néng lì.) — Áo choàng, giày và quả bóng được cho là siêu năng lực của cậu bé này."
+    },
+    {
+      "title": "短片",
+      "reading": "duǎn piàn",
+      "subtitle": "phim ngắn; đoạn video",
+      "detail": "Hán-Việt: ĐOẢN PHIẾN • Cấp độ: HSK6 • Ví dụ: 另一部我很喜爱的动画片叫做《三个和尚》，这是一部短片。 (Lìng yī bù wǒ hěn xǐ ài de dòng huà piàn jiào zuò< sān gè hé shàng>, zhè shì yī bù duǎn piàn.) — Còn một bộ phim hoạt hình tôi thích nữa là “Ba vị hoà thượng ”, đây là bộ phim ngắn."
+    },
+    {
+      "title": "竞赛",
+      "reading": "jìng sài",
+      "subtitle": "thi đấu; đua; cuộc thi; cạnh tranh; trận đấu; cuộc đua",
+      "detail": "Hán-Việt: CẠNH TÁI • Cấp độ: HSK6 • Ví dụ: 王刚在学校举行的数学竞赛中独占鳌头。 (Wáng gāng zài xué xiào jǔ xíng de shù xué jìng sài zhōng dú zhàn áo tóu.) — Vương Cương đứng hạng nhất trong kỳ thi toán học do trường tổ chức."
+    },
+    {
+      "title": "篮球",
+      "reading": "lán qiú",
+      "subtitle": "bóng rổ",
+      "detail": "Hán-Việt: LAM CẦU • Cấp độ: HSK2 • Ví dụ: 小刚：我猜啊，你最想和我们去打篮球。 (Xiǎo gāng: wǒ cāi a, nǐ zuì xiǎng hé wǒ men qù dǎ lán qiú.) — Tiểu Cương: Mình đoán nha, bạn muốn cùng bọn mình chơi bóng nhất."
+    },
+    {
+      "title": "羽毛球",
+      "reading": "yǔ máo qiú",
+      "subtitle": "cầu lông; quả cầu lông",
+      "detail": "Hán-Việt: VŨ MAO CẦU • Cấp độ: HSK4 • Ví dụ: 兰兰：那你可以和我打一会儿羽毛球吗？ (Lán lán: nà nǐ kě yǐ hé wǒ dǎ yī huì er yǔ máo qiú ma?) — Lan Lan: Thế cậu có thể đánh cầu lông với mình chút không?"
+    },
+    {
+      "title": "联赛",
+      "reading": "lián sài",
+      "subtitle": "(thể thao) liên đoàn; giải đấu liên đoàn",
+      "detail": "Hán-Việt: LIÊN TÁI • Cấp độ: HSK6 • Ví dụ: 全国的足球比赛有不少，主要是联赛。 (Quán guó de zú qiú bǐ sài yǒu bù shǎo, zhǔ yào shì lián sài.) — Các trận thi đấu bóng đá của cả nước không ít, chủ yếu là thi đấu vòng tròn."
+    },
+    {
+      "title": "听写",
+      "reading": "tīng xiě",
+      "subtitle": "(của học sinh) viết chính tả; bài chính tả; (âm nhạc) chép lại bằng tai",
+      "detail": "Hán-Việt: THÍNH TẢ • Cấp độ: HSK1 • Ví dụ: 兰兰：那怎么办啊！我们班早自习要听写，老师说谁都不能迟到。 (Lán lán: nà zěn me bàn a! wǒ men bān zǎo zì xí yào tīng xiě, lǎo shī shuō shéi dōu bù néng chí dào.) — Lan Lan: Thế phải làm sao đây! Tiết tự học buổi sáng của lớp mình là viết chính tả, cô bảo không ai được đến trễ cả."
+    },
+    {
+      "title": "肝",
+      "reading": "gān",
+      "subtitle": "gan; (lóng) cày cuốc thâu đêm (chơi game); (trò chơi điện tử) yêu cầu lặp lại nhiều để tiến bộ; cày",
+      "detail": "Hán-Việt: CAN • Cấp độ: HSK6 • Ví dụ: 但罗伯·范·肝最近表现出了这一事实。 (Dàn luó bó· fàn· gān zuì jìn biǎo xiàn chū le zhè yī shì shí.) — Nhưng Rob Van Lier gần đây đã cho thấy điều đó không phải thế."
+    },
+    {
+      "title": "膜",
+      "reading": "mó",
+      "subtitle": "màng; phim",
+      "detail": "Hán-Việt: MÔ • Cấp độ: HSK6 • Ví dụ: 钱财不是供人膜拜的，而是供人使用的。 (Qián cái bú shì gōng rén mó bài de, ér shì gōng rén shǐ yòng de.) — Tiền tài không phải để cho người quỳ lạy, mà là để cho người sử dụng."
+    },
+    {
+      "title": "台上",
+      "reading": "tái shàng",
+      "subtitle": "trên sân khấu",
+      "detail": "Hán-Việt: ĐÀI THƯỢNG • Cấp độ: HSK4 • Ví dụ: 你跟他掉个过儿，你就看得见台上的人。 (Nǐ gēn tā diào gè guò ér, nǐ jiù kàn dé jiàn tái shàng de rén.) — anh và nó đổi chỗ cho nhau thì anh sẽ nhìn thấy người ở trên sân khấu."
+    },
+    {
+      "title": "舞台",
+      "reading": "wǔ tái",
+      "subtitle": "(nghĩa đen và bóng) sân khấu; đấu trường",
+      "detail": "Hán-Việt: VŨ ĐÀI • Cấp độ: HSK3 • Ví dụ: 我其实很紧张，而我还没有打算在舞台上。 (Wǒ qí shí hěn jǐn zhāng, ér wǒ hái méi yǒu dǎ suàn zài wǔ tái shàng.) — Tôi thật sự căng thẳng, và thậm chí là tôi không có lên trên sân khấu."
+    },
+    {
+      "title": "舞蹈",
+      "reading": "wǔ dǎo",
+      "subtitle": "múa (nghệ thuật biểu diễn); nhảy múa",
+      "detail": "Hán-Việt: VŨ ĐẠO • Cấp độ: HSK6 • Ví dụ: 晚上，住客可以欣赏越南民间音乐舞蹈。 (Wǎn shàng, zhù kè kě yǐ xīn shǎng yuè nán mín jiān yīn yuè wǔ dǎo.) — Buổi tối, khách nghỉ tại Rex còn được thưởng thức những khúc dân ca và điệu múa cổ truyền"
+    },
+    {
+      "title": "艺人",
+      "reading": "yì rén",
+      "subtitle": "nghệ sĩ biểu diễn; diễn viên",
+      "detail": "Hán-Việt: NGHỆ NHÂN • Cấp độ: HSK6 • Ví dụ: 村里的艺人们向全国12个省市传授技艺。 (Cūn lǐ de yì rén men xiàng quán guó 12 gè shěng shì chuán shòu jì yì.) — Tính đến nay, các lớp nghệ nhân ở làng nghề Phú Vinh đã lan tỏa truyền nghề cho 12 tỉnh, thành phố cả nước."
+    },
+    {
+      "title": "表演",
+      "reading": "biǎo yǎn",
+      "subtitle": "vở kịch; buổi biểu diễn; trình diễn",
+      "detail": "Hán-Việt: BIỂU DIỄN • Cấp độ: HSK3 • Ví dụ: 对于初学者来说，我不喜欢去他的表演。 (Duì yú chū xué zhě lái shuō, wǒ bù xǐ huān qù tā de biǎo yǎn.) — Đầu tiên là, tớ ghét đến những buổi diễn của anh ấy."
+    },
+    {
+      "title": "裁判",
+      "reading": "cái pàn",
+      "subtitle": "(pháp luật) phán xét; xét xử; phán quyết; bản án; (thể thao) làm trọng tài; (thể thao) trọng tài; giám khảo…",
+      "detail": "Hán-Việt: TÀI PHÁN • Cấp độ: HSK6 • Ví dụ: 他提出质问，说裁判不公允。 (Tā tí chū zhì wèn, shuō cái pàn bù gōng yǔn.) — anh ấy chất vấn nói trọng tài không công bằng."
+    },
+    {
+      "title": "视频",
+      "reading": "shì pín",
+      "subtitle": "video",
+      "detail": "Hán-Việt: THỊ TẦN • Cấp độ: HSK5 • Ví dụ: 现在，我会和一个不寻常的视频接近。 (Xiàn zài, wǒ huì hé yí gè bù xún cháng de shì pín jiē jìn.) — Bây giờ tôi sẽ đưa ra một đoạn phim hơi bất thường."
+    },
+    {
+      "title": "角色",
+      "reading": "jué sè",
+      "subtitle": "vai trò; vai (trong vở kịch hoặc phim,...)",
+      "detail": "Hán-Việt: GIÁC SẮC • Cấp độ: HSK5 • Ví dụ: 他们扮演的角色是真正伟大的销售人员。 (Tā men bàn yǎn de jué sè shì zhēn zhèng wěi dà de xiāo shòu rén yuán.) — Và minh hoạ những hình mẫu chính là những nhà bán hàng vĩ đại."
+    },
+    {
+      "title": "话剧",
+      "reading": "huà jù",
+      "subtitle": "vở kịch sân khấu; kịch hiện đại",
+      "detail": "Hán-Việt: THOẠI KỊCH • Cấp độ: HSK3 • Ví dụ: 他的两个剧本已由话剧团演出。 (Tā de liǎng gè jù běn yǐ yóu huà jù tuán yǎn chū.) — hai kịch bản của ông ấy đều do đoàn kịch nói biểu diễn."
+    },
+    {
+      "title": "说明书",
+      "reading": "shuō míng shū",
+      "subtitle": "sách hướng dẫn kỹ thuật; (quyển) chỉ dẫn; tóm tắt (vở kịch hoặc bộ phim)",
+      "detail": "Hán-Việt: THUYẾT MINH THƯ • Cấp độ: HSK6 • Ví dụ: 本公司备有产品说明书，函索即寄。 (Běn gōng sī bèi yǒu chǎn pǐn shuō míng shū, hán suǒ jí jì.) — công ty chúng tôi có sách hướng dẫn về sản phẩm, sẽ gởi cho nếu có yêu cầu."
+    },
+    {
+      "title": "赛",
+      "reading": "sài",
+      "subtitle": "thi đấu; cuộc thi; trận đấu",
+      "detail": "Hán-Việt: TÁI • Cấp độ: HSK6 • Ví dụ: 在整个欧洲文化之后赛勒斯仍然是模特。 (Zài zhěng gè ōu zhōu wén huà zhī hòu sài lēi sī réng rán shì mó tè.) — Và xuyên suốt văn hoá châu Âu về sau, Cyrus tiếp tục là một hình mẫu."
+    },
+    {
+      "title": "赛场",
+      "reading": "sài chǎng",
+      "subtitle": "trường đua; sân (thi đấu điền kinh)",
+      "detail": "Hán-Việt: TÁI TRƯỜNG • Cấp độ: HSK6 • Ví dụ: 在里约奥运赛场上，想找到“中国制造”并非难事。 (Zài lǐ yuē ào yùn sài chǎng shàng, xiǎng zhǎo dào“ zhōng guó zhì zào” bìng fēi nàn shì.) — \"Muốn tìm thấy \"\"Trung Quốc chế tạo\"\" trên đấu trường Thế vận hội Ô-lim-pích Ri-ô Đê Gia-nây-rô cũng không phải chuyện khó.\""
+    },
+    {
+      "title": "足球",
+      "reading": "zú qiú",
+      "subtitle": "quả bóng đá; một quả bóng đá; môn bóng đá",
+      "detail": "Hán-Việt: TÚC CẦU • Cấp độ: HSK3 • Ví dụ: 你能给我讲讲关于世界杯足球赛的状况吗。 (Nǐ néng gěi wǒ jiǎng jiǎng guān yú shì jiè bēi zú qiú sài de zhuàng kuàng ma.) — Bạn có thể giải thích cho tôi hiểu về bóng đá ở World Cup được không."
+    },
+    {
+      "title": "跑步",
+      "reading": "pǎo bù",
+      "subtitle": "chạy; chạy bộ; (quân đội) diễu hành nhanh",
+      "detail": "Hán-Việt: BÀO BỘ • Cấp độ: HSK2 • Ví dụ: 进行你喜欢的运动，如跑步、游泳或骑车。 (Jìn xíng nǐ xǐ huān de yùn dòng, rú pǎo bù, yóu yǒng huò qí chē.) — Hãy tập những môn thể thao mà bạn yêu thích như chạy bộ, bơi, đi xe đạp."
+    },
+    {
+      "title": "跳水",
+      "reading": "tiào shuǐ",
+      "subtitle": "nhảy xuống nước; (thể thao) môn nhảy cầu; tự tử bằng cách nhảy xuống nước",
+      "detail": "Hán-Việt: KHIÊU THỦY • Cấp độ: HSK6 • Ví dụ: 中国跳水奥运冠军陈若琳点燃了主火炬。 (Zhōng guó tiào shuǐ ào yùn guàn jūn chén ruò lín diǎn rán le zhǔ huǒ jù.) — Vận động viên Trung Quốc Trần Nhược Lâm, nhà vô địch nhảy cầu Thế vận hội Ô-lim-pích đã thắp cháy bồn lửa thiêng."
+    },
+    {
+      "title": "踢",
+      "reading": "tī",
+      "subtitle": "đá; chơi (ví dụ: bóng đá); (lóng) đồng tính nữ nam tính (trong mối quan hệ đồng tính nữ)",
+      "detail": "Hán-Việt: THÍCH • Cấp độ: HSK2 • Ví dụ: 他不能被踢出局，谁来负责开金库的门？ (Tā bù néng bèi tī chū jú, shuí lái fù zé kāi jīn kù de mén?) — Không loại anh ta được, ai sẽ lo cái hầm đây?"
+    },
+    {
+      "title": "较量",
+      "reading": "jiào liàng",
+      "subtitle": "đọ sức với ai; thi đấu với ai; cuộc thi",
+      "detail": "Hán-Việt: GIẢO LƯỢNG • Cấp độ: HSK6 • Ví dụ: 在经过激烈的较量后，一批独一无二的设计得到了认可。 (Zài jīng guò jī liè de jiào liàng hòu, yī pī dú yī wú èr de shè jì dé dào le rèn kě.) — Sau quá trình cân tài đọ sức gay gắt, một thiết kế độc nhất vô nhị sẽ được chấp nhận."
+    },
+    {
+      "title": "逗",
+      "reading": "dòu",
+      "subtitle": "trêu chọc (một cách vui vẻ); dụ dỗ; (khẩu ngữ) nói đùa; (khẩu ngữ) vui; hài hước",
+      "detail": "Hán-Việt: ĐẬU • Cấp độ: HSK5 • Ví dụ: 所以呢？ 那你干嘛还要在桌下挑逗我？ (Suǒ yǐ ne? nà nǐ gàn má hái yào zài zhuō xià tiǎo dòu wǒ?) — Sao anh lại đá vào chân tôi . dưới gầm bàn?"
+    },
+    {
+      "title": "连续剧",
+      "reading": "lián xù jù",
+      "subtitle": "phim truyền hình nhiều tập; phim bộ; chương trình nhiều phần",
+      "detail": "Hán-Việt: LIÊN TỤC KỊCH • Cấp độ: HSK5 • Ví dụ: 这是CBS网路平台推出的第一个原创剧本连续剧。 (Zhè shì CBS wǎng lù píng tái tuī chū de dì yí gè yuán chuàng jù běn lián xù jù.) — Đây là chương trình Hoa hậu Hoàn vũ cuối cùng được phát sóng trên đài CBS."
+    },
+    {
+      "title": "游客",
+      "reading": "yóu kè",
+      "subtitle": "khách du lịch; du khách; (trò chơi trực tuyến) người chơi khách",
+      "detail": "Hán-Việt: DU KHÁCH • Cấp độ: HSK2 • Ví dụ: 事实上，他们中的大多数是随机的游客。 (Shì shí shàng, tā men zhōng de dà duō shù shì suí jī de yóu kè.) — Thực ra, hầu hết chúng đều được chụp bởi những du khách tình cờ đi ngang qua"
+    },
+    {
+      "title": "游戏",
+      "reading": "yóu xì",
+      "subtitle": "trò chơi; chơi",
+      "detail": "Hán-Việt: DU HÍ • Cấp độ: HSK3 • Ví dụ: 第二，在游戏中-他是全国桥牌运动员。 (Dì èr, zài yóu xì zhōng- tā shì quán guó qiáo pái yùn dòng yuán.) — Thứ hai là về chơi bời: ông ta là nhà vô địch quốc gia về trò bridge."
+    },
+    {
+      "title": "游戏机",
+      "reading": "yóu xì jī",
+      "subtitle": "máy chơi game; máy console",
+      "detail": "Hán-Việt: DU HÍ CƠ • Cấp độ: HSK6 • Ví dụ: 我没有做任何事，没有带他去迪斯尼世界，或者给他买了一个游戏机。 (Wǒ méi yǒu zuò rèn hé shì, méi yǒu dài tā qù dí sī ní shì jiè, huò zhě gěi tā mǎi le yí gè yóu xì jī.) — thực sự, tôi đã chẳng làm gì tôi không đưa nó đến Disney World hay mua cho nó một bộ trò chơi điện tử"
+    },
+    {
+      "title": "游玩",
+      "reading": "yóu wán",
+      "subtitle": "giải trí; đi chơi; ngắm cảnh",
+      "detail": "Hán-Việt: DU NGOẠN • Cấp độ: HSK6 • Ví dụ: 今天，月下游玩的习俗，已远没有旧时盛行。 (Jīn tiān, yuè xià yóu wán de xí sú, yǐ yuǎn méi yǒu jiù shí shèng xíng.) — Ngày nay, tập tục đi chơi đêm Trung thu đã không còn thịnh hành như xưa."
+    },
+    {
+      "title": "运动员",
+      "reading": "yùn dòng yuán",
+      "subtitle": "vận động viên",
+      "detail": "Hán-Việt: VẬN ĐỘNG VIÊN • Cấp độ: HSK4 • Ví dụ: 他看上去非常强壮，像个敦实的运动员。 (Tā kàn shàng qù fēi cháng qiáng zhuàng, xiàng gè dūn shí de yùn dòng yuán.) — xem ra anh ấy rất khoẻ mạnh, giống như vận động viên thực thụ."
+    },
+    {
+      "title": "运动会",
+      "reading": "yùn dòng huì",
+      "subtitle": "cuộc thi thể thao",
+      "detail": "Hán-Việt: VẬN ĐỘNG HỘI • Cấp độ: HSK4 • Ví dụ: 本版诗文，照片均由运动会宣传组供稿。 (Běn bǎn shī wén, zhào piān jūn yóu yùn dòng huì xuān chuán zǔ gōng gǎo.) — bản in thơ, ảnh đều do tổ tuyên truyền hội thể thao đưa bản thảo."
+    },
+    {
+      "title": "选手",
+      "reading": "xuǎn shǒu",
+      "subtitle": "vận động viên; thí sinh",
+      "detail": "Hán-Việt: TUYỂN THỦ • Cấp độ: HSK6 • Ví dụ: 去那里的人一定都是冠军选手，是吧？ (Qù nà lǐ de rén yí dìng dōu shì guàn jūn xuǎn shǒu, shì ba?) — Mọi người ở đó đều là nhà vô địch phải không ạ?"
+    },
+    {
+      "title": "录像",
+      "reading": "lù xiàng",
+      "subtitle": "quay video; ghi hình; video",
+      "detail": "Hán-Việt: LỤC TƯỢNG • Cấp độ: HSK6 • Ví dụ: 这里我们有一个振动声带的录像。 (Zhè lǐ wǒ men yǒu yí gè zhèn dòng shēng dài de lù xiàng.) — Ở đây chúng ta có một đoạn phim của các giây thanh quản đang rung"
+    },
+    {
+      "title": "锻炼",
+      "reading": "duàn liàn",
+      "subtitle": "rèn luyện; rèn giũa; tập thể dục",
+      "detail": "Hán-Việt: ĐOÁN LUYỆN • Cấp độ: HSK3 • Ví dụ: 我自从参加了体育锻炼，身体强健多了。 (Wǒ zì cóng cān jiā le tǐ yù duàn liàn, shēn tǐ qiáng jiàn duō le.) — tôi từ khi tham gia tập thể dục, đã khoẻ nhiều."
+    },
+    {
+      "title": "镜头",
+      "reading": "jìng tóu",
+      "subtitle": "ống kính máy ảnh; cảnh quay (trong phim, v.v.); cảnh",
+      "detail": "Hán-Việt: KÍNH ĐẦU • Cấp độ: HSK6 • Ví dụ: 所以我带着一个28毫米的镜头回到那里。 (Suǒ yǐ wǒ dài zhe yí gè 28 háo mǐ de jìng tóu huí dào nà lǐ.) — Thế là tôi quay lại đó với một ống kính 28 mm"
+    },
+    {
+      "title": "门票",
+      "reading": "mén piào",
+      "subtitle": "vé (xem kịch, rạp chiếu phim, v.v.)",
+      "detail": "Hán-Việt: MÔN PHIẾU • Cấp độ: HSK1 • Ví dụ: 我有几张演唱会的门票，你想和我一起去吗？ (Wǒ yǒu jǐ zhāng yǎn chàng huì de mén piào, nǐ xiǎng hé wǒ yì qǐ qù ma?) — Tôi có vé để đi xem một buổi trình diễn. Bạn muốn đi với tôi không?"
+    },
+    {
+      "title": "关机",
+      "reading": "guān jī",
+      "subtitle": "tắt (máy móc hoặc thiết bị); hoàn thành quay phim",
+      "detail": "Hán-Việt: QUAN CƠ • Cấp độ: HSK2 • Ví dụ: 其中，仲裁费用的“首付”就来自美国有关机构。 (Qí zhōng, zhòng cái fèi yòng de“ shǒu fù” jiù lái zì měi guó yǒu guān jī gòu.) — Trong đó, khoản tiền phải trả đầu tiên cho chi phí trọng tài đến từ tổ chức hữu quan của Mỹ."
+    },
+    {
+      "title": "关注",
+      "reading": "guān zhù",
+      "subtitle": "chú ý đến; theo dõi sát sao; theo dõi (trên mạng xã hội); quan tâm; hứng thú; chú ý",
+      "detail": "Hán-Việt: QUAN CHÚ • Cấp độ: HSK3 • Ví dụ: 因此，我们关注的是预防，而不是治疗。 (Yīn cǐ, wǒ men guān zhù de shì yù fáng, ér bú shì zhì liáo.) — Vì vậy, trước hết chúng ta cần tập trung vào phòng bệnh hơn là chữa bệnh."
+    },
+    {
+      "title": "阵容",
+      "reading": "zhèn róng",
+      "subtitle": "bố trí quân sự; trận hình; danh sách ra sân (của đội thể thao, v.v.)",
+      "detail": "Hán-Việt: TRẬN DUNG • Cấp độ: HSK6 • Ví dụ: 受害人没有辨认出拉里在两个现场阵容，然后作出了积极的确认，几天后，从照片阵列。 (Shòu hài rén méi yǒu biàn rèn chū lā lǐ zài liǎng gè xiàn chǎng zhèn róng, rán hòu zuò chū le jī jí dí què rèn, jǐ tiān hòu, cóng zhào piān zhèn liè.) — Nạn nhân đã không nhận diện được Larry trong hai lần nhận diện nghi phạm trực tiếp và sau đó lại khẳng định nhận diện, chỉ vài ngày sau, từ một danh sách ảnh."
+    },
+    {
+      "title": "双打",
+      "reading": "shuāng dǎ",
+      "subtitle": "đánh đôi (trong thể thao)",
+      "detail": "Hán-Việt: SONG ĐẢ • Cấp độ: HSK6 • Ví dụ: 在双打中她也进入半决赛。 (Zài shuāng dǎ zhōng tā yě jìn rù bàn jué sài.) — Anh cũng lọt vào 6 trận chung kết đôi."
+    },
+    {
+      "title": "电动",
+      "reading": "diàn dòng",
+      "subtitle": "chạy bằng điện; (Đài Loan) trò chơi điện tử",
+      "detail": "Hán-Việt: ĐIỆN ĐỘNG • Cấp độ: HSK6 • Ví dụ: 是蒸汽朋克。我们拥有的是一个电动电。 (Shì zhēng qì péng kè. wǒ men yōng yǒu de shì yí gè diàn dòng diàn.) — Nó chỉ là cỗ máy vô dụng. Cái chúng ta có là một cái xe đạp điện."
+    },
+    {
+      "title": "电影",
+      "reading": "diàn yǐng",
+      "subtitle": "phim; điện ảnh",
+      "detail": "Hán-Việt: ĐIỆN ẢNH • Cấp độ: HSK1 • Ví dụ: 我们将制作一部关于这个过程的新电影。 (Wǒ men jiāng zhì zuò yī bù guān yú zhè ge guò chéng de xīn diàn yǐng.) — Chúng tôi sẽ làm một bộ phim mới về hành động này."
+    },
+    {
+      "title": "电影院",
+      "reading": "diàn yǐng yuàn",
+      "subtitle": "rạp chiếu phim; rạp phim",
+      "detail": "Hán-Việt: ĐIỆN ẢNH VIỆN • Cấp độ: HSK1 • Ví dụ: 我和汤姆说好在电影院见面的，但他没来。 (Wǒ hé tāng mǔ shuō hǎo zài diàn yǐng yuàn jiàn miàn de, dàn tā méi lái.) — tôi đã hẹn Tom gặp nhau ở rạp chiếu phim, nhưng anh ấy không đến."
+    },
+    {
+      "title": "电视剧",
+      "reading": "diàn shì jù",
+      "subtitle": "phim truyền hình; phim bộ",
+      "detail": "Hán-Việt: ĐIỆN THỊ KỊCH • Cấp độ: HSK3 • Ví dụ: 山寨音乐、山寨动画片、山寨电视剧。 (Shān zhài yīn yuè, shān zhài dòng huà piàn, shān zhài diàn shì jù.) — Âm nhạc dạo lại, phim họa hình bắt chước, phim truyền hình đạo lại."
+    },
+    {
+      "title": "音乐",
+      "reading": "yīn yuè",
+      "subtitle": "âm nhạc",
+      "detail": "Hán-Việt: ÂM NHẠC • Cấp độ: HSK3 • Ví dụ: 你跟我说的那场音乐会的票有没有买到？ (Nǐ gēn wǒ shuō de nà chǎng yīn yuè huì de piào yǒu méi yǒu mǎi dào?) — Bạn nói xem vé buổi hòa nhạc đó mua được chưa?"
+    },
+    {
+      "title": "项目",
+      "reading": "xiàng mù",
+      "subtitle": "mục; dự án; sự kiện (thể thao)",
+      "detail": "Hán-Việt: HẠNG MỤC • Cấp độ: HSK5 • Ví dụ: 一些了解这个项目的人会向其他人解释。 (Yī xiē liǎo jiě zhè ge xiàng mù dì rén huì xiàng qí tā rén jiě shì.) — Một số người hiểu về dự án sẽ giải thích cho những người khác."
+    },
+    {
+      "title": "风趣",
+      "reading": "fēng qù",
+      "subtitle": "duyên dáng; hài hước; dí dỏm",
+      "detail": "Hán-Việt: PHONG THÚ • Cấp độ: HSK6 • Ví dụ: 老许是山东人，脑子灵活、说话风趣。 (Lǎo xǔ shì shān dōng rén, nǎo zi líng huó, shuō huà fēng qù.) — Lão Hứa là người Sơn Đông, suy nghĩ linh hoạt, ăn nói dí dỏm."
+    },
+    {
+      "title": "体育",
+      "reading": "tǐ yù",
+      "subtitle": "thể thao; giáo dục thể chất",
+      "detail": "Hán-Việt: THỂ DỤC • Cấp độ: HSK3 • Ví dụ: 兴隆。由工会出面，组织这次体育比赛。 (Xīng lóng. yóu gōng huì chū miàn, zǔ zhī zhè cì tǐ yù bǐ sài.) — hưng thịnh. cuộc thi đấu thể thao này do công đoàn đứng ra tổ chức."
+    },
+    {
+      "title": "体育馆",
+      "reading": "tǐ yù guǎn",
+      "subtitle": "phòng gym; nhà thi đấu; sân vận động",
+      "detail": "Hán-Việt: THỂ DỤC QUÁN • Cấp độ: HSK2 • Ví dụ: 爸在体育馆有个包厢,我要乘飞机到那里看比赛。 (Bà zài tǐ yù guǎn yǒu gè bāo xiāng, wǒ yào chéng fēi jī dào nà lǐ kàn bǐ sài.) — cha em có một ô trên sân vận động và em sẽ bay theo đội cowboy để xem họ chơi"
+    },
+    {
+      "title": "AB制",
+      "reading": "A B zhì",
+      "subtitle": "chia hóa đơn (trong đó nam trả phần lớn hơn)",
+      "detail": "chia hóa đơn (trong đó nam trả phần lớn hơn); (sân khấu) hệ thống hai diễn viên luân phiên đóng vai chính, một người thay thế nếu người kia không thể diễn"
+    },
+    {
+      "title": "ACG",
+      "reading": "A C G",
+      "subtitle": "viết tắt của \"anime, comics and games\" (hoạt hình, truyện tranh và trò chơi)",
+      "detail": "viết tắt của \"anime, comics and games\" (hoạt hình, truyện tranh và trò chơi)"
+    },
+    {
+      "title": "A片",
+      "reading": "A piàn",
+      "subtitle": "phim người lớn",
+      "detail": "phim người lớn; phim khiêu dâm"
+    },
+    {
+      "title": "B站",
+      "reading": "B zhàn",
+      "subtitle": "(thông tục) Bilibili, trang web chia sẻ video của Trung Quốc nổi bật với bình luận người d",
+      "detail": "(thông tục) Bilibili, trang web chia sẻ video của Trung Quốc nổi bật với bình luận người dùng cuộn trên màn hình 弹幕 (dàn mù) phủ lên video"
+    },
+    {
+      "title": "C罗",
+      "reading": "C Luó",
+      "subtitle": "biệt danh của cầu thủ bóng đá Bồ Đào Nha Cristiano Ronaldo",
+      "detail": "biệt danh của cầu thủ bóng đá Bồ Đào Nha Cristiano Ronaldo"
+    },
+    {
+      "title": "IP",
+      "reading": "I P",
+      "subtitle": "sở hữu trí tuệ (ở Trung Quốc, đặc biệt từ 2015, thường dùng trong ngành công nghiệp giải t",
+      "detail": "sở hữu trí tuệ (ở Trung Quốc, đặc biệt từ 2015, thường dùng trong ngành công nghiệp giải trí cho tác phẩm sáng tạo được sử dụng làm cơ sở cho sản phẩm mới, như manga được chuyển thể thành phim truyền hình, hoặc hình ảnh nhân vật hoạt hình x"
+    },
+    {
+      "title": "IP剧",
+      "reading": "I P jù",
+      "subtitle": "chuyển thể màn ảnh (phim truyền hình hoặc điện ảnh dựa trên tiểu thuyết trực tuyến hoặc tr",
+      "detail": "chuyển thể màn ảnh (phim truyền hình hoặc điện ảnh dựa trên tiểu thuyết trực tuyến hoặc trò chơi điện tử, v.v.)"
+    },
+    {
+      "title": "MV",
+      "reading": "M V",
+      "subtitle": "giá trị hẹn hò (viết tắt của \"giá trị bạn đời\")",
+      "detail": "giá trị hẹn hò (viết tắt của \"giá trị bạn đời\"); video âm nhạc"
+    },
+    {
+      "title": "NG",
+      "reading": "NG",
+      "subtitle": "(từ mượn tiếng Nhật \"NG\", viết tắt của \"no good\") (phim và truyền hình) lỗi diễn xuất",
+      "detail": "(từ mượn tiếng Nhật \"NG\", viết tắt của \"no good\") (phim và truyền hình) lỗi diễn xuất; đóng phim lỗi"
+    },
+    {
+      "title": "NG片段",
+      "reading": "NG piàn duàn",
+      "subtitle": "(phim và truyền hình) lỗi diễn xuất",
+      "detail": "(phim và truyền hình) lỗi diễn xuất"
+    },
+    {
+      "title": "NG镜头",
+      "reading": "NG jìng tóu",
+      "subtitle": "(phim và truyền hình) lỗi diễn xuất",
+      "detail": "(phim và truyền hình) lỗi diễn xuất"
+    },
+    {
+      "title": "OS",
+      "reading": "O S",
+      "subtitle": "(trong phim truyền hình hoặc điện ảnh) lồng tiếng suy nghĩ, làm cho suy nghĩ không nói ra ",
+      "detail": "(trong phim truyền hình hoặc điện ảnh) lồng tiếng suy nghĩ, làm cho suy nghĩ không nói ra của nhân vật trở nên nghe được cho khán giả"
+    },
+    {
+      "title": "UP主",
+      "reading": "U P zhǔ",
+      "subtitle": "(tiếng lóng Internet) người đăng tải (người đăng video hoặc nội dung khác lên Internet)",
+      "detail": "(tiếng lóng Internet) người đăng tải (người đăng video hoặc nội dung khác lên Internet); đọc là à pu zhǔ; (từ mượn từ tiếng Nhật うｐ主, \"upunushi\")"
+    },
+    {
+      "title": "U型池",
+      "reading": "U xíng chí",
+      "subtitle": "(thể thao) đường trượt dạng chữ U",
+      "detail": "(thể thao) đường trượt dạng chữ U; đường trượt half-pipe"
+    },
+    {
+      "title": "VCR",
+      "reading": "V C R",
+      "subtitle": "đoạn video (từ mượn của \"máy ghi hình videocassette\")",
+      "detail": "đoạn video (từ mượn của \"máy ghi hình videocassette\")"
+    },
+    {
+      "title": "一倡三叹",
+      "reading": "yī chàng sān tàn",
+      "subtitle": "(văn học, âm nhạc) sâu sắc và cảm động (thành ngữ)",
+      "detail": "(văn học, âm nhạc) sâu sắc và cảm động (thành ngữ)"
+    },
+    {
+      "title": "一对一斗牛",
+      "reading": "yī duì yī dòu niú",
+      "subtitle": "trận bóng rổ một đối một",
+      "detail": "trận bóng rổ một đối một"
+    },
+    {
+      "title": "一决雌雄",
+      "reading": "yī jué cí xióng",
+      "subtitle": "phân thắng bại",
+      "detail": "phân thắng bại; tranh đấu để giành quyền làm chủ; thi đấu giành chức vô địch"
+    },
+    {
+      "title": "一较高下",
+      "reading": "yī jiào gāo xià",
+      "subtitle": "thi đấu với",
+      "detail": "thi đấu với; đọ sức với; đối đầu xem ai hơn"
+    },
+    {
+      "title": "一递一声",
+      "reading": "yī dì yī shēng",
+      "subtitle": "(của ca sĩ, v.v.) người này đáp lại người kia",
+      "detail": "(của ca sĩ, v.v.) người này đáp lại người kia"
+    },
+    {
+      "title": "七和弦",
+      "reading": "qī hé xián",
+      "subtitle": "hợp âm bảy (trong âm nhạc)",
+      "detail": "hợp âm bảy (trong âm nhạc)"
+    },
+    {
+      "title": "七巧板",
+      "reading": "qī qiǎo bǎn",
+      "subtitle": "trò chơi xếp hình tangram (trò chơi ghép khối truyền thống của Trung Quốc)",
+      "detail": "trò chơi xếp hình tangram (trò chơi ghép khối truyền thống của Trung Quốc)"
+    },
+    {
+      "title": "七武士",
+      "reading": "Qī wǔ shì",
+      "subtitle": "Bảy võ sĩ Samurai (phim)",
+      "detail": "Bảy võ sĩ Samurai (phim)"
+    },
+    {
+      "title": "七声",
+      "reading": "qī shēng",
+      "subtitle": "các âm trong hệ thống âm nhạc",
+      "detail": "các âm trong hệ thống âm nhạc"
+    },
+    {
+      "title": "三不沾",
+      "reading": "sān bù zhān",
+      "subtitle": "quả ném trượt không chạm (bóng rổ)",
+      "detail": "quả ném trượt không chạm (bóng rổ)"
+    },
+    {
+      "title": "三公经费",
+      "reading": "sān gōng jīng fèi",
+      "subtitle": "\"ba khoản chi công\" của chính phủ Trung Quốc, tức là di chuyển hàng không, chi phí ăn uống",
+      "detail": "\"ba khoản chi công\" của chính phủ Trung Quốc, tức là di chuyển hàng không, chi phí ăn uống và giải trí, và xe công"
+    },
+    {
+      "title": "三和弦",
+      "reading": "sān hé xián",
+      "subtitle": "(âm nhạc) hợp âm ba",
+      "detail": "(âm nhạc) hợp âm ba; hợp âm ba nốt"
+    },
+    {
+      "title": "三对三斗牛",
+      "reading": "sān duì sān dòu niú",
+      "subtitle": "trận đấu bóng rổ ba đấu ba",
+      "detail": "trận đấu bóng rổ ba đấu ba"
+    },
+    {
+      "title": "三度",
+      "reading": "sān dù",
+      "subtitle": "quãng ba (khoảng cách âm nhạc)",
+      "detail": "quãng ba (khoảng cách âm nhạc)"
+    },
+    {
+      "title": "三柱门",
+      "reading": "sān zhù mén",
+      "subtitle": "(thể thao) (cricket) wicket (tập hợp cọc và thanh chắn)",
+      "detail": "(thể thao) (cricket) wicket (tập hợp cọc và thanh chắn)"
+    },
+    {
+      "title": "三级片",
+      "reading": "sān jí piàn",
+      "subtitle": "phim loại ba (chứa nội dung tình dục hoặc bạo lực)",
+      "detail": "phim loại ba (chứa nội dung tình dục hoặc bạo lực)"
+    },
+    {
+      "title": "三角腹带",
+      "reading": "sān jiǎo fù dài",
+      "subtitle": "dụng cụ bảo vệ thể thao",
+      "detail": "dụng cụ bảo vệ thể thao"
+    },
+    {
+      "title": "三连胜",
+      "reading": "sān lián shèng",
+      "subtitle": "hat-trick (thể thao)",
+      "detail": "hat-trick (thể thao)"
+    },
+    {
+      "title": "三音",
+      "reading": "sān yīn",
+      "subtitle": "quãng ba (khoảng cách âm nhạc, ví dụ: đô-mi)",
+      "detail": "quãng ba (khoảng cách âm nhạc, ví dụ: đô-mi)"
+    },
+    {
+      "title": "三音度",
+      "reading": "sān yīn dù",
+      "subtitle": "quãng ba (khoảng cách âm nhạc)",
+      "detail": "quãng ba (khoảng cách âm nhạc)"
+    },
+    {
+      "title": "上分",
+      "reading": "shàng fēn",
+      "subtitle": "(thông tục) (trò chơi) tiến lên cấp độ tiếp theo",
+      "detail": "(thông tục) (trò chơi) tiến lên cấp độ tiếp theo; thăng cấp"
+    },
+    {
+      "title": "上场",
+      "reading": "shàng chǎng",
+      "subtitle": "lên sân khấu",
+      "detail": "lên sân khấu; lên sân; chuẩn bị thi đấu"
+    },
+    {
+      "title": "上家",
+      "reading": "shàng jiā",
+      "subtitle": "người chơi trước (trong một trò chơi)",
+      "detail": "người chơi trước (trong một trò chơi)"
+    },
+    {
+      "title": "上映",
+      "reading": "shàng yìng",
+      "subtitle": "chiếu",
+      "detail": "chiếu; trình chiếu (một bộ phim)"
+    },
+    {
+      "title": "上榜",
+      "reading": "shàng bǎng",
+      "subtitle": "có tên trong danh sách công khai của thí sinh đậu (tức là đậu kỳ thi)",
+      "detail": "có tên trong danh sách công khai của thí sinh đậu (tức là đậu kỳ thi); lọt vào danh sách; (bài hát) lọt vào bảng xếp hạng"
+    },
+    {
+      "title": "上海戏剧学院",
+      "reading": "Shàng hǎi Xì jù Xué yuàn",
+      "subtitle": "Học viện Sân khấu Thượng Hải",
+      "detail": "Học viện Sân khấu Thượng Hải"
+    },
+    {
+      "title": "上海音乐学院",
+      "reading": "Shàng hǎi Yīn yuè Xué yuàn",
+      "subtitle": "Học viện Âm nhạc Thượng Hải",
+      "detail": "Học viện Âm nhạc Thượng Hải"
+    },
+    {
+      "title": "上片",
+      "reading": "shàng piàn",
+      "subtitle": "(phim) bắt đầu chiếu (Đài Loan)",
+      "detail": "(phim) bắt đầu chiếu (Đài Loan)"
+    },
+    {
+      "title": "上镜",
+      "reading": "shàng jìng",
+      "subtitle": "ăn ảnh",
+      "detail": "ăn ảnh; xuất hiện trên phim hoặc trên truyền thông"
+    },
+    {
+      "title": "下场",
+      "reading": "xià chǎng",
+      "subtitle": "rời khỏi (sân khấu, phòng thi, sân đấu, v.v.)",
+      "detail": "rời khỏi (sân khấu, phòng thi, sân đấu, v.v.); tham gia một hoạt động nào đó; dự thi (trong hệ thống khoa cử)"
+    },
+    {
+      "title": "下场门",
+      "reading": "xià chǎng mén",
+      "subtitle": "cửa ra (của sân khấu)",
+      "detail": "cửa ra (của sân khấu)"
+    },
+    {
+      "title": "下家",
+      "reading": "xià jiā",
+      "subtitle": "người chơi có lượt tiếp theo (trong một trò chơi)",
+      "detail": "người chơi có lượt tiếp theo (trong một trò chơi); người tiếp theo; tệ xá của tôi"
+    },
+    {
+      "title": "下旋",
+      "reading": "xià xuán",
+      "subtitle": "(thể thao) xoáy hậu",
+      "detail": "(thể thao) xoáy hậu"
+    },
+    {
+      "title": "下片",
+      "reading": "xià piàn",
+      "subtitle": "ngừng chiếu phim",
+      "detail": "ngừng chiếu phim; kết thúc đợt chiếu phim"
+    },
+    {
+      "title": "下台",
+      "reading": "xià tái",
+      "subtitle": "rời khỏi sân khấu",
+      "detail": "rời khỏi sân khấu; mất uy tín; từ chức (khỏi văn phòng, v.v.); thoát khỏi tình huống; thoát khỏi trách nhiệm"
+    },
+    {
+      "title": "下里巴人",
+      "reading": "xià lǐ bā rén",
+      "subtitle": "bài hát dân gian nước Sở 楚国 (Chǔ guó)",
+      "detail": "bài hát dân gian nước Sở 楚国 (Chǔ guó); hình thức nghệ thuật phổ biến (tương phản với 阳春白雪 (yáng chūn bái xuě), hình thức nghệ thuật hàn lâm)"
+    },
+    {
+      "title": "世界运动会",
+      "reading": "Shì jiè Yùn dòng huì",
+      "subtitle": "Đại hội Thể thao Thế giới",
+      "detail": "Đại hội Thể thao Thế giới"
+    },
+    {
+      "title": "世足",
+      "reading": "Shì zú",
+      "subtitle": "World Cup (bóng đá) (Đài Loan)",
+      "detail": "World Cup (bóng đá) (Đài Loan)"
+    },
+    {
+      "title": "世运",
+      "reading": "Shì yùn",
+      "subtitle": "Đại hội Thể thao Thế giới",
+      "detail": "Đại hội Thể thao Thế giới; viết tắt của 世界运动会 (Shì jiè Yùn dòng huì)"
+    },
+    {
+      "title": "中前卫",
+      "reading": "zhōng qián wèi",
+      "subtitle": "tiền đạo trung tâm (vị trí bóng đá)",
+      "detail": "tiền đạo trung tâm (vị trí bóng đá)"
+    },
+    {
+      "title": "中国传媒大学",
+      "reading": "Zhōng guó Chuán méi Dà xué",
+      "subtitle": "Đại học Truyền thông Trung Quốc (CUC), học viện cao nhất về giáo dục phát thanh, điện ảnh ",
+      "detail": "Đại học Truyền thông Trung Quốc (CUC), học viện cao nhất về giáo dục phát thanh, điện ảnh và truyền hình ở Trung Quốc"
+    },
+    {
+      "title": "中场",
+      "reading": "zhōng chǎng",
+      "subtitle": "giai đoạn giữa của kỳ thi tỉnh ba phần (thời xưa)",
+      "detail": "giai đoạn giữa của kỳ thi tỉnh ba phần (thời xưa); trung tuyến; giữa sân (trong thể thao); giờ nghỉ giữa hiệp; nghỉ giữa chừng trong buổi biểu diễn"
+    },
+    {
+      "title": "中华全国体育总会",
+      "reading": "Zhōng huá Quán guó Tǐ yù Zǒng huì",
+      "subtitle": "Liên đoàn Thể thao Toàn quốc Trung Hoa",
+      "detail": "Liên đoàn Thể thao Toàn quốc Trung Hoa"
+    },
+    {
+      "title": "中超",
+      "reading": "Zhōng chāo",
+      "subtitle": "Giải bóng đá Ngoại hạng Trung Quốc",
+      "detail": "Giải bóng đá Ngoại hạng Trung Quốc"
+    },
+    {
+      "title": "中路",
+      "reading": "zhōng lù",
+      "subtitle": "giữa đường",
+      "detail": "giữa đường; trung bình (chất lượng); tiền vệ (bóng đá)"
+    },
+    {
+      "title": "中锋",
+      "reading": "zhōng fēng",
+      "subtitle": "tiền vệ",
+      "detail": "tiền vệ; trung phong (bóng rổ); tiền đạo trung tâm (khúc côn cầu, bóng đá)"
+    },
+    {
+      "title": "串烧",
+      "reading": "chuàn shāo",
+      "subtitle": "nấu trên xiên",
+      "detail": "nấu trên xiên; đồ nướng trên xiên; thịt nướng xiên; (bóng) biểu diễn hoặc phát bài hát liên tục; chuỗi bài hát; liên khúc"
+    },
+    {
+      "title": "主人公",
+      "reading": "zhǔ rén gōng",
+      "subtitle": "nhân vật chính (của tiểu thuyết hoặc phim)",
+      "detail": "nhân vật chính (của tiểu thuyết hoặc phim); nhân vật chính"
+    },
+    {
+      "title": "主创",
+      "reading": "zhǔ chuàng",
+      "subtitle": "đóng vai trò chính trong một hoạt động sáng tạo (ví dụ: làm phim)",
+      "detail": "đóng vai trò chính trong một hoạt động sáng tạo (ví dụ: làm phim); người đóng vai trò sáng tạo chủ chốt (ví dụ: đạo diễn phim)"
+    },
+    {
+      "title": "主场",
+      "reading": "zhǔ chǎng",
+      "subtitle": "sân nhà (thể thao)",
+      "detail": "sân nhà (thể thao); sân chính; địa điểm chính; sân vận động chính"
+    },
+    {
+      "title": "主将",
+      "reading": "zhǔ jiàng",
+      "subtitle": "tổng tư lệnh (quân sự)",
+      "detail": "tổng tư lệnh (quân sự); cầu thủ ngôi sao (thể thao); nhân vật chủ chốt (trong một tổ chức)"
+    },
+    {
+      "title": "主帅",
+      "reading": "zhǔ shuài",
+      "subtitle": "(quân sự) tổng tư lệnh",
+      "detail": "(quân sự) tổng tư lệnh; (thể thao) quản lý đội; huấn luyện viên"
+    },
+    {
+      "title": "主打",
+      "reading": "zhǔ dǎ",
+      "subtitle": "chính",
+      "detail": "chính; chủ yếu; sản phẩm chủ lực; bài hát chủ đề; chuyên về; ưu tiên; tập trung chủ yếu vào"
+    },
+    {
+      "title": "主旋律",
+      "reading": "zhǔ xuán lǜ",
+      "subtitle": "(âm nhạc) chủ đề",
+      "detail": "(âm nhạc) chủ đề; giai điệu chính; (nghĩa bóng) chủ đề trung tâm; ý chính; (phim ảnh) tạo ra nhằm mục đích quảng bá giá trị và quan điểm của Đảng"
+    },
+    {
+      "title": "主演",
+      "reading": "zhǔ yǎn",
+      "subtitle": "đóng vai chính",
+      "detail": "đóng vai chính; đóng vai trò quan trọng; diễn viên chính"
+    },
+    {
+      "title": "主裁",
+      "reading": "zhǔ cái",
+      "subtitle": "(thể thao) làm trọng tài",
+      "detail": "(thể thao) làm trọng tài; làm giám sát trận đấu; điều khiển trận đấu; trọng tài (viết tắt của 主裁判 (zhǔ cái pàn))"
+    },
+    {
+      "title": "主裁判",
+      "reading": "zhǔ cái pàn",
+      "subtitle": "(thể thao) trọng tài",
+      "detail": "(thể thao) trọng tài; giám sát trận đấu"
+    },
+    {
+      "title": "主队",
+      "reading": "zhǔ duì",
+      "subtitle": "đội chủ nhà (tại sự kiện thể thao)",
+      "detail": "đội chủ nhà (tại sự kiện thể thao); đội chủ sân"
+    },
+    {
+      "title": "主题曲",
+      "reading": "zhǔ tí qǔ",
+      "subtitle": "bài hát chủ đề",
+      "detail": "bài hát chủ đề"
+    },
+    {
+      "title": "主题歌",
+      "reading": "zhǔ tí gē",
+      "subtitle": "bài hát chủ đề",
+      "detail": "bài hát chủ đề"
+    },
+    {
+      "title": "乒乓",
+      "reading": "pīng pāng",
+      "subtitle": "(từ tượng thanh) lách cách",
+      "detail": "(từ tượng thanh) lách cách; lộp cộp; (thể thao) ping-pong; bóng bàn"
+    },
+    {
+      "title": "乙游",
+      "reading": "yǐ yóu",
+      "subtitle": "otome game – a romance simulation game targeted at women, typically featuring female prota",
+      "detail": "otome game – a romance simulation game targeted at women, typically featuring female protagonists and multiple male love interests (abbr. for 乙女游戏 (yǐ nu : 3 yóu xì))"
+    },
+    {
+      "title": "九份",
+      "reading": "Jiǔ fèn",
+      "subtitle": "Cửu Phần, thị trấn trên sườn núi ở miền bắc Đài Loan, từng là thị trấn khai thác vàng, đượ",
+      "detail": "Cửu Phần, thị trấn trên sườn núi ở miền bắc Đài Loan, từng là thị trấn khai thác vàng, được dùng làm bối cảnh cho hai bộ phim nổi tiếng"
+    },
+    {
+      "title": "九宫格数独",
+      "reading": "jiǔ gōng gé shù dú",
+      "subtitle": "sudoku (trò chơi xếp số)",
+      "detail": "sudoku (trò chơi xếp số)"
+    },
+    {
+      "title": "乾旦",
+      "reading": "qián dàn",
+      "subtitle": "nam diễn viên đóng vai nữ (kinh kịch Trung Quốc)",
+      "detail": "nam diễn viên đóng vai nữ (kinh kịch Trung Quốc)"
+    },
+    {
+      "title": "乱世佳人",
+      "reading": "Luàn shì Jiā rén",
+      "subtitle": "Cuốn theo chiều gió (phim)",
+      "detail": "Cuốn theo chiều gió (phim)"
+    },
+    {
+      "title": "二分音符",
+      "reading": "èr fēn yīn fú",
+      "subtitle": "nốt trắng (âm nhạc)",
+      "detail": "nốt trắng (âm nhạc)"
+    },
+    {
+      "title": "二十一点",
+      "reading": "èr shí yī diǎn",
+      "subtitle": "blackjack (trò chơi bài)",
+      "detail": "blackjack (trò chơi bài)"
+    },
+    {
+      "title": "二次元",
+      "reading": "èr cì yuán",
+      "subtitle": "hai chiều",
+      "detail": "hai chiều; thế giới hư cấu của anime, truyện tranh và trò chơi"
+    },
+    {
+      "title": "二轮片",
+      "reading": "èr lún piàn",
+      "subtitle": "phim chiếu lại",
+      "detail": "phim chiếu lại"
+    },
+    {
+      "title": "二过一",
+      "reading": "èr guò yī",
+      "subtitle": "(bóng đá) bật tường",
+      "detail": "(bóng đá) bật tường; một-hai"
+    },
+    {
+      "title": "二重奏",
+      "reading": "èr chóng zòu",
+      "subtitle": "song tấu (trong âm nhạc)",
+      "detail": "song tấu (trong âm nhạc)"
+    },
+    {
+      "title": "五子棋",
+      "reading": "wǔ zǐ qí",
+      "subtitle": "trò chơi xếp năm quân giống cờ caro)",
+      "detail": "trò chơi xếp năm quân giống cờ caro); Nhật Bản: gomoku; cờ caro"
+    },
+    {
+      "title": "五度",
+      "reading": "wǔ dù",
+      "subtitle": "năm độ",
+      "detail": "năm độ; quãng năm (khoảng cách cơ bản trong âm nhạc, từ đô đến son)"
+    },
+    {
+      "title": "五线谱",
+      "reading": "wǔ xiàn pǔ",
+      "subtitle": "(âm nhạc) khuông nhạc",
+      "detail": "(âm nhạc) khuông nhạc"
+    },
+    {
+      "title": "五音度",
+      "reading": "wǔ yīn dù",
+      "subtitle": "quãng năm (khoảng cách âm nhạc)",
+      "detail": "quãng năm (khoảng cách âm nhạc)"
+    },
+    {
+      "title": "亚洲足球联合会",
+      "reading": "Yà zhōu Zú qiú Lián hé huì",
+      "subtitle": "Liên đoàn Bóng đá Châu Á",
+      "detail": "Liên đoàn Bóng đá Châu Á"
+    },
+    {
+      "title": "亚足联",
+      "reading": "Yà zú lián",
+      "subtitle": "Liên đoàn Bóng đá Châu Á (viết tắt của 亚洲足球联合会 (Yà zhōu Zú qiú Lián hé huì))",
+      "detail": "Liên đoàn Bóng đá Châu Á (viết tắt của 亚洲足球联合会 (Yà zhōu Zú qiú Lián hé huì))"
+    },
+    {
+      "title": "亚运",
+      "reading": "Yà yùn",
+      "subtitle": "Đại hội Thể thao Châu Á",
+      "detail": "Đại hội Thể thao Châu Á"
+    },
+    {
+      "title": "交叉运球",
+      "reading": "jiāo chā yùn qiú",
+      "subtitle": "dẫn bóng đổi tay (bóng rổ)",
+      "detail": "dẫn bóng đổi tay (bóng rổ)"
+    },
+    {
+      "title": "人人网",
+      "reading": "Rén rén Wǎng",
+      "subtitle": "Renren (trang mạng xã hội Trung Quốc)",
+      "detail": "Renren (trang mạng xã hội Trung Quốc)"
+    },
+    {
+      "title": "人有三急",
+      "reading": "rén yǒu sān jí",
+      "subtitle": "(hài hước) cần đi vệ sinh",
+      "detail": "(hài hước) cần đi vệ sinh"
+    },
+    {
+      "title": "人墙",
+      "reading": "rén qiáng",
+      "subtitle": "hàng rào người",
+      "detail": "hàng rào người; (bóng đá) tường phòng ngự"
+    },
+    {
+      "title": "人设",
+      "reading": "rén shè",
+      "subtitle": "thiết kế nhân vật (trong game, manga, v.v.) (viết tắt của 人物设定)",
+      "detail": "thiết kế nhân vật (trong game, manga, v.v.) (viết tắt của 人物设定); (nghĩa bóng) hình ảnh của người nổi tiếng hoặc nhân vật công chúng trong mắt công chúng; nhân dạng công khai"
+    },
+    {
+      "title": "仙乐",
+      "reading": "xiān yuè",
+      "subtitle": "âm nhạc thiên đường",
+      "detail": "âm nhạc thiên đường"
+    },
+    {
+      "title": "代币",
+      "reading": "dài bì",
+      "subtitle": "xu (dùng thay tiền cho máy đánh bạc, trong khu trò chơi, v.v.)",
+      "detail": "xu (dùng thay tiền cho máy đánh bạc, trong khu trò chơi, v.v.)"
+    },
+    {
+      "title": "任达华",
+      "reading": "Rén Dá huá",
+      "subtitle": "Nhậm Đạt Hoa (1955-), diễn viên và nhà sản xuất phim Hong Kong",
+      "detail": "Nhậm Đạt Hoa (1955-), diễn viên và nhà sản xuất phim Hong Kong"
+    },
+    {
+      "title": "伊士曼柯达公司",
+      "reading": "Yī shì màn Kē dá Gōng sī",
+      "subtitle": "Công ty Eastman Kodak (công ty phim của Mỹ)",
+      "detail": "Công ty Eastman Kodak (công ty phim của Mỹ)"
+    },
+    {
+      "title": "伊娃·门德斯",
+      "reading": "Yī wá · Mén dé sī",
+      "subtitle": "Eva Mendes, nữ diễn viên người Mỹ",
+      "detail": "Eva Mendes, nữ diễn viên người Mỹ"
+    },
+    {
+      "title": "休旅车",
+      "reading": "xiū lǚ chē",
+      "subtitle": "xe thể thao đa dụng (SUV)",
+      "detail": "xe thể thao đa dụng (SUV)"
+    },
+    {
+      "title": "休止符",
+      "reading": "xiū zhǐ fú",
+      "subtitle": "khoảng nghỉ (âm nhạc)",
+      "detail": "khoảng nghỉ (âm nhạc)"
+    },
+    {
+      "title": "休闲鞋",
+      "reading": "xiū xián xié",
+      "subtitle": "giày thể thao",
+      "detail": "giày thể thao; giày thường nhật"
+    },
+    {
+      "title": "伴舞",
+      "reading": "bàn wǔ",
+      "subtitle": "làm bạn nhảy với ai",
+      "detail": "làm bạn nhảy với ai; biểu diễn như vũ công phụ; vũ công taxi (bạn nhảy được thuê); người hộ tống"
+    },
+    {
+      "title": "伶人",
+      "reading": "líng rén",
+      "subtitle": "(cũ) diễn viên nam",
+      "detail": "(cũ) diễn viên nam; diễn viên nữ"
+    },
+    {
+      "title": "布景",
+      "reading": "bù jǐng",
+      "subtitle": "(sân khấu) cảnh trí",
+      "detail": "(sân khấu) cảnh trí"
+    },
+    {
+      "title": "低八度",
+      "reading": "dī bā dù",
+      "subtitle": "một quãng tám thấp hơn (âm nhạc)",
+      "detail": "một quãng tám thấp hơn (âm nhạc)"
+    },
+    {
+      "title": "低龄化",
+      "reading": "dī líng huà",
+      "subtitle": "(một nhóm người nhất định, ví dụ: người sử dụng ma túy giải trí) trở nên trẻ hơn, trung bì",
+      "detail": "(một nhóm người nhất định, ví dụ: người sử dụng ma túy giải trí) trở nên trẻ hơn, trung bình, so với trước đây"
+    },
+    {
+      "title": "作曲",
+      "reading": "zuò qǔ",
+      "subtitle": "sáng tác (âm nhạc)",
+      "detail": "sáng tác (âm nhạc)"
+    },
+    {
+      "title": "作秀",
+      "reading": "zuò xiù",
+      "subtitle": "thể hiện (từ mượn, từ tiếng Anh \"show\")",
+      "detail": "thể hiện (từ mượn, từ tiếng Anh \"show\"); làm màu; biểu diễn trên sân khấu"
+    },
+    {
+      "title": "佩奇",
+      "reading": "Pèi qí",
+      "subtitle": "Peppa, từ phim hoạt hình Peppa Pig",
+      "detail": "Peppa, từ phim hoạt hình Peppa Pig"
+    },
+    {
+      "title": "俄罗斯方块",
+      "reading": "É luó sī Fāng kuài",
+      "subtitle": "Trò chơi xếp gạch Tetris (trò chơi điện tử)",
+      "detail": "Trò chơi xếp gạch Tetris (trò chơi điện tử)"
+    },
+    {
+      "title": "保健操",
+      "reading": "bǎo jiàn cāo",
+      "subtitle": "bài tập thể dục sức khỏe",
+      "detail": "bài tập thể dục sức khỏe"
+    },
+    {
+      "title": "保留剧目",
+      "reading": "bǎo liú jù mù",
+      "subtitle": "tác phẩm tiết mục",
+      "detail": "tác phẩm tiết mục; kho tiết mục; mục tiết mục biểu diễn"
+    },
+    {
+      "title": "保驾",
+      "reading": "bǎo jià",
+      "subtitle": "(thời xưa) hộ tống hoàng đế (hoặc nhân vật quan trọng khác)",
+      "detail": "(thời xưa) hộ tống hoàng đế (hoặc nhân vật quan trọng khác); (ngày nay) hộ tống ai đó (thường mang tính hài hước)"
+    },
+    {
+      "title": "侠盗猎车手",
+      "reading": "Xiá dào Liè chē shǒu",
+      "subtitle": "Grand Theft Auto (loạt trò chơi điện tử)",
+      "detail": "Grand Theft Auto (loạt trò chơi điện tử)"
+    },
+    {
+      "title": "侠盗飞车",
+      "reading": "xiá dào fēi chē",
+      "subtitle": "Grand Theft Auto (loạt trò chơi điện tử)",
+      "detail": "Grand Theft Auto (loạt trò chơi điện tử)"
+    },
+    {
+      "title": "修练",
+      "reading": "xiū liàn",
+      "subtitle": "luyện tập (một hoạt động)",
+      "detail": "luyện tập (một hoạt động); biểu diễn"
+    },
+    {
+      "title": "个人赛",
+      "reading": "gè rén sài",
+      "subtitle": "thi đấu cá nhân",
+      "detail": "thi đấu cá nhân; cuộc đua cá nhân"
+    },
+    {
+      "title": "倒仓",
+      "reading": "dǎo cāng",
+      "subtitle": "chuyển kho ngũ cốc (ví dụ: phơi nắng)",
+      "detail": "chuyển kho ngũ cốc (ví dụ: phơi nắng); vỡ giọng (của nam diễn viên opera tuổi dậy thì)"
+    },
+    {
+      "title": "倒嗓",
+      "reading": "dǎo sǎng",
+      "subtitle": "(của ca sĩ) mất giọng",
+      "detail": "(của ca sĩ) mất giọng; giọng nam thay đổi (khi dậy thì)"
+    },
+    {
+      "title": "倒叙",
+      "reading": "dào xù",
+      "subtitle": "hồi tưởng",
+      "detail": "hồi tưởng; hồi tưởng (trong tiểu thuyết, phim ảnh, v.v.)"
+    },
+    {
+      "title": "倒片",
+      "reading": "dào piàn",
+      "subtitle": "(điện ảnh) tua lại cuộn phim",
+      "detail": "(điện ảnh) tua lại cuộn phim; (nhiếp ảnh) tua lại cuộn phim"
+    },
+    {
+      "title": "倒转",
+      "reading": "dào zhuàn",
+      "subtitle": "(thời gian, đoạn video, v.v.) chạy ngược",
+      "detail": "(thời gian, đoạn video, v.v.) chạy ngược; cách phát âm ở Đài Loan dào zhuǎn"
+    },
+    {
+      "title": "倒钩",
+      "reading": "dào gōu",
+      "subtitle": "ngạnh",
+      "detail": "ngạnh; cú xe đạp chổng ngược hoặc cú vô-lê (bóng đá)"
+    },
+    {
+      "title": "候场",
+      "reading": "hòu chǎng",
+      "subtitle": "(diễn viên, vận động viên, v.v.) chuẩn bị ra sân khấu",
+      "detail": "(diễn viên, vận động viên, v.v.) chuẩn bị ra sân khấu; chờ ở cánh gà"
+    },
+    {
+      "title": "倚天屠龙记",
+      "reading": "Yǐ tiān Tú lóng Jì",
+      "subtitle": "Ỷ Thiên Đồ Long Ký, tiểu thuyết võ hiệp (武侠 (wǔ xiá), hiệp sĩ võ thuật) của Kim Dung 金庸 (J",
+      "detail": "Ỷ Thiên Đồ Long Ký, tiểu thuyết võ hiệp (武侠 (wǔ xiá), hiệp sĩ võ thuật) của Kim Dung 金庸 (Jīn Yōng) và các chuyển thể phim"
+    },
+    {
+      "title": "假动作",
+      "reading": "jiǎ dòng zuò",
+      "subtitle": "động tác giả (thể thao)",
+      "detail": "động tác giả (thể thao); động tác đánh lừa"
+    },
+    {
+      "title": "假想敌",
+      "reading": "jiǎ xiǎng dí",
+      "subtitle": "lực lượng đối kháng (trong trò chơi chiến tranh)",
+      "detail": "lực lượng đối kháng (trong trò chơi chiến tranh); kẻ thù giả định (trong nghiên cứu chiến lược)"
+    },
+    {
+      "title": "假摔",
+      "reading": "jiǎ shuāi",
+      "subtitle": "(bóng đá) ăn vạ",
+      "detail": "(bóng đá) ăn vạ; giả vờ; ngã giả"
+    },
+    {
+      "title": "做掉",
+      "reading": "zuò diào",
+      "subtitle": "giết",
+      "detail": "giết; loại bỏ; (thể thao) đánh bại; loại trừ"
+    },
+    {
+      "title": "做操",
+      "reading": "zuò cāo",
+      "subtitle": "tập thể dục",
+      "detail": "tập thể dục; tập gym"
+    },
+    {
+      "title": "停摆",
+      "reading": "tíng bǎi",
+      "subtitle": "(của con lắc) ngừng đung đưa",
+      "detail": "(của con lắc) ngừng đung đưa; (công việc, sản xuất, hoạt động, v.v.) dừng lại; tạm ngưng; bị hủy; bế tắc; (thể thao) tạm ngừng hoạt động"
+    },
+    {
+      "title": "停表",
+      "reading": "tíng biǎo",
+      "subtitle": "đồng hồ bấm giờ",
+      "detail": "đồng hồ bấm giờ; (thể thao) dừng đồng hồ"
+    },
+    {
+      "title": "健儿",
+      "reading": "jiàn ér",
+      "subtitle": "vận động viên hàng đầu",
+      "detail": "vận động viên hàng đầu; chiến binh anh hùng"
+    },
+    {
+      "title": "健美",
+      "reading": "jiàn měi",
+      "subtitle": "khỏe đẹp",
+      "detail": "khỏe đẹp; tập thể dục thẩm mỹ; viết tắt của 健美运动 (jiàn měi yùn dòng)"
+    },
+    {
+      "title": "偶人",
+      "reading": "ǒu rén",
+      "subtitle": "thần tượng (tức là tượng để thờ cúng)",
+      "detail": "thần tượng (tức là tượng để thờ cúng)"
+    },
+    {
+      "title": "偶像剧",
+      "reading": "ǒu xiàng jù",
+      "subtitle": "phim thần tượng",
+      "detail": "phim thần tượng; phim truyền hình mà diễn viên được chọn vì đã nổi tiếng sẵn với khán giả trẻ"
+    },
+    {
+      "title": "偶像包袱",
+      "reading": "ǒu xiàng bāo fu",
+      "subtitle": "gánh nặng phải duy trì hình tượng thần tượng",
+      "detail": "gánh nặng phải duy trì hình tượng thần tượng"
+    },
+    {
+      "title": "偷跑",
+      "reading": "tōu pǎo",
+      "subtitle": "lẻn đi",
+      "detail": "lẻn đi; trốn đi; (thể thao) phạm quy xuất phát; xuất phát sai; (nghĩa bóng) cầm đèn chạy trước ô tô; bắt đầu làm gì đó trước khi được phép; (phim, trò chơi, v.v.) bị rò rỉ trước khi phát hành chính thức"
+    },
+    {
+      "title": "伪纪录片",
+      "reading": "wěi jì lù piàn",
+      "subtitle": "phim tài liệu giả",
+      "detail": "phim tài liệu giả"
+    },
+    {
+      "title": "杰西·欧文斯",
+      "reading": "Jié xī · Ōu wén sī",
+      "subtitle": "Jesse Owens (1913-1980), vận động viên người Mỹ",
+      "detail": "Jesse Owens (1913-1980), vận động viên người Mỹ"
+    },
+    {
+      "title": "杰西卡·艾尔芭",
+      "reading": "Jié xī kǎ · Ài ěr bā",
+      "subtitle": "Jessica Alba, nữ diễn viên người Mỹ",
+      "detail": "Jessica Alba, nữ diễn viên người Mỹ"
+    },
+    {
+      "title": "催泪大片",
+      "reading": "cuī lèi dà piàn",
+      "subtitle": "bộ phim cảm động rơi nước mắt",
+      "detail": "bộ phim cảm động rơi nước mắt"
+    },
+    {
+      "title": "催眠曲",
+      "reading": "cuī mián qǔ",
+      "subtitle": "bài hát ru",
+      "detail": "bài hát ru"
+    },
+    {
+      "title": "传唱",
+      "reading": "chuán chàng",
+      "subtitle": "truyền miệng bài hát",
+      "detail": "truyền miệng bài hát"
+    },
+    {
+      "title": "传球",
+      "reading": "chuán qiú",
+      "subtitle": "(thể thao) chuyền bóng",
+      "detail": "(thể thao) chuyền bóng"
+    },
+    {
+      "title": "传给",
+      "reading": "chuán gěi",
+      "subtitle": "chuyển cho",
+      "detail": "chuyển cho; truyền cho; đưa cho; chuyền (trong bóng đá, v.v.)"
+    },
+    {
+      "title": "传声",
+      "reading": "chuán shēng",
+      "subtitle": "micro",
+      "detail": "micro; video dùng micro"
+    },
+    {
+      "title": "传道",
+      "reading": "chuán dào",
+      "subtitle": "giảng về giáo lý",
+      "detail": "giảng về giáo lý; giảng giải trí tuệ của các thánh nhân xưa; giảng đạo; bài giảng"
+    },
+    {
+      "title": "伤停补时",
+      "reading": "shāng tíng bǔ shí",
+      "subtitle": "(thể thao) thời gian bù giờ chấn thương",
+      "detail": "(thể thao) thời gian bù giờ chấn thương"
+    },
+    {
+      "title": "优伶",
+      "reading": "yōu líng",
+      "subtitle": "(cũ) nghệ sĩ biểu diễn",
+      "detail": "(cũ) nghệ sĩ biểu diễn; nam diễn viên; nữ diễn viên"
+    },
+    {
+      "title": "优诺牌",
+      "reading": "Yōu nuò pái",
+      "subtitle": "Uno (trò chơi bài)",
+      "detail": "Uno (trò chơi bài)"
+    },
+    {
+      "title": "优酷",
+      "reading": "Yōu kù",
+      "subtitle": "Youku, nền tảng lưu trữ video của Trung Quốc",
+      "detail": "Youku, nền tảng lưu trữ video của Trung Quốc"
+    },
+    {
+      "title": "先期录音",
+      "reading": "xiān qī lù yīn",
+      "subtitle": "(làm phim) thu âm trước nhạc nền mà diễn viên sẽ đồng bộ diễn xuất theo trong quá trình qu",
+      "detail": "(làm phim) thu âm trước nhạc nền mà diễn viên sẽ đồng bộ diễn xuất theo trong quá trình quay"
+    },
+    {
+      "title": "先王之乐",
+      "reading": "xiān wáng zhī yuè",
+      "subtitle": "âm nhạc của các vua trước",
+      "detail": "âm nhạc của các vua trước"
+    },
+    {
+      "title": "先发",
+      "reading": "xiān fā",
+      "subtitle": "thực hiện hành động phủ đầu",
+      "detail": "thực hiện hành động phủ đầu; (thể thao) có mặt trong đội hình xuất phát; (trong bóng chày) là người ném bóng xuất phát"
+    },
+    {
+      "title": "克里斯汀·贝尔",
+      "reading": "Kè lǐ sī tīng · Bèi ěr",
+      "subtitle": "Christian Bale (1974-), nam diễn viên người Anh",
+      "detail": "Christian Bale (1974-), nam diễn viên người Anh"
+    },
+    {
+      "title": "入园",
+      "reading": "rù yuán",
+      "subtitle": "vào công viên hoặc nơi vui chơi công cộng (thường có tên kết thúc bằng 园: như vườn thú 动物园",
+      "detail": "vào công viên hoặc nơi vui chơi công cộng (thường có tên kết thúc bằng 园: như vườn thú 动物园 (dòng wù yuán), công viên giải trí 游乐园 (yóu lè yuán) v.v.); ghi danh vào nhà trẻ 幼儿园 (yòu ér yuán); bắt đầu đi nhà trẻ"
+    },
+    {
+      "title": "入场",
+      "reading": "rù chǎng",
+      "subtitle": "vào địa điểm cho một cuộc họp",
+      "detail": "vào địa điểm cho một cuộc họp; vào phòng thi; vào sân vận động, nhà thi đấu, v.v."
+    },
+    {
+      "title": "入局",
+      "reading": "rù jú",
+      "subtitle": "tham gia trò chơi",
+      "detail": "tham gia trò chơi; bị lôi cuốn vào; vướng vào một trò lừa"
+    },
+    {
+      "title": "入戏",
+      "reading": "rù xì",
+      "subtitle": "(diễn viên) nhập vai",
+      "detail": "(diễn viên) nhập vai; trở thành nhân vật; (khán giả) nhập tâm vào vở kịch"
+    },
+    {
+      "title": "入关学",
+      "reading": "rù guān xué",
+      "subtitle": "học thuyết được đề xuất năm 2019 trên mạng xã hội Trung Quốc, xoay quanh ý tưởng Trung Quố",
+      "detail": "học thuyết được đề xuất năm 2019 trên mạng xã hội Trung Quốc, xoay quanh ý tưởng Trung Quốc thay thế Hoa Kỳ trở thành quốc gia thống trị trong trật tự thế giới mới, liên hệ với việc nhà Mãn Thanh lật đổ triều Minh, đạt được sau khi quân Tha"
+    },
+    {
+      "title": "内场",
+      "reading": "nèi chǎng",
+      "subtitle": "khu vực bên trong (của nơi có khu vực bên ngoài)",
+      "detail": "khu vực bên trong (của nơi có khu vực bên ngoài); nhà bếp của nhà hàng (so với khu vực ăn uống); sân trong (bóng chày, v.v.); (Kinh kịch Trung Quốc) khu vực sau cái bàn trên sân khấu"
+    },
+    {
+      "title": "内胆",
+      "reading": "nèi dǎn",
+      "subtitle": "thùng chứa bên trong (ví dụ: nồi bên trong nồi cơm điện, bình giữ nhiệt bên trong phích, b",
+      "detail": "thùng chứa bên trong (ví dụ: nồi bên trong nồi cơm điện, bình giữ nhiệt bên trong phích, bồn bên trong máy nước nóng, ruột bóng đá)"
+    },
+    {
+      "title": "内购",
+      "reading": "nèi gòu",
+      "subtitle": "mua trực tiếp từ công ty của bạn với giá ưu đãi",
+      "detail": "mua trực tiếp từ công ty của bạn với giá ưu đãi; (trò chơi) mua hàng trong ứng dụng"
+    },
+    {
+      "title": "全国运动会",
+      "reading": "Quán guó Yùn dòng huì",
+      "subtitle": "Đại hội Thể thao Toàn quốc, cuộc thi điền kinh Trung Quốc, tổ chức bốn năm một lần từ năm ",
+      "detail": "Đại hội Thể thao Toàn quốc, cuộc thi điền kinh Trung Quốc, tổ chức bốn năm một lần từ năm 1959"
+    },
+    {
+      "title": "全场",
+      "reading": "quán chǎng",
+      "subtitle": "[HSK3]",
+      "detail": "[HSK3]; mọi người có mặt; toàn bộ khán giả; toàn diện; nhất trí; toàn bộ thời gian (của một cuộc thi đấu hoặc trận đấu)"
+    },
+    {
+      "title": "全度音",
+      "reading": "quán dù yīn",
+      "subtitle": "cung toàn cấp (khoảng cách âm nhạc)",
+      "detail": "cung toàn cấp (khoảng cách âm nhạc)"
+    },
+    {
+      "title": "全攻全守",
+      "reading": "quán gōng quán shǒu",
+      "subtitle": "bóng đá tổng lực (bóng đá)",
+      "detail": "bóng đá tổng lực (bóng đá)"
+    },
+    {
+      "title": "全本",
+      "reading": "quán běn",
+      "subtitle": "toàn bộ ấn phẩm",
+      "detail": "toàn bộ ấn phẩm; toàn bộ buổi biểu diễn (hí kịch Trung Quốc)"
+    },
+    {
+      "title": "全音",
+      "reading": "quán yīn",
+      "subtitle": "cả cung (khoảng cách âm nhạc)",
+      "detail": "cả cung (khoảng cách âm nhạc)"
+    },
+    {
+      "title": "八强",
+      "reading": "bā qiáng",
+      "subtitle": "(thể thao) top tám",
+      "detail": "(thể thao) top tám; tứ kết"
+    },
+    {
+      "title": "八音",
+      "reading": "bā yīn",
+      "subtitle": "hệ thống phân loại nhạc cụ cổ đại, dựa trên vật liệu chế tạo nhạc cụ (kim loại 金, đá 石, đấ",
+      "detail": "hệ thống phân loại nhạc cụ cổ đại, dựa trên vật liệu chế tạo nhạc cụ (kim loại 金, đá 石, đất 土, da革, tơ lụa 丝, gỗ 木, bầu 匏, tre 竹); tám loại âm thanh phát ra từ nhạc cụ trong các loại này; âm nhạc"
+    },
+    {
+      "title": "八点档",
+      "reading": "bā diǎn dàng",
+      "subtitle": "khung giờ 8:00 tối (trên truyền hình)",
+      "detail": "khung giờ 8:00 tối (trên truyền hình); (Đài Loan) (thông tục) loạt phim truyền hình phát sóng vào giờ vàng 8:00 tối"
+    },
+    {
+      "title": "公映",
+      "reading": "gōng yìng",
+      "subtitle": "chiếu công khai (một bộ phim)",
+      "detail": "chiếu công khai (một bộ phim)"
+    },
+    {
+      "title": "公演",
+      "reading": "gōng yǎn",
+      "subtitle": "biểu diễn công khai",
+      "detail": "biểu diễn công khai; thực hiện một buổi biểu diễn"
+    },
+    {
+      "title": "公众号",
+      "reading": "gōng zhòng hào",
+      "subtitle": "tài khoản chính thức (trên nền tảng mạng xã hội)",
+      "detail": "tài khoản chính thức (trên nền tảng mạng xã hội)"
+    },
+    {
+      "title": "公开赛",
+      "reading": "gōng kāi sài",
+      "subtitle": "(thể thao) giải vô địch mở",
+      "detail": "(thể thao) giải vô địch mở; mở (như trong \"Giải Mở Rộng Mỹ\")"
+    },
+    {
+      "title": "六艺",
+      "reading": "Liù Yì",
+      "subtitle": "Lục nghệ trong Nho giáo, bao gồm: lễ nghi 礼 (lǐ) (礼仪 (lǐ yí)), âm nhạc 乐 (yuě) (音乐 (yīn yu",
+      "detail": "Lục nghệ trong Nho giáo, bao gồm: lễ nghi 礼 (lǐ) (礼仪 (lǐ yí)), âm nhạc 乐 (yuě) (音乐 (yīn yuè)), bắn cung 射 (shè) (射箭 (shè jiàn)), ngự xa 御 (yù) (驾车 (jià chē)), thư pháp hoặc biết chữ 书 (shū) (识字 (shí zì)), toán học hoặc tính toán 数 (shù) (计算"
+    },
+    {
+      "title": "兵棋推演",
+      "reading": "bīng qí tuī yǎn",
+      "subtitle": "trò chơi chiến tranh",
+      "detail": "trò chơi chiến tranh; mô phỏng một chiến dịch quân sự"
+    },
+    {
+      "title": "再赛",
+      "reading": "zài sài",
+      "subtitle": "thi đấu lại (tức là đấu lại trận hoặc, khi điểm số hòa, thì đấu thêm giờ)",
+      "detail": "thi đấu lại (tức là đấu lại trận hoặc, khi điểm số hòa, thì đấu thêm giờ)"
+    },
+    {
+      "title": "冠名",
+      "reading": "guàn míng",
+      "subtitle": "đặt tên (cho đội thể thao, cuộc thi, v.v.)",
+      "detail": "đặt tên (cho đội thể thao, cuộc thi, v.v.)"
+    },
+    {
+      "title": "冰上运动",
+      "reading": "bīng shàng yùn dòng",
+      "subtitle": "thể thao trên băng",
+      "detail": "thể thao trên băng"
+    },
+    {
+      "title": "冰场",
+      "reading": "bīng chǎng",
+      "subtitle": "sân trượt băng",
+      "detail": "sân trượt băng; sân băng; nhà thi đấu băng"
+    },
+    {
+      "title": "冷场",
+      "reading": "lěng chǎng",
+      "subtitle": "chờ đợi trên sân khấu",
+      "detail": "chờ đợi trên sân khấu; (nghĩa bóng) im lặng khó xử"
+    },
+    {
+      "title": "冷门",
+      "reading": "lěng mén",
+      "subtitle": "một nhánh ít được chú ý (của nghệ thuật, khoa học, thể thao, v.v.)",
+      "detail": "một nhánh ít được chú ý (của nghệ thuật, khoa học, thể thao, v.v.); nghĩa bóng: một người hoàn toàn không được biết đến nhưng thắng trong một cuộc thi"
+    },
+    {
+      "title": "凝重",
+      "reading": "níng zhòng",
+      "subtitle": "trang nghiêm",
+      "detail": "trang nghiêm; nghiêm nghị (biểu cảm); tác phong uy nghiêm; (bầu không khí) nặng nề; (âm nhạc, v.v.) sâu lắng và vang dội"
+    },
+    {
+      "title": "凡尔赛文学",
+      "reading": "Fán ěr sài wén xué",
+      "subtitle": "(slang) bài đăng mạng xã hội nhằm khoe khoang một cách khiêm tốn",
+      "detail": "(slang) bài đăng mạng xã hội nhằm khoe khoang một cách khiêm tốn"
+    },
+    {
+      "title": "凯歌",
+      "reading": "kǎi gē",
+      "subtitle": "bài thánh ca khải hoàn",
+      "detail": "bài thánh ca khải hoàn; bài hát chiến thắng; khúc khải hoàn"
+    },
+    {
+      "title": "出品人",
+      "reading": "chū pǐn rén",
+      "subtitle": "nhà sản xuất (phim)",
+      "detail": "nhà sản xuất (phim)"
+    },
+    {
+      "title": "出彩",
+      "reading": "chū cǎi",
+      "subtitle": "biểu diễn xuất sắc",
+      "detail": "biểu diễn xuất sắc; xuất sắc; rực rỡ; tuyệt vời"
+    },
+    {
+      "title": "出战",
+      "reading": "chū zhàn",
+      "subtitle": "(quân sự) ra trận",
+      "detail": "(quân sự) ra trận; (thể thao) thi đấu"
+    },
+    {
+      "title": "出戏",
+      "reading": "chū xì",
+      "subtitle": "(diễn viên) thoát vai diễn (ví dụ: sau khi kết thúc vở diễn)",
+      "detail": "(diễn viên) thoát vai diễn (ví dụ: sau khi kết thúc vở diễn); (khán giả) mất hứng thú với vở diễn"
+    },
+    {
+      "title": "出操",
+      "reading": "chū cāo",
+      "subtitle": "tập luyện",
+      "detail": "tập luyện; tập thể dục; ra ngoài trời vận động"
+    },
+    {
+      "title": "出演",
+      "reading": "chū yǎn",
+      "subtitle": "xuất hiện (trong chương trình, v.v.)",
+      "detail": "xuất hiện (trong chương trình, v.v.); một sự xuất hiện (trên sân khấu, v.v.)"
+    },
+    {
+      "title": "出界",
+      "reading": "chū jiè",
+      "subtitle": "vượt qua biên giới",
+      "detail": "vượt qua biên giới; (thể thao) ra ngoài biên"
+    },
+    {
+      "title": "出线",
+      "reading": "chū xiàn",
+      "subtitle": "(thể thao) ra ngoài biên",
+      "detail": "(thể thao) ra ngoài biên; vượt qua vạch; lọt vào vòng tiếp theo của cuộc thi; (Đài Loan) (nghĩa bóng) đạt tiêu chuẩn; đạt thành công"
+    },
+    {
+      "title": "出菜秀",
+      "reading": "chū cài xiù",
+      "subtitle": "biểu diễn bữa tối",
+      "detail": "biểu diễn bữa tối; bữa tối kèm trình diễn"
+    },
+    {
+      "title": "出赛",
+      "reading": "chū sài",
+      "subtitle": "thi đấu",
+      "detail": "thi đấu; tham gia (một sự kiện thể thao)"
+    },
+    {
+      "title": "出道",
+      "reading": "chū dào",
+      "subtitle": "bắt đầu sự nghiệp",
+      "detail": "bắt đầu sự nghiệp; (của người biểu diễn) ra mắt lần đầu"
+    },
+    {
+      "title": "出镜",
+      "reading": "chū jìng",
+      "subtitle": "xuất hiện trên máy quay",
+      "detail": "xuất hiện trên máy quay; đóng vai trong phim"
+    },
+    {
+      "title": "刀塔",
+      "reading": "Dāo tǎ",
+      "subtitle": "Defense of the Ancients (DotA), trò chơi điện tử",
+      "detail": "Defense of the Ancients (DotA), trò chơi điện tử"
+    },
+    {
+      "title": "分散和弦",
+      "reading": "fēn sàn hé xián",
+      "subtitle": "(âm nhạc) arpeggio",
+      "detail": "(âm nhạc) arpeggio"
+    },
+    {
+      "title": "分锅",
+      "reading": "fēn guō",
+      "subtitle": "(phương ngữ) ra ở riêng",
+      "detail": "(phương ngữ) ra ở riêng; (thể thao, v.v.) phân tích lý do thất bại"
+    },
+    {
+      "title": "切入",
+      "reading": "qiē rù",
+      "subtitle": "cắt vào",
+      "detail": "cắt vào; thâm nhập sâu vào (một chủ đề, lĩnh vực, v.v.); (thể thao) (bóng đá, v.v.) xuyên thủng (hàng phòng ngự của đội đối phương); (điện ảnh) cắt (sang cảnh tiếp theo)"
+    },
+    {
+      "title": "切末",
+      "reading": "qiè mo",
+      "subtitle": "đạo cụ sân khấu",
+      "detail": "đạo cụ sân khấu"
+    },
+    {
+      "title": "划拳",
+      "reading": "huá quán",
+      "subtitle": "trò chơi đoán ngón tay",
+      "detail": "trò chơi đoán ngón tay"
+    },
+    {
+      "title": "删剪",
+      "reading": "shān jiǎn",
+      "subtitle": "cắt (khỏi phim, v.v.)",
+      "detail": "cắt (khỏi phim, v.v.); kiểm duyệt"
+    },
+    {
+      "title": "删减",
+      "reading": "shān jiǎn",
+      "subtitle": "rút gọn (một văn bản)",
+      "detail": "rút gọn (một văn bản); cắt bỏ (trong phim); cắt giảm (ngân sách, chương trình học)"
+    },
+    {
+      "title": "刷剧",
+      "reading": "shuā jù",
+      "subtitle": "cày phim (truyền hình)",
+      "detail": "cày phim (truyền hình)"
+    },
+    {
+      "title": "刺杀",
+      "reading": "cì shā",
+      "subtitle": "ám sát",
+      "detail": "ám sát; (quân sự) đánh nhau bằng lưỡi lê; (bóng chày) khiến vận động viên bị loại"
+    },
+    {
+      "title": "剁手节",
+      "reading": "duò shǒu jié",
+      "subtitle": "(hài hước) ngày mua sắm trực tuyến điên cuồng, như ngày Lễ Độc thân",
+      "detail": "(hài hước) ngày mua sắm trực tuyến điên cuồng, như ngày Lễ Độc thân"
+    },
+    {
+      "title": "削球",
+      "reading": "xiāo qiú",
+      "subtitle": "(thể thao) chặt",
+      "detail": "(thể thao) chặt; cắt"
+    },
+    {
+      "title": "前传",
+      "reading": "qián chuán",
+      "subtitle": "chuyền bóng lên (thể thao)",
+      "detail": "chuyền bóng lên (thể thao)"
+    },
+    {
+      "title": "前奏曲",
+      "reading": "qián zòu qǔ",
+      "subtitle": "khúc dạo đầu (âm nhạc)",
+      "detail": "khúc dạo đầu (âm nhạc)"
+    },
+    {
+      "title": "前台",
+      "reading": "qián tái",
+      "subtitle": "sân khấu",
+      "detail": "sân khấu; khu vực trước sân khấu; bối cảnh chính trị, v.v. (đôi khi chê bai); quầy lễ tân; quầy tiếp tân; (tin học) front-end; tiền cảnh"
+    },
+    {
+      "title": "前卫",
+      "reading": "qián wèi",
+      "subtitle": "tiền vệ",
+      "detail": "tiền vệ; hàng đầu; tiên phong; vị trí tiền đạo (bóng đá)"
+    },
+    {
+      "title": "前锋",
+      "reading": "qián fēng",
+      "subtitle": "tiên phong",
+      "detail": "tiên phong; tiền tuyến; tiền đạo (thể thao)"
+    },
+    {
+      "title": "剪刀石头布",
+      "reading": "jiǎn dāo shí tou bù",
+      "subtitle": "trò chơi oẳn tù tì",
+      "detail": "trò chơi oẳn tù tì"
+    },
+    {
+      "title": "剪接",
+      "reading": "jiǎn jiē",
+      "subtitle": "dựng phim",
+      "detail": "dựng phim; dựng cảnh; cắt hoặc chỉnh sửa phim"
+    },
+    {
+      "title": "剪映",
+      "reading": "Jiǎn yìng",
+      "subtitle": "CapCut, a short-form video editing app developed by ByteDance 字节跳动 (Zì jié Tiào dòng)",
+      "detail": "CapCut, a short-form video editing app developed by ByteDance 字节跳动 (Zì jié Tiào dòng)"
+    },
+    {
+      "title": "剪辑",
+      "reading": "jiǎn jí",
+      "subtitle": "chỉnh sửa (hình ảnh video, phim)",
+      "detail": "chỉnh sửa (hình ảnh video, phim)"
+    },
+    {
+      "title": "副本",
+      "reading": "fù běn",
+      "subtitle": "bản sao",
+      "detail": "bản sao; bản trùng; bản chép lại; (trong trò chơi trực tuyến) phó bản"
+    },
+    {
+      "title": "剧坛",
+      "reading": "jù tán",
+      "subtitle": "giới hí kịch",
+      "detail": "giới hí kịch; giới sân khấu"
+    },
+    {
+      "title": "剧情",
+      "reading": "jù qíng",
+      "subtitle": "cốt truyện",
+      "detail": "cốt truyện; tình tiết; phim chính kịch (thể loại)"
+    },
+    {
+      "title": "剧本杀",
+      "reading": "jù běn shā",
+      "subtitle": "trò chơi án mạng bí ẩn (trò chơi nhập vai)",
+      "detail": "trò chơi án mạng bí ẩn (trò chơi nhập vai)"
+    },
+    {
+      "title": "剧照",
+      "reading": "jù zhào",
+      "subtitle": "ảnh chụp trong một vở kịch",
+      "detail": "ảnh chụp trong một vở kịch; cảnh tĩnh (từ một bộ phim)"
+    },
+    {
+      "title": "剧目",
+      "reading": "jù mù",
+      "subtitle": "tác phẩm sân khấu (kịch hoặc opera)",
+      "detail": "tác phẩm sân khấu (kịch hoặc opera); danh sách tiết mục; danh sách vở kịch hoặc opera"
+    },
+    {
+      "title": "剧终",
+      "reading": "jù zhōng",
+      "subtitle": "Hết phim (xuất hiện ở cuối phim, v.v.)",
+      "detail": "Hết phim (xuất hiện ở cuối phim, v.v.)"
+    },
+    {
+      "title": "剧组",
+      "reading": "jù zǔ",
+      "subtitle": "dàn diễn viên và đội sản xuất",
+      "detail": "dàn diễn viên và đội sản xuất; nhóm biểu diễn và sản xuất"
+    },
+    {
+      "title": "剧荒",
+      "reading": "jù huāng",
+      "subtitle": "(từ mới khoảng năm 2016) không có phim truyền hình để xem",
+      "detail": "(từ mới khoảng năm 2016) không có phim truyền hình để xem"
+    },
+    {
+      "title": "剧透",
+      "reading": "jù tòu",
+      "subtitle": "rò rỉ cốt truyện",
+      "detail": "rò rỉ cốt truyện; tình tiết phim"
+    },
+    {
+      "title": "剧集",
+      "reading": "jù jí",
+      "subtitle": "(phim truyền hình) loạt",
+      "detail": "(phim truyền hình) loạt; phần tập"
+    },
+    {
+      "title": "刘家辉",
+      "reading": "Liú Jiā huī",
+      "subtitle": "Gordon Liu (1955-), diễn viên hành động Hồng Kông",
+      "detail": "Gordon Liu (1955-), diễn viên hành động Hồng Kông"
+    },
+    {
+      "title": "刘德华",
+      "reading": "Liú Dé huá",
+      "subtitle": "Andy Lau (1961-), ca sĩ Cantopop và diễn viên Hồng Kông",
+      "detail": "Andy Lau (1961-), ca sĩ Cantopop và diễn viên Hồng Kông"
+    },
+    {
+      "title": "刘翔",
+      "reading": "Liú Xiáng",
+      "subtitle": "Liu Xiang (1983-), vận động viên chạy vượt rào đoạt huy chương vàng Olympic 2004 của Trung",
+      "detail": "Liu Xiang (1983-), vận động viên chạy vượt rào đoạt huy chương vàng Olympic 2004 của Trung Quốc"
+    },
+    {
+      "title": "刘青云",
+      "reading": "Liú Qīng yún",
+      "subtitle": "Lưu Thanh Vân (1964-), diễn viên Hồng Kông",
+      "detail": "Lưu Thanh Vân (1964-), diễn viên Hồng Kông"
+    },
+    {
+      "title": "剑道",
+      "reading": "jiàn dào",
+      "subtitle": "kendō (môn thể thao)",
+      "detail": "kendō (môn thể thao)"
+    },
+    {
+      "title": "力度",
+      "reading": "lì dù",
+      "subtitle": "sức mạnh",
+      "detail": "sức mạnh; nhiệt huyết; nỗ lực; (âm nhạc) cường độ"
+    },
+    {
+      "title": "加时",
+      "reading": "jiā shí",
+      "subtitle": "(thể thao) hiệp phụ",
+      "detail": "(thể thao) hiệp phụ; thời gian bù giờ; đá play-off"
+    },
+    {
+      "title": "加时赛",
+      "reading": "jiā shí sài",
+      "subtitle": "(thể thao) hiệp phụ",
+      "detail": "(thể thao) hiệp phụ; thời gian bù giờ; đá play-off"
+    },
+    {
+      "title": "加索尔",
+      "reading": "Jiā suǒ ěr",
+      "subtitle": "Gasol (tên)",
+      "detail": "Gasol (tên); Pau Gasol (1980-), cựu cầu thủ bóng rổ chuyên nghiệp Tây Ban Nha (NBA); Marc Gasol (1985-), cầu thủ bóng rổ chuyên nghiệp Tây Ban Nha"
+    },
+    {
+      "title": "加赛",
+      "reading": "jiā sài",
+      "subtitle": "trận đấu thêm",
+      "detail": "trận đấu thêm; thi đấu lại"
+    },
+    {
+      "title": "助攻",
+      "reading": "zhù gōng",
+      "subtitle": "(quân sự) thực hiện tấn công phụ",
+      "detail": "(quân sự) thực hiện tấn công phụ; (nghĩa bóng) hỗ trợ giải quyết vấn đề; (thể thao) tham gia vào pha chơi mà đồng đội ghi điểm (tức là thực hiện pha kiến tạo)"
+    },
+    {
+      "title": "劲射",
+      "reading": "jìng shè",
+      "subtitle": "cú sút mạnh (ví dụ: trong bóng đá)",
+      "detail": "cú sút mạnh (ví dụ: trong bóng đá)"
+    },
+    {
+      "title": "动作片",
+      "reading": "dòng zuò piàn",
+      "subtitle": "phim hành động",
+      "detail": "phim hành động"
+    },
+    {
+      "title": "动漫",
+      "reading": "dòng màn",
+      "subtitle": "hoạt hình và truyện tranh",
+      "detail": "hoạt hình và truyện tranh; anime và manga; phim hoạt hình; phim anime"
+    },
+    {
+      "title": "胜率",
+      "reading": "shèng lǜ",
+      "subtitle": "(thể thao) tỷ lệ thắng",
+      "detail": "(thể thao) tỷ lệ thắng; tỷ lệ chiến thắng; xác suất thắng"
+    },
+    {
+      "title": "勾手",
+      "reading": "gōu shǒu",
+      "subtitle": "thông đồng",
+      "detail": "thông đồng; hợp tác; (bóng rổ) cú ném móc"
+    },
+    {
+      "title": "包剪锤",
+      "reading": "bāo jiǎn chuí",
+      "subtitle": "trò chơi oẳn tù tì",
+      "detail": "trò chơi oẳn tù tì"
+    },
+    {
+      "title": "包袱",
+      "reading": "bāo fu",
+      "subtitle": "[HSK6]",
+      "detail": "[HSK6]; vải gói; một gói được bọc trong vải; gánh nặng; trọng lượng; phần hài hước; câu chốt"
+    },
+    {
+      "title": "包金",
+      "reading": "bāo jīn",
+      "subtitle": "mạ vàng",
+      "detail": "mạ vàng; (cũ) thù lao trả cho diễn viên hoặc đoàn kịch bởi nhà hát"
+    },
+    {
+      "title": "包银",
+      "reading": "bāo yín",
+      "subtitle": "tiền thù lao hợp đồng (đặc biệt là lương diễn viên thời trước)",
+      "detail": "tiền thù lao hợp đồng (đặc biệt là lương diễn viên thời trước)"
+    },
+    {
+      "title": "化装",
+      "reading": "huà zhuāng",
+      "subtitle": "(diễn viên) hoá trang",
+      "detail": "(diễn viên) hoá trang; cải trang"
+    },
+    {
+      "title": "北京国家游泳中心",
+      "reading": "Běi jīng Guó jiā Yóu yǒng Zhōng xīn",
+      "subtitle": "Trung tâm Thể thao Dưới nước Quốc gia Bắc Kinh, địa điểm thi đấu bơi lội của Thế vận hội B",
+      "detail": "Trung tâm Thể thao Dưới nước Quốc gia Bắc Kinh, địa điểm thi đấu bơi lội của Thế vận hội Bắc Kinh 2008"
+    },
+    {
+      "title": "北京电影学院",
+      "reading": "Běi jīng Diàn yǐng Xué yuàn",
+      "subtitle": "Học viện Điện ảnh Bắc Kinh",
+      "detail": "Học viện Điện ảnh Bắc Kinh"
+    },
+    {
+      "title": "汇映",
+      "reading": "huì yìng",
+      "subtitle": "trình chiếu chung",
+      "detail": "trình chiếu chung; trình chiếu liên tiếp bộ sưu tập phim"
+    },
+    {
+      "title": "汇演",
+      "reading": "huì yǎn",
+      "subtitle": "biểu diễn chung",
+      "detail": "biểu diễn chung"
+    },
+    {
+      "title": "匹克",
+      "reading": "Pǐ kè",
+      "subtitle": "Công ty TNHH Sản phẩm Thể thao Peak, công ty đồ thể thao Trung Quốc",
+      "detail": "Công ty TNHH Sản phẩm Thể thao Peak, công ty đồ thể thao Trung Quốc"
+    },
+    {
+      "title": "十二码",
+      "reading": "shí èr mǎ",
+      "subtitle": "12 thước (thể thao)",
+      "detail": "12 thước (thể thao); cú phạt đền"
+    },
+    {
+      "title": "十面埋伏",
+      "reading": "Shí miàn Mái fú",
+      "subtitle": "Phục kích mười mặt (tác phẩm độc tấu tỳ bà)",
+      "detail": "Phục kích mười mặt (tác phẩm độc tấu tỳ bà); Thập diện mai phục (phim năm 2004 của Trương Nghệ Mưu 张艺谋 (Zhāng Yì móu))"
+    },
+    {
+      "title": "升号",
+      "reading": "shēng hào",
+      "subtitle": "(âm nhạc) dấu thăng (♯)",
+      "detail": "(âm nhạc) dấu thăng (♯)"
+    },
+    {
+      "title": "卓别林",
+      "reading": "Zhuó bié lín",
+      "subtitle": "Charlie Chaplin (1899-1977), diễn viên và đạo diễn phim người Anh",
+      "detail": "Charlie Chaplin (1899-1977), diễn viên và đạo diễn phim người Anh"
+    },
+    {
+      "title": "协和",
+      "reading": "xié hé",
+      "subtitle": "hòa hợp",
+      "detail": "hòa hợp; hài hòa; hợp tác; (âm nhạc) thuận tai"
+    },
+    {
+      "title": "协奏",
+      "reading": "xié zòu",
+      "subtitle": "biểu diễn (một bản concerto)",
+      "detail": "biểu diễn (một bản concerto)"
+    },
+    {
+      "title": "南泥湾",
+      "reading": "Nán ní wān",
+      "subtitle": "Nanniwan, thị trấn cách 45 km về phía nam của Diên An 延安 (Yán ān), Thiểm Tây",
+      "detail": "Nanniwan, thị trấn cách 45 km về phía nam của Diên An 延安 (Yán ān), Thiểm Tây; Bài hát \"Nanniwan\", được viết năm 1943 để ca ngợi thành tựu của các nhà cách mạng cộng sản ở Nanniwan, nơi lữ đoàn 359 của Bát Lộ Quân khai hoang đất cằn cỗi nhằm"
+    },
+    {
+      "title": "博弈",
+      "reading": "bó yì",
+      "subtitle": "các trò chơi (như cờ, xúc xắc, v.v.)",
+      "detail": "các trò chơi (như cờ, xúc xắc, v.v.); cờ bạc; cuộc thi"
+    },
+    {
+      "title": "博弈论",
+      "reading": "bó yì lùn",
+      "subtitle": "lý thuyết trò chơi",
+      "detail": "lý thuyết trò chơi"
+    },
+    {
+      "title": "卡位",
+      "reading": "kǎ wèi",
+      "subtitle": "(thể thao) tranh giành vị trí",
+      "detail": "(thể thao) tranh giành vị trí; (bóng rổ) chặn đối phương; (thương mại) tạo dựng vị thế trên thị trường cạnh tranh (cũng đọc là qiǎ wèi); chỗ ngồi dạng buồng (luôn đọc là kǎ wèi trong nghĩa này)"
+    },
+    {
+      "title": "卡司",
+      "reading": "kǎ sī",
+      "subtitle": "dàn diễn viên (từ mượn)",
+      "detail": "dàn diễn viên (từ mượn)"
+    },
+    {
+      "title": "卡秋莎",
+      "reading": "Kǎ qiū shā",
+      "subtitle": "Katyusha (tên)",
+      "detail": "Katyusha (tên); tên một bài hát thời chiến của Nga; biệt danh của bệ phóng tên lửa được Hồng quân sử dụng trong Thế chiến II; cũng viết là 喀秋莎"
+    },
+    {
+      "title": "卡美拉",
+      "reading": "Kǎ měi lā",
+      "subtitle": "Gamera (tiếng Nhật ガメラ Gamera), quái vật trong phim Nhật Bản",
+      "detail": "Gamera (tiếng Nhật ガメラ Gamera), quái vật trong phim Nhật Bản"
+    },
+    {
+      "title": "卡农",
+      "reading": "kǎ nóng",
+      "subtitle": "canon (âm nhạc) (từ mượn)",
+      "detail": "canon (âm nhạc) (từ mượn)"
+    },
+    {
+      "title": "卡点",
+      "reading": "kǎ diǎn",
+      "subtitle": "đồng bộ (một video, v.v.) theo nhịp của một bản nhạc",
+      "detail": "đồng bộ (một video, v.v.) theo nhịp của một bản nhạc"
+    },
+    {
+      "title": "即时制",
+      "reading": "jí shí zhì",
+      "subtitle": "thời gian thực (trò chơi)",
+      "detail": "thời gian thực (trò chơi)"
+    },
+    {
+      "title": "卸装",
+      "reading": "xiè zhuāng",
+      "subtitle": "(diễn viên) tẩy trang và thay trang phục",
+      "detail": "(diễn viên) tẩy trang và thay trang phục; (tin học) gỡ cài đặt; tháo gỡ"
+    },
+    {
+      "title": "原唱",
+      "reading": "yuán chàng",
+      "subtitle": "hát bản gốc của một bài hát (khác với bản cover)",
+      "detail": "hát bản gốc của một bài hát (khác với bản cover); ca sĩ trình bày bản gốc của bài hát"
+    },
+    {
+      "title": "原班人马",
+      "reading": "yuán bān rén mǎ",
+      "subtitle": "dàn diễn viên gốc",
+      "detail": "dàn diễn viên gốc; đội nhóm trước đây"
+    },
+    {
+      "title": "原声带",
+      "reading": "yuán shēng dài",
+      "subtitle": "nhạc phim",
+      "detail": "nhạc phim; băng gốc"
+    },
+    {
+      "title": "厌战",
+      "reading": "yàn zhàn",
+      "subtitle": "chán ghét chiến tranh",
+      "detail": "chán ghét chiến tranh; (nghĩa bóng) mất ý chí tiếp tục chiến đấu (trận đấu thể thao, trận chiến pháp lý, v.v.)"
+    },
+    {
+      "title": "参演",
+      "reading": "cān yǎn",
+      "subtitle": "tham gia biểu diễn",
+      "detail": "tham gia biểu diễn; xuất hiện trong (một bộ phim,...)"
+    },
+    {
+      "title": "友谊地久天长",
+      "reading": "Yǒu yì dì jiǔ tiān cháng",
+      "subtitle": "Auld Lang Syne, bài hát Scotland với lời của Robert Burns 罗伯特·伯恩斯 (Luó bó tè · Bó ēn sī), ",
+      "detail": "Auld Lang Syne, bài hát Scotland với lời của Robert Burns 罗伯特·伯恩斯 (Luó bó tè · Bó ēn sī), được hát để đánh dấu bắt đầu năm mới hoặc như một lời chia tay; cũng được chuyển ngữ là 友谊万岁 (Yǒu yì wàn suì) hoặc 友谊天长地久 (Yǒu yì tiān cháng dì jiǔ)"
+    }
+  ]
+}

@@ -118,5 +118,45 @@
     "sizeLabel": "~113 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_places_names.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
+  },
+  {
+    "id": "pack_education_study",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung Giáo dục, Trường học & Du học",
+    "subtitle": "Đại học, học bổng, ký túc xá, môn học, thi cử, nghiên cứu & đời sống du học sinh",
+    "itemCount": 420,
+    "sizeLabel": "~123 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_education_study.json",
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
+  },
+  {
+    "id": "pack_beauty_fashion",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung Thời trang, Mỹ phẩm & Làm đẹp",
+    "subtitle": "Quần áo, phụ kiện, chăm sóc da, trang điểm, salon tóc & xu hướng thời trang",
+    "itemCount": 420,
+    "sizeLabel": "~152 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_beauty_fashion.json",
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
+  },
+  {
+    "id": "pack_real_estate_design",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung Bất động sản, Kiến trúc & Nội thất",
+    "subtitle": "Mua bán nhà đất, thuê căn hộ, bản vẽ kiến trúc, trang trí nội thất & vật liệu xây dựng",
+    "itemCount": 420,
+    "sizeLabel": "~105 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_real_estate_design.json",
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
+  },
+  {
+    "id": "pack_sports_entertainment",
+    "category": "Chuyên ngành",
+    "title": "Tiếng Trung Thể thao, Giải trí & Mạng xã hội",
+    "subtitle": "Bóng đá, gym, âm nhạc, phim ảnh, trò chơi điện tử, idol & ngôn ngữ mạng Trung Quốc",
+    "itemCount": 420,
+    "sizeLabel": "~128 KB",
+    "url": "https://tudien-viettrung-data.pages.dev/pack_sports_entertainment.json",
+    "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   }
 ]

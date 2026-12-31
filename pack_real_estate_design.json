@@ -1,0 +1,2529 @@
+{
+  "id": "pack_real_estate_design",
+  "category": "Chuyên ngành",
+  "title": "Tiếng Trung Bất động sản, Kiến trúc & Nội thất",
+  "subtitle": "Mua bán nhà đất, thuê căn hộ, bản vẽ kiến trúc, trang trí nội thất & vật liệu xây dựng",
+  "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)",
+  "items": [
+    {
+      "title": "上游",
+      "reading": "shàng yóu",
+      "subtitle": "thượng nguồn (của sông); cấp trên; tầng lớp trên",
+      "detail": "Hán-Việt: THƯỢNG DU • Cấp độ: HSK6 • Ví dụ: 他在每一条大道上游泳，直到最后到达月台。 (Tā zài měi yī tiáo dà dào shàng yóu yǒng, zhí dào zuì hòu dào dá yuè tái.) — Nó bơi xuống từng cửa cho tới khi nó tìm đến được cái bệ."
+    },
+    {
+      "title": "修",
+      "reading": "xiū",
+      "subtitle": "trang trí; tô điểm; sửa chữa",
+      "detail": "Hán-Việt: TU • Cấp độ: HSK4 • Ví dụ: 笨重家具前面翻修公路，车辆停止通行。 (Bèn zhòng jiā jù qián miàn fān xiū gōng lù, chē liàng tíng zhǐ tōng xíng.) — đồ gia dụng cồng kềnh phía trước đang sửa đường, xe cộ không qua lại được."
+    },
+    {
+      "title": "家伙",
+      "reading": "jiā huo",
+      "subtitle": "món ăn, dụng cụ hoặc nội thất trong nhà; động vật nuôi; (thông tục) gã",
+      "detail": "Hán-Việt: GIA HỎA • Cấp độ: HSK6 • Ví dụ: 一个很棒，很乖，很帅气，很酷的家伙。 (Yí gè hěn bàng, hěn guāi, hěn shuài qì, hěn kù de jiā huo.) — Anh ta rất tuyệt vời, lịch thiệp, đẹp trai và dễ thương đến chết được. Xin lỗi cô?"
+    },
+    {
+      "title": "公寓",
+      "reading": "gōng yù",
+      "subtitle": "toà nhà chung cư; khu căn hộ (có thể là nhà ở công cộng hoặc chung cư tư nhân, v.v.) (LT:套 (tào))",
+      "detail": "Hán-Việt: CÔNG NGỤ • Cấp độ: HSK5 • Ví dụ: 那我们就去在我公寓对面的一家餐馆吧。 (Nà wǒ men jiù qù zài wǒ gōng yù duì miàn de yī jiā cān guǎn ba.) — Chúng ta hãy ăn ở nhà hàng đối diện với căn hộ của tôi phía bên kia đường."
+    },
+    {
+      "title": "出租",
+      "reading": "chū zū",
+      "subtitle": "cho thuê",
+      "detail": "Hán-Việt: XUẤT TÔ • Cấp độ: HSK2 • Ví dụ: 她是在说她在雪撬出租处的工作，是吧？ (Tā shì zài shuō tā zài xuě qiào chū zū chù de gōng zuò, shì ba?) — Những gì bà ấy nói có nghĩa là làm việc tại nơi cho thuê ván trượt tuyết, phải không?"
+    },
+    {
+      "title": "别墅",
+      "reading": "bié shù",
+      "subtitle": "biệt thự",
+      "detail": "Hán-Việt: BIỆT THỰ • Cấp độ: HSK6 • Ví dụ: 后面还留有联系电话及别墅详细地址等等。 (Hòu miàn hái liú yǒu lián xì diàn huà jí bié shù xiáng xì dì zhǐ děng děng.) — Phía sau còn có địa chỉ chi tiết của căn biệt thự và số điện thoại liên lạc."
+    },
+    {
+      "title": "吉利",
+      "reading": "jí lì",
+      "subtitle": "cát tường; may mắn; thuận lợi",
+      "detail": "Hán-Việt: CÁT LỢI • Cấp độ: HSK6 • Ví dụ: 奶奶：对对对，这大过年的多不吉利啊！ (Nǎi nǎi: duì duì duì, zhè dà guò nián de duō bù jí lì a!) — Bà nội: Đúng, đúng, năm mới không có may mắn đâu!"
+    },
+    {
+      "title": "单元",
+      "reading": "dān yuán",
+      "subtitle": "đơn vị (hình thành một thể); thành phần; (trong toà nhà chung cư) lối vào hoặc cầu thang",
+      "detail": "Hán-Việt: ĐƠN NGUYÊN • Cấp độ: HSK5 • Ví dụ: 网格单元格可以通过这个空间移动这个观点。 (Wǎng gé dān yuán gé kě yǐ tōng guò zhè ge kōng jiān yí dòng zhè ge guān diǎn.) — Các tế bào lưới có thể dịch chuyển điểm quan sát này qua không gian đằng kia."
+    },
+    {
+      "title": "图案",
+      "reading": "tú àn",
+      "subtitle": "thiết kế; hoa văn",
+      "detail": "Hán-Việt: ĐỒ ÁN • Cấp độ: HSK6 • Ví dụ: 琳达：红色的，上面有一些心形图案。 (Lín dá: hóng sè de, shàng miàn yǒu yī xiē xīn xíng tú àn.) — Linda: Nó màu đỏ, bên trên có mấy hình trái tim."
+    },
+    {
+      "title": "地下室",
+      "reading": "dì xià shì",
+      "subtitle": "tầng hầm; hầm chứa",
+      "detail": "Hán-Việt: ĐỊA HẠ THẤT • Cấp độ: HSK6 • Ví dụ: “这里，还有地下室吗”,表哥问道。 (“ zhè lǐ, hái yǒu dì xià shì ma”, biǎo gē wèn dào.) — “Ở đây, còn có tầng hầm nữa à ”, anh họ hỏi."
+    },
+    {
+      "title": "城",
+      "reading": "chéng",
+      "subtitle": "tường thành; thành phố; thị trấn",
+      "detail": "Hán-Việt: THÀNH • Cấp độ: HSK3 • Ví dụ: 登上宝塔山，就可看到延安全城的景致。 (Dēng shàng bǎo tǎ shān, jiù kě kàn dào yán ān quán chéng de jǐng zhì.) — lên núi Bảo Tháp có thể nhìn thấy toàn cảnh thành Diên An."
+    },
+    {
+      "title": "墙",
+      "reading": "qiáng",
+      "subtitle": "tường (LT: 面 (miàn), 堵 (dǔ)); (tiếng lóng) chặn (trang web) (thường ở dạng bị động: 被墙 (bèi qiáng))",
+      "detail": "Hán-Việt: TƯỜNG • Cấp độ: HSK4 • Ví dụ: 我想分享一些人们在这面墙上写的东西。 (Wǒ xiǎng fēn xiǎng yī xiē rén men zài zhè miàn qiáng shàng xiě de dōng xī.) — Và tôi muốn chia sẻ một vài điều về cái mọi người viết trên bức tường đó."
+    },
+    {
+      "title": "大楼",
+      "reading": "dà lóu",
+      "subtitle": "toà nhà (khá lớn, nhiều tầng)",
+      "detail": "Hán-Việt: ĐẠI LÂU • Cấp độ: HSK4 • Ví dụ: 该大楼已内定了国际六星级酒店伙伴。 (Gāi dà lóu yǐ nèi dìng le guó jì liù xīng jí jiǔ diàn huǒ bàn.) — Tòa nhà này đã quyết định chọn đối tác khách sạn quốc tế 6 sao."
+    },
+    {
+      "title": "客厅",
+      "reading": "kè tīng",
+      "subtitle": "phòng khách (phòng để đón khách); phòng sinh hoạt chung",
+      "detail": "Hán-Việt: KHÁCH THÍNH • Cấp độ: HSK5 • Ví dụ: 哦，所以你的爱好就是在客厅里穿这个？ (Ó, suǒ yǐ nǐ de ài hào jiù shì zài kè tīng lǐ chuān zhè ge?) — Ồ, và anh phải mặc đồ yêu thích trong phòng khách à?"
+    },
+    {
+      "title": "家具",
+      "reading": "jiā jù",
+      "subtitle": "đồ nội thất",
+      "detail": "Hán-Việt: GIA CỤ • Cấp độ: HSK4 • Ví dụ: A：这些旧家具我都要了，该给你多少钱？ (A: zhè xiē jiù jiā jù wǒ dōu yào le, gāi gěi nǐ duō shǎo qián?) — A: Mấy món đồ dụng gia đình cũ này tôi đều muốn cả, nên đưa cho anh bao nhiêu tiền đây?"
+    },
+    {
+      "title": "尖",
+      "reading": "jiān",
+      "subtitle": "nhọn; thon; sắc; (âm thanh) chói tai; inh ỏi; (thính giác, thị giác, v.v.) nhạy bén; sắc sảo; tinh tường",
+      "detail": "Hán-Việt: TIÊM • Cấp độ: HSK6 • Ví dụ: 踮着脚尖走。身体不好，话也懒怠说了。 (Diǎn zhe jiǎo jiān zǒu. shēn tǐ bù hǎo, huà yě lǎn dài shuō le.) — kiễng chân; đi nhón chân; đi trên mũi chân. người không khoẻ nên làm biếng nói chuyện."
+    },
+    {
+      "title": "层",
+      "reading": "céng",
+      "subtitle": "chồng lên nhau; tầng; lớp; tầng (của tòa nhà); tầng",
+      "detail": "Hán-Việt: TẰNG • Cấp độ: HSK3 • Ví dụ: 它被厚厚的二氧化碳大气层保持着热度。 (Tā bèi hòu hòu de èr yǎng huà tàn dà qì céng bǎo chí zhe rè dù.) — Và nó được giữ nóng bởi một luồng khí chứa nhiều CO2."
+    },
+    {
+      "title": "层出不穷",
+      "reading": "céng chū bù qióng",
+      "subtitle": "không ngừng xuất hiện; không ngớt; tầng tầng lớp lớp (thành ngữ)",
+      "detail": "Hán-Việt: TẰNG XUẤT BẤT CÙNG • Cấp độ: HSK6 • Ví dụ: 蓬莱阁矗立于丹崖山巅，云海簇拥浪山轻托，海山美景层出不穷。 (Péng lái gé chù lì yú dān yá shān diān, yún hǎi cù yōng làng shān qīng tuō, hǎi shān měi jǐng céng chū bù qióng.) — Bồng Lai Các sừng sững trên đỉnh núi Đan Nhai, biển mây bao phủ, nhấp nhô tựa vào nhau, cảnh đẹp non nước nhiều vô kể."
+    },
+    {
+      "title": "层次",
+      "reading": "céng cì",
+      "subtitle": "tầng; mức độ; sự phân tầng",
+      "detail": "Hán-Việt: TẰNG THỨ • Cấp độ: HSK6 • Ví dụ: 它是一个而不是层次结构。这有点尴尬。 (Tā shì yí gè ér bú shì céng cì jié gòu. zhè yǒu diǎn gān gà.) — Và những hệ song song thay cho hệ phân cấp, và đó là kiểu vụng về"
+    },
+    {
+      "title": "厨房",
+      "reading": "chú fáng",
+      "subtitle": "nhà bếp",
+      "detail": "Hán-Việt: TRÙ PHÒNG • Cấp độ: HSK3 • Ví dụ: 她厨房的橱柜中放满了她不需要的东西。 (Tā chú fáng de chú guì zhōng fàng mǎn le tā bù xū yào de dōng xī.) — Tủ bếp chất đầy những thứ cô ấy không cần."
+    },
+    {
+      "title": "广大",
+      "reading": "guǎng dà",
+      "subtitle": "(về diện tích) rộng hoặc bao la; quy mô lớn; phổ biến",
+      "detail": "Hán-Việt: QUẢNG ĐẠI • Cấp độ: HSK5 • Ví dụ: 这种艺术形式为广大人民所喜闻乐见。 (Zhè zhǒng yì shù xíng shì wèi guǎng dà rén mín suǒ xǐ wén lè jiàn.) — loại hình nghệ thuật này được đông đảo nhân dân lao động yêu thích."
+    },
+    {
+      "title": "厅",
+      "reading": "tīng",
+      "subtitle": "phòng (tiếp khách); phòng khách; văn phòng",
+      "detail": "Hán-Việt: THÍNH • Cấp độ: HSK5 • Ví dụ: 哦，我不喜欢那家餐厅，我不想去那儿。 (Ó, wǒ bù xǐ huān nà jiā cān tīng, wǒ bù xiǎng qù nà ér.) — Ồ, tôi không thích nhà hàng đó. Tôi không muốn đi tới đó."
+    },
+    {
+      "title": "房子",
+      "reading": "fáng zi",
+      "subtitle": "nhà; tòa nhà (một hoặc hai tầng); căn hộ",
+      "detail": "Hán-Việt: PHÒNG TỬ • Cấp độ: HSK1 • Ví dụ: 那你父亲的房子里究竟放了什么，尼克？ (Nà nǐ fù qīn de fáng zi lǐ jiū jìng fàng le shén me, ní kè?) — Vậy ở nhà bố anh có thứ quái quỷ gì thế hả, Nick?"
+    },
+    {
+      "title": "房租",
+      "reading": "fáng zū",
+      "subtitle": "tiền thuê phòng hoặc nhà",
+      "detail": "Hán-Việt: PHÒNG TÔ • Cấp độ: HSK3 • Ví dụ: 你也来收这笔钱,每月初一,像收房租。 (Nǐ yě lái shōu zhè bǐ qián, měi yuè chū yī, xiàng shōu fáng zū.) — đây sẽ là một nguồn thu nhập của anh. nộp đầu tháng, như tiền thuê nhà"
+    },
+    {
+      "title": "打扮",
+      "reading": "dǎ ban",
+      "subtitle": "trang trí; mặc; chải chuốt",
+      "detail": "Hán-Việt: ĐẢ BAN • Cấp độ: HSK4 • Ví dụ: 大多数女孩子都喜欢打扮，而你喜欢枪？ (Dà duō shù nǚ hái zi dōu xǐ huān dǎ bàn, ér nǐ xǐ huān qiāng?) — Phần lớn các cô bé thích chơi với các thứ đồ nho nhỏ xinh xinh, nhưng cô thích súng phải không?"
+    },
+    {
+      "title": "构思",
+      "reading": "gòu sī",
+      "subtitle": "thiết kế; dựng lên; lên kế hoạch",
+      "detail": "Hán-Việt: CẤU TƯ • Cấp độ: HSK6 • Ví dụ: 因为我起得太晚，我开始构思一项议案。 (Yīn wèi wǒ qǐ dé tài wǎn, wǒ kāi shǐ gòu sī yī xiàng yì àn.) — và vì tôi thức quá khuya, mà không suy nghĩ một cách hệ thống Thế là tôi bắt đầu viết ra một bản kiến nghị"
+    },
+    {
+      "title": "楼",
+      "reading": "lóu",
+      "subtitle": "nhà có hơn 1 tầng; toà nhà nhiều tầng; tầng",
+      "detail": "Hán-Việt: LÂU • Cấp độ: HSK3 • Ví dụ: 当初在瑞士，你让我在楼顶等你，对吗？ (Dāng chū zài ruì shì, nǐ ràng wǒ zài lóu dǐng děng nǐ, duì ma?) — Nếu anh nhớ lại hồi ở Thụy Sĩ, anh nói là sẽ gặp tôi trên tầng thượng, đúng chứ?"
+    },
+    {
+      "title": "楼上",
+      "reading": "lóu shàng",
+      "subtitle": "tầng trên; (tiếng lóng Internet) người đăng trước trong một chủ đề diễn đàn",
+      "detail": "Hán-Việt: LÂU THƯỢNG • Cấp độ: HSK1 • Ví dụ: 你能和我一起把这个箱子抬到楼上吗？ (Nǐ néng hé wǒ yì qǐ bǎ zhè ge xiāng zi tái dào lóu shàng ma?) — Anh có thể cùng tôi cùng khiêng cái rương này lên lầu không?"
+    },
+    {
+      "title": "楼下",
+      "reading": "lóu xià",
+      "subtitle": "tầng dưới",
+      "detail": "Hán-Việt: LÂU HẠ • Cấp độ: HSK1 • Ví dụ: 小明：妈妈，楼下新开了一家上海餐厅。我们请叔叔吃上海菜吧？ (Xiǎo míng: mā mā, lóu xià xīn kāi le yī jiā shàng hǎi cān tīng. wǒ men qǐng shū shū chī shàng hǎi cài ba?) — Tiểu Minh: Mẹ, dưới nhà có mở nhà hàng Thượng Hải. Chúng ta dẫn chú đi ăn món Thượng Hải nha?"
+    },
+    {
+      "title": "楼房",
+      "reading": "lóu fáng",
+      "subtitle": "một tòa nhà hai tầng trở lên",
+      "detail": "Hán-Việt: LÂU PHÒNG • Cấp độ: HSK6 • Ví dụ: 坚硬的花岗岩，是建筑楼房打基础的好材料。 (Jiān yìng de huā gǎng yán, shì jiàn zhù lóu fáng dǎ jī chǔ de hǎo cái liào.) — đá hoa cương rắn chắc, là vật liệu rất tốt làm móng xây nhà."
+    },
+    {
+      "title": "楼梯",
+      "reading": "lóu tī",
+      "subtitle": "cầu thang; bộ cầu thang",
+      "detail": "Hán-Việt: LÂU THÊ • Cấp độ: HSK4 • Ví dụ: -我想他只是从楼梯上摔下来了。 (- wǒ xiǎng tā zhǐ shì cóng lóu tī shàng shuāi xià lái le.) — - Chắc do ông ấy vừa mới ngã cầu thang thôi. - Không, ông ấy đã ngất."
+    },
+    {
+      "title": "楼道",
+      "reading": "lóu dào",
+      "subtitle": "hành lang; lối đi (trong tòa nhà nhiều tầng)",
+      "detail": "Hán-Việt: LÂU ĐẠO • Cấp độ: HSK6"
+    },
+    {
+      "title": "朴素",
+      "reading": "pǔ sù",
+      "subtitle": "giản dị và đơn giản; không trang trí; cuộc sống giản đơn",
+      "detail": "Hán-Việt: PHÁC TỐ • Cấp độ: HSK5 • Ví dụ: 艰苦朴素的作风是劳动人民的传家宝。 (Jiān kǔ pǔ sù de zuò fēng shì láo dòng rén mín de chuán jiā bǎo.) — tính cách giản dị, chịu đựng gian khổ là vốn quý truyền đời của nhân dân lao động."
+    },
+    {
+      "title": "款式",
+      "reading": "kuǎn shì",
+      "subtitle": "mẫu mã; phong cách; thiết kế",
+      "detail": "Hán-Việt: KHOẢN THỨC • Cấp độ: HSK6 • Ví dụ: 各豆浆款式被打标以取样送检。 (Gè dòu jiāng kuǎn shì bèi dǎ biāo yǐ qǔ yàng sòng jiǎn.) — Các mẫu sản phẩm sữa đậu nành được đánh dấu để đưa đi kiểm định chất lượng."
+    },
+    {
+      "title": "炒",
+      "reading": "chǎo",
+      "subtitle": "xào; chiên; xuất đầu cơ (bất động sản, v.v.); đầu cơ; thổi phồng",
+      "detail": "Hán-Việt: SAO • Cấp độ: HSK5 • Ví dụ: 5、翻炒均匀后放盐，糖味精调味即可。 (5, fān chǎo jūn yún hòu fàng yán, táng wèi jīng tiáo wèi jí kě.) — 5. Đảo đều rồi nêm muối, đường, bột ngọt cho thích hợp."
+    },
+    {
+      "title": "墙壁",
+      "reading": "qiáng bì",
+      "subtitle": "tường",
+      "detail": "Hán-Việt: TƯỜNG BÍCH • Cấp độ: HSK5 • Ví dụ: 如果将灯改射向墙壁，则可略为缓解。 (Rú guǒ jiāng dēng gǎi shè xiàng qiáng bì, zé kě lüè wèi huǎn jiě.) — Nếu ánh đèn chuyển sang hướng tường thì có thể đỡ được phần nào."
+    },
+    {
+      "title": "物业",
+      "reading": "wù yè",
+      "subtitle": "tài sản; bất động sản; viết tắt của 物业管理 (wù yè guǎn lǐ), quản lý bất động sản",
+      "detail": "Hán-Việt: VẬT NGHIỆP • Cấp độ: HSK5 • Ví dụ: 还有，你出门总是忘带家里的钥匙，我交了一把钥匙在物业，下次再忘了就去那里取。 (Hái yǒu, nǐ chū mén zǒng shì wàng dài jiā lǐ de yào shi, wǒ jiāo le yī bǎ yào shi zài wù yè, xià cì zài wàng le jiù qù nà lǐ qǔ.) — Còn nữa, anh ra khỏi nhà thường quên mang chìa khóa, em đã đưa chìa khóa cho ban quản lý tài sản, lần sau có quên thì đến đó mà lấy."
+    },
+    {
+      "title": "产业",
+      "reading": "chǎn yè",
+      "subtitle": "công nghiệp; tài sản; bất động sản",
+      "detail": "Hán-Việt: SẢN NGHIỆP • Cấp độ: HSK6 • Ví dụ: 加强在文化产业、人力资源等领域合作。 (Jiā qiáng zài wén huà chǎn yè, rén lì zī yuán děng lǐng yù hé zuò.) — tăng cường hợp tác trong các lĩnh vực sản nghiệp văn hóa, nguồn nhân lực."
+    },
+    {
+      "title": "租赁",
+      "reading": "zū lìn",
+      "subtitle": "thuê; cho thuê; mướn",
+      "detail": "Hán-Việt: TÔ NHẪM • Cấp độ: HSK6 • Ví dụ: 在永泽东乡，民众可以租赁防护林结合养殖水产。 (Zài yǒng zé dōng xiāng, mín zhòng kě yǐ zū lìn fáng hù lín jié hé yǎng zhí shuǐ chǎn.) — Trong vùng điện gió, người dân cũng được giao bảo vệ rừng phòng hộ để kết hợp với nuôi trồng thủy sản."
+    },
+    {
+      "title": "租金",
+      "reading": "zū jīn",
+      "subtitle": "tiền thuê",
+      "detail": "Hán-Việt: TÔ KIM • Cấp độ: HSK6 • Ví dụ: 我的租金星期三才到期。痛苦万状。 (Wǒ de zū jīn xīng qī sān cái dào qī. tòng kǔ wàn zhuàng.) — Đến thứ tư mới tới hạn tôi trả tiền thuê nhà. vô cùng đau khổ."
+    },
+    {
+      "title": "窗口",
+      "reading": "chuāng kǒu",
+      "subtitle": "cửa sổ; khe hở cung cấp lối tiếp cận hạn chế (ví dụ: quầy dịch vụ khách hàng); cửa sổ hệ điều hành máy tính",
+      "detail": "Hán-Việt: SONG KHẨU • Cấp độ: HSK6 • Ví dụ: 他从窗口探头看了一下，屋内不见有人。 (Tā cóng chuāng kǒu tàn tóu kàn le yī xià, wū nèi bú jiàn yǒu rén.) — anh ấy thò đầu vào cửa sổ nhìn, trong nhà không có ai cả."
+    },
+    {
+      "title": "窗子",
+      "reading": "chuāng zi",
+      "subtitle": "cửa sổ",
+      "detail": "Hán-Việt: SONG TỬ • Cấp độ: HSK4 • Ví dụ: 顶上面的窗子是开着的，月亮照在皇帝和那只人造鸟儿身上。 (Dǐng shàng miàn de chuāng zi shì kāi zhe de, yuè liàng zhào zài huáng dì hé nà zhǐ rén zào niǎo ér shēn shàng.) — Cửa sổ trên nóc đã mở, ánh trăng chiếu lên người vị vua và con chim nhân tạo."
+    },
+    {
+      "title": "窗户",
+      "reading": "chuāng hu",
+      "subtitle": "cửa sổ",
+      "detail": "Hán-Việt: SONG HỘ • Cấp độ: HSK4 • Ví dụ: 夜已经很深了，他家的窗户上还有亮光。 (Yè yǐ jīng hěn shēn le, tā jiā de chuāng hù shàng hái yǒu liàng guāng.) — đêm đã khuya lắm rồi, cửa sổ nhà anh ấy vẫn còn ánh đèn."
+    },
+    {
+      "title": "窗帘",
+      "reading": "chuāng lián",
+      "subtitle": "rèm cửa sổ",
+      "detail": "Hán-Việt: SONG LIÊM • Cấp độ: HSK5 • Ví dụ: 他将窗帘拉到一边，俯视街道。 (Tā jiāng chuāng lián lā dào yī biān, fǔ shì jiē dào.) — Anh ấy kéo rèm cửa sổ sang một bên nhìn xuống đường."
+    },
+    {
+      "title": "窗台",
+      "reading": "chuāng tái",
+      "subtitle": "bệ cửa sổ; gờ cửa sổ",
+      "detail": "Hán-Việt: SONG ĐÀI • Cấp độ: HSK4 • Ví dụ: 但是窗台上的花却无人打理？ (Dàn shì chuāng tái shàng de huā què wú rén dǎ lǐ?) — Mà lại có thể không chăm chút gì cho chậu hoa trên cửa sổ?"
+    },
+    {
+      "title": "卧室",
+      "reading": "wò shì",
+      "subtitle": "phòng ngủ",
+      "detail": "Hán-Việt: NGỌA THẤT • Cấp độ: HSK5 • Ví dụ: 若因客厅宽敞，而格一部分做卧室则不理想。 (Ruò yīn kè tīng kuān chǎng, ér gé yī bù fèn zuò wò shì zé bù lǐ xiǎng.) — Nếu vì phòng khách rộng mà cách đó một quãng ngăn làm buồng ngủ thì không lý tưởng."
+    },
+    {
+      "title": "舱",
+      "reading": "cāng",
+      "subtitle": "khoang; tầng chứa của tàu hoặc máy bay",
+      "detail": "Hán-Việt: THƯƠNG • Cấp độ: HSK6 • Ví dụ: 不过有一次我被升级到了头等舱。 (Bù guò yǒu yī cì wǒ bèi shēng jí dào le tóu děng cāng.) — Tôi từng được nâng cấp lên hạng phổ thông cao cấp."
+    },
+    {
+      "title": "装",
+      "reading": "zhuāng",
+      "subtitle": "trang sức; trang trí; mặc",
+      "detail": "Hán-Việt: TRANG • Cấp độ: HSK5 • Ví dụ: 无法从色彩管理文本文件中装入设置 。 (Wú fǎ cóng sè cǎi guǎn lǐ wén běn wén jiàn zhōng zhuāng rù shè zhì.) — Không thể nạp thiết lập từ tập tin văn bản Thiết lập Quản lý Màu."
+    },
+    {
+      "title": "装修",
+      "reading": "zhuāng xiū",
+      "subtitle": "trang trí; trang trí nội thất; sửa sang",
+      "detail": "Hán-Việt: TRANG TU • Cấp độ: HSK4 • Ví dụ: 噢,我跟你说过,不打算再装修这房子了。 (Ō, wǒ gēn nǐ shuō guò, bù dǎ suàn zài zhuāng xiū zhè fáng zi le.) — uh. để tôi nói nhé. tôi đã chẳng sơn sữa gì cái nhà này"
+    },
+    {
+      "title": "装饰",
+      "reading": "zhuāng shì",
+      "subtitle": "trang trí; sự trang trí; mang tính trang trí",
+      "detail": "Hán-Việt: TRANG SỨC • Cấp độ: HSK5 • Ví dụ: 这里是呼叫中心。注意它是如何装饰的。 (Zhè lǐ shì hū jiào zhōng xīn. zhù yì tā shì rú hé zhuāng shì de.) — Cái này được gọi là trung tâm nhận cuộc gọi. Chú ý nó được trang trí như thế nào."
+    },
+    {
+      "title": "设计",
+      "reading": "shè jì",
+      "subtitle": "thiết kế; lập kế hoạch; thiết kế; kế hoạch",
+      "detail": "Hán-Việt: THIẾT KẾ • Cấp độ: HSK5 • Ví dụ: 我的设计目标不是当它和时完成的时候。 (Wǒ de shè jì mù biāo bú shì dāng tā hé shí wán chéng de shí hòu.) — Mục tiêu thiết kế của tôi không phải là khi toà nhà được hoàn thành."
+    },
+    {
+      "title": "设计师",
+      "reading": "shè jì shī",
+      "subtitle": "nhà thiết kế; kiến trúc sư",
+      "detail": "Hán-Việt: THIẾT KẾ SƯ • Cấp độ: HSK6 • Ví dụ: 杨经文成为首位获得该奖的外籍设计师。 (Yáng jīng wén chéng wéi shǒu wèi huò dé gāi jiǎng de wài jí shè jì shī.) — Ông Kinh Mun Yang trở thành kiến trúc sư nước ngoài đầu tiên đoạt giải thưởng này."
+    },
+    {
+      "title": "透",
+      "reading": "tòu",
+      "subtitle": "(hình thức kết hợp) thâm nhập; thấm qua; nói bí mật; rò rỉ; kỹ lưỡng; tường tận",
+      "detail": "Hán-Việt: THẤU • Cấp độ: HSK4 • Ví dụ: 做门的木料没有干透，风一吹都裂缝了。 (Zuò mén de mù liào méi yǒu gàn tòu, fēng yī chuī dōu liè fèng le.) — gỗ làm cửa chưa khô hẳn, gió thổi làm nứt ra cả rồi."
+    },
+    {
+      "title": "造型",
+      "reading": "zào xíng",
+      "subtitle": "tạo mẫu; tạo hình; diện mạo; phong cách; thiết kế; hình thức; dáng; tạo dáng",
+      "detail": "Hán-Việt: TẠO HÌNH • Cấp độ: HSK6 • Ví dụ: 建设廉洁的创造型政府要有路线图。 (Jiàn shè lián jié de chuàng zào xíng zhèng fǔ yào yǒu lù xiàn tú.) — Nỗ lực xây dựng Chính phủ liêm chính, kiến tạo là một lộ trình."
+    },
+    {
+      "title": "关闭",
+      "reading": "guān bì",
+      "subtitle": "đóng; khép (cửa sổ, v.v.); (cửa hàng, trường học, v.v.) đóng cửa",
+      "detail": "Hán-Việt: QUAN BẾ • Cấp độ: HSK5 • Ví dụ: 电极现在关闭了，你可以看到她有震颤。 (Diàn jí xiàn zài guān bì le, nǐ kě yǐ kàn dào tā yǒu zhèn chàn.) — Bây giờ điện đã được tắt, chúng ta có thể thấy bà run rẩy."
+    },
+    {
+      "title": "阳台",
+      "reading": "yáng tái",
+      "subtitle": "ban công; hiên nhà",
+      "detail": "Hán-Việt: DƯƠNG ĐÀI • Cấp độ: HSK5 • Ví dụ: 我开始反应，但后来我想着要去阳台。 (Wǒ kāi shǐ fǎn yìng, dàn hòu lái wǒ xiǎng zhe yào qù yáng tái.) — Tôi bắt đầu phản ứng lại, nhưng rồi tôi cố gắng nhớ là đi lên ban công."
+    },
+    {
+      "title": "电梯",
+      "reading": "diàn tī",
+      "subtitle": "thang máy; thang cuốn",
+      "detail": "Hán-Việt: ĐIỆN THÊ • Cấp độ: HSK3 • Ví dụ: 这是你的房间卡，6房间。电梯在那边。 (Zhè shì nǐ de fáng jiān kǎ, 6 fáng jiān. diàn tī zài nà biān.) — Đây là thẻ phòng của bạn, phòng số 6. Thang máy ở đằng kia."
+    },
+    {
+      "title": "面积",
+      "reading": "miàn jī",
+      "subtitle": "diện tích (của sàn, mảnh đất, v.v.); diện tích bề mặt; khu đất",
+      "detail": "Hán-Việt: DIỆN TÍCH • Cấp độ: HSK5 • Ví dụ: 目前在海后县，种植面积已达数百公顷。 (Mù qián zài hǎi hòu xiàn, zhòng zhí miàn jī yǐ dá shù bǎi gōng qǐng.) — Những năm gần đây tại huyện Hải Hậu (Nam Định) vùng dược liệu rộng hàng trăm ha đã phủ kín đinh lăng."
+    },
+    {
+      "title": "高层",
+      "reading": "gāo céng",
+      "subtitle": "cao tầng; cấp cao; đẳng cấp cao",
+      "detail": "Hán-Việt: CAO TẰNG • Cấp độ: HSK6 • Ví dụ: 双方高层和各级代表团互访及接触频繁。 (Shuāng fāng gāo céng hé gè jí dài biǎo tuán hù fǎng jí jiē chù pín fán.) — Hai bên thường xuyên có các hoạt động trao đổi đoàn và tiếp xúc cấp cao cũng như các cấp."
+    },
+    {
+      "title": "点缀",
+      "reading": "diǎn zhuì",
+      "subtitle": "trang trí; tô điểm; rải rác",
+      "detail": "Hán-Việt: ĐIỂM CHUẾ • Cấp độ: HSK6 • Ví dụ: 佩香囊：小孩佩香囊，避邪驱瘟、襟头点缀。 (Pèi xiāng náng: xiǎo hái pèi xiāng náng, bì xié qū wēn, jīn tóu diǎn zhuì.) — Đeo túi thơm: trẻ con đeo túi thơm để trừ tà tránh chướng khí."
+    },
+    {
+      "title": "一带一路",
+      "reading": "Yī dài Yī lù",
+      "subtitle": "Sáng kiến Vành đai và Con đường, kế hoạch của chính phủ Trung Quốc nhằm cung cấp tài chính",
+      "detail": "Sáng kiến Vành đai và Con đường, kế hoạch của chính phủ Trung Quốc nhằm cung cấp tài chính và chuyên môn kỹ thuật để xây dựng cơ sở hạ tầng khắp Âu-Á và đông bắc Phi, công bố năm 2013"
+    },
+    {
+      "title": "一房一厅",
+      "reading": "yī fáng yī tīng",
+      "subtitle": "một phòng ngủ và một phòng khách",
+      "detail": "một phòng ngủ và một phòng khách"
+    },
+    {
+      "title": "七级浮屠",
+      "reading": "qī jí fú tú",
+      "subtitle": "tháp bảy tầng",
+      "detail": "tháp bảy tầng"
+    },
+    {
+      "title": "三屉桌",
+      "reading": "sān tì zhuō",
+      "subtitle": "bàn ba ngăn kéo (đồ nội thất truyền thống Trung Quốc)",
+      "detail": "bàn ba ngăn kéo (đồ nội thất truyền thống Trung Quốc)"
+    },
+    {
+      "title": "上下床",
+      "reading": "shàng xià chuáng",
+      "subtitle": "giường tầng",
+      "detail": "giường tầng"
+    },
+    {
+      "title": "上下铺",
+      "reading": "shàng xià pù",
+      "subtitle": "giường tầng",
+      "detail": "giường tầng"
+    },
+    {
+      "title": "上层",
+      "reading": "shàng céng",
+      "subtitle": "tầng trên",
+      "detail": "tầng trên"
+    },
+    {
+      "title": "上层建筑",
+      "reading": "shàng céng jiàn zhù",
+      "subtitle": "kiến trúc thượng tầng",
+      "detail": "kiến trúc thượng tầng"
+    },
+    {
+      "title": "上流",
+      "reading": "shàng liú",
+      "subtitle": "tầng lớp thượng lưu",
+      "detail": "tầng lớp thượng lưu"
+    },
+    {
+      "title": "上流社会",
+      "reading": "shàng liú shè huì",
+      "subtitle": "tầng lớp thượng lưu",
+      "detail": "tầng lớp thượng lưu; xã hội thượng lưu"
+    },
+    {
+      "title": "上色",
+      "reading": "shàng shǎi",
+      "subtitle": "tô màu (tranh, v.v.)",
+      "detail": "tô màu (tranh, v.v.); nhuộm (vải, v.v.); sơn (đồ gỗ, v.v.)"
+    },
+    {
+      "title": "下寒武统",
+      "reading": "xià hán wǔ tǒng",
+      "subtitle": "hệ tầng Cambri dưới (tầng địa chất từ khoảng 530 triệu năm trước)",
+      "detail": "hệ tầng Cambri dưới (tầng địa chất từ khoảng 530 triệu năm trước)"
+    },
+    {
+      "title": "下层",
+      "reading": "xià céng",
+      "subtitle": "lớp dưới",
+      "detail": "lớp dưới; tầng lớp thấp; tầng lớp dưới; chất nền"
+    },
+    {
+      "title": "下游",
+      "reading": "xià yóu",
+      "subtitle": "hạ lưu (của sông)",
+      "detail": "hạ lưu (của sông); mức thấp hơn; tầng lớp thấp hơn; xuôi dòng"
+    },
+    {
+      "title": "下级",
+      "reading": "xià jí",
+      "subtitle": "cấp thấp",
+      "detail": "cấp thấp; cấp dưới; tầng lớp dưới; phụ tá"
+    },
+    {
+      "title": "不加修饰",
+      "reading": "bù jiā xiū shì",
+      "subtitle": "không trang trí",
+      "detail": "không trang trí; giản dị; không cầu kỳ"
+    },
+    {
+      "title": "不动产",
+      "reading": "bù dòng chǎn",
+      "subtitle": "bất động sản",
+      "detail": "bất động sản; tài sản cố định"
+    },
+    {
+      "title": "中气层",
+      "reading": "zhōng qì céng",
+      "subtitle": "tầng trung lưu",
+      "detail": "tầng trung lưu; tầng khí quyển trên"
+    },
+    {
+      "title": "中气层顶",
+      "reading": "zhōng qì céng dǐng",
+      "subtitle": "trung lưu quyển",
+      "detail": "trung lưu quyển; tầng đỉnh của trung lưu"
+    },
+    {
+      "title": "中游",
+      "reading": "zhōng yóu",
+      "subtitle": "đoạn giữa của sông",
+      "detail": "đoạn giữa của sông; mức trung bình; tầng lớp trung; giữa dòng"
+    },
+    {
+      "title": "中胚层",
+      "reading": "zhōng pēi céng",
+      "subtitle": "trung bì tầng (dòng tế bào trong phôi học)",
+      "detail": "trung bì tầng (dòng tế bào trong phôi học)"
+    },
+    {
+      "title": "中间层",
+      "reading": "zhōng jiān céng",
+      "subtitle": "tầng trung lưu",
+      "detail": "tầng trung lưu"
+    },
+    {
+      "title": "九天",
+      "reading": "jiǔ tiān",
+      "subtitle": "chín tầng trời",
+      "detail": "chín tầng trời; tầng trời cao nhất"
+    },
+    {
+      "title": "九霄云外",
+      "reading": "jiǔ xiāo yún wài",
+      "subtitle": "vượt qua chín tầng mây (thành ngữ)",
+      "detail": "vượt qua chín tầng mây (thành ngữ); xa không tưởng"
+    },
+    {
+      "title": "干打垒",
+      "reading": "gān dǎ lěi",
+      "subtitle": "đất nện",
+      "detail": "đất nện; nhà đất nện"
+    },
+    {
+      "title": "了如指掌",
+      "reading": "liǎo rú zhǐ zhǎng",
+      "subtitle": "biết rõ như lòng bàn tay (thành ngữ)",
+      "detail": "biết rõ như lòng bàn tay (thành ngữ); biết rõ tường tận (một người, một nơi,...)"
+    },
+    {
+      "title": "二地主",
+      "reading": "èr dì zhǔ",
+      "subtitle": "địa chủ phụ",
+      "detail": "địa chủ phụ; người thuê nhà cho thuê lại"
+    },
+    {
+      "title": "二房东",
+      "reading": "èr fáng dōng",
+      "subtitle": "chủ cho thuê lại",
+      "detail": "chủ cho thuê lại; người thuê cho thuê lại"
+    },
+    {
+      "title": "二过一",
+      "reading": "èr guò yī",
+      "subtitle": "(bóng đá) bật tường",
+      "detail": "(bóng đá) bật tường; một-hai"
+    },
+    {
+      "title": "亚投行",
+      "reading": "Yà Tóu háng",
+      "subtitle": "Ngân hàng Đầu tư Cơ sở hạ tầng châu Á, viết tắt của 亚洲基础设施投资银行 (Yà zhōu Jī chǔ Shè shī Tóu",
+      "detail": "Ngân hàng Đầu tư Cơ sở hạ tầng châu Á, viết tắt của 亚洲基础设施投资银行 (Yà zhōu Jī chǔ Shè shī Tóu zī Yín háng)"
+    },
+    {
+      "title": "亮眼人",
+      "reading": "liàng yǎn rén",
+      "subtitle": "(thuật ngữ người mù dùng) người sáng mắt",
+      "detail": "(thuật ngữ người mù dùng) người sáng mắt; người có thị lực; người tinh tường; người quan sát tốt"
+    },
+    {
+      "title": "亮饰",
+      "reading": "liàng shì",
+      "subtitle": "kim sa, đá đính trang trí",
+      "detail": "kim sa, đá đính trang trí"
+    },
+    {
+      "title": "人墙",
+      "reading": "rén qiáng",
+      "subtitle": "hàng rào người",
+      "detail": "hàng rào người; (bóng đá) tường phòng ngự"
+    },
+    {
+      "title": "人设",
+      "reading": "rén shè",
+      "subtitle": "thiết kế nhân vật (trong game, manga, v.v.) (viết tắt của 人物设定)",
+      "detail": "thiết kế nhân vật (trong game, manga, v.v.) (viết tắt của 人物设定); (nghĩa bóng) hình ảnh của người nổi tiếng hoặc nhân vật công chúng trong mắt công chúng; nhân dạng công khai"
+    },
+    {
+      "title": "介质访问控制层",
+      "reading": "jiè zhì fǎng wèn kòng zhì céng",
+      "subtitle": "tầng MAC",
+      "detail": "tầng MAC"
+    },
+    {
+      "title": "付费墙",
+      "reading": "fù fèi qiáng",
+      "subtitle": "(tin học) tường phí (từ mượn)",
+      "detail": "(tin học) tường phí (từ mượn)"
+    },
+    {
+      "title": "仿生",
+      "reading": "fǎng shēng",
+      "subtitle": "thiết kế hệ thống nhân tạo, lấy cảm hứng từ sinh vật sống",
+      "detail": "thiết kế hệ thống nhân tạo, lấy cảm hứng từ sinh vật sống; kỹ thuật mô phỏng sinh học; mô phỏng sinh học"
+    },
+    {
+      "title": "企划",
+      "reading": "qǐ huà",
+      "subtitle": "lên kế hoạch",
+      "detail": "lên kế hoạch; dàn ý; thiết kế"
+    },
+    {
+      "title": "住宅泡沫",
+      "reading": "zhù zhái pào mò",
+      "subtitle": "bong bóng nhà đất",
+      "detail": "bong bóng nhà đất"
+    },
+    {
+      "title": "何不食肉糜",
+      "reading": "hé bù shí ròu mí",
+      "subtitle": "nghĩa đen: \"Tại sao họ không ăn thịt?\" (nói bởi Tấn Huệ Đế 晋惠帝 (Jìn Huì dì) khi được báo r",
+      "detail": "nghĩa đen: \"Tại sao họ không ăn thịt?\" (nói bởi Tấn Huệ Đế 晋惠帝 (Jìn Huì dì) khi được báo rằng dân chúng không có đủ gạo để ăn); nghĩa bóng: (người từ tầng lớp cao hơn, v.v.) không hề biết đến cảnh ngộ của người khác"
+    },
+    {
+      "title": "佛跳墙",
+      "reading": "fó tiào qiáng",
+      "subtitle": "nghĩa đen: Phật nhảy qua tường, tên món ăn Trung Quốc sử dụng nhiều nguyên liệu không chay",
+      "detail": "nghĩa đen: Phật nhảy qua tường, tên món ăn Trung Quốc sử dụng nhiều nguyên liệu không chay"
+    },
+    {
+      "title": "修饰",
+      "reading": "xiū shì",
+      "subtitle": "trang trí",
+      "detail": "trang trí; tô điểm; chỉnh trang; trau chuốt (một bài viết); bổ nghĩa hoặc sửa đổi (ngữ pháp)"
+    },
+    {
+      "title": "做厅长",
+      "reading": "zuò tīng zhǎng",
+      "subtitle": "(nói đùa) ngủ trên ghế sofa",
+      "detail": "(nói đùa) ngủ trên ghế sofa; ngủ trong phòng khách"
+    },
+    {
+      "title": "侧壁",
+      "reading": "cè bì",
+      "subtitle": "tường bên",
+      "detail": "tường bên"
+    },
+    {
+      "title": "传输层",
+      "reading": "chuán shū céng",
+      "subtitle": "tầng truyền tải",
+      "detail": "tầng truyền tải"
+    },
+    {
+      "title": "内场",
+      "reading": "nèi chǎng",
+      "subtitle": "khu vực bên trong (của nơi có khu vực bên ngoài)",
+      "detail": "khu vực bên trong (của nơi có khu vực bên ngoài); nhà bếp của nhà hàng (so với khu vực ăn uống); sân trong (bóng chày, v.v.); (Kinh kịch Trung Quốc) khu vực sau cái bàn trên sân khấu"
+    },
+    {
+      "title": "内室",
+      "reading": "nèi shì",
+      "subtitle": "phòng trong",
+      "detail": "phòng trong; phòng ngủ"
+    },
+    {
+      "title": "内装",
+      "reading": "nèi zhuāng",
+      "subtitle": "được lấp đầy",
+      "detail": "được lấp đầy; trang trí bên trong; lắp đặt bên trong"
+    },
+    {
+      "title": "内饰",
+      "reading": "nèi shì",
+      "subtitle": "trang trí nội thất",
+      "detail": "trang trí nội thất"
+    },
+    {
+      "title": "全新统",
+      "reading": "quán xīn tǒng",
+      "subtitle": "hệ tầng Holocene (tầng địa chất hình thành trong 12.000 năm qua)",
+      "detail": "hệ tầng Holocene (tầng địa chất hình thành trong 12.000 năm qua)"
+    },
+    {
+      "title": "公共设施",
+      "reading": "gōng gòng shè shī",
+      "subtitle": "cơ sở hạ tầng",
+      "detail": "cơ sở hạ tầng; công trình công cộng"
+    },
+    {
+      "title": "公寓大楼",
+      "reading": "gōng yù dà lóu",
+      "subtitle": "toà nhà chung cư",
+      "detail": "toà nhà chung cư"
+    },
+    {
+      "title": "公寓楼",
+      "reading": "gōng yù lóu",
+      "subtitle": "toà nhà chung cư",
+      "detail": "toà nhà chung cư"
+    },
+    {
+      "title": "公设比",
+      "reading": "gōng shè bǐ",
+      "subtitle": "(Đài Loan) tỷ lệ cơ sở vật chất chung (được biểu thị dưới dạng phần trăm của tổng diện tíc",
+      "detail": "(Đài Loan) tỷ lệ cơ sở vật chất chung (được biểu thị dưới dạng phần trăm của tổng diện tích sàn của tòa nhà)"
+    },
+    {
+      "title": "公馆",
+      "reading": "gōng guǎn",
+      "subtitle": "tư gia (của người giàu hoặc quan trọng)",
+      "detail": "tư gia (của người giàu hoặc quan trọng); biệt thự"
+    },
+    {
+      "title": "冰花",
+      "reading": "bīng huā",
+      "subtitle": "tinh thể băng",
+      "detail": "tinh thể băng; sương giá (trên cửa sổ)"
+    },
+    {
+      "title": "冻土层",
+      "reading": "dòng tǔ céng",
+      "subtitle": "băng vĩnh cửu",
+      "detail": "băng vĩnh cửu; đài nguyên; tầng đất đóng băng"
+    },
+    {
+      "title": "分布式结构",
+      "reading": "fēn bù shì jié gòu",
+      "subtitle": "kiến trúc phân tán",
+      "detail": "kiến trúc phân tán"
+    },
+    {
+      "title": "分层",
+      "reading": "fēn céng",
+      "subtitle": "sự phân lớp",
+      "detail": "sự phân lớp; phân tầng; phân tách lớp; lớp phủ; lớp phủ tách"
+    },
+    {
+      "title": "分租",
+      "reading": "fēn zū",
+      "subtitle": "(của chủ nhà) cho thuê một hoặc nhiều phần của bất động sản",
+      "detail": "(của chủ nhà) cho thuê một hoặc nhiều phần của bất động sản; (của người thuê) cho thuê lại một hoặc nhiều phần của bất động sản; (nông nghiệp) làm tá điền chia sẻ"
+    },
+    {
+      "title": "别具匠心",
+      "reading": "bié jù jiàng xīn",
+      "subtitle": "thể hiện sự tài tình",
+      "detail": "thể hiện sự tài tình; (về thiết kế) khéo léo; tuyệt vời"
+    },
+    {
+      "title": "别庄",
+      "reading": "bié zhuāng",
+      "subtitle": "biệt thự",
+      "detail": "biệt thự"
+    },
+    {
+      "title": "刨根问底",
+      "reading": "páo gēn wèn dǐ",
+      "subtitle": "đào tận gốc rễ và hỏi đến ngọn nguồn (thành ngữ)",
+      "detail": "đào tận gốc rễ và hỏi đến ngọn nguồn (thành ngữ); tìm hiểu tường tận việc gì"
+    },
+    {
+      "title": "利市",
+      "reading": "lì shì",
+      "subtitle": "lợi nhuận kinh doanh",
+      "detail": "lợi nhuận kinh doanh; cát tường; may mắn; một khoản tiền nhỏ mừng ngày lễ"
+    },
+    {
+      "title": "刷新",
+      "reading": "shuā xīn",
+      "subtitle": "cải tiến",
+      "detail": "cải tiến; tân trang; làm mới (cửa sổ máy tính); viết trang mới (trong lịch sử); phá vỡ (kỷ lục)"
+    },
+    {
+      "title": "前庭窗",
+      "reading": "qián tíng chuāng",
+      "subtitle": "cửa sổ tiền đình (của tai trong)",
+      "detail": "cửa sổ tiền đình (của tai trong)"
+    },
+    {
+      "title": "剥啄",
+      "reading": "bō zhuó",
+      "subtitle": "(từ tượng thanh) gõ (lên cửa hoặc cửa sổ)",
+      "detail": "(từ tượng thanh) gõ (lên cửa hoặc cửa sổ)"
+    },
+    {
+      "title": "剪纸",
+      "reading": "jiǎn zhǐ",
+      "subtitle": "nghệ thuật cắt giấy (dân gian Trung Quốc)",
+      "detail": "nghệ thuật cắt giấy (dân gian Trung Quốc); cắt giấy trang trí"
+    },
+    {
+      "title": "加盖",
+      "reading": "jiā gài",
+      "subtitle": "đóng dấu (bằng con dấu chính thức)",
+      "detail": "đóng dấu (bằng con dấu chính thức); đóng dấu; (nghĩa bóng) phê chuẩn; đậy nắp (nồi nấu); đóng nắp; xây thêm phần mở rộng hoặc tầng mới"
+    },
+    {
+      "title": "勾心斗角",
+      "reading": "gōu xīn dòu jiǎo",
+      "subtitle": "đấu đá và mưu mô lẫn nhau (thành ngữ)",
+      "detail": "đấu đá và mưu mô lẫn nhau (thành ngữ); (trong kiến trúc cung điện) tinh xảo và tinh tế"
+    },
+    {
+      "title": "勾缝",
+      "reading": "gōu fèng",
+      "subtitle": "trát mạch tường gạch",
+      "detail": "trát mạch tường gạch; trét mạch bề mặt gạch lát"
+    },
+    {
+      "title": "包房",
+      "reading": "bāo fáng",
+      "subtitle": "khoang (tàu hỏa, tàu thủy, v.v.)",
+      "detail": "khoang (tàu hỏa, tàu thủy, v.v.); phòng riêng ở nhà hàng; phòng thuê hát karaoke; phòng khách sạn thuê theo giờ"
+    },
+    {
+      "title": "包租",
+      "reading": "bāo zū",
+      "subtitle": "thuê",
+      "detail": "thuê; thuê bao; thuê đất hoặc nhà để cho thuê lại; thuê đất nông nghiệp với giá cố định"
+    },
+    {
+      "title": "包豪斯",
+      "reading": "Bāo háo sī",
+      "subtitle": "trường phái Bauhaus (trường kiến trúc và thiết kế hiện đại của Đức)",
+      "detail": "trường phái Bauhaus (trường kiến trúc và thiết kế hiện đại của Đức)"
+    },
+    {
+      "title": "包间",
+      "reading": "bāo jiān",
+      "subtitle": "phòng riêng (trong nhà hàng, hoặc karaoke, v.v.)",
+      "detail": "phòng riêng (trong nhà hàng, hoặc karaoke, v.v.); phòng khách; gian; phòng nhỏ"
+    },
+    {
+      "title": "升降机",
+      "reading": "shēng jiàng jī",
+      "subtitle": "thiết bị làm việc trên không (ví dụ: xe nâng người hay thang nâng cắt kéo)",
+      "detail": "thiết bị làm việc trên không (ví dụ: xe nâng người hay thang nâng cắt kéo); thang máy; thang nâng"
+    },
+    {
+      "title": "占地",
+      "reading": "zhàn dì",
+      "subtitle": "chiếm diện tích",
+      "detail": "chiếm diện tích; chiếm (không gian)"
+    },
+    {
+      "title": "占地儿",
+      "reading": "zhàn dì r",
+      "subtitle": "chiếm diện tích",
+      "detail": "chiếm diện tích"
+    },
+    {
+      "title": "占地面积",
+      "reading": "zhàn dì miàn ji",
+      "subtitle": "diện tích sàn",
+      "detail": "diện tích sàn; diện tích chiếm đóng; dấu chân (của tòa nhà, thiết bị, v.v.)"
+    },
+    {
+      "title": "卡式",
+      "reading": "kǎ shì",
+      "subtitle": "(thiết bị) thiết kế để chấp nhận băng, hộp mực hoặc hộp khí (từ mượn từ \"cassette\")",
+      "detail": "(thiết bị) thiết kế để chấp nhận băng, hộp mực hoặc hộp khí (từ mượn từ \"cassette\"); thiết kế để đưa thẻ hoặc vé vào (cũng viết 插卡式 (chā kǎ shì)) (từ mượn từ \"card\")"
+    },
+    {
+      "title": "印纽",
+      "reading": "yìn niǔ",
+      "subtitle": "núm trang trí nhô ra từ con dấu, cho phép xâu dây qua",
+      "detail": "núm trang trí nhô ra từ con dấu, cho phép xâu dây qua"
+    },
+    {
+      "title": "印钮",
+      "reading": "yìn niǔ",
+      "subtitle": "núm trang trí nhô ra từ con dấu, cho phép xâu dây qua",
+      "detail": "núm trang trí nhô ra từ con dấu, cho phép xâu dây qua"
+    },
+    {
+      "title": "印鼻",
+      "reading": "yìn bí",
+      "subtitle": "núm trang trí nhô ra từ con dấu, cho phép xâu dây qua",
+      "detail": "núm trang trí nhô ra từ con dấu, cho phép xâu dây qua"
+    },
+    {
+      "title": "卵圆窗",
+      "reading": "luǎn yuán chuāng",
+      "subtitle": "cửa sổ bầu dục giữa tai giữa và tai trong",
+      "detail": "cửa sổ bầu dục giữa tai giữa và tai trong"
+    },
+    {
+      "title": "卷层云",
+      "reading": "juǎn céng yún",
+      "subtitle": "mây ti tầng",
+      "detail": "mây ti tầng; còn viết 卷层云 (juǎn céng yún)"
+    },
+    {
+      "title": "卸头",
+      "reading": "xiè tóu",
+      "subtitle": "(phụ nữ) tháo trang sức và đồ trang trí trên đầu",
+      "detail": "(phụ nữ) tháo trang sức và đồ trang trí trên đầu"
+    },
+    {
+      "title": "原图",
+      "reading": "yuán tú",
+      "subtitle": "bản vẽ, bản đồ hoặc bức tranh gốc (trái ngược với bản sao hoặc phiên bản đã chỉnh sửa)",
+      "detail": "bản vẽ, bản đồ hoặc bức tranh gốc (trái ngược với bản sao hoặc phiên bản đã chỉnh sửa)"
+    },
+    {
+      "title": "口径",
+      "reading": "kǒu jìng",
+      "subtitle": "lỗ khoan",
+      "detail": "lỗ khoan; cỡ nòng; đường kính; khẩu độ; (nghĩa bóng) lập trường (về một vấn đề); phiên bản (của sự kiện); tường thuật; câu chuyện; đường lối"
+    },
+    {
+      "title": "古朴",
+      "reading": "gǔ pǔ",
+      "subtitle": "đơn giản và không trang trí cầu kỳ (về nghệ thuật, kiến trúc, v.v.)",
+      "detail": "đơn giản và không trang trí cầu kỳ (về nghệ thuật, kiến trúc, v.v.)"
+    },
+    {
+      "title": "各界",
+      "reading": "gè jiè",
+      "subtitle": "mọi tầng lớp xã hội",
+      "detail": "mọi tầng lớp xã hội; mọi giới"
+    },
+    {
+      "title": "各界人士",
+      "reading": "gè jiè rén shì",
+      "subtitle": "mọi tầng lớp xã hội",
+      "detail": "mọi tầng lớp xã hội"
+    },
+    {
+      "title": "合缝",
+      "reading": "hé fèng",
+      "subtitle": "(cửa, cửa sổ, v.v.) khít khi đóng",
+      "detail": "(cửa, cửa sổ, v.v.) khít khi đóng; đóng khớp"
+    },
+    {
+      "title": "吉庆",
+      "reading": "jí qìng",
+      "subtitle": "cát tường",
+      "detail": "cát tường; tốt lành; vận may"
+    },
+    {
+      "title": "吊窗",
+      "reading": "diào chuāng",
+      "subtitle": "cửa sổ trượt",
+      "detail": "cửa sổ trượt"
+    },
+    {
+      "title": "吊车",
+      "reading": "diào chē",
+      "subtitle": "máy trục",
+      "detail": "máy trục; cần cẩu; thang máy"
+    },
+    {
+      "title": "吊铺",
+      "reading": "diào pù",
+      "subtitle": "giường tầng treo",
+      "detail": "giường tầng treo"
+    },
+    {
+      "title": "同温层",
+      "reading": "tóng wēn céng",
+      "subtitle": "tầng bình lưu",
+      "detail": "tầng bình lưu"
+    },
+    {
+      "title": "向壁虚构",
+      "reading": "xiàng bì xū gòu",
+      "subtitle": "đối diện tường, cấu trúc tưởng tượng (thành ngữ)",
+      "detail": "đối diện tường, cấu trúc tưởng tượng (thành ngữ); bịa đặt không căn cứ"
+    },
+    {
+      "title": "向壁虚造",
+      "reading": "xiàng bì xū zào",
+      "subtitle": "đối diện tường, cấu trúc tưởng tượng (thành ngữ)",
+      "detail": "đối diện tường, cấu trúc tưởng tượng (thành ngữ); bịa đặt không căn cứ"
+    },
+    {
+      "title": "向隅",
+      "reading": "xiàng yú",
+      "subtitle": "nghĩa đen: đối diện góc tường (thành ngữ)",
+      "detail": "nghĩa đen: đối diện góc tường (thành ngữ); nghĩa bóng: bỏ lỡ điều gì đó"
+    },
+    {
+      "title": "君子远庖厨",
+      "reading": "jūn zǐ yuàn páo chú",
+      "subtitle": "nghĩa đen: người quân tử tránh xa nhà bếp (thành ngữ, từ Mạnh Tử)",
+      "detail": "nghĩa đen: người quân tử tránh xa nhà bếp (thành ngữ, từ Mạnh Tử); nghĩa bóng: người quân tử đã thấy động vật sống thì không nỡ nhìn thấy nó chết, vì vậy tránh xa nhà bếp"
+    },
+    {
+      "title": "含水层",
+      "reading": "hán shuǐ céng",
+      "subtitle": "tầng chứa nước",
+      "detail": "tầng chứa nước"
+    },
+    {
+      "title": "哭墙",
+      "reading": "Kū qiáng",
+      "subtitle": "Bức tường Than Khóc, hay Bức tường phía Tây (Jerusalem)",
+      "detail": "Bức tường Than Khóc, hay Bức tường phía Tây (Jerusalem)"
+    },
+    {
+      "title": "唐楼",
+      "reading": "táng lóu",
+      "subtitle": "tòa nhà chung cư, thường có 2-4 tầng, với cửa hàng ở tầng trệt và các tầng trên dùng để ở ",
+      "detail": "tòa nhà chung cư, thường có 2-4 tầng, với cửa hàng ở tầng trệt và các tầng trên dùng để ở (đặc biệt ở miền nam Trung Quốc)"
+    },
+    {
+      "title": "唱念",
+      "reading": "chàng niàn",
+      "subtitle": "(của người phục vụ) gọi món (của khách cho nhà bếp)",
+      "detail": "(của người phục vụ) gọi món (của khách cho nhà bếp)"
+    },
+    {
+      "title": "单元房",
+      "reading": "dān yuán fáng",
+      "subtitle": "căn hộ",
+      "detail": "căn hộ"
+    },
+    {
+      "title": "单层",
+      "reading": "dān céng",
+      "subtitle": "một lớp",
+      "detail": "một lớp; một tầng; một boong; một cấp"
+    },
+    {
+      "title": "单层塔",
+      "reading": "dān céng tǎ",
+      "subtitle": "tháp một tầng",
+      "detail": "tháp một tầng"
+    },
+    {
+      "title": "单房差",
+      "reading": "dān fáng chā",
+      "subtitle": "phụ phí phòng đơn (cho một phòng khách sạn)",
+      "detail": "phụ phí phòng đơn (cho một phòng khách sạn)"
+    },
+    {
+      "title": "单产",
+      "reading": "dān chǎn",
+      "subtitle": "năng suất trên mỗi đơn vị diện tích",
+      "detail": "năng suất trên mỗi đơn vị diện tích"
+    },
+    {
+      "title": "单叶双曲面",
+      "reading": "dān yè shuāng qū miàn",
+      "subtitle": "mặt hyperboloid một tầng (toán học)",
+      "detail": "mặt hyperboloid một tầng (toán học)"
+    },
+    {
+      "title": "嘉会",
+      "reading": "jiā huì",
+      "subtitle": "dịp cát tường",
+      "detail": "dịp cát tường; yến tiệc lớn"
+    },
+    {
+      "title": "嘉祥",
+      "reading": "Jiā xiáng",
+      "subtitle": "huyện Gia Tường ở Tế Ninh 济宁 (Jǐ níng), Sơn Đông",
+      "detail": "huyện Gia Tường ở Tế Ninh 济宁 (Jǐ níng), Sơn Đông"
+    },
+    {
+      "title": "嘉祥县",
+      "reading": "Jiā xiáng Xiàn",
+      "subtitle": "huyện Gia Tường ở Tế Ninh 济宁 (Jǐ níng), Sơn Đông",
+      "detail": "huyện Gia Tường ở Tế Ninh 济宁 (Jǐ níng), Sơn Đông"
+    },
+    {
+      "title": "四壁萧然",
+      "reading": "sì bì xiāo rán",
+      "subtitle": "bốn bức tường trống trơn",
+      "detail": "bốn bức tường trống trơn"
+    },
+    {
+      "title": "固若金汤",
+      "reading": "gù ruò jīn tāng",
+      "subtitle": "nghĩa đen: kiên cố như thành trì bảo vệ bởi tường sắt và hào nước sôi (thành ngữ)",
+      "detail": "nghĩa đen: kiên cố như thành trì bảo vệ bởi tường sắt và hào nước sôi (thành ngữ); nghĩa bóng: phòng thủ vững chắc; không thể công phá"
+    },
+    {
+      "title": "国语",
+      "reading": "Guó yǔ",
+      "subtitle": "ngôn ngữ Trung Quốc (Quan Thoại), nhấn mạnh tính chất quốc gia",
+      "detail": "ngôn ngữ Trung Quốc (Quan Thoại), nhấn mạnh tính chất quốc gia; tiếng Trung là môn học tiểu học hoặc trung học; tiếng Trung trong bối cảnh Chính phủ Quốc dân; Quốc ngữ, sách tường thuật lịch sử khoảng thế kỷ 10-5 TCN"
+    },
+    {
+      "title": "围墙",
+      "reading": "wéi qiáng",
+      "subtitle": "tường bao",
+      "detail": "tường bao; rào chắn"
+    },
+    {
+      "title": "图样",
+      "reading": "tú yàng",
+      "subtitle": "sơ đồ",
+      "detail": "sơ đồ; bản vẽ"
+    },
+    {
+      "title": "图纸",
+      "reading": "tú zhǐ",
+      "subtitle": "bản vẽ",
+      "detail": "bản vẽ; bản thiết kế; kế hoạch thiết kế; giấy đồ thị"
+    },
+    {
+      "title": "团花",
+      "reading": "tuán huā",
+      "subtitle": "thiết kế thêu tròn",
+      "detail": "thiết kế thêu tròn"
+    },
+    {
+      "title": "土层",
+      "reading": "tǔ céng",
+      "subtitle": "tầng đất",
+      "detail": "tầng đất; mặt đất"
+    },
+    {
+      "title": "土木形骸",
+      "reading": "tǔ mù xíng hái",
+      "subtitle": "khung xương đất và gỗ (thành ngữ)",
+      "detail": "khung xương đất và gỗ (thành ngữ); cơ thể mộc mạc và không trang trí"
+    },
+    {
+      "title": "土木身",
+      "reading": "tǔ mù shēn",
+      "subtitle": "cơ thể như gỗ và đất",
+      "detail": "cơ thể như gỗ và đất; không trang trí; không che đậy (sự thật)"
+    },
+    {
+      "title": "土楼",
+      "reading": "tǔ lóu",
+      "subtitle": "nhà ở cộng đồng truyền thống của người Khách Gia ở Phúc Kiến, thường là cấu trúc tròn nhiề",
+      "detail": "nhà ở cộng đồng truyền thống của người Khách Gia ở Phúc Kiến, thường là cấu trúc tròn nhiều tầng lớn xây quanh điện thờ trung tâm"
+    },
+    {
+      "title": "地层",
+      "reading": "dì céng",
+      "subtitle": "tầng địa chất (địa lý)",
+      "detail": "tầng địa chất (địa lý)"
+    },
+    {
+      "title": "地层学",
+      "reading": "dì céng xué",
+      "subtitle": "địa tầng học (địa chất)",
+      "detail": "địa tầng học (địa chất)"
+    },
+    {
+      "title": "地产",
+      "reading": "dì chǎn",
+      "subtitle": "bất động sản",
+      "detail": "bất động sản; tài sản có đất; tài sản gắn liền với đất"
+    },
+    {
+      "title": "地产税",
+      "reading": "dì chǎn shuì",
+      "subtitle": "thuế bất động sản",
+      "detail": "thuế bất động sản"
+    },
+    {
+      "title": "地亩",
+      "reading": "dì mǔ",
+      "subtitle": "diện tích đất nông nghiệp",
+      "detail": "diện tích đất nông nghiệp"
+    },
+    {
+      "title": "地租",
+      "reading": "dì zū",
+      "subtitle": "tiền thuê đất",
+      "detail": "tiền thuê đất; thuế đất"
+    },
+    {
+      "title": "地积",
+      "reading": "dì jī",
+      "subtitle": "diện tích đất",
+      "detail": "diện tích đất"
+    },
+    {
+      "title": "地窖",
+      "reading": "dì jiào",
+      "subtitle": "hầm",
+      "detail": "hầm; tầng hầm"
+    },
+    {
+      "title": "地面层",
+      "reading": "dì miàn céng",
+      "subtitle": "tầng trệt",
+      "detail": "tầng trệt; tầng một"
+    },
+    {
+      "title": "坐电梯",
+      "reading": "zuò diàn tī",
+      "subtitle": "đi thang máy",
+      "detail": "đi thang máy"
+    },
+    {
+      "title": "垝垣",
+      "reading": "guǐ yuán",
+      "subtitle": "bức tường sụp đổ",
+      "detail": "bức tường sụp đổ; tường đổ nát"
+    },
+    {
+      "title": "垣衣",
+      "reading": "yuán yī",
+      "subtitle": "rêu dưới tường cũ",
+      "detail": "rêu dưới tường cũ"
+    },
+    {
+      "title": "城垣",
+      "reading": "chéng yuán",
+      "subtitle": "tường thành",
+      "detail": "tường thành"
+    },
+    {
+      "title": "城根",
+      "reading": "chéng gēn",
+      "subtitle": "khu vực của thành phố gần tường thành",
+      "detail": "khu vực của thành phố gần tường thành"
+    },
+    {
+      "title": "城墙",
+      "reading": "chéng qiáng",
+      "subtitle": "tường thành",
+      "detail": "tường thành"
+    },
+    {
+      "title": "城郭",
+      "reading": "chéng guō",
+      "subtitle": "tường thành",
+      "detail": "tường thành"
+    },
+    {
+      "title": "基层",
+      "reading": "jī céng",
+      "subtitle": "cấp cơ sở",
+      "detail": "cấp cơ sở; đơn vị cơ sở; tầng nền"
+    },
+    {
+      "title": "基床",
+      "reading": "jī chuáng",
+      "subtitle": "móng (của toà nhà)",
+      "detail": "móng (của toà nhà); tầng đá nền; chất nền"
+    },
+    {
+      "title": "基建",
+      "reading": "jī jiàn",
+      "subtitle": "công trình xây dựng cơ bản",
+      "detail": "công trình xây dựng cơ bản; hạ tầng"
+    },
+    {
+      "title": "基本盘",
+      "reading": "jī běn pán",
+      "subtitle": "cơ sở cử tri (của đảng chính trị)",
+      "detail": "cơ sở cử tri (của đảng chính trị); cơ sở người hâm mộ (của nhạc sĩ); cơ sở khách hàng (của doanh nghiệp); nguồn vốn cần thiết cho một dự án; nền tảng mà sự tồn tại của cái gì đó phụ thuộc vào; tầng đá gốc (nghĩa bóng)"
+    },
+    {
+      "title": "基盘",
+      "reading": "jī pán",
+      "subtitle": "cơ sở",
+      "detail": "cơ sở; nền tảng; (Đài Loan) (địa chất) tầng đá gốc"
+    },
+    {
+      "title": "基础结构",
+      "reading": "jī chǔ jié gòu",
+      "subtitle": "cơ sở hạ tầng",
+      "detail": "cơ sở hạ tầng"
+    },
+    {
+      "title": "基础设施",
+      "reading": "jī chǔ shè shī",
+      "subtitle": "cơ sở hạ tầng",
+      "detail": "cơ sở hạ tầng"
+    },
+    {
+      "title": "基础设施即服务",
+      "reading": "jī chǔ shè shī jí fú wù",
+      "subtitle": "(máy tính) cơ sở hạ tầng như một dịch vụ (IaaS)",
+      "detail": "(máy tính) cơ sở hạ tầng như một dịch vụ (IaaS)"
+    },
+    {
+      "title": "堡子",
+      "reading": "bǔ zi",
+      "subtitle": "làng hoặc thị trấn được bao quanh bởi tường đất",
+      "detail": "làng hoặc thị trấn được bao quanh bởi tường đất; ngôi làng; Phát âm Đài Loan bǎo zi"
+    },
+    {
+      "title": "塔刹",
+      "reading": "tǎ chà",
+      "subtitle": "trang trí Phật giáo trên tầng cao của bảo tháp",
+      "detail": "trang trí Phật giáo trên tầng cao của bảo tháp"
+    },
+    {
+      "title": "涂浆台",
+      "reading": "tú jiàng tái",
+      "subtitle": "bàn phết keo (dán giấy tường)",
+      "detail": "bàn phết keo (dán giấy tường)"
+    },
+    {
+      "title": "涂装",
+      "reading": "tú zhuāng",
+      "subtitle": "trang trí sơn",
+      "detail": "trang trí sơn; lớp sơn bên ngoài (trên máy bay hoặc xe của công ty)"
+    },
+    {
+      "title": "涂饰",
+      "reading": "tú shì",
+      "subtitle": "sơn phủ, mạ v.v.",
+      "detail": "sơn phủ, mạ v.v.; trát lên; lớp phủ trang trí; hoàn thiện; lớp veneer"
+    },
+    {
+      "title": "墉垣",
+      "reading": "yōng yuán",
+      "subtitle": "tường thành",
+      "detail": "tường thành"
+    },
+    {
+      "title": "增温层",
+      "reading": "zēng wēn céng",
+      "subtitle": "tầng nhiệt",
+      "detail": "tầng nhiệt"
+    },
+    {
+      "title": "坟山",
+      "reading": "fén shān",
+      "subtitle": "nghĩa trang đồi",
+      "detail": "nghĩa trang đồi; nghĩa địa; mộ; gò mộ; bức tường thấp sau mộ truyền thống"
+    },
+    {
+      "title": "壁报",
+      "reading": "bì bào",
+      "subtitle": "báo tường",
+      "detail": "báo tường"
+    },
+    {
+      "title": "壁塞",
+      "reading": "bì sāi",
+      "subtitle": "nở tường",
+      "detail": "nở tường; tắc kê"
+    },
+    {
+      "title": "壁挂",
+      "reading": "bì guà",
+      "subtitle": "tranh treo tường",
+      "detail": "tranh treo tường"
+    },
+    {
+      "title": "壁橱",
+      "reading": "bì chú",
+      "subtitle": "tủ âm tường",
+      "detail": "tủ âm tường; tủ quần áo"
+    },
+    {
+      "title": "壁毯",
+      "reading": "bì tǎn",
+      "subtitle": "thảm trang trí treo tường",
+      "detail": "thảm trang trí treo tường"
+    },
+    {
+      "title": "壁灯",
+      "reading": "bì dēng",
+      "subtitle": "đèn tường",
+      "detail": "đèn tường; đèn gắn tường"
+    },
+    {
+      "title": "壁画",
+      "reading": "bì huà",
+      "subtitle": "tranh tường",
+      "detail": "tranh tường; bích họa"
+    },
+    {
+      "title": "壁癌",
+      "reading": "bì ái",
+      "subtitle": "nấm mốc dai dẳng trên tường",
+      "detail": "nấm mốc dai dẳng trên tường; hiện tượng thăng hoa muối"
+    },
+    {
+      "title": "壁龛",
+      "reading": "bì kān",
+      "subtitle": "hốc tường",
+      "detail": "hốc tường"
+    },
+    {
+      "title": "外场",
+      "reading": "wài chǎng",
+      "subtitle": "khu vực bên ngoài (của nơi có khu vực bên trong)",
+      "detail": "khu vực bên ngoài (của nơi có khu vực bên trong); khu vực ăn uống của nhà hàng (khác với nhà bếp); sân ngoài (bóng chày, v.v.); khu vực bên ngoài một địa điểm (ví dụ: bên ngoài sân vận động); hiện trường (bảo trì, thử nghiệm, v.v.); (Kinh k"
+    },
+    {
+      "title": "外墙",
+      "reading": "wài qiáng",
+      "subtitle": "mặt ngoài",
+      "detail": "mặt ngoài; tường ngoài"
+    },
+    {
+      "title": "外网",
+      "reading": "wài wǎng",
+      "subtitle": "Internet ngoài tường lửa GFW 防火长城 (Fáng huǒ Cháng chéng)",
+      "detail": "Internet ngoài tường lửa GFW 防火长城 (Fáng huǒ Cháng chéng)"
+    },
+    {
+      "title": "外观设计",
+      "reading": "wài guān shè jì",
+      "subtitle": "hình dáng",
+      "detail": "hình dáng; diện mạo bên ngoài; thiết kế; tổng thể thương hiệu hoặc logo có thể được cấp bằng sáng chế"
+    },
+    {
+      "title": "外郭城",
+      "reading": "wài guō chéng",
+      "subtitle": "tường thành ngoài",
+      "detail": "tường thành ngoài"
+    },
+    {
+      "title": "多层",
+      "reading": "duō céng",
+      "subtitle": "nhiều lớp",
+      "detail": "nhiều lớp; nhiều tầng; nhiều tầng lầu"
+    },
+    {
+      "title": "多层大厦",
+      "reading": "duō céng dà shà",
+      "subtitle": "tòa nhà nhiều tầng",
+      "detail": "tòa nhà nhiều tầng"
+    },
+    {
+      "title": "多此一举",
+      "reading": "duō cǐ yī jǔ",
+      "subtitle": "làm nhiều hơn mức cần thiết (thành ngữ)",
+      "detail": "làm nhiều hơn mức cần thiết (thành ngữ); thừa thãi; trang trí quá mức"
+    },
+    {
+      "title": "大吉",
+      "reading": "dà jí",
+      "subtitle": "rất cát tường",
+      "detail": "rất cát tường; hết sức may mắn"
+    },
+    {
+      "title": "大床房",
+      "reading": "dà chuáng fáng",
+      "subtitle": "phòng khách sạn có một giường đôi (hoặc queen hoặc king)",
+      "detail": "phòng khách sạn có một giường đôi (hoặc queen hoặc king)"
+    },
+    {
+      "title": "大手大脚",
+      "reading": "dà shǒu dà jiǎo",
+      "subtitle": "hoang phí (thành ngữ)",
+      "detail": "hoang phí (thành ngữ); ném tiền qua cửa sổ; lãng phí"
+    },
+    {
+      "title": "大样",
+      "reading": "dà yàng",
+      "subtitle": "ngạo mạn",
+      "detail": "ngạo mạn; bản in toàn trang (của báo); bản vẽ chi tiết"
+    },
+    {
+      "title": "大片",
+      "reading": "dà piàn",
+      "subtitle": "khu vực rộng lớn",
+      "detail": "khu vực rộng lớn; diện tích lớn; trải dài mênh mông; mở rộng rộng rãi; phim bom tấn"
+    },
+    {
+      "title": "大白",
+      "reading": "dà bái",
+      "subtitle": "được tiết lộ",
+      "detail": "được tiết lộ; sự thật được phơi bày; phấn viết tường; cốc rượu (cũ); (từ mới khoảng năm 2021) nhân viên y tế hoặc tình nguyện viên mặc đồ bảo hộ toàn thân (đặc biệt trong đại dịch COVID-19) (từ nhân vật Baymax của Marvel Comics trong phiên "
+    },
+    {
+      "title": "大祥",
+      "reading": "Dà xiáng",
+      "subtitle": "quận Đại Tường của thành phố Thiệu Dương 邵阳市 (Shào yáng shì), Hồ Nam",
+      "detail": "quận Đại Tường của thành phố Thiệu Dương 邵阳市 (Shào yáng shì), Hồ Nam"
+    },
+    {
+      "title": "大祥区",
+      "reading": "Dà xiáng Qū",
+      "subtitle": "quận Đại Tường của thành phố Thiệu Dương 邵阳市 (Shào yáng shì), Hồ Nam",
+      "detail": "quận Đại Tường của thành phố Thiệu Dương 邵阳市 (Shào yáng shì), Hồ Nam"
+    },
+    {
+      "title": "大面积",
+      "reading": "dà miàn jī",
+      "subtitle": "diện tích lớn",
+      "detail": "diện tích lớn; (bóng) (vấn đề) (xảy ra) trên quy mô lớn"
+    },
+    {
+      "title": "天井",
+      "reading": "tiān jǐng",
+      "subtitle": "sân nhỏ",
+      "detail": "sân nhỏ; giếng trời; khoảng trống trên mái; cửa sổ trần; mái ô hình caisson; (Đông y) huyệt châm cứu TB10"
+    },
+    {
+      "title": "天梯",
+      "reading": "tiān tī",
+      "subtitle": "cầu thang lên trời",
+      "detail": "cầu thang lên trời; đường núi cao; thang cao trên tòa nhà hoặc cấu trúc lớn khác; thang máy không gian"
+    },
+    {
+      "title": "天禄",
+      "reading": "tiān lù",
+      "subtitle": "con vật điêu khắc cát tường, thường là kỳ lân hoặc hươu có đuôi dài",
+      "detail": "con vật điêu khắc cát tường, thường là kỳ lân hoặc hươu có đuôi dài; sở hữu đế chế"
+    },
+    {
+      "title": "天窗",
+      "reading": "tiān chuāng",
+      "subtitle": "cửa sập",
+      "detail": "cửa sập; cửa sổ trời; mái kính"
+    },
+    {
+      "title": "太阳窗",
+      "reading": "tài yáng chuāng",
+      "subtitle": "cửa sổ trời",
+      "detail": "cửa sổ trời; nóc kính (của xe hơi)"
+    },
+    {
+      "title": "夹层",
+      "reading": "jiā céng",
+      "subtitle": "lớp rỗng giữa hai lớp đặc",
+      "detail": "lớp rỗng giữa hai lớp đặc; (kiến trúc) tầng lửng"
+    },
+    {
+      "title": "夹道",
+      "reading": "jiā dào",
+      "subtitle": "con đường hẹp (có tường hai bên)",
+      "detail": "con đường hẹp (có tường hai bên); đứng dọc hai bên đường"
+    },
+    {
+      "title": "套房",
+      "reading": "tào fáng",
+      "subtitle": "phòng suite",
+      "detail": "phòng suite; căn hộ; chung cư"
+    },
+    {
+      "title": "套间",
+      "reading": "tào jiān",
+      "subtitle": "phòng trước",
+      "detail": "phòng trước; phòng nhỏ bên trong (mở ra phòng khác); căn hộ; phòng chung cư"
+    },
+    {
+      "title": "套头",
+      "reading": "tào tóu",
+      "subtitle": "(của trang phục) thiết kế để mặc bằng cách chui qua đầu (như áo len hoặc áo phông, v.v.)",
+      "detail": "(của trang phục) thiết kế để mặc bằng cách chui qua đầu (như áo len hoặc áo phông, v.v.)"
+    },
+    {
+      "title": "女儿墙",
+      "reading": "nǚ ér qiáng",
+      "subtitle": "bức tường bao có lỗ châu mai",
+      "detail": "bức tường bao có lỗ châu mai"
+    },
+    {
+      "title": "女书",
+      "reading": "nǚ shū",
+      "subtitle": "chữ Nữ thư, một hệ thống ký âm cho phương ngữ của dân tộc Dao 瑶族 (Yáo zú) được thiết kế và",
+      "detail": "chữ Nữ thư, một hệ thống ký âm cho phương ngữ của dân tộc Dao 瑶族 (Yáo zú) được thiết kế và sử dụng bởi phụ nữ ở huyện Giang Vĩnh 江永县 (Jiāng yǒng xiàn), phía nam Hồ Nam"
+    },
+    {
+      "title": "女墙",
+      "reading": "nǚ qiáng",
+      "subtitle": "tường parapet có lỗ châu mai",
+      "detail": "tường parapet có lỗ châu mai"
+    },
+    {
+      "title": "如来",
+      "reading": "rú lái",
+      "subtitle": "tathagata (tên Đức Phật tự xưng, có nhiều tầng ý nghĩa - tiếng Phạn: như đã đi, đã là Brah",
+      "detail": "tathagata (tên Đức Phật tự xưng, có nhiều tầng ý nghĩa - tiếng Phạn: như đã đi, đã là Brahman, đi đến tuyệt đối, v.v.)"
+    },
+    {
+      "title": "妆点",
+      "reading": "zhuāng diǎn",
+      "subtitle": "trang trí",
+      "detail": "trang trí"
+    },
+    {
+      "title": "始新统",
+      "reading": "shǐ xīn tǒng",
+      "subtitle": "Hệ tầng Eocene (địa chất)",
+      "detail": "Hệ tầng Eocene (địa chất)"
+    },
+    {
+      "title": "子层",
+      "reading": "zǐ céng",
+      "subtitle": "tầng phụ",
+      "detail": "tầng phụ"
+    },
+    {
+      "title": "学习强国",
+      "reading": "Xué xí Qiáng guó",
+      "subtitle": "Xuexi Qiangguo, ứng dụng của Trung Quốc thiết kế để dạy Tư tưởng Tập Cận Bình, phát hành n",
+      "detail": "Xuexi Qiangguo, ứng dụng của Trung Quốc thiết kế để dạy Tư tưởng Tập Cận Bình, phát hành năm 2019"
+    },
+    {
+      "title": "官宦人家",
+      "reading": "guān huàn rén jiā",
+      "subtitle": "gia đình quan chức (tức là tầng lớp trung lưu có học thời nhà Thanh)",
+      "detail": "gia đình quan chức (tức là tầng lớp trung lưu có học thời nhà Thanh)"
+    },
+    {
+      "title": "定型",
+      "reading": "dìng xíng",
+      "subtitle": "hoàn thiện (một thiết kế, v.v.)",
+      "detail": "hoàn thiện (một thiết kế, v.v.); rập khuôn; uốn tóc vĩnh viễn hoặc làm xoăn (làm tóc)"
+    },
+    {
+      "title": "定标器",
+      "reading": "dìng biāo qì",
+      "subtitle": "bộ chia tầng",
+      "detail": "bộ chia tầng"
+    },
+    {
+      "title": "定钱",
+      "reading": "dìng qian",
+      "subtitle": "tiền ký quỹ",
+      "detail": "tiền ký quỹ; tiền cọc (bất động sản); tiền đặt cọc thiện chí"
+    },
+    {
+      "title": "宜家",
+      "reading": "Yí jiā",
+      "subtitle": "IKEA, nhà bán lẻ nội thất Thụy Điển",
+      "detail": "IKEA, nhà bán lẻ nội thất Thụy Điển"
+    },
+    {
+      "title": "客堂",
+      "reading": "kè táng",
+      "subtitle": "phòng tiếp khách",
+      "detail": "phòng tiếp khách; phòng khách"
+    },
+    {
+      "title": "客室",
+      "reading": "kè shì",
+      "subtitle": "phòng khách",
+      "detail": "phòng khách"
+    },
+    {
+      "title": "客房",
+      "reading": "kè fáng",
+      "subtitle": "phòng khách",
+      "detail": "phòng khách; phòng (trong khách sạn)"
+    },
+    {
+      "title": "客梯",
+      "reading": "kè tī",
+      "subtitle": "thang máy chở khách",
+      "detail": "thang máy chở khách; thang nâng chở khách"
+    },
+    {
+      "title": "室内装潢",
+      "reading": "shì nèi zhuāng huáng",
+      "subtitle": "trang trí nội thất",
+      "detail": "trang trí nội thất"
+    },
+    {
+      "title": "室内设计",
+      "reading": "shì nèi shè jì",
+      "subtitle": "thiết kế nội thất",
+      "detail": "thiết kế nội thất"
+    },
+    {
+      "title": "宦门",
+      "reading": "huàn mén",
+      "subtitle": "gia đình quan lại",
+      "detail": "gia đình quan lại; gia đình có quan hệ với quan trường (tức tầng lớp trung lưu trong xã hội phong kiến Trung Quốc)"
+    },
+    {
+      "title": "家什",
+      "reading": "jiā shi",
+      "subtitle": "đồ dùng",
+      "detail": "đồ dùng; nội thất"
+    },
+    {
+      "title": "家居卖场",
+      "reading": "jiā jū mài chǎng",
+      "subtitle": "cửa hàng nội thất",
+      "detail": "cửa hàng nội thất; trung tâm nội thất"
+    },
+    {
+      "title": "家徒四壁",
+      "reading": "jiā tú sì bì",
+      "subtitle": "nghĩa đen: nhà chỉ có bốn bức tường trống trơn (thành ngữ)",
+      "detail": "nghĩa đen: nhà chỉ có bốn bức tường trống trơn (thành ngữ); nghĩa là rất nghèo; khốn khổ"
+    },
+    {
+      "title": "富农",
+      "reading": "fù nóng",
+      "subtitle": "phú nông",
+      "detail": "phú nông; tầng lớp xã hội của người nông dân giàu có canh tác trên đất của mình, trung gian giữa địa chủ 地主 (dì zhǔ) và bần nông 贫农 (pín nóng)"
+    },
+    {
+      "title": "寝室",
+      "reading": "qǐn shì",
+      "subtitle": "phòng ngủ",
+      "detail": "phòng ngủ; ký túc xá"
+    },
+    {
+      "title": "实体层",
+      "reading": "shí tǐ céng",
+      "subtitle": "tầng vật lý (OSI)",
+      "detail": "tầng vật lý (OSI)"
+    },
+    {
+      "title": "对流层",
+      "reading": "duì liú céng",
+      "subtitle": "tầng đối lưu",
+      "detail": "tầng đối lưu; khí quyển dưới"
+    },
+    {
+      "title": "对流层顶",
+      "reading": "duì liú céng dǐng",
+      "subtitle": "tầng đối lưu",
+      "detail": "tầng đối lưu; đỉnh tầng đối lưu"
+    },
+    {
+      "title": "对称轴",
+      "reading": "duì chèn zhóu",
+      "subtitle": "trục đối xứng",
+      "detail": "trục đối xứng; trục trung tâm (trong kiến trúc Trung Quốc)"
+    },
+    {
+      "title": "屁民",
+      "reading": "pì mín",
+      "subtitle": "(tiếng lóng) thường dân",
+      "detail": "(tiếng lóng) thường dân; tầng lớp thấp; kẻ vô danh tiểu tốt"
+    },
+    {
+      "title": "居室",
+      "reading": "jū shì",
+      "subtitle": "phòng",
+      "detail": "phòng; căn hộ"
+    },
+    {
+      "title": "居民楼",
+      "reading": "jū mín lóu",
+      "subtitle": "tòa nhà chung cư",
+      "detail": "tòa nhà chung cư; tòa nhà dân cư"
+    },
+    {
+      "title": "屏风",
+      "reading": "píng fēng",
+      "subtitle": "bình phong (nội thất)",
+      "detail": "bình phong (nội thất)"
+    },
+    {
+      "title": "屉子",
+      "reading": "tì zi",
+      "subtitle": "ngăn kéo",
+      "detail": "ngăn kéo; dụng cụ nấu ăn có thể xếp chồng; thảm đan trên khung giường hoặc ghế; màn cửa sổ đan"
+    },
+    {
+      "title": "层报",
+      "reading": "céng bào",
+      "subtitle": "báo cáo lên cấp trên qua các tầng lớp phân cấp",
+      "detail": "báo cáo lên cấp trên qua các tầng lớp phân cấp"
+    },
+    {
+      "title": "层子",
+      "reading": "céng zi",
+      "subtitle": "tầng địa chất",
+      "detail": "tầng địa chất"
+    },
+    {
+      "title": "层楼",
+      "reading": "céng lóu",
+      "subtitle": "tòa nhà nhiều tầng",
+      "detail": "tòa nhà nhiều tầng; tháp; chùa"
+    },
+    {
+      "title": "层次分明",
+      "reading": "céng cì fēn míng",
+      "subtitle": "có tầng lớp",
+      "detail": "có tầng lớp; có cấu trúc; gồm các phần rõ rệt"
+    },
+    {
+      "title": "层流",
+      "reading": "céng liú",
+      "subtitle": "dòng chảy tầng",
+      "detail": "dòng chảy tầng"
+    },
+    {
+      "title": "层状",
+      "reading": "céng zhuàng",
+      "subtitle": "phân lớp",
+      "detail": "phân lớp; dạng tầng (địa chất)"
+    },
+    {
+      "title": "层积云",
+      "reading": "céng jī yún",
+      "subtitle": "mây tích tầng",
+      "detail": "mây tích tầng"
+    },
+    {
+      "title": "层云",
+      "reading": "céng yún",
+      "subtitle": "mây tầng",
+      "detail": "mây tầng"
+    },
+    {
+      "title": "山庄",
+      "reading": "shān zhuāng",
+      "subtitle": "nhà trang viên",
+      "detail": "nhà trang viên; biệt thự; (dùng trong tên khách sạn)"
+    },
+    {
+      "title": "岩层",
+      "reading": "yán céng",
+      "subtitle": "tầng đá",
+      "detail": "tầng đá"
+    },
+    {
+      "title": "岩石层",
+      "reading": "yán shí céng",
+      "subtitle": "tầng đá",
+      "detail": "tầng đá"
+    },
+    {
+      "title": "峨冠博带",
+      "reading": "é guān bó dài",
+      "subtitle": "tầng lớp quan lại",
+      "detail": "tầng lớp quan lại; tầng lớp trí thức (thành ngữ)"
+    },
+    {
+      "title": "嵌入式衣柜",
+      "reading": "qiàn rù shì yī guì",
+      "subtitle": "tủ quần áo âm tường",
+      "detail": "tủ quần áo âm tường"
+    },
+    {
+      "title": "工作委员会",
+      "reading": "gōng zuò wěi yuán huì",
+      "subtitle": "ủy ban công tác",
+      "detail": "ủy ban công tác"
+    },
+    {
+      "title": "工地秀",
+      "reading": "gōng dì xiù",
+      "subtitle": "buổi hòa nhạc tổ chức tại công trình bất động sản để thu hút người mua nhà (Đài Loan)",
+      "detail": "buổi hòa nhạc tổ chức tại công trình bất động sản để thu hút người mua nhà (Đài Loan)"
+    },
+    {
+      "title": "工委",
+      "reading": "gōng wěi",
+      "subtitle": "ủy ban công tác",
+      "detail": "ủy ban công tác"
+    },
+    {
+      "title": "工业设计",
+      "reading": "gōng yè shè jì",
+      "subtitle": "thiết kế công nghiệp",
+      "detail": "thiết kế công nghiệp"
+    },
+    {
+      "title": "工程图",
+      "reading": "gōng chéng tú",
+      "subtitle": "đồ họa kỹ thuật",
+      "detail": "đồ họa kỹ thuật; bản vẽ kỹ thuật"
+    },
+    {
+      "title": "工程图学",
+      "reading": "gōng chéng tú xué",
+      "subtitle": "đồ họa kỹ thuật",
+      "detail": "đồ họa kỹ thuật; bản vẽ kỹ thuật"
+    },
+    {
+      "title": "市顷",
+      "reading": "shì qǐng",
+      "subtitle": "đơn vị diện tích bằng 100 亩 (mǔ) hoặc 6,67 hecta",
+      "detail": "đơn vị diện tích bằng 100 亩 (mǔ) hoặc 6,67 hecta"
+    },
+    {
+      "title": "幅员",
+      "reading": "fú yuán",
+      "subtitle": "diện tích (tức là khu vực) của một quốc gia, vùng địa lý hoặc khuôn viên trường học, v.v.",
+      "detail": "diện tích (tức là khu vực) của một quốc gia, vùng địa lý hoặc khuôn viên trường học, v.v.; (nghĩa bóng) phạm vi; mức độ"
+    },
+    {
+      "title": "幕墙",
+      "reading": "mù qiáng",
+      "subtitle": "tường rèm (kiến trúc)",
+      "detail": "tường rèm (kiến trúc)"
+    },
+    {
+      "title": "帮厨",
+      "reading": "bāng chú",
+      "subtitle": "phụ bếp trong nhà bếp",
+      "detail": "phụ bếp trong nhà bếp"
+    },
+    {
+      "title": "平实",
+      "reading": "píng shí",
+      "subtitle": "đơn giản và không trang trí",
+      "detail": "đơn giản và không trang trí; bình dị; (về đất đai) bằng phẳng; mịn"
+    },
+    {
+      "title": "平房",
+      "reading": "píng fáng",
+      "subtitle": "nhà trệt",
+      "detail": "nhà trệt; nhà một tầng"
+    },
+    {
+      "title": "平方英尺",
+      "reading": "píng fāng yīng chǐ",
+      "subtitle": "foot vuông (đơn vị diện tích bằng 0,093 m²)",
+      "detail": "foot vuông (đơn vị diện tích bằng 0,093 m²)"
+    },
+    {
+      "title": "平流层",
+      "reading": "píng liú céng",
+      "subtitle": "tầng bình lưu",
+      "detail": "tầng bình lưu"
+    },
+    {
+      "title": "平面图",
+      "reading": "píng miàn tú",
+      "subtitle": "bản vẽ sơ đồ",
+      "detail": "bản vẽ sơ đồ; đồ thị phẳng; hình phẳng"
+    },
+    {
+      "title": "幽冥",
+      "reading": "yōu míng",
+      "subtitle": "tối",
+      "detail": "tối; tầng địa ngục; âm phủ; minh phủ"
+    },
+    {
+      "title": "床位",
+      "reading": "chuáng wèi",
+      "subtitle": "giường (trong bệnh viện, khách sạn, tàu hoả, v.v.)",
+      "detail": "giường (trong bệnh viện, khách sạn, tàu hoả, v.v.); giường nằm; giường tầng"
+    },
+    {
+      "title": "底层",
+      "reading": "dǐ céng",
+      "subtitle": "tầng trệt",
+      "detail": "tầng trệt; tầng một; mức thấp nhất; tầng lớp thấp nhất (của xã hội, v.v.)"
+    },
+    {
+      "title": "底栖有孔虫",
+      "reading": "dǐ qī yǒu kǒng chóng",
+      "subtitle": "foraminifera tầng đáy",
+      "detail": "foraminifera tầng đáy"
+    },
+    {
+      "title": "底细",
+      "reading": "dǐ xì",
+      "subtitle": "thông tin nội bộ",
+      "detail": "thông tin nội bộ; tường tận của sự việc; tình hình ra sao; chuyện gì đang xảy ra"
+    },
+    {
+      "title": "底薪",
+      "reading": "dǐ xīn",
+      "subtitle": "lương cơ bản",
+      "detail": "lương cơ bản; lương nền; tầng lương"
+    },
+    {
+      "title": "庖厨",
+      "reading": "páo chú",
+      "subtitle": "nhà bếp",
+      "detail": "nhà bếp; đầu bếp"
+    },
+    {
+      "title": "店钱",
+      "reading": "diàn qián",
+      "subtitle": "phí phòng khách sạn",
+      "detail": "phí phòng khách sạn; chi phí chỗ ở"
+    },
+    {
+      "title": "廉租房",
+      "reading": "lián zū fáng",
+      "subtitle": "nhà ở cho thuê giá thấp",
+      "detail": "nhà ở cho thuê giá thấp"
+    },
+    {
+      "title": "厨具",
+      "reading": "chú jù",
+      "subtitle": "dụng cụ nhà bếp",
+      "detail": "dụng cụ nhà bếp"
+    },
+    {
+      "title": "厨卫",
+      "reading": "chú wèi",
+      "subtitle": "nhà bếp và phòng tắm",
+      "detail": "nhà bếp và phòng tắm"
+    },
+    {
+      "title": "厨余",
+      "reading": "chú yú",
+      "subtitle": "rác thải nhà bếp",
+      "detail": "rác thải nhà bếp; rác thực phẩm (tái chế)"
+    },
+    {
+      "title": "建构",
+      "reading": "jiàn gòu",
+      "subtitle": "xây dựng (thường là gì đó trừu tượng, như quan hệ tốt)",
+      "detail": "xây dựng (thường là gì đó trừu tượng, như quan hệ tốt); thiết lập; phát triển; xây dựng (trừu tượng); kiến trúc"
+    },
+    {
+      "title": "建筑学",
+      "reading": "jiàn zhù xué",
+      "subtitle": "thuộc kiến trúc",
+      "detail": "thuộc kiến trúc; kiến trúc"
+    },
+    {
+      "title": "建筑师",
+      "reading": "jiàn zhù shī",
+      "subtitle": "kiến trúc sư",
+      "detail": "kiến trúc sư"
+    },
+    {
+      "title": "建筑物",
+      "reading": "jiàn zhù wù",
+      "subtitle": "tòa nhà",
+      "detail": "tòa nhà; công trình; kiến trúc"
+    },
+    {
+      "title": "建筑群",
+      "reading": "jiàn zhù qún",
+      "subtitle": "quần thể kiến trúc",
+      "detail": "quần thể kiến trúc"
+    },
+    {
+      "title": "引水入墙",
+      "reading": "yǐn shuǐ rù qiáng",
+      "subtitle": "nghĩa đen: dẫn nước vào tường",
+      "detail": "nghĩa đen: dẫn nước vào tường; tự chuốc lấy rắc rối (thành ngữ)"
+    },
+    {
+      "title": "弦月窗",
+      "reading": "xián yuè chuāng",
+      "subtitle": "cửa sổ hẹp dài",
+      "detail": "cửa sổ hẹp dài; cửa sổ lưỡi liềm"
+    },
+    {
+      "title": "张灯结彩",
+      "reading": "zhāng dēng jié cǎi",
+      "subtitle": "trang trí đèn lồng và băng rôn màu sắc (thành ngữ)",
+      "detail": "trang trí đèn lồng và băng rôn màu sắc (thành ngữ)"
+    },
+    {
+      "title": "弹丸之地",
+      "reading": "dàn wán zhī dì",
+      "subtitle": "(ví dụ) mảnh đất nhỏ",
+      "detail": "(ví dụ) mảnh đất nhỏ; diện tích nhỏ"
+    },
+    {
+      "title": "弹窗",
+      "reading": "tán chuāng",
+      "subtitle": "cửa sổ pop-up (tin học)",
+      "detail": "cửa sổ pop-up (tin học)"
+    },
+    {
+      "title": "形制",
+      "reading": "xíng zhì",
+      "subtitle": "hình thức",
+      "detail": "hình thức; hình dạng; kết cấu; thiết kế"
+    },
+    {
+      "title": "形成层",
+      "reading": "xíng chéng céng",
+      "subtitle": "tầng phát sinh (lớp mô chịu trách nhiệm cho sự tăng trưởng bên trong gỗ)",
+      "detail": "tầng phát sinh (lớp mô chịu trách nhiệm cho sự tăng trưởng bên trong gỗ)"
+    },
+    {
+      "title": "形质",
+      "reading": "xíng zhì",
+      "subtitle": "hình thức",
+      "detail": "hình thức; cấu trúc; thiết kế"
+    },
+    {
+      "title": "彩带",
+      "reading": "cǎi dài",
+      "subtitle": "ruy băng màu",
+      "detail": "ruy băng màu; dây trang trí"
+    },
+    {
+      "title": "彩绘",
+      "reading": "cǎi huì",
+      "subtitle": "sơn",
+      "detail": "sơn; trang trí hoa văn màu sắc"
+    },
+    {
+      "title": "影壁",
+      "reading": "yǐng bì",
+      "subtitle": "bức tường chắn (bình phong dùng để che lối vào trong kiến trúc truyền thống Trung Quốc)",
+      "detail": "bức tường chắn (bình phong dùng để che lối vào trong kiến trúc truyền thống Trung Quốc)"
+    },
+    {
+      "title": "后厨",
+      "reading": "hòu chú",
+      "subtitle": "nhà bếp (của nhà hàng hoặc khách sạn,...)",
+      "detail": "nhà bếp (của nhà hàng hoặc khách sạn,...); bếp thương mại"
+    },
+    {
+      "title": "御厨",
+      "reading": "yù chú",
+      "subtitle": "đầu bếp hoàng gia",
+      "detail": "đầu bếp hoàng gia; nhà bếp hoàng gia"
+    },
+    {
+      "title": "御膳房",
+      "reading": "yù shàn fáng",
+      "subtitle": "nhà bếp hoàng gia",
+      "detail": "nhà bếp hoàng gia"
+    },
+    {
+      "title": "征传",
+      "reading": "zhēng zhuàn",
+      "subtitle": "tường thuật hành trình dài",
+      "detail": "tường thuật hành trình dài; ghi chép chiến dịch"
+    },
+    {
+      "title": "心土",
+      "reading": "xīn tǔ",
+      "subtitle": "tầng đất dưới",
+      "detail": "tầng đất dưới"
+    },
+    {
+      "title": "恒大",
+      "reading": "Héng dà",
+      "subtitle": "Tập đoàn Evergrande Trung Quốc, thường gọi là Evergrande, công ty phát triển bất động sản ",
+      "detail": "Tập đoàn Evergrande Trung Quốc, thường gọi là Evergrande, công ty phát triển bất động sản Trung Quốc thành lập năm 1996 (viết tắt của 恒大集团 (Heng2da4 Ji2tuan2)); Đại học Hằng Sinh Hồng Kông (HSUHK) (viết tắt của 香港恒生大学 (Xiang1gang3 Heng2shen"
+    },
+    {
+      "title": "感性工学",
+      "reading": "gǎn xìng gōng xué",
+      "subtitle": "kỹ thuật cảm tính (thiết kế sản phẩm nhằm tạo ra phản ứng chủ quan cụ thể ở người tiêu dùn",
+      "detail": "kỹ thuật cảm tính (thiết kế sản phẩm nhằm tạo ra phản ứng chủ quan cụ thể ở người tiêu dùng) (mượn chữ từ tiếng Nhật 感性工学 \"kansei kougaku\")"
+    },
+    {
+      "title": "慕田峪",
+      "reading": "Mù tián yù",
+      "subtitle": "Mộ Điền Dục, đoạn tường thành được bảo tồn tốt cách Bắc Kinh 70km",
+      "detail": "Mộ Điền Dục, đoạn tường thành được bảo tồn tốt cách Bắc Kinh 70km"
+    },
+    {
+      "title": "凭祥",
+      "reading": "Píng xiáng",
+      "subtitle": "Bằng Tường, thành phố cấp huyện ở Sùng Tả 崇左 (Chóng zuǒ), Quảng Tây",
+      "detail": "Bằng Tường, thành phố cấp huyện ở Sùng Tả 崇左 (Chóng zuǒ), Quảng Tây"
+    },
+    {
+      "title": "凭祥市",
+      "reading": "Píng xiáng Shì",
+      "subtitle": "Thành phố Bằng Tường, cấp huyện ở Sùng Tả 崇左 (Chóng zuǒ), Quảng Tây",
+      "detail": "Thành phố Bằng Tường, cấp huyện ở Sùng Tả 崇左 (Chóng zuǒ), Quảng Tây"
+    },
+    {
+      "title": "懂局",
+      "reading": "dǒng jú",
+      "subtitle": "biết rõ công việc",
+      "detail": "biết rõ công việc; biết cách làm; thông thạo; biết tường tận; chuyên nghiệp; thành thạo"
+    },
+    {
+      "title": "应用层",
+      "reading": "yìng yòng céng",
+      "subtitle": "tầng ứng dụng (tin học)",
+      "detail": "tầng ứng dụng (tin học)"
+    },
+    {
+      "title": "成层",
+      "reading": "chéng céng",
+      "subtitle": "phân lớp",
+      "detail": "phân lớp; tầng lớp"
+    },
+    {
+      "title": "戏说",
+      "reading": "xì shuō",
+      "subtitle": "hình thức kịch bao gồm tường thuật lịch sử",
+      "detail": "hình thức kịch bao gồm tường thuật lịch sử; lịch sử dưới dạng chuyện đùa; kéo giãn lịch sử cho câu chuyện đùa; câu chuyện vui với diễn giải gượng ép về lịch sử; so sánh vô lý để đùa"
+    },
+    {
+      "title": "户型",
+      "reading": "hù xíng",
+      "subtitle": "cấu hình phòng trong nhà (ví dụ: 3 phòng ngủ, 2 phòng tắm)",
+      "detail": "cấu hình phòng trong nhà (ví dụ: 3 phòng ngủ, 2 phòng tắm)"
+    },
+    {
+      "title": "户牖",
+      "reading": "hù yǒu",
+      "subtitle": "cửa và cửa sổ",
+      "detail": "cửa và cửa sổ; nhà"
+    },
+    {
+      "title": "房中房",
+      "reading": "fáng zhōng fáng",
+      "subtitle": "phòng được xây trong một phòng hiện có",
+      "detail": "phòng được xây trong một phòng hiện có; khu sinh hoạt khép kín trong nhà hoặc căn hộ"
+    },
+    {
+      "title": "房仲",
+      "reading": "fáng zhòng",
+      "subtitle": "nhân viên bất động sản (Đài Loan)",
+      "detail": "nhân viên bất động sản (Đài Loan)"
+    },
+    {
+      "title": "房地产",
+      "reading": "fáng dì chǎn",
+      "subtitle": "bất động sản",
+      "detail": "bất động sản"
+    },
+    {
+      "title": "房屋中介",
+      "reading": "fáng wū zhōng jiè",
+      "subtitle": "đại lý nhà đất",
+      "detail": "đại lý nhà đất; đại lý bất động sản"
+    },
+    {
+      "title": "房市",
+      "reading": "fáng shì",
+      "subtitle": "thị trường bất động sản",
+      "detail": "thị trường bất động sản"
+    },
+    {
+      "title": "房牙",
+      "reading": "fáng yá",
+      "subtitle": "nhân viên bất động sản (cũ)",
+      "detail": "nhân viên bất động sản (cũ)"
+    },
+    {
+      "title": "房牙子",
+      "reading": "fáng yá zi",
+      "subtitle": "nhân viên bất động sản (cũ)",
+      "detail": "nhân viên bất động sản (cũ)"
+    },
+    {
+      "title": "房产",
+      "reading": "fáng chǎn",
+      "subtitle": "bất động sản",
+      "detail": "bất động sản; thị trường bất động sản (ví dụ: nhà cửa)"
+    },
+    {
+      "title": "房产中介",
+      "reading": "fáng chǎn zhōng jiè",
+      "subtitle": "môi giới bất động sản",
+      "detail": "môi giới bất động sản"
+    },
+    {
+      "title": "房钱",
+      "reading": "fáng qián",
+      "subtitle": "tiền thuê phòng",
+      "detail": "tiền thuê phòng; thuê nhà"
+    },
+    {
+      "title": "扳指",
+      "reading": "bān zhǐ",
+      "subtitle": "nhẫn đeo ngón cái trang trí (gốc là một loại nhẫn, thường làm từ ngọc, cung thủ thời xưa đ",
+      "detail": "nhẫn đeo ngón cái trang trí (gốc là một loại nhẫn, thường làm từ ngọc, cung thủ thời xưa đeo để bảo vệ ngón cái tay phải khi kéo dây cung)"
+    },
+    {
+      "title": "扶梯",
+      "reading": "fú tī",
+      "subtitle": "thang leo",
+      "detail": "thang leo; cầu thang; thang cuốn"
+    },
+    {
+      "title": "批荡",
+      "reading": "pī dàng",
+      "subtitle": "trát (tường)",
+      "detail": "trát (tường)"
+    },
+    {
+      "title": "承重",
+      "reading": "chéng zhòng",
+      "subtitle": "(thường nói về thành phần cấu trúc của tòa nhà) chịu tải",
+      "detail": "(thường nói về thành phần cấu trúc của tòa nhà) chịu tải; chịu lực (tường, cột, v.v.)"
+    },
+    {
+      "title": "投影图",
+      "reading": "tóu yǐng tú",
+      "subtitle": "bản vẽ phối cảnh",
+      "detail": "bản vẽ phối cảnh"
+    },
+    {
+      "title": "抹灰",
+      "reading": "mǒ huī",
+      "subtitle": "trát vữa",
+      "detail": "trát vữa; trét tường; (bóng) làm nhục; cũng đọc là mò huī"
+    },
+    {
+      "title": "抽油烟机",
+      "reading": "chōu yóu yān jī",
+      "subtitle": "máy hút mùi",
+      "detail": "máy hút mùi; hút khói nhà bếp"
+    },
+    {
+      "title": "拆东墙补西墙",
+      "reading": "chāi dōng qiáng bǔ xī qiáng",
+      "subtitle": "nghĩa đen: kéo đổ tường đông để sửa tường tây (thành ngữ)",
+      "detail": "nghĩa đen: kéo đổ tường đông để sửa tường tây (thành ngữ); nghĩa bóng: vay chỗ này đắp chỗ kia"
+    },
+    {
+      "title": "拆东补西",
+      "reading": "chāi dōng bǔ xī",
+      "subtitle": "nghĩa đen: kéo đổ tường đông để sửa tường tây (thành ngữ)",
+      "detail": "nghĩa đen: kéo đổ tường đông để sửa tường tây (thành ngữ); nghĩa bóng: biện pháp tạm thời; vay chỗ này đắp chỗ kia"
+    },
+    {
+      "title": "招租",
+      "reading": "zhāo zū",
+      "subtitle": "(nhà hoặc phòng) cho thuê",
+      "detail": "(nhà hoặc phòng) cho thuê"
+    },
+    {
+      "title": "拱廊",
+      "reading": "gǒng láng",
+      "subtitle": "hành lang vòm (tầng có mái vòm phía trên lối đi bên trong gian giữa của nhà thờ)",
+      "detail": "hành lang vòm (tầng có mái vòm phía trên lối đi bên trong gian giữa của nhà thờ)"
+    },
+    {
+      "title": "拱肩",
+      "reading": "gǒng jiān",
+      "subtitle": "khoảng tường cong (lấp đầy giữa hai vòm kề nhau)",
+      "detail": "khoảng tường cong (lấp đầy giữa hai vòm kề nhau)"
+    },
+    {
+      "title": "拼客",
+      "reading": "pīn kè",
+      "subtitle": "người cùng tham gia với người khác để giảm chi phí (đi chung xe, mua chung, chia sẻ căn hộ",
+      "detail": "người cùng tham gia với người khác để giảm chi phí (đi chung xe, mua chung, chia sẻ căn hộ, v.v.)"
+    },
+    {
+      "title": "拼花地板",
+      "reading": "pīn huā dì bǎn",
+      "subtitle": "sàn có thiết kế hoa văn lát gạch",
+      "detail": "sàn có thiết kế hoa văn lát gạch"
+    },
+    {
+      "title": "拾级",
+      "reading": "shè jí",
+      "subtitle": "đi lên hoặc xuống cầu thang từng bước một",
+      "detail": "đi lên hoặc xuống cầu thang từng bước một"
+    },
+    {
+      "title": "按揭",
+      "reading": "àn jiē",
+      "subtitle": "thế chấp (từ mượn qua tiếng Quảng Đông)",
+      "detail": "thế chấp (từ mượn qua tiếng Quảng Đông); mua bất động sản bằng thế chấp"
+    },
+    {
+      "title": "挑高",
+      "reading": "tiāo gāo",
+      "subtitle": "(kiến trúc) trần cao",
+      "detail": "(kiến trúc) trần cao; nâng (trần) lên độ cao của; chiều cao trần"
+    },
+    {
+      "title": "卷积云",
+      "reading": "juǎn jī yún",
+      "subtitle": "mây ti tầng",
+      "detail": "mây ti tầng"
+    },
+    {
+      "title": "掖垣",
+      "reading": "yè yuán",
+      "subtitle": "tường bên của cung điện",
+      "detail": "tường bên của cung điện"
+    },
+    {
+      "title": "挂图",
+      "reading": "guà tú",
+      "subtitle": "biểu đồ treo tường",
+      "detail": "biểu đồ treo tường"
+    },
+    {
+      "title": "挂彩",
+      "reading": "guà cǎi",
+      "subtitle": "trang trí cho dịp lễ hội",
+      "detail": "trang trí cho dịp lễ hội; bị thương trong chiến đấu"
+    },
+    {
+      "title": "挂历",
+      "reading": "guà lì",
+      "subtitle": "lịch treo tường",
+      "detail": "lịch treo tường"
+    },
+    {
+      "title": "挂毯",
+      "reading": "guà tǎn",
+      "subtitle": "thảm trang trí",
+      "detail": "thảm trang trí"
+    },
+    {
+      "title": "挂钟",
+      "reading": "guà zhōng",
+      "subtitle": "đồng hồ treo tường",
+      "detail": "đồng hồ treo tường"
+    },
+    {
+      "title": "采光",
+      "reading": "cǎi guāng",
+      "subtitle": "lấy ánh sáng tự nhiên (ví dụ: qua cửa sổ)",
+      "detail": "lấy ánh sáng tự nhiên (ví dụ: qua cửa sổ)"
+    },
+    {
+      "title": "探身",
+      "reading": "tàn shēn",
+      "subtitle": "nghiêng người tới",
+      "detail": "nghiêng người tới; nghiêng ra (khỏi cửa sổ, cửa ra vào, v.v.)"
+    },
+    {
+      "title": "提盒",
+      "reading": "tí hé",
+      "subtitle": "hộp có ngăn xếp tầng và quai xách",
+      "detail": "hộp có ngăn xếp tầng và quai xách; hộp cơm"
+    },
+    {
+      "title": "插卡式",
+      "reading": "chā kǎ shì",
+      "subtitle": "(của thiết bị, ví dụ: điện thoại công cộng, máy soát vé) thiết kế để chèn thẻ hoặc vé vào",
+      "detail": "(của thiết bị, ví dụ: điện thoại công cộng, máy soát vé) thiết kế để chèn thẻ hoặc vé vào"
+    },
+    {
+      "title": "插销",
+      "reading": "chā xiāo",
+      "subtitle": "chốt (để khóa cửa sổ, tủ v.v.)",
+      "detail": "chốt (để khóa cửa sổ, tủ v.v.); phích cắm (điện)"
+    },
+    {
+      "title": "挡风墙",
+      "reading": "dǎng fēng qiáng",
+      "subtitle": "nghĩa đen: tường chắn gió",
+      "detail": "nghĩa đen: tường chắn gió; nghĩa bóng: người bảo vệ"
+    },
+    {
+      "title": "挤花",
+      "reading": "jǐ huā",
+      "subtitle": "(nấu ăn) trang trí bằng túi bắt bông kem",
+      "detail": "(nấu ăn) trang trí bằng túi bắt bông kem; đùn qua túi bắt bông kem; bắt bông kem"
+    },
+    {
+      "title": "擦子",
+      "reading": "cā zi",
+      "subtitle": "cục tẩy",
+      "detail": "cục tẩy; (nhà bếp) dụng cụ bào; dụng cụ nạo"
+    },
+    {
+      "title": "摆盘",
+      "reading": "bǎi pán",
+      "subtitle": "bày biện thức ăn trên đĩa",
+      "detail": "bày biện thức ăn trên đĩa; trình bày món ăn; trang trí món ăn; (chế tác đồng hồ) bánh lắc"
+    },
+    {
+      "title": "摆设",
+      "reading": "bǎi she",
+      "subtitle": "đồ trang trí",
+      "detail": "đồ trang trí; vật trang trí; (nghĩa bóng) thứ chỉ để làm cảnh"
+    },
+    {
+      "title": "摆设儿",
+      "reading": "bǎi she r",
+      "subtitle": "đồ trang trí",
+      "detail": "đồ trang trí; vật trang trí"
+    },
+    {
+      "title": "摆饰",
+      "reading": "bǎi shì",
+      "subtitle": "đồ lặt vặt",
+      "detail": "đồ lặt vặt; trang trí; vật trang trí"
+    },
+    {
+      "title": "收山之作",
+      "reading": "shōu shān zhī zuò",
+      "subtitle": "tác phẩm cuối cùng trong sự nghiệp của nhà soạn nhạc, đạo diễn phim, kiến trúc sư, v.v.",
+      "detail": "tác phẩm cuối cùng trong sự nghiệp của nhà soạn nhạc, đạo diễn phim, kiến trúc sư, v.v."
+    },
+    {
+      "title": "效果图",
+      "reading": "xiào guǒ tú",
+      "subtitle": "bản vẽ phối cảnh (biểu diễn trực quan về cách mọi thứ sẽ trở nên)",
+      "detail": "bản vẽ phối cảnh (biểu diễn trực quan về cách mọi thứ sẽ trở nên)"
+    },
+    {
+      "title": "叙事",
+      "reading": "xù shì",
+      "subtitle": "tường thuật",
+      "detail": "tường thuật"
+    },
+    {
+      "title": "叙事诗",
+      "reading": "xù shì shī",
+      "subtitle": "thơ tường thuật",
+      "detail": "thơ tường thuật"
+    },
+    {
+      "title": "叙述",
+      "reading": "xù shù",
+      "subtitle": "[HSK5]",
+      "detail": "[HSK5]; kể (một câu chuyện hoặc thông tin); nói về; thuật lại; tường thuật; kể chuyện; tự sự; bản tường thuật"
+    },
+    {
+      "title": "叙述性",
+      "reading": "xù shù xìng",
+      "subtitle": "mang tính tường thuật",
+      "detail": "mang tính tường thuật"
+    },
+    {
+      "title": "散逸层",
+      "reading": "sàn yì céng",
+      "subtitle": "tầng thoát ly",
+      "detail": "tầng thoát ly"
+    },
+    {
+      "title": "数据链路层",
+      "reading": "shù jù liàn lù céng",
+      "subtitle": "tầng liên kết dữ liệu",
+      "detail": "tầng liên kết dữ liệu"
+    },
+    {
+      "title": "文创产业",
+      "reading": "wén chuàng chǎn yè",
+      "subtitle": "ngành công nghiệp sáng tạo (thiết kế, âm nhạc, xuất bản, v.v.) (viết tắt của 文化创意产业 (wén h",
+      "detail": "ngành công nghiệp sáng tạo (thiết kế, âm nhạc, xuất bản, v.v.) (viết tắt của 文化创意产业 (wén huà chuàng yì chǎn yè))"
+    },
+    {
+      "title": "文化层",
+      "reading": "wén huà céng",
+      "subtitle": "tầng văn hóa (trong khai quật khảo cổ)",
+      "detail": "tầng văn hóa (trong khai quật khảo cổ)"
+    },
+    {
+      "title": "斗拱",
+      "reading": "dǒu gǒng",
+      "subtitle": "hệ thống đấu củng gỗ lồng vào nhau giữa đỉnh cột và xà ngang trong kiến trúc truyền thống ",
+      "detail": "hệ thống đấu củng gỗ lồng vào nhau giữa đỉnh cột và xà ngang trong kiến trúc truyền thống Trung Quốc"
+    },
+    {
+      "title": "断垣残壁",
+      "reading": "duàn yuán cán bì",
+      "subtitle": "nghĩa đen: tường sụp đổ (thành ngữ)",
+      "detail": "nghĩa đen: tường sụp đổ (thành ngữ); nghĩa bóng: cảnh tàn phá; đổ nát"
+    },
+    {
+      "title": "断壁残垣",
+      "reading": "duàn bì cán yuán",
+      "subtitle": "nghĩa đen: tường sụp đổ (thành ngữ)",
+      "detail": "nghĩa đen: tường sụp đổ (thành ngữ); nghĩa bóng: cảnh tàn phá; đổ nát"
+    },
+    {
+      "title": "断壁颓垣",
+      "reading": "duàn bì tuí yuán",
+      "subtitle": "nghĩa đen: tường sụp đổ (thành ngữ)",
+      "detail": "nghĩa đen: tường sụp đổ (thành ngữ); nghĩa bóng: cảnh tàn phá; đổ nát"
+    },
+    {
+      "title": "断瓦残垣",
+      "reading": "duàn wǎ cán yuán",
+      "subtitle": "ngói vỡ tường hoang tàn",
+      "detail": "ngói vỡ tường hoang tàn"
+    }
+  ]
+}
