@@ -72,24 +72,6 @@
       "detail": "请问这款产品的最小起订量是多少？(Xin hỏi MOQ của sản phẩm này là bao nhiêu?)"
     },
     {
-      "title": "定金",
-      "reading": "dìngjīn",
-      "subtitle": "Tiền đặt cọc",
-      "detail": "下单时需先付30%定金，出货前付清70%尾款。(Đặt hàng cọc 30%, thanh toán 70% còn lại trước khi xuất hàng.)"
-    },
-    {
-      "title": "样品",
-      "reading": "yàngpǐn",
-      "subtitle": "Hàng mẫu",
-      "detail": "我们可以免费提供样品，运费由贵司承担。(Chúng tôi cung cấp mẫu miễn phí, phí vận chuyển bên quý công ty chịu.)"
-    },
-    {
-      "title": "索赔",
-      "reading": "suǒpéi",
-      "subtitle": "Khiếu nại bồi thường",
-      "detail": "如果货物在运输中损坏，我们将向保险公司索赔。(Nếu hàng hỏng khi vận chuyển, chúng tôi sẽ yêu cầu bảo hiểm bồi thường.)"
-    },
-    {
       "title": "关税",
       "reading": "guānshuì",
       "subtitle": "Thuế quan",
@@ -108,76 +90,16 @@
       "detail": "旺季船期紧张，请提前一周订舱。(Mùa cao điểm lịch tàu căng, xin đặt chỗ trước 1 tuần.)"
     },
     {
-      "title": "汇率",
-      "reading": "huìlǜ",
-      "subtitle": "Tỷ giá hối đoái",
-      "detail": "近期汇率波动较大，报价有效期为七天。(Gần đây tỷ giá biến động mạnh, báo giá có hiệu lực 7 ngày.)"
-    },
-    {
-      "title": "公司",
-      "reading": "gōngsī",
-      "subtitle": "Công ty",
-      "detail": "Hán-Việt: CÔNG TY • Cấp độ: HSK2 • Ví dụ: 我们公司在市中心。 (Wǒmen gōngsī zài shìzhōngxīn.) — Công ty chúng tôi ở trung tâm thành phố."
-    },
-    {
-      "title": "上市",
-      "reading": "shàng shì",
-      "subtitle": "ra mắt thị trường (sản phẩm mới); niêm yết (công ty trên thị trường chứng khoán)",
-      "detail": "Hán-Việt: THƯỢNG THỊ • Cấp độ: HSK6 • Ví dụ: 你们中的许多人对下一代平板电脑上市感到兴奋。 (Nǐ men zhōng de xǔ duō rén duì xià yí dài píng bǎn diàn nǎo shàng shì gǎn dào xīng fèn.) — Và nhiều người đang rất háo hức đón chờ máy tính bảng thế hệ tiếp theo được tung ra thị trường."
-    },
-    {
-      "title": "交涉",
-      "reading": "jiāo shè",
-      "subtitle": "đàm phán (với); có quan hệ (với)",
-      "detail": "Hán-Việt: GIAO THIỆP • Cấp độ: HSK6 • Ví dụ: 中方对此表示严重关切并提出严正交涉。 (Zhōng fāng duì cǐ biǎo shì yán zhòng guān qiè bìng tí chū yán zhèng jiāo shè.) — Trung Quốc bày tỏ quan ngại sâu sắc và đưa ra phản ứng nghiêm khắc về việc này."
-    },
-    {
       "title": "付款",
       "reading": "fù kuǎn",
       "subtitle": "trả một số tiền; thanh toán",
       "detail": "Hán-Việt: PHÓ KHOẢN • Cấp độ: HSK5 • Ví dụ: 成，就订这个吧。怎么付款呢？ (Chéng, jiù dìng zhè ge ba. zěn me fù kuǎn ne?) — Được, vậy đặt cái này. Tôi trả tiền bằng cách nào?"
     },
     {
-      "title": "份",
-      "reading": "fèn",
-      "subtitle": "lượng từ cho quà tặng, báo, tạp chí, giấy tờ, báo cáo, hợp đồng, v.v.",
-      "detail": "Hán-Việt: PHÂN • Cấp độ: HSK4 • Ví dụ: 他们共享一份完整的鸡和鱼的配餐餐点。 (Tā men gòng xiǎng yī fèn wán zhěng de jī hé yú de pèi cān cān diǎn.) — Họ chia sẻ một bữa ăn đầy đủ hương vị có gà và cá."
-    },
-    {
-      "title": "企业",
-      "reading": "qǐ yè",
-      "subtitle": "công ty; hãng; doanh nghiệp; tập đoàn",
-      "detail": "Hán-Việt: XÍ NGHIỆP • Cấp độ: HSK5 • Ví dụ: 政府制定并指导企业转型之程序及手续。 (Zhèng fǔ zhì dìng bìng zhǐ dǎo qǐ yè zhuǎn xíng zhī chéng xù jí shǒu xù.) — Chính phủ quy định và hướng dẫn trình tự, thủ tục chuyển đổi."
-    },
-    {
-      "title": "伙",
-      "reading": "huǒ",
-      "subtitle": "bạn đồng hành; đối tác; nhóm",
-      "detail": "Hán-Việt: KHỎA • Cấp độ: HSK4 • Ví dụ: 大伙儿都看着她，弄得她怪不得劲儿的。 (Dà huǒ ér dōu kàn zhe tā, nòng dé tā guài bù dé jìn er de.) — các chàng trai đều nhìn ngắm cô ấy, khiến nàng thẹn thùng quá"
-    },
-    {
-      "title": "伙伴",
-      "reading": "huǒ bàn",
-      "subtitle": "đối tác; bạn đồng hành; đồng chí",
-      "detail": "Hán-Việt: KHỎA BẠN • Cấp độ: HSK5 • Ví dụ: 他看不起自己的伙伴，不屑于靠近他们。 (Tā kàn bù qǐ zì jǐ de huǒ bàn, bú xiè yú kào jìn tā men.) — Anh ta xem thường đồng nghiệp của mình, chẳng đáng gần họ."
-    },
-    {
-      "title": "伴侣",
-      "reading": "bàn lǚ",
-      "subtitle": "bạn đồng hành; bạn đời; đối tác",
-      "detail": "Hán-Việt: BẠN LỮ • Cấp độ: HSK6 • Ví dụ: 每个分子都适合它的伴侣受体和其他的。 (Měi gè fèn zǐ dōu shì hé tā de bàn lǚ shòu tǐ hé qí tā de.) — Mỗi phân tử ăn khớp vào phần tiếp nhận của đồng loại chứ không phải loài khác."
-    },
-    {
       "title": "信用",
       "reading": "xìn yòng",
       "subtitle": "sự đáng tin cậy; (thương mại) tín dụng; (văn học) tin tưởng và giao nhiệm vụ",
       "detail": "Hán-Việt: TÍN DỤNG • Cấp độ: HSK6 • Ví dụ: 信用增长呈良好太势；利率、汇率稳定。 (Xìn yòng zēng zhǎng chéng liáng hǎo tài shì; lì lǜ, huì lǜ wěn dìng.) — Tăng trưởng tín dụng đạt khá; mặt bằng lãi suất, tỷ giá ổn định."
-    },
-    {
-      "title": "做生意",
-      "reading": "zuò shēng yì",
-      "subtitle": "làm kinh doanh",
-      "detail": "Hán-Việt: TỐ SINH Ý • Cấp độ: HSK4 • Ví dụ: 我不要和一个肤浅和愚蠢的女人做生意！ (Wǒ bú yào hé yí gè fū qiǎn hé yú chǔn de nǚ rén zuò shēng yì!) — Tôi không làm ăn với một bóng ma phụ nữ hời hợt và ngu ngốc!"
     },
     {
       "title": "入口",
@@ -190,42 +112,6 @@
       "reading": "chū kǒu",
       "subtitle": "lối ra; nói; xuất khẩu",
       "detail": "Hán-Việt: XUẤT KHẨU • Cấp độ: HSK5 • Ví dụ: 出口保持增长态势，赤字仍在可控范围。 (Chū kǒu bǎo chí zēng zhǎng tài shì, chì zì réng zài kě kòng fàn wéi.) — Xuất khẩu duy trì đà tăng trưởng; tỷ lệ nhập siêu vẫn giữ ở mức kiểm soát."
-    },
-    {
-      "title": "出售",
-      "reading": "chū shòu",
-      "subtitle": "bán; đưa ra bán; đưa ra thị trường",
-      "detail": "Hán-Việt: XUẤT THỤ • Cấp độ: HSK4 • Ví dụ: 你无意出售房子，是他们主动说要买的？ (Nǐ wú yì chū shòu fáng zi, shì tā men zhǔ dòng shuō yào mǎi de?) — Vậy chị không rao bán nhà. Họ đến gặp và hỏi mua?"
-    },
-    {
-      "title": "出差",
-      "reading": "chū chāi",
-      "subtitle": "đi công tác hoặc chuyến đi kinh doanh",
-      "detail": "Hán-Việt: XUẤT SAI • Cấp độ: HSK4 • Ví dụ: 我这次出差，起码要一个月才能回来。 (Wǒ zhè cì chū chāi, qǐ mǎ yào yí gè yuè cái néng huí lái.) — tôi đi công tác lần này, ít nhất một tháng mới quay trở về."
-    },
-    {
-      "title": "券",
-      "reading": "quàn",
-      "subtitle": "trái phiếu (đặc biệt là tài liệu chia làm hai, mỗi bên giữ một nửa); hợp đồng; văn tự (tức là giấy tờ sở hữu)",
-      "detail": "Hán-Việt: KHOÁN • Cấp độ: HSK6 • Ví dụ: 日本证券市场的所有指数均创多年新高。 (Rì běn zhèng quàn shì chǎng de suǒ yǒu zhǐ shù jūn chuàng duō nián xīn gāo.) — Các chỉ số trên thị trường chứng khoán Nhật đều ở mức cao nhất trong nhiều năm trở lại đây."
-    },
-    {
-      "title": "协议书",
-      "reading": "xié yì shū",
-      "subtitle": "hợp đồng; giao thức",
-      "detail": "Hán-Việt: HIỆP NGHỊ THƯ • Cấp độ: HSK5"
-    },
-    {
-      "title": "参展",
-      "reading": "cān zhǎn",
-      "subtitle": "triển lãm hoặc tham gia hội chợ thương mại, v.v.",
-      "detail": "Hán-Việt: THAM TRIỂN • Cấp độ: HSK6 • Ví dụ: 本届图博会参展的国家和地区达到８６个。 (Běn jiè tú bó huì cān zhǎn de guó jiā hé dì qū dá dào８６ gè.) — Có 86 nước và vùng lãnh thổ tham gia hội chợ triển lãm lần này."
-    },
-    {
-      "title": "合伙",
-      "reading": "hé huǒ",
-      "subtitle": "hành động cùng nhau; hợp tác kinh doanh",
-      "detail": "Hán-Việt: HỢP KHỎA • Cấp độ: HSK6 • Ví dụ: 我们超越了它；我们试着让丈夫和合伙人进来。 (Wǒ men chāo yuè le tā; wǒ men shì zhe ràng zhàng fū hé hé huǒ rén jìn lái.) — Chúng tôi tiến xa hơn điều đó. Chúng tôi cố gắng thuyết phục những ông chồng, những người bạn tình của họ tham gia"
     },
     {
       "title": "合约",
@@ -252,48 +138,6 @@
       "detail": "Hán-Việt: THƯƠNG NGHIỆP • Cấp độ: HSK5 • Ví dụ: 答案是，每一个瑞典的商业领袖都这样做。 (Dá àn shì, měi yí gè ruì diǎn de shāng yè lǐng xiù dōu zhè yàng zuò.) — Và sự thật là các nhà lãnh đạo thương mại của Thuỵ Điển dùng các dịch vụ này mỗi ngày"
     },
     {
-      "title": "单",
-      "reading": "dān",
-      "subtitle": "hóa đơn; danh sách; mẫu",
-      "detail": "Hán-Việt: ĐƠN • Cấp độ: HSK4 • Ví dụ: 门中若有水坑，会使家庭破败人丁单薄。 (Mén zhōng ruò yǒu shuǐ kēng, huì shǐ jiā tíng pò bài rén dīng dān bó.) — Nếu trong cửa có hố nước sẽ giúp cho gia đình phá vỡ được sự đơn truyền."
-    },
-    {
-      "title": "报社",
-      "reading": "bào shè",
-      "subtitle": "tòa soạn báo (tức là một công ty)",
-      "detail": "Hán-Việt: BÁO XÃ • Cấp độ: HSK6 • Ví dụ: 我们一定要向报社揭露这一无耻行径。 (Wǒ men yí dìng yào xiàng bào shè jiē lù zhè yī wú chǐ xíng jìng.) — Chúng ta nhất định phải vạch trần hành vi vô liêm sỉ này với báo chí."
-    },
-    {
-      "title": "塑造",
-      "reading": "sù zào",
-      "subtitle": "tạo mẫu; đúc khuôn; (nghĩa bóng) tạo dựng (một nhân vật, một thị trường, một hình ảnh,...)…",
-      "detail": "Hán-Việt: TỐ TẠO • Cấp độ: HSK6 • Ví dụ: 作家应努力塑造典型环境中的典型人物。 (Zuò jiā yīng nǔ lì sù zào diǎn xíng huán jìng zhōng de diǎn xíng rén wù.) — tác giả nên cố gắng xây dựnh nhân vật tiêu biểu trong môi trường điển hình."
-    },
-    {
-      "title": "外向",
-      "reading": "wài xiàng",
-      "subtitle": "hướng ngoại (tính cách); (kinh tế, v.v.) định hướng xuất khẩu",
-      "detail": "Hán-Việt: NGOẠI HƯỚNG • Cấp độ: HSK6 • Ví dụ: 这么外向的人，也许你的行李箱也装满了书。 (Zhè me wài xiàng de rén, yě xǔ nǐ de xíng lǐ xiāng yě zhuāng mǎn le shū.) — Những người hướng ngoại, có lẽ hành lý của bạn cũng đầy sách."
-    },
-    {
-      "title": "外卖",
-      "reading": "wài mài",
-      "subtitle": "(của nhà hàng) cung cấp bữa ăn mang về hoặc giao hàng tận nhà; kinh doanh đồ ăn mang về; bữa ăn mang về",
-      "detail": "Hán-Việt: NGOẠI MẠI • Cấp độ: HSK2 • Ví dụ: 当场记者问父亲如何庆祝，他答道：“今晚全家吃外卖中餐。 (Dāng chǎng jì zhě wèn fù qīn rú hé qìng zhù, tā dá dào:“ jīn wǎn quán jiā chī wài mài zhōng cān.) — Lúc ấy phóng viên phỏng vấn hai vị phụ huynh sẽ ăn mừng thế nào, ông bố nói: “Đêm nay cả nhà sẽ đi ăn quán thức ăn nhanh Trung Quốc."
-    },
-    {
-      "title": "客人",
-      "reading": "kè rén",
-      "subtitle": "khách thăm; khách hàng; khách",
-      "detail": "Hán-Việt: KHÁCH NHÂN • Cấp độ: HSK3 • Ví dụ: 饭店增加了新的服务以满足客人的需要。 (Fàn diàn zēng jiā le xīn de fú wù yǐ mǎn zú kè rén de xū yào.) — Tiệm cơm tăng thêm phục vụ để thoả mãn nhu cầu của khách."
-    },
-    {
-      "title": "客户",
-      "reading": "kè hù",
-      "subtitle": "khách hàng",
-      "detail": "Hán-Việt: KHÁCH HỘ • Cấp độ: HSK6 • Ví dụ: 我们的客户可以享受巨大的co2储蓄。 (Wǒ men de kè hù kě yǐ xiǎng shòu jù dà de co2 chǔ xù.) — Người sử dụng có thể tham gia vào việc tiết kiệm một lượng lớn CO2."
-    },
-    {
       "title": "对应",
       "reading": "duì yìng",
       "subtitle": "tương ứng với; tương đương với; là đối tác của",
@@ -306,148 +150,16 @@
       "detail": "Hán-Việt: CÔNG THƯƠNG • Cấp độ: HSK6 • Ví dụ: 你没读完工商管理硕士。你妻子离开了你。 (Nǐ méi dú wán gōng shāng guǎn lǐ shuò shì. nǐ qī zǐ lí kāi le nǐ.) — Ngươi chưa từng hoàn tất khoá MBA. Ngươi bị vợ bỏ."
     },
     {
-      "title": "市场",
-      "reading": "shì chǎng",
-      "subtitle": "khu chợ; thị trường (cũng dùng trong nghĩa trừu tượng)",
-      "detail": "Hán-Việt: THỊ TRƯỜNG • Cấp độ: HSK4 • Ví dụ: 这显示了生产区与销售市场合作的效果。 (Zhè xiǎn shì le shēng chǎn qū yǔ xiāo shòu shì chǎng hé zuò de xiào guǒ.) — Điều đó cho thấy sự hợp tác hiệu quả giữa một bên là vùng sản xuất và một bên là thị trường tiêu thụ."
-    },
-    {
-      "title": "常务",
-      "reading": "cháng wù",
-      "subtitle": "công việc thường xuyên; hoạt động hàng ngày; vận hành hàng ngày (của một công ty)",
-      "detail": "Hán-Việt: THƯỜNG VỤ • Cấp độ: HSK6 • Ví dụ: 大会听取了常务委员会的工作报告。 (Dà huì tīng qǔ le cháng wù wěi yuán huì de gōng zuò bào gào.) — đại hội lắng nghe báo cáo công tác của uỷ viên thường vụ."
-    },
-    {
-      "title": "徘徊",
-      "reading": "pái huái",
-      "subtitle": "đi tới lui; chần chừ; do dự; (về số liệu kinh doanh, v.v.) dao động",
-      "detail": "Hán-Việt: BỒI HỒI • Cấp độ: HSK6 • Ví dụ: 在山脚下徘徊的人，永远到不了山头。 (Zài shān jiǎo xià pái huái de rén, yǒng yuǎn dào bù liǎo shān tóu.) — Những người đứng dưới chân núi do dự, thì mãi mãi không lên được đỉnh núi."
-    },
-    {
-      "title": "征收",
-      "reading": "zhēng shōu",
-      "subtitle": "thu (thuế); trưng thu",
-      "detail": "Hán-Việt: TRƯNG THU • Cấp độ: HSK6 • Ví dụ: 最近几年，两国征收的进口税区别较大。 (Zuì jìn jǐ nián, liǎng guó zhēng shōu de jìn kǒu shuì qū bié jiào dà.) — Giá nhập khẩu giữa hai nước trong những năm gần đây có sự khác biệt lớn."
-    },
-    {
-      "title": "成交",
-      "reading": "chéng jiāo",
-      "subtitle": "hoàn thành hợp đồng; đạt được thỏa thuận",
-      "detail": "Hán-Việt: THÀNH GIAO • Cấp độ: HSK6 • Ví dụ: 农村电商成交占比超过１０％并大幅提升。 (Nóng cūn diàn shāng chéng jiāo zhàn bǐ chāo guò１０％ bìng dà fú tí shēng.) — Được biết, tỷ lệ giao dịch thương mại điện tử ở nông thôn vượt quá 10% và đang tăng mạnh."
-    },
-    {
-      "title": "承包",
-      "reading": "chéng bāo",
-      "subtitle": "hợp đồng; đảm nhận (một công việc)",
-      "detail": "Hán-Việt: THỪA BAO • Cấp độ: HSK6 • Ví dụ: 越德钢赢得了国内外投资商和承包商的信任。 (Yuè dé gāng yíng dé le guó nèi wài tóu zī shāng hé chéng bāo shāng de xìn rèn.) — Thép Việt Đức đang là đối tác tin cậy của nhiều chủ đầu tư, nhà thầu lớn trong nước và quốc tế."
-    },
-    {
-      "title": "承办",
-      "reading": "chéng bàn",
-      "subtitle": "đảm nhận; chấp nhận hợp đồng",
-      "detail": "Hán-Việt: THỪA BIỆN • Cấp độ: HSK6 • Ví dụ: 我们的酒店承办了这位明星的婚礼。 (Wǒ men de jiǔ diàn chéng bàn le zhè wèi míng xīng de hūn lǐ.) — Khách sạn của chúng tôi đã đảm nhận việc tổ chức hôn lễ cho ngôi sao nổi tiếng này."
-    },
-    {
-      "title": "投诉",
-      "reading": "tóu sù",
-      "subtitle": "phàn nàn; khiếu nại; đăng ký khiếu nại (đặc biệt là khách hàng)",
-      "detail": "Hán-Việt: ĐẦU TỐ • Cấp độ: HSK4 • Ví dụ: 如果你有一个投诉，来小声在我耳边。 (Rú guǒ nǐ yǒu yí gè tóu sù, lái xiǎo shēng zài wǒ ěr biān.) — Nếu có phàn nàn gì thì đến đây và thì thầm vào tai tôi."
-    },
-    {
-      "title": "折",
-      "reading": "shé",
-      "subtitle": "bẻ; gãy (một cây gậy, một khúc xương, v.v.); (dạng rút gọn) chịu lỗ (trong kinh doanh)",
-      "detail": "Hán-Việt: CHIẾT • Cấp độ: HSK6 • Ví dụ: 三个孩子立刻啪的一声，将棍子折断了。 (Sān gè hái zi lì kè pā de yī shēng, jiāng gùn zi zhé duàn le.) — Lập tức rắc một tiếng, 3 đứa con đã bẻ gãy cây gậy."
-    },
-    {
-      "title": "抬头",
-      "reading": "tái tóu",
-      "subtitle": "ngẩng đầu; lên ngôi; tên tài khoản, hoặc chỗ để ghi tên trên séc, hóa đơn, v.v.",
-      "detail": "Hán-Việt: ĐÀI ĐẦU • Cấp độ: HSK5 • Ví dụ: 站在这里抬头看，这座大厦显得特别高。 (Zhàn zài zhè lǐ tái tóu kàn, zhè zuò dà shà xiǎn de tè bié gāo.) — Đứng ở đây ngước đầu nhìn, tòa lầu này hiện ra rất cao."
-    },
-    {
-      "title": "押金",
-      "reading": "yā jīn",
-      "subtitle": "tiền đặt cọc; thanh toán trước",
-      "detail": "Hán-Việt: ÁP KIM • Cấp độ: HSK6 • Ví dụ: 工作人员：这是您的押金条，租船费从押金里扣。 (Gōng zuò rén yuán: zhè shì nín de yā jīn tiáo, zū chuán fèi cóng yā jīn lǐ kòu.) — Nhân Viên: Đây là giấy đặt tiền cọc của anh, tiền thuê trừ trong phí cọc."
-    },
-    {
-      "title": "招待",
-      "reading": "zhāo dài",
-      "subtitle": "tổ chức tiệc; tiếp đãi; chiêu đãi (khách); phục vụ (khách hàng)",
-      "detail": "Hán-Việt: CHIÊU ĐÃI • Cấp độ: HSK5 • Ví dụ: 亲戚朋友来了，主人总要招待三道茶。 (Qīn qī péng yǒu lái le, zhǔ rén zǒng yào zhāo dài sān dào chá.) — người thân bạn bè đến, chủ nhà lúc nào cũng tiếp đãi ba chung trà."
-    },
-    {
-      "title": "捐",
-      "reading": "juān",
-      "subtitle": "từ bỏ; từ chối; đóng góp; quyên góp; (dạng kết hợp) thuế; thu",
-      "detail": "Hán-Việt: QUYÊN • Cấp độ: HSK5 • Ví dụ: 当你在这种情况下，人们会给你捐款的。 (Dāng nǐ zài zhè zhǒng qíng kuàng xià, rén men huì gěi nǐ juān kuǎn de.) — Người ta sẽ gửi tiền hỗ trợ cho các bạn nếu các bạn ở trong thể trạng đó."
-    },
-    {
-      "title": "采购",
-      "reading": "cǎi gòu",
-      "subtitle": "mua sắm (cho doanh nghiệp, v.v.); mua hàng",
-      "detail": "Hán-Việt: THÁI CẤU • Cấp độ: HSK6 • Ví dụ: 这也是政府介入多方采购游戏的一个很好的例子。 (Zhè yě shì zhèng fǔ jiè rù duō fāng cǎi gòu yóu xì de yí gè hěn hǎo de lì zi.) — Đây cũng là một ví dụ điển hình khác về việc chính phủ triển khai trò chơi cộng đồng."
-    },
-    {
-      "title": "接待",
-      "reading": "jiē dài",
-      "subtitle": "tiếp đón; chiêu đãi; tiếp khách (khách, du khách hoặc khách hàng)",
-      "detail": "Hán-Việt: TIẾP ĐÃI • Cấp độ: HSK5 • Ví dụ: 接待员：好的，我让化妆师来给你化妆。 (Jiē dài yuán: hǎo de, wǒ ràng huà zhuāng shī lái gěi nǐ huà zhuāng.) — Tiếp tân: Được, để chị cho nhân viên hoá trang cho em."
-    },
-    {
-      "title": "新兴",
-      "reading": "xīn xīng",
-      "subtitle": "(về thị trường, ngành công nghiệp, bệnh truyền nhiễm, v.v.) đang lên; mới nổi; đang trên đà phát triển",
-      "detail": "Hán-Việt: TÂN HƯNG • Cấp độ: HSK6 • Ví dụ: 河内市朔山县新兴乡农民检查商品稻谷质量。 (Hé nèi shì shuò shān xiàn xīn xīng xiāng nóng mín jiǎn chá shāng pǐn dào gǔ zhì liàng.) — Bà con nông dân xã Tân Hưng (Sóc Sơn, Hà Nội) kiểm tra chất lượng lúa hàng hóa."
-    },
-    {
-      "title": "旅行社",
-      "reading": "lǚ xíng shè",
-      "subtitle": "công ty du lịch",
-      "detail": "Hán-Việt: LỮ HÀNH XÃ • Cấp độ: HSK3 • Ví dụ: 如果一些旅行社预订此行，我们可以起诉他们的财富。 (Rú guǒ yī xiē lǚ xíng shè yù dìng cǐ xíng, wǒ men kě yǐ qǐ sù tā men de cái fù.) — Nếu một hãng du lịch nào đó đặt chuyến đi này, ta có thể kiện họ lấy cả một gia tài."
-    },
-    {
-      "title": "服务员",
-      "reading": "fú wù yuán",
-      "subtitle": "bồi bàn; nhân viên phục vụ; nhân viên chăm sóc khách hàng",
-      "detail": "Hán-Việt: PHỤC VỤ VIÊN • Cấp độ: HSK2 • Ví dụ: 服务员：好的，我已经帮您预订好了房间。 (Fú wù yuán: hǎo de, wǒ yǐ jīng bāng nín yù dìng hǎo le fáng jiān.) — Nhân viên phục vụ: Vậy được, tôi đã giúp chị đặt phòng xong rồi."
-    },
-    {
       "title": "条款",
       "reading": "tiáo kuǎn",
       "subtitle": "điều khoản (của hợp đồng hoặc luật)",
       "detail": "Hán-Việt: ĐIỀU KHOẢN • Cấp độ: HSK6 • Ví dụ: 2.公司章程条款规定之其他前题条件者。 (2. gōng sī zhāng chéng tiáo kuǎn guī dìng zhī qí tā qián tí tiáo jiàn zhě.) — 2. Đối với công ty con của công ty có phần vốn góp"
     },
     {
-      "title": "业务",
-      "reading": "yè wù",
-      "subtitle": "kinh doanh; công việc chuyên môn; dịch vụ",
-      "detail": "Hán-Việt: NGHIỆP VỤ • Cấp độ: HSK5 • Ví dụ: c)公司组管理及调度业务之综合报告。 (C) gōng sī zǔ guǎn理 jí diào度 yè wù zhī zōng hé bào gào.) — c) Báo cáo tổng hợp công tác quản lý, điều hành của nhóm công ty."
-    },
-    {
-      "title": "母子",
-      "reading": "mǔ zǐ",
-      "subtitle": "mẹ và con; phụ huynh và công ty con; chính và lãi",
-      "detail": "Hán-Việt: MẪU TỬ • Cấp độ: HSK6 • Ví dụ: 上山一看，介子推母子俩抱着一棵烧焦的大柳树已经死了。 (Shàng shān yī kàn, jiè zi tuī mǔ zi liǎ bào zhe yī kē shāo jiāo de dà liǔ shù yǐ jīng sǐ le.) — Lên núi nhìn, hai mẹ con Giới Tử Thôi ôm nhau chết trên một cây liễu lớn đang cháy rụi."
-    },
-    {
       "title": "海关",
       "reading": "hǎi guān",
       "subtitle": "hải quan (tức kiểm tra cửa khẩu)",
       "detail": "Hán-Việt: HẢI QUAN • Cấp độ: HSK5 • Ví dụ: 政府总理阮晋勇同海关总局举行工作会议。 (Zhèng fǔ zǒng lǐ ruǎn jìn yǒng tóng hǎi guān zǒng jú jǔ xíng gōng zuò huì yì.) — Thủ tướng Nguyễn Tấn Dũng làm việc với Tổng Cục thuế."
-    },
-    {
-      "title": "淡季",
-      "reading": "dàn jì",
-      "subtitle": "mùa thấp điểm; mùa kinh doanh chậm; xem thêm 旺季 (wàng jì)",
-      "detail": "Hán-Việt: ĐẠM QUÝ • Cấp độ: HSK6 • Ví dụ: 那要看什么时候。节日期间肯定费，旅游高峰嘛。平时不费，旅游淡季飞机票还打折呢。 (Nà yào kàn shén me shí hòu. jié rì qī jiān kěn dìng fèi, lǚ yóu gāo fēng ma. píng shí bù fèi, lǚ yóu dàn jì fēi jī piào hái dǎ zhé ne.) — Điều đó phải xem lúc nào. Các kỳ nghỉ khẳng định là phí vì, cao điểm của du lịch mà. Bình thường thì cũng không phí, mùa ít khách còn có giảm giá vé máy bay nữa."
-    },
-    {
-      "title": "清淡",
-      "reading": "qīng dàn",
-      "subtitle": "nhạt (thức ăn, không béo hoặc đậm vị); nhạt nhẽo; ế ẩm (kinh doanh)",
-      "detail": "Hán-Việt: THANH ĐẠM • Cấp độ: HSK5 • Ví dụ: 农忙时进城的人不多，生意比较清淡。 (Nóng máng shí jìn chéng de rén bù duō, shēng yì bǐ jiào qīng dàn.) — mùa màng bận rộn, người vào thành phố ít, doanh thu buôn bán thấp"
     },
     {
       "title": "港口",
@@ -462,30 +174,6 @@
       "detail": "Hán-Việt: CẢNG LOAN • Cấp độ: HSK6 • Ví dụ: 沙发的摆设应如先进的港湾一样，两旁各有一臂伸出为宜。 (Shā fā de bǎi shè yīng rú xiān jìn de gǎng wān yī yàng, liǎng páng gè yǒu yī bì shēn chū wèi yí.) — Việc bày đặt sa lon nên giống như một cảng vịnh tiên tiến, hai bên có cánh tay vươn ra."
     },
     {
-      "title": "营业",
-      "reading": "yíng yè",
-      "subtitle": "kinh doanh; buôn bán",
-      "detail": "Hán-Việt: DOANH NGHIỆP • Cấp độ: HSK5 • Ví dụ: 劳动使用者是各营业、机关、组织或个人。 (Láo dòng shǐ yòng zhě shì gè yíng yè, jī guān, zǔ zhī huò gè rén.) — Người sử dụng lao động là doanh nghiệp, cơ quan, tổ chức hoặc cá nhân"
-    },
-    {
-      "title": "特快",
-      "reading": "tè kuài",
-      "subtitle": "tốc hành (tàu, giao hàng, v.v.)",
-      "detail": "Hán-Việt: ĐẶC KHOÁI • Cấp độ: HSK6 • Ví dụ: 您是想用特快专递，还是普通邮寄？ (Nín shì xiǎng yòng tè kuài zhuān dì, hái shì pǔ tōng yóu jì?) — Bạn muốn gửi cấp tốc hay gửi thường?"
-    },
-    {
-      "title": "生意",
-      "reading": "shēng yi",
-      "subtitle": "kinh doanh",
-      "detail": "Hán-Việt: SINH Ý • Cấp độ: HSK3 • Ví dụ: 我不要和一个肤浅和愚蠢的女人做生意！ (Wǒ bú yào hé yí gè fū qiǎn hé yú chǔn de nǚ rén zuò shēng yì!) — Tôi không làm ăn với một bóng ma phụ nữ hời hợt và ngu ngốc!"
-    },
-    {
-      "title": "用户",
-      "reading": "yòng hù",
-      "subtitle": "người dùng; khách hàng; thuê bao",
-      "detail": "Hán-Việt: DỤNG HỘ • Cấp độ: HSK6 • Ví dụ: 但我认为最有趣的一点是用户界面。 (Dàn wǒ rèn wéi zuì yǒu qù de yì diǎn shì yòng hù jiè miàn.) — Nhưng tôi nghĩ rằng những điều thú vị nhất về Baxter là giao diện người dùng."
-    },
-    {
       "title": "申报",
       "reading": "shēn bào",
       "subtitle": "báo cáo (với cơ quan chức năng); khai báo (với hải quan)",
@@ -498,46 +186,10 @@
       "detail": "Hán-Việt: PHÁT PHIẾU • Cấp độ: HSK5 • Ví dụ: d)依法规定组织、安置并充分及诚实保存会计账册，发票、单据及公司其他资料。 (D) yī fǎ guī dìng zǔ zhī, ān zhì bìng chōng fèn jí chéng shí bǎo cún kuài jì zhàng cè, fā piào, dān jù jí gōng sī qí tā zī料.) — d) Tổ chức sắp xếp, lưu giữ đầy đủ và trung thực sổ kế toán, hoá đơn, chứng từ và các tài liệu khác của công ty theo quy định của pháp luật;"
     },
     {
-      "title": "码头",
-      "reading": "mǎ tou",
-      "subtitle": "bến tàu; bến cảng; cầu cảng",
-      "detail": "Hán-Việt: MÃ ĐẦU • Cấp độ: HSK6 • Ví dụ: 在三分钟内，我们都在码头。 (Zài sān fēn zhōng nèi, wǒ men dōu zài mǎ tóu.) — - Vài phút nữa là máy bay sẽ hết nhiên liệu"
-    },
-    {
       "title": "磋商",
       "reading": "cuō shāng",
       "subtitle": "tư vấn; thảo luận nghiêm túc; đàm phán",
       "detail": "Hán-Việt: THA THƯƠNG • Cấp độ: HSK6 • Ví dụ: 据此，“东海行为准则”磋商将于明年开始。 (Jù cǐ,“ dōng hǎi xíng wéi zhǔn zé” cuō shāng jiāng yú míng nián kāi shǐ.) — Theo đó, các cuộc đàm phán về COC có thể bắt đầu được tổ chức vào năm 2018."
-    },
-    {
-      "title": "税",
-      "reading": "shuì",
-      "subtitle": "thuế; thuế vụ",
-      "detail": "Hán-Việt: THUẾ • Cấp độ: HSK5 • Ví dụ: TPP协定签署后关税将逐渐下降到零。 (TPP xié dìng qiān shǔ hòu guān shuì jiāng zhú jiàn xià jiàng dào líng.) — khi TPP được ký kết thuế suất này sẽ giảm dần xuống 0%."
-    },
-    {
-      "title": "窗口",
-      "reading": "chuāng kǒu",
-      "subtitle": "cửa sổ; khe hở cung cấp lối tiếp cận hạn chế (ví dụ: quầy dịch vụ khách hàng); cửa sổ hệ điều hành máy tính",
-      "detail": "Hán-Việt: SONG KHẨU • Cấp độ: HSK6 • Ví dụ: 他从窗口探头看了一下，屋内不见有人。 (Tā cóng chuāng kǒu tàn tóu kàn le yī xià, wū nèi bú jiàn yǒu rén.) — anh ấy thò đầu vào cửa sổ nhìn, trong nhà không có ai cả."
-    },
-    {
-      "title": "签约",
-      "reading": "qiān yuē",
-      "subtitle": "ký hợp đồng hoặc thỏa thuận",
-      "detail": "Hán-Việt: THIÊM ƯỚC • Cấp độ: HSK5 • Ví dụ: 在这家小饭馆签约后，我被带去吃晚饭。 (Zài zhè jiā xiǎo fàn guǎn qiān yuē hòu, wǒ bèi dài qù chī wǎn fàn.) — Tôi bị kéo đi ăn tối sau khi hợp đồng cho nhà hàng nhỏ này được ký kết."
-    },
-    {
-      "title": "结算",
-      "reading": "jié suàn",
-      "subtitle": "thanh toán; kết toán",
-      "detail": "Hán-Việt: KẾT TOÁN • Cấp độ: HSK6 • Ví dụ: 2.仅准企业于结算全部债务及执行其他资产义务后进行解散。 (2. jǐn zhǔn qǐ yè yú jié suàn quán bù zhài wù jí zhí行 qí tā zī chǎn yì wù hòu jìn行 jiě sàn.) — 2. Doanh nghiệp chỉ được giải thể khi bảo đảm thanh toán hết các khoản nợ và nghĩa vụ tài sản khác."
-    },
-    {
-      "title": "结账",
-      "reading": "jié zhàng",
-      "subtitle": "trả hóa đơn; thanh toán tài khoản; cũng viết 结帐",
-      "detail": "Hán-Việt: KẾT TRƯỚNG • Cấp độ: HSK5 • Ví dụ: 妈妈：那我们走吧？服务员，结账。帮我打包。 (Mā mā: nà wǒ men zǒu ba? fú wù yuán, jié zhàng. bāng wǒ dǎ bāo.) — Mẹ: Vậy chúng ta đi thôi? Phục vụ, tính tiền. Giúp tôi gói lại."
     },
     {
       "title": "经商",
@@ -546,70 +198,10 @@
       "detail": "Hán-Việt: KINH THƯƠNG • Cấp độ: HSK6 • Ví dụ: 她砸了自己的饭碗，干起了个体经商买卖。 (Tā zá le zì jǐ de fàn wǎn, gàn qǐ le gè tǐ jīng shāng mǎi mài.) — cô ấy đã bỏ việc (đập nồi cơm) và bắt đầu kinh doanh tư nhân."
     },
     {
-      "title": "经营",
-      "reading": "jīng yíng",
-      "subtitle": "tham gia (kinh doanh, v.v.); điều hành; vận hành",
-      "detail": "Hán-Việt: KINH DOANH • Cấp độ: HSK5 • Ví dụ: 强健的体魄。这个展览会是煞费经营的。 (Qiáng jiàn de tǐ pò. zhè ge zhǎn lǎn huì shì shā fèi jīng yíng de.) — thể phách khoẻ mạnh. cuộc triển lãm này tổ chức sẽ tốn kém lắm đây."
-    },
-    {
-      "title": "总裁",
-      "reading": "zǒng cái",
-      "subtitle": "chủ tịch; tổng giám đốc (của một công ty, v.v.)",
-      "detail": "Hán-Việt: TỔNG TÀI • Cấp độ: HSK5 • Ví dụ: 我们的副总裁亲吻董事会。显然非常兴奋。 (Wǒ men de fù zǒng cái qīn wěn dǒng shì huì. xiǎn rán fēi cháng xīng fèn.) — Phó giám đốc điều hành của chúng tôi đang hôn nó. Rõ ràng anh ấy rất vui."
-    },
-    {
-      "title": "缴纳",
-      "reading": "jiǎo nà",
-      "subtitle": "nộp (thuế, v.v.)",
-      "detail": "Hán-Việt: CHƯỚC NẠP • Cấp độ: HSK6 • Ví dụ: 5.缴纳营业注册申请规费。 (5. jiǎo nà yíng yè zhù cè shēn qǐng guī fèi.) — 5. Nộp đủ lệ phí đăng ký kinh doanh theo quy định của pháp luật."
-    },
-    {
-      "title": "老板",
-      "reading": "lǎo bǎn",
-      "subtitle": "sếp; chủ doanh nghiệp",
-      "detail": "Hán-Việt: LÃO BẢN • Cấp độ: HSK5 • Ví dụ: 林老板用甩卖小百货的方法来兜揽顾客。 (Lín lǎo bǎn yòng shuǎi mài xiǎo bǎi huò de fāng fǎ lái dōu lǎn gù kè.) — ông Lâm bán giảm giá đồ dùng hàng ngày để câu khách."
-    },
-    {
-      "title": "股份",
-      "reading": "gǔ fèn",
-      "subtitle": "cổ phần (trong công ty); cổ phiếu",
-      "detail": "Hán-Việt: CỔ PHẦN • Cấp độ: HSK6 • Ví dụ: 公司可售股份而不将股票转给购买者。 (Gōng sī kě shòu gǔ fèn ér不 jiāng gǔ piào zhuǎn gěi gòu mǎi zhě.) — Công ty có thể bán cổ phần mà không trao cổ phiếu."
-    },
-    {
-      "title": "行",
-      "reading": "háng",
-      "subtitle": "hàng; dòng; công ty thương mại",
-      "detail": "Hán-Việt: HÀNG • Cấp độ: HSK4 • Ví dụ: 你一定能行的，你一定能把我们带回家！ (Nǐ yí dìng néng xíng de, nǐ yí dìng néng bǎ wǒ men dài huí jiā!) — Anh có thể làm được điều này! Anh có thể đem chúng ta ra khỏi đây!"
-    },
-    {
-      "title": "行业",
-      "reading": "háng yè",
-      "subtitle": "ngành nghề; nghề nghiệp; ngành; kinh doanh",
-      "detail": "Hán-Việt: HÀNG NGHIỆP • Cấp độ: HSK5 • Ví dụ: 陈富渔网行业为陈富村民创造稳定工作。 (Chén fù yú wǎng háng yè wèi chén fù cūn mín chuàng zào wěn dìng gōng zuò.) — mỗi xưởng sản xuất lưới cước thường mang lại công việc ổn định cho 9 đến 10 người dân làng Trần Phú."
-    },
-    {
-      "title": "解雇",
-      "reading": "jiě gù",
-      "subtitle": "sa thải; đuổi việc; chấm dứt hợp đồng lao động",
-      "detail": "Hán-Việt: GIẢI CỐ • Cấp độ: HSK6 • Ví dụ: A：你可真沉得住气，你就不怕被解雇啊？ (A: nǐ kě zhēn chén dé zhù qì, nǐ jiù bù pà bèi jiě gù a?) — A: Anh còn bình tĩnh được, không sợ bị đuổi việc sao?"
-    },
-    {
       "title": "谈判",
       "reading": "tán pàn",
       "subtitle": "đàm phán; thương lượng; đàm thoại",
       "detail": "Hán-Việt: ĐÀM PHÁN • Cấp độ: HSK5 • Ví dụ: 这一度曾是美加双方谈判中最大的障碍。 (Zhè yí dù céng shì měi jiā shuāng fāng tán pàn zhōng zuì dà de zhàng ài.) — Đây từng là vấn đề khúc mắc nhất trong quá trình đàm phán giữa Washington và Ottowa."
-    },
-    {
-      "title": "讲",
-      "reading": "jiǎng",
-      "subtitle": "nói; giải thích; đàm phán",
-      "detail": "Hán-Việt: GIẢNG • Cấp độ: HSK3 • Ví dụ: 他幽默而风趣的演讲，博得听众的好评。 (Tā yōu mò ér fēng qù de yǎn jiǎng, bó dé tīng zhòng de hǎo píng.) — Bài diễn thuyết của anh ấy vừa hài vừa thú vị được thính giả đánh giá cao."
-    },
-    {
-      "title": "买卖",
-      "reading": "mǎi mài",
-      "subtitle": "mua bán; kinh doanh; giao dịch kinh doanh",
-      "detail": "Hán-Việt: MÃI MẠI • Cấp độ: HSK5 • Ví dụ: 她砸了自己的饭碗，干起了个体经商买卖。 (Tā zá le zì jǐ de fàn wǎn, gàn qǐ le gè tǐ jīng shāng mǎi mài.) — cô ấy đã bỏ việc (đập nồi cơm) và bắt đầu kinh doanh tư nhân."
     },
     {
       "title": "贸易",
@@ -618,40 +210,10 @@
       "detail": "Hán-Việt: MẬU DỊCH • Cấp độ: HSK5 • Ví dụ: 因为世界经济和国际贸易增长非常低迷。 (Yīn wèi shì jiè jīng jì hé guó jì mào yì zēng zhǎng fēi cháng dī mí.) — Do tăng trưởng kinh tế thế giới và thương mại quốc tế vẫn hết sức ảm đạm"
     },
     {
-      "title": "账",
-      "reading": "zhàng",
-      "subtitle": "tài khoản; hóa đơn; nợ",
-      "detail": "Hán-Việt: TRƯỚNG • Cấp độ: HSK6 • Ví dụ: 您确定要删除账户 “% 1” 吗 ？ (Nín què dìng yào shān chú zhàng hù“% 1” ma?) — Bạn có chắc muốn xoá tài khoản «% 1 » không?"
-    },
-    {
-      "title": "走漏",
-      "reading": "zǒu lòu",
-      "subtitle": "rò rỉ (thông tin, bí mật,...); buôn lậu và trốn thuế; bị tổn thất (mất mát hàng hóa do trộm cắp,...)",
-      "detail": "Hán-Việt: TẨU LẬU • Cấp độ: HSK6"
-    },
-    {
-      "title": "输",
-      "reading": "shū",
-      "subtitle": "thua; bị đánh bại; (dạng kết hợp) vận chuyển; (văn học) quyên góp; đóng góp",
-      "detail": "Hán-Việt: THÂU • Cấp độ: HSK4 • Ví dụ: 五笔输入法的根据是汉字的笔画和结构。 (Wǔ bǐ shū rù fǎ de gēn jù shì hàn zì de bǐ huà hé jié gòu.) — Cách gõ “Ngũ Bút ” (năm nét) căn cứ vào kết cấu nét vẽ của chữ Hoa."
-    },
-    {
-      "title": "输入",
-      "reading": "shū rù",
-      "subtitle": "nhập khẩu; nhập liệu",
-      "detail": "Hán-Việt: THÂU NHẬP • Cấp độ: HSK5 • Ví dụ: 五笔输入法的根据是汉字的笔画和结构。 (Wǔ bǐ shū rù fǎ de gēn jù shì hàn zì de bǐ huà hé jié gòu.) — Cách gõ “Ngũ Bút ” (năm nét) căn cứ vào kết cấu nét vẽ của chữ Hoa."
-    },
-    {
       "title": "输出",
       "reading": "shū chū",
       "subtitle": "xuất khẩu; đầu ra",
       "detail": "Hán-Việt: THÂU XUẤT • Cấp độ: HSK5 • Ví dụ: 把输出邮寄给特定的账号 。 (Bǎ shū chū yóu jì gěi tè dìng de zhàng hào.) — Gửi thư chứa kết xuất tới tài khoản đã xác định."
-    },
-    {
-      "title": "办公室",
-      "reading": "bàn gōng shì",
-      "subtitle": "văn phòng; cơ sở kinh doanh; cục",
-      "detail": "Hán-Việt: BIỆN CÔNG THẤT • Cấp độ: HSK3 • Ví dụ: 这就是我们通常如何照亮我们的办公室。 (Zhè jiù shì wǒ men tōng cháng rú hé zhào liàng wǒ men de bàn gōng shì.) — Chúng ta thường thắp sáng văn phòng như thế này."
     },
     {
       "title": "进口",
@@ -660,52 +222,16 @@
       "detail": "Hán-Việt: TIẾN KHẨU • Cấp độ: HSK5 • Ví dụ: 最近几年，两国征收的进口税区别较大。 (Zuì jìn jǐ nián, liǎng guó zhēng shōu de jìn kǒu shuì qū bié jiào dà.) — Giá nhập khẩu giữa hai nước trong những năm gần đây có sự khác biệt lớn."
     },
     {
-      "title": "运",
-      "reading": "yùn",
-      "subtitle": "di chuyển; vận chuyển; sử dụng",
-      "detail": "Hán-Việt: VẬN • Cấp độ: HSK5 • Ví dụ: 中国跳水奥运冠军陈若琳点燃了主火炬。 (Zhōng guó tiào shuǐ ào yùn guàn jūn chén ruò lín diǎn rán le zhǔ huǒ jù.) — Vận động viên Trung Quốc Trần Nhược Lâm, nhà vô địch nhảy cầu Thế vận hội Ô-lim-pích đã thắp cháy bồn lửa thiêng."
-    },
-    {
       "title": "运输",
       "reading": "yùn shū",
       "subtitle": "vận chuyển; mang; chuyên chở",
       "detail": "Hán-Việt: VẬN THÂU • Cấp độ: HSK5 • Ví dụ: 由于商品包装不好，在运输途中残损较多。 (Yóu yú shāng pǐn bāo zhuāng bù hǎo, zài yùn shū tú zhōng cán sǔn jiào duō.) — do sản phẩm đóng gói không tốt, nên trên đường vận chuyển bị hỏng khá nhiều."
     },
     {
-      "title": "铜牌",
-      "reading": "tóng pái",
-      "subtitle": "huy chương đồng; bảng đồng mang tên doanh nghiệp hoặc logo vv",
-      "detail": "Hán-Việt: ĐỒNG BÀI • Cấp độ: HSK6 • Ví dụ: 有时候你只有铜牌，明白？ (Yǒu shí hòu nǐ zhǐ yǒu tóng pái, míng bái?) — Đôi khi cậu chỉ cần thứ đó , biết không ?"
-    },
-    {
       "title": "销售",
       "reading": "xiāo shòu",
       "subtitle": "bán; tiếp thị; bán hàng (đại diện, hợp đồng v.v.)",
       "detail": "Hán-Việt: TIÊU THỤ • Cấp độ: HSK5 • Ví dụ: 他们扮演的角色是真正伟大的销售人员。 (Tā men bàn yǎn de jué sè shì zhēn zhèng wěi dà de xiāo shòu rén yuán.) — Và minh hoạ những hình mẫu chính là những nhà bán hàng vĩ đại."
-    },
-    {
-      "title": "开业",
-      "reading": "kāi yè",
-      "subtitle": "khai trương kinh doanh; mở phòng khám; mở cửa (kinh doanh)",
-      "detail": "Hán-Việt: KHAI NGHIỆP • Cấp độ: HSK3 • Ví dụ: 徐步说，前不久，亚洲基础设施投资银行正式开业。 (Xú bù shuō, qián bù jiǔ, yà zhōu jī chǔ shè shī tóu zī yín háng zhèng shì kāi yè.) — Đại sứ Từ Bộ cho biết mới đây, Ngân hàng Đầu tư cơ sở hạ tầng châu A ́ AIIB chính thức đi vào hoạt động."
-    },
-    {
-      "title": "开设",
-      "reading": "kāi shè",
-      "subtitle": "cung cấp (hàng hóa hoặc dịch vụ); mở (kinh doanh, v.v.)",
-      "detail": "Hán-Việt: KHAI THIẾT • Cấp độ: HSK6 • Ví dụ: 学校开设了学生食堂，以方便学生就餐。 (Xué xiào kāi shè le xué shēng shí táng, yǐ fāng biàn xué shēng jiù cān.) — trường học mở căn tin để tiện cho học sinh ăn uống."
-    },
-    {
-      "title": "附属",
-      "reading": "fù shǔ",
-      "subtitle": "công ty con; phụ trợ; đính kèm",
-      "detail": "Hán-Việt: PHỤ THUỘC • Cấp độ: HSK6 • Ví dụ: 而附属鱼类如”清道夫”（即垃圾鱼）等则可忽略不计。 (Ér fù shǔ yú lèi rú” qīng dào fū”( jí lā jī yú) děng zé kě hū lüè bù jì.) — Còn những loài cá phụ như cá dọn bể thì không tính."
-    },
-    {
-      "title": "顾客",
-      "reading": "gù kè",
-      "subtitle": "khách hàng; thân chủ",
-      "detail": "Hán-Việt: CỐ KHÁCH • Cấp độ: HSK4 • Ví dụ: 事实上，顾客们也不想再用点滴回家了。 (Shì shí shàng, gù kè men yě bù xiǎng zài yòng diǎn dī huí jiā le.) — Và, thực ra, khách hàng không muốn về nhà với một"
     },
     {
       "title": "AA制",
@@ -720,22 +246,10 @@
       "detail": "chia hóa đơn (trong đó nam trả phần lớn hơn); (sân khấu) hệ thống hai diễn viên luân phiên đóng vai chính, một người thay thế nếu người kia không thể diễn"
     },
     {
-      "title": "PA",
-      "reading": "P A",
-      "subtitle": "nhân viên khu vực công cộng (phụ trách dọn dẹp các khu vực công cộng của khách sạn)",
-      "detail": "nhân viên khu vực công cộng (phụ trách dọn dẹp các khu vực công cộng của khách sạn); trợ lý marketing; trợ lý kinh doanh"
-    },
-    {
       "title": "一年期",
       "reading": "yī nián qī",
       "subtitle": "thời hạn một năm (trong hợp đồng hoặc ngân sách)",
       "detail": "thời hạn một năm (trong hợp đồng hoặc ngân sách)"
-    },
-    {
-      "title": "一拍两散",
-      "reading": "yī pāi liǎng sàn",
-      "subtitle": "(thành ngữ) (vợ chồng hoặc đối tác kinh doanh) chia tay",
-      "detail": "(thành ngữ) (vợ chồng hoặc đối tác kinh doanh) chia tay; tách rời"
     },
     {
       "title": "一方",
@@ -756,70 +270,16 @@
       "detail": "thương mại thông thường (tức là xuất nhập khẩu không qua chế biến)"
     },
     {
-      "title": "一落千丈",
-      "reading": "yī luò qiān zhàng",
-      "subtitle": "nghĩa đen: rơi một nghìn trượng trong một lần ngã (thành ngữ)",
-      "detail": "nghĩa đen: rơi một nghìn trượng trong một lần ngã (thành ngữ); nghĩa bóng: (về kinh doanh, sự nổi tiếng, v.v.) chịu sự sụt giảm đột ngột, tàn khốc; lao dốc"
-    },
-    {
-      "title": "一轮",
-      "reading": "yī lún",
-      "subtitle": "vòng hoặc giai đoạn đầu tiên (của trận đấu, bầu cử, đàm phán, chính sách dự kiến, v.v.)",
-      "detail": "vòng hoặc giai đoạn đầu tiên (của trận đấu, bầu cử, đàm phán, chính sách dự kiến, v.v.)"
-    },
-    {
-      "title": "三井",
-      "reading": "Sān jǐng",
-      "subtitle": "Mitsui (công ty Nhật Bản)",
-      "detail": "Mitsui (công ty Nhật Bản)"
-    },
-    {
-      "title": "三得利",
-      "reading": "Sān dé lì",
-      "subtitle": "Suntory, công ty nước giải khát Nhật Bản",
-      "detail": "Suntory, công ty nước giải khát Nhật Bản"
-    },
-    {
-      "title": "三星",
-      "reading": "Sān xīng",
-      "subtitle": "Thị trấn Sanxing hoặc Sanhsing ở huyện Nghi Lan 宜兰县 (Yí lán Xiàn), Đài Loan",
-      "detail": "Thị trấn Sanxing hoặc Sanhsing ở huyện Nghi Lan 宜兰县 (Yí lán Xiàn), Đài Loan; Công ty điện tử Samsung (Hàn Quốc)"
-    },
-    {
-      "title": "三洋",
-      "reading": "Sān yáng",
-      "subtitle": "Sanyō, công ty điện tử Nhật Bản",
-      "detail": "Sanyō, công ty điện tử Nhật Bản"
-    },
-    {
-      "title": "三无企业",
-      "reading": "sān wú qǐ yè",
-      "subtitle": "doanh nghiệp không có trụ sở, vốn hoặc nhân viên cố định",
-      "detail": "doanh nghiệp không có trụ sở, vốn hoặc nhân viên cố định"
-    },
-    {
       "title": "三联式发票",
       "reading": "sān lián shì fā piào",
       "subtitle": "(Đài Loan) hóa đơn thống nhất ba liên, một loại biên lai 统一发票 (tǒng yī fā piào) được cấp c",
       "detail": "(Đài Loan) hóa đơn thống nhất ba liên, một loại biên lai 统一发票 (tǒng yī fā piào) được cấp cho doanh nghiệp hoặc tổ chức có mã số thuế giá trị gia tăng hoặc 统一编号 (tǒng yī biān hào)"
     },
     {
-      "title": "三资企业",
-      "reading": "sān zī qǐ yè",
-      "subtitle": "doanh nghiệp vốn nước ngoài, tư nhân và liên doanh",
-      "detail": "doanh nghiệp vốn nước ngoài, tư nhân và liên doanh"
-    },
-    {
       "title": "三鹿集团",
       "reading": "Sān lù Jí tuán",
       "subtitle": "Tập đoàn Sanlu, công ty quốc doanh Trung Quốc về sản phẩm sữa liên quan đến vụ bê bối nhiễ",
       "detail": "Tập đoàn Sanlu, công ty quốc doanh Trung Quốc về sản phẩm sữa liên quan đến vụ bê bối nhiễm melamine năm 2008"
-    },
-    {
-      "title": "上市公司",
-      "reading": "shàng shì gōng sī",
-      "subtitle": "công ty niêm yết",
-      "detail": "công ty niêm yết"
     },
     {
       "title": "上思",
@@ -840,18 +300,6 @@
       "detail": "đặt hàng; gọi món; một đơn hàng (hàng hóa)"
     },
     {
-      "title": "下属公司",
-      "reading": "xià shǔ gōng sī",
-      "subtitle": "công ty con",
-      "detail": "công ty con"
-    },
-    {
-      "title": "下沉市场",
-      "reading": "xià chén shì chǎng",
-      "subtitle": "thị trường Trung Quốc, ngoại trừ các thành phố hạng nhất và hạng hai",
-      "detail": "thị trường Trung Quốc, ngoại trừ các thành phố hạng nhất và hạng hai"
-    },
-    {
       "title": "下订单",
       "reading": "xià dìng dān",
       "subtitle": "đặt hàng (thương mại)",
@@ -868,12 +316,6 @@
       "reading": "bù dòng gǎng",
       "subtitle": "cảng không đóng băng",
       "detail": "cảng không đóng băng; cảng mở"
-    },
-    {
-      "title": "不振",
-      "reading": "bù zhèn",
-      "subtitle": "thiếu sinh khí",
-      "detail": "thiếu sinh khí; suy sụp (thị trường, tinh thần, v.v.)"
     },
     {
       "title": "世界海关组织",
@@ -924,30 +366,6 @@
       "detail": "WTO (Tổ chức Thương mại Thế giới)"
     },
     {
-      "title": "中介",
-      "reading": "zhōng jiè",
-      "subtitle": "[HSK5]",
-      "detail": "[HSK5]; làm trung gian; kết nối; trung gian; liên-; cơ quan; đại lý"
-    },
-    {
-      "title": "中介所",
-      "reading": "zhōng jiè suǒ",
-      "subtitle": "đại lý",
-      "detail": "đại lý"
-    },
-    {
-      "title": "中企业",
-      "reading": "zhōng qǐ yè",
-      "subtitle": "doanh nghiệp cỡ vừa",
-      "detail": "doanh nghiệp cỡ vừa"
-    },
-    {
-      "title": "中国北方工业公司",
-      "reading": "Zhōng guó Běi fāng Gōng yè Gōng sī",
-      "subtitle": "Tổng công ty Công nghiệp Phương Bắc Trung Quốc (Norinco)",
-      "detail": "Tổng công ty Công nghiệp Phương Bắc Trung Quốc (Norinco)"
-    },
-    {
       "title": "中国商用飞机",
       "reading": "Zhōng guó Shāng yòng Fēi jī",
       "subtitle": "COMAC (công ty hàng không Trung Quốc)",
@@ -960,28 +378,10 @@
       "detail": "COMAC, công ty hàng không Trung Quốc (viết tắt của 中国商用飞机 (Zhōng guó Shāng yòng Fēi jī))"
     },
     {
-      "title": "中国广播公司",
-      "reading": "Zhōng guó Guǎng bō Gōng sī",
-      "subtitle": "Tổng công ty Phát thanh Trung Quốc (BCC)",
-      "detail": "Tổng công ty Phát thanh Trung Quốc (BCC)"
-    },
-    {
       "title": "中国移动通信",
       "reading": "Zhōng guó Yí dòng Tōng xìn",
       "subtitle": "China Mobile (công ty viễn thông nhà nước Trung Quốc)",
       "detail": "China Mobile (công ty viễn thông nhà nước Trung Quốc)"
-    },
-    {
-      "title": "中国航天工业公司",
-      "reading": "Zhōng guó Háng tiān Gōng yè Gōng sī",
-      "subtitle": "Tổng công ty Công nghiệp Hàng không Vũ trụ Trung Quốc, tiền thân của Tập đoàn Khoa học Côn",
-      "detail": "Tổng công ty Công nghiệp Hàng không Vũ trụ Trung Quốc, tiền thân của Tập đoàn Khoa học Công nghệ Hàng không Vũ trụ Trung Quốc (CASC) 中国航天科技集团公司"
-    },
-    {
-      "title": "中国航空工业公司",
-      "reading": "Zhōng guó Háng kōng Gōng yè Gōng sī",
-      "subtitle": "Tổng công ty Công nghiệp Hàng không Trung Quốc (AVIC)",
-      "detail": "Tổng công ty Công nghiệp Hàng không Trung Quốc (AVIC)"
     },
     {
       "title": "中国船舶贸易公司",
@@ -996,82 +396,10 @@
       "detail": "Ngân hàng Xuất Nhập khẩu Trung Quốc (ngân hàng quốc doanh)"
     },
     {
-      "title": "中国长城工业公司",
-      "reading": "Zhōng guó Cháng chéng Gōng yè Gōng sī",
-      "subtitle": "Tổng công ty Công nghiệp Trường Thành Trung Quốc (CGWIC)",
-      "detail": "Tổng công ty Công nghiệp Trường Thành Trung Quốc (CGWIC)"
-    },
-    {
       "title": "中国电信",
       "reading": "Zhōng guó Diàn xìn",
       "subtitle": "Công ty China Telecom (công ty Trung Quốc cung cấp dịch vụ điện thoại di động)",
       "detail": "Công ty China Telecom (công ty Trung Quốc cung cấp dịch vụ điện thoại di động)"
-    },
-    {
-      "title": "中央企业",
-      "reading": "zhōng yāng qǐ yè",
-      "subtitle": "doanh nghiệp nhà nước do trung ương quản lý (Trung Quốc)",
-      "detail": "doanh nghiệp nhà nước do trung ương quản lý (Trung Quốc)"
-    },
-    {
-      "title": "中小企业",
-      "reading": "zhōng xiǎo qǐ yè",
-      "subtitle": "doanh nghiệp nhỏ và vừa",
-      "detail": "doanh nghiệp nhỏ và vừa"
-    },
-    {
-      "title": "中小型企业",
-      "reading": "zhōng xiǎo xíng qǐ yè",
-      "subtitle": "doanh nghiệp quy mô nhỏ và vừa (SME)",
-      "detail": "doanh nghiệp quy mô nhỏ và vừa (SME)"
-    },
-    {
-      "title": "中复电讯",
-      "reading": "Zhōng fù Diàn xùn",
-      "subtitle": "Công ty viễn thông Zoomflight (công ty Trung Quốc)",
-      "detail": "Công ty viễn thông Zoomflight (công ty Trung Quốc)"
-    },
-    {
-      "title": "中旅社",
-      "reading": "Zhōng lǚ shè",
-      "subtitle": "Công ty Du lịch Trung Quốc (CTS), công ty du lịch thuộc sở hữu nhà nước",
-      "detail": "Công ty Du lịch Trung Quốc (CTS), công ty du lịch thuộc sở hữu nhà nước"
-    },
-    {
-      "title": "中概股",
-      "reading": "zhōng gài gǔ",
-      "subtitle": "cổ phiếu khái niệm Trung Quốc (cổ phiếu của công ty Trung Quốc giao dịch trên sàn giao dịc",
-      "detail": "cổ phiếu khái niệm Trung Quốc (cổ phiếu của công ty Trung Quốc giao dịch trên sàn giao dịch ngoài Trung Quốc hoặc ở Hồng Kông) (viết tắt của 中国概念股 (Zhōng guó gài niàn gǔ))"
-    },
-    {
-      "title": "中海油",
-      "reading": "zhōng hǎi yóu",
-      "subtitle": "Tổng công ty Dầu khí Hải dương Trung Quốc",
-      "detail": "Tổng công ty Dầu khí Hải dương Trung Quốc"
-    },
-    {
-      "title": "中资",
-      "reading": "zhōng zī",
-      "subtitle": "vốn Trung Quốc",
-      "detail": "vốn Trung Quốc; doanh nghiệp Trung Quốc"
-    },
-    {
-      "title": "主板",
-      "reading": "zhǔ bǎn",
-      "subtitle": "(máy tính) bo mạch chủ",
-      "detail": "(máy tính) bo mạch chủ; (thị trường chứng khoán) sàn chính"
-    },
-    {
-      "title": "主业",
-      "reading": "zhǔ yè",
-      "subtitle": "ngành kinh doanh chính",
-      "detail": "ngành kinh doanh chính"
-    },
-    {
-      "title": "主顾",
-      "reading": "zhǔ gù",
-      "subtitle": "khách hàng",
-      "detail": "khách hàng"
     },
     {
       "title": "乍浦",
@@ -1080,52 +408,16 @@
       "detail": "trấn và cảng Zhapu ở phía bắc vịnh Hàng Châu 杭州湾 tỉnh Chiết Giang"
     },
     {
-      "title": "九二共识",
-      "reading": "Jiǔ Èr Gòng shí",
-      "subtitle": "Đồng thuận 1992, tuyên bố sau các cuộc đàm phán năm 1992 giữa đại diện Trung Quốc và Đài L",
-      "detail": "Đồng thuận 1992, tuyên bố sau các cuộc đàm phán năm 1992 giữa đại diện Trung Quốc và Đài Loan, khẳng định chỉ có một Trung Quốc"
-    },
-    {
-      "title": "事儿",
-      "reading": "shì r",
-      "subtitle": "công việc của một người",
-      "detail": "công việc của một người; kinh doanh; vấn đề cần giải quyết; (tiếng địa phương miền Bắc) (về người) đòi hỏi; khó khăn; rắc rối"
-    },
-    {
-      "title": "事务所",
-      "reading": "shì wù suǒ",
-      "subtitle": "văn phòng kinh doanh",
-      "detail": "văn phòng kinh doanh; công ty"
-    },
-    {
-      "title": "事业",
-      "reading": "shì yè",
-      "subtitle": "[HSK6]",
-      "detail": "[HSK6]; công việc; dự án; hoạt động; sự nghiệp (từ thiện, chính trị hoặc cách mạng); cơ quan, doanh nghiệp hoặc quỹ công lập; nghề nghiệp"
-    },
-    {
       "title": "事业单位",
       "reading": "shì yè dān wèi",
       "subtitle": "cơ quan công lập",
       "detail": "cơ quan công lập; (Đài Loan) doanh nghiệp; công ty; hãng"
     },
     {
-      "title": "事业有成",
-      "reading": "shì yè yǒu chéng",
-      "subtitle": "thành công trong kinh doanh",
-      "detail": "thành công trong kinh doanh; thành công trong sự nghiệp"
-    },
-    {
       "title": "二联式发票",
       "reading": "èr lián shì fā piào",
       "subtitle": "(Đài Loan) hoá đơn liên hai, một loại biên lai 统一发票 (tǒng yī fā piào) cấp cho cá nhân hoặc",
       "detail": "(Đài Loan) hoá đơn liên hai, một loại biên lai 统一发票 (tǒng yī fā piào) cấp cho cá nhân hoặc tổ chức không có mã số thuế VAT"
-    },
-    {
-      "title": "五五",
-      "reading": "wǔ wǔ",
-      "subtitle": "50-50",
-      "detail": "50-50; chia đều (cổ phần, quan hệ đối tác, v.v.)"
     },
     {
       "title": "亚喀巴",
@@ -1152,22 +444,10 @@
       "detail": "hội chợ thương mại"
     },
     {
-      "title": "交会",
-      "reading": "jiāo huì",
-      "subtitle": "gặp gỡ",
-      "detail": "gặp gỡ; hội ngộ; hội tụ; thanh toán"
-    },
-    {
       "title": "交款单",
       "reading": "jiāo kuǎn dān",
       "subtitle": "phiếu thanh toán",
       "detail": "phiếu thanh toán"
-    },
-    {
-      "title": "交纳",
-      "reading": "jiāo nà",
-      "subtitle": "nộp (thuế hoặc phí)",
-      "detail": "nộp (thuế hoặc phí)"
     },
     {
       "title": "交货",
@@ -1188,46 +468,16 @@
       "detail": "gặp may mắn; giao để vận chuyển; ký gửi (hành lý ở sân bay, v.v.)"
     },
     {
-      "title": "亨氏",
-      "reading": "Hēng shì",
-      "subtitle": "Heinz (tên)",
-      "detail": "Heinz (tên); Heinz, công ty chế biến thực phẩm của Mỹ"
-    },
-    {
       "title": "京东",
       "reading": "Jīng dōng",
       "subtitle": "Jingdong, công ty thương mại điện tử Trung Quốc",
       "detail": "Jingdong, công ty thương mại điện tử Trung Quốc"
     },
     {
-      "title": "亮相",
-      "reading": "liàng xiàng",
-      "subtitle": "tạo dáng (kinh kịch Trung Quốc)",
-      "detail": "tạo dáng (kinh kịch Trung Quốc); (nghĩa bóng) xuất hiện trước công chúng; ra mắt công chúng (bộc lộ tính cách, quan điểm thật sự v.v.); (sản phẩm) xuất hiện trên thị trường hoặc tại hội chợ thương mại v.v."
-    },
-    {
-      "title": "人家",
-      "reading": "rén jiā",
-      "subtitle": "hộ gia đình",
-      "detail": "hộ gia đình; nơi ở; gia đình; nhà người khác; kinh doanh hộ gia đình; nhà của chồng sắp cưới"
-    },
-    {
-      "title": "人财两得",
-      "reading": "rén cái liǎng dé",
-      "subtitle": "(thành ngữ) thành công cả trong tình yêu lẫn kinh doanh",
-      "detail": "(thành ngữ) thành công cả trong tình yêu lẫn kinh doanh"
-    },
-    {
       "title": "人头税",
       "reading": "rén tóu shuì",
       "subtitle": "thuế thân",
       "detail": "thuế thân"
-    },
-    {
-      "title": "仁丹",
-      "reading": "Rén dān",
-      "subtitle": "Viên ngậm làm thơm miệng Jintan, sản xuất bởi công ty Morishita Jintan từ năm 1905",
-      "detail": "Viên ngậm làm thơm miệng Jintan, sản xuất bởi công ty Morishita Jintan từ năm 1905"
     },
     {
       "title": "付款方式",
@@ -1296,24 +546,6 @@
       "detail": "cửa hàng đại lý; cửa hàng ký gửi; đại lý"
     },
     {
-      "title": "仲介",
-      "reading": "zhòng jiè",
-      "subtitle": "người trung gian",
-      "detail": "người trung gian; đại lý; môi giới"
-    },
-    {
-      "title": "企业主",
-      "reading": "qǐ yè zhǔ",
-      "subtitle": "chủ doanh nghiệp",
-      "detail": "chủ doanh nghiệp"
-    },
-    {
-      "title": "企业社会责任",
-      "reading": "qǐ yè shè huì zé rèn",
-      "subtitle": "trách nhiệm xã hội của doanh nghiệp (CSR)",
-      "detail": "trách nhiệm xã hội của doanh nghiệp (CSR)"
-    },
-    {
       "title": "企业管理",
       "reading": "qǐ yè guǎn lǐ",
       "subtitle": "quản lý kinh doanh",
@@ -1338,18 +570,6 @@
       "detail": "tập đoàn kinh doanh"
     },
     {
-      "title": "企管硕士",
-      "reading": "qǐ guǎn shuò shì",
-      "subtitle": "Thạc sĩ Quản trị Kinh doanh (MBA)",
-      "detail": "Thạc sĩ Quản trị Kinh doanh (MBA)"
-    },
-    {
-      "title": "伊士曼柯达公司",
-      "reading": "Yī shì màn Kē dá Gōng sī",
-      "subtitle": "Công ty Eastman Kodak (công ty phim của Mỹ)",
-      "detail": "Công ty Eastman Kodak (công ty phim của Mỹ)"
-    },
-    {
       "title": "伍家岗",
       "reading": "Wǔ jiā gǎng",
       "subtitle": "khu Ngô Gia Cảng của thành phố Nghi Xương 宜昌市 (Yí chāng shì), Hồ Bắc",
@@ -1362,40 +582,10 @@
       "detail": "quận Ngô Gia Cảng của thành phố Nghi Xương 宜昌市 (Yí chāng shì), Hồ Bắc"
     },
     {
-      "title": "休市",
-      "reading": "xiū shì",
-      "subtitle": "đóng cửa thị trường (do nghỉ lễ hoặc qua đêm, v.v.)",
-      "detail": "đóng cửa thị trường (do nghỉ lễ hoặc qua đêm, v.v.)"
-    },
-    {
-      "title": "伙计",
-      "reading": "huǒ ji",
-      "subtitle": "đối tác",
-      "detail": "đối tác; người đồng hành; bạn; phục vụ; người hầu; nhân viên bán hàng"
-    },
-    {
-      "title": "住友",
-      "reading": "Zhù yǒu",
-      "subtitle": "Sumitomo, công ty Nhật Bản",
-      "detail": "Sumitomo, công ty Nhật Bản"
-    },
-    {
       "title": "佐世保",
       "reading": "Zuǒ shì bǎo",
       "subtitle": "Sasebo, thành phố và cảng hải quân ở tỉnh Nagasaki, Kyūshū, Nhật Bản",
       "detail": "Sasebo, thành phố và cảng hải quân ở tỉnh Nagasaki, Kyūshū, Nhật Bản"
-    },
-    {
-      "title": "佳能",
-      "reading": "Jiā néng",
-      "subtitle": "Canon (công ty Nhật Bản)",
-      "detail": "Canon (công ty Nhật Bản)"
-    },
-    {
-      "title": "佼佼者",
-      "reading": "jiǎo jiǎo zhě",
-      "subtitle": "nhân vật nổi tiếng",
-      "detail": "nhân vật nổi tiếng; xuất sắc (người, công ty, v.v.)"
     },
     {
       "title": "供销商",
@@ -1404,28 +594,10 @@
       "detail": "doanh nghiệp phân phối; nhà cung cấp"
     },
     {
-      "title": "依云",
-      "reading": "Yī yún",
-      "subtitle": "Evian, công ty nước khoáng",
-      "detail": "Evian, công ty nước khoáng; Évian-les-Bains, thị trấn nghỉ dưỡng và spa ở đông nam Pháp"
-    },
-    {
-      "title": "便民",
-      "reading": "biàn mín",
-      "subtitle": "thân thiện với người dùng",
-      "detail": "thân thiện với người dùng; thuận tiện (cho khách hàng, công dân, v.v.)"
-    },
-    {
       "title": "保户",
       "reading": "bǎo hù",
       "subtitle": "người giữ hợp đồng bảo hiểm",
       "detail": "người giữ hợp đồng bảo hiểm"
-    },
-    {
-      "title": "保时捷",
-      "reading": "Bǎo shí jié",
-      "subtitle": "Porsche (công ty ô tô)",
-      "detail": "Porsche (công ty ô tô)"
     },
     {
       "title": "保税",
@@ -1458,40 +630,10 @@
       "detail": "thuế thu nhập cá nhân (viết tắt của 个人所得税)"
     },
     {
-      "title": "个股",
-      "reading": "gè gǔ",
-      "subtitle": "cổ phiếu (trong công ty niêm yết)",
-      "detail": "cổ phiếu (trong công ty niêm yết)"
-    },
-    {
-      "title": "个体户",
-      "reading": "gè tǐ hù",
-      "subtitle": "tự kinh doanh",
-      "detail": "tự kinh doanh; một công ty tư nhân (cách dùng ở Trung Quốc)"
-    },
-    {
-      "title": "倒把",
-      "reading": "dǎo bǎ",
-      "subtitle": "đầu cơ thị trường",
-      "detail": "đầu cơ thị trường; đầu cơ (trên thị trường tài chính); trục lợi"
-    },
-    {
-      "title": "倒挂",
-      "reading": "dào guà",
-      "subtitle": "nghĩa đen: treo ngược",
-      "detail": "nghĩa đen: treo ngược; nghĩa bóng: lộn xộn và không công bằng, ví dụ: chi phí sản xuất và thương mại vượt quá giá bán (một số hàng hóa); nợ nhiều hơn khả năng trả"
-    },
-    {
       "title": "借契",
       "reading": "jiè qì",
       "subtitle": "hợp đồng vay mượn",
       "detail": "hợp đồng vay mượn"
-    },
-    {
-      "title": "借壳",
-      "reading": "jiè ké",
-      "subtitle": "(tài chính) thâu tóm một công ty làm vỏ bọc",
-      "detail": "(tài chính) thâu tóm một công ty làm vỏ bọc"
     },
     {
       "title": "假报告",
@@ -1500,40 +642,10 @@
       "detail": "báo cáo sai; làm giả; tờ khai bịa đặt (ví dụ: tờ khai thuế thu nhập)"
     },
     {
-      "title": "假途灭虢",
-      "reading": "jiǎ tú miè Guó",
-      "subtitle": "nghĩa đen: đường tắt để diệt nước Quắc (thành ngữ)",
-      "detail": "nghĩa đen: đường tắt để diệt nước Quắc (thành ngữ); nghĩa bóng: thông đồng với ai đó để hại bên thứ ba, rồi trở mặt với đối tác"
-    },
-    {
-      "title": "做大",
-      "reading": "zuò dà",
-      "subtitle": "kiêu ngạo",
-      "detail": "kiêu ngạo; làm bộ làm tịch; (kinh doanh,...) mở rộng; khuếch trương; làm gì đó quy mô lớn"
-    },
-    {
       "title": "做市商",
       "reading": "zuò shì shāng",
       "subtitle": "nhà tạo lập thị trường",
       "detail": "nhà tạo lập thị trường"
-    },
-    {
-      "title": "做买卖",
-      "reading": "zuò mǎi mài",
-      "subtitle": "mua và bán",
-      "detail": "mua và bán; kinh doanh; buôn bán; giao dịch"
-    },
-    {
-      "title": "停业",
-      "reading": "tíng yè",
-      "subtitle": "ngừng kinh doanh (tạm thời hoặc vĩnh viễn)",
-      "detail": "ngừng kinh doanh (tạm thời hoặc vĩnh viễn); đóng cửa"
-    },
-    {
-      "title": "停盘",
-      "reading": "tíng pán",
-      "subtitle": "tạm ngừng giao dịch (thị trường chứng khoán)",
-      "detail": "tạm ngừng giao dịch (thị trường chứng khoán)"
     },
     {
       "title": "停靠港",
@@ -1542,28 +654,10 @@
       "detail": "cảng ghé qua"
     },
     {
-      "title": "停靠站",
-      "reading": "tíng kào zhàn",
-      "subtitle": "điểm dừng xe buýt hoặc xe điện",
-      "detail": "điểm dừng xe buýt hoặc xe điện; dừng trung gian (trên tuyến đường tàu, máy bay, v.v.); cảng ghé qua; dừng chân"
-    },
-    {
-      "title": "偷漏",
-      "reading": "tōu lòu",
-      "subtitle": "trốn (thuế)",
-      "detail": "trốn (thuế)"
-    },
-    {
       "title": "偷税",
       "reading": "tōu shuì",
       "subtitle": "trốn thuế",
       "detail": "trốn thuế"
-    },
-    {
-      "title": "傍家儿",
-      "reading": "bàng jiā r",
-      "subtitle": "người tình",
-      "detail": "người tình; đối tác"
     },
     {
       "title": "杰伊汉港",
@@ -1584,40 +678,10 @@
       "detail": "thúc ép (việc thanh toán)"
     },
     {
-      "title": "传送服务",
-      "reading": "chuán sòng fú wù",
-      "subtitle": "dịch vụ giao hàng",
-      "detail": "dịch vụ giao hàng"
-    },
-    {
       "title": "伤耗",
       "reading": "shāng hào",
       "subtitle": "hư hại (ví dụ: hàng hóa trong quá trình vận chuyển)",
       "detail": "hư hại (ví dụ: hàng hóa trong quá trình vận chuyển)"
-    },
-    {
-      "title": "偿清",
-      "reading": "cháng qīng",
-      "subtitle": "trả xong",
-      "detail": "trả xong; thanh toán nợ"
-    },
-    {
-      "title": "优尼科",
-      "reading": "Yōu ní kē",
-      "subtitle": "Unocal (công ty dầu khí Mỹ)",
-      "detail": "Unocal (công ty dầu khí Mỹ)"
-    },
-    {
-      "title": "优步",
-      "reading": "Yōu bù",
-      "subtitle": "Uber, công ty taxi dựa trên ứng dụng được thành lập năm 2009",
-      "detail": "Uber, công ty taxi dựa trên ứng dụng được thành lập năm 2009"
-    },
-    {
-      "title": "光顾",
-      "reading": "guāng gù",
-      "subtitle": "đến thăm (với tư cách khách hàng)",
-      "detail": "đến thăm (với tư cách khách hàng)"
     },
     {
       "title": "免单",
@@ -1632,28 +696,10 @@
       "detail": "không chịu thuế (của chùa, hoàng gia, v.v.); miễn thuế; cửa hàng miễn thuế"
     },
     {
-      "title": "兜揽",
-      "reading": "dōu lǎn",
-      "subtitle": "chào mời (khách hàng)",
-      "detail": "chào mời (khách hàng); thu hút; quảng cáo; kêu gọi; chào hàng; đảm nhận (một nhiệm vụ)"
-    },
-    {
-      "title": "入主",
-      "reading": "rù zhǔ",
-      "subtitle": "xâm chiếm và kiểm soát (một lãnh thổ)",
-      "detail": "xâm chiếm và kiểm soát (một lãnh thổ); nắm quyền lãnh đạo (một tổ chức); (công ty) thâu tóm (công ty khác)"
-    },
-    {
       "title": "入口网",
       "reading": "rù kǒu wǎng",
       "subtitle": "cổng thông tin web",
       "detail": "cổng thông tin web; cổng thông tin (doanh nghiệp)"
-    },
-    {
-      "title": "入职",
-      "reading": "rù zhí",
-      "subtitle": "bắt đầu làm việc",
-      "detail": "bắt đầu làm việc; vào công ty"
     },
     {
       "title": "入超",
@@ -1668,12 +714,6 @@
       "detail": "vào ải; qua hải quan"
     },
     {
-      "title": "内推",
-      "reading": "nèi tuī",
-      "subtitle": "(toán) nội suy",
-      "detail": "(toán) nội suy; (nhân sự) giới thiệu nội bộ; nhân viên giới thiệu (nhân viên hiện tại hoặc khách hàng giới thiệu ứng viên tiềm năng)"
-    },
-    {
       "title": "内贸",
       "reading": "nèi mào",
       "subtitle": "thương mại nội địa",
@@ -1684,24 +724,6 @@
       "reading": "nèi gòu",
       "subtitle": "mua trực tiếp từ công ty của bạn với giá ưu đãi",
       "detail": "mua trực tiếp từ công ty của bạn với giá ưu đãi; (trò chơi) mua hàng trong ứng dụng"
-    },
-    {
-      "title": "内销",
-      "reading": "nèi xiāo",
-      "subtitle": "bán ở thị trường nội địa",
-      "detail": "bán ở thị trường nội địa; thị trường nội địa"
-    },
-    {
-      "title": "全美广播公司",
-      "reading": "Quán Měi guǎng bō gōng sī",
-      "subtitle": "Công ty Phát thanh Toàn quốc (NBC)",
-      "detail": "Công ty Phát thanh Toàn quốc (NBC)"
-    },
-    {
-      "title": "全资附属公司",
-      "reading": "quán zī fù shǔ gōng sī",
-      "subtitle": "công ty con sở hữu hoàn toàn",
-      "detail": "công ty con sở hữu hoàn toàn"
     },
     {
       "title": "两方",
@@ -1722,18 +744,6 @@
       "detail": "đã nhận và đã thanh toán (thuật ngữ kinh doanh); hàng đã giao và hoá đơn đã thanh toán"
     },
     {
-      "title": "八廓街",
-      "reading": "Bā kuò Jiē",
-      "subtitle": "phố Barkhor, khu trung tâm thương mại và đường hành hương quanh chùa Jokhang ở Lhasa, Tây ",
-      "detail": "phố Barkhor, khu trung tâm thương mại và đường hành hương quanh chùa Jokhang ở Lhasa, Tây Tạng"
-    },
-    {
-      "title": "八角街",
-      "reading": "Bā jiǎo Jiē",
-      "subtitle": "phố Barkhor, khu trung tâm thương mại và con đường hành hương quanh chùa Jokhang ở Lhasa, ",
-      "detail": "phố Barkhor, khu trung tâm thương mại và con đường hành hương quanh chùa Jokhang ở Lhasa, Tây Tạng, còn gọi là 八廓街 (Bā kuò Jiē)"
-    },
-    {
       "title": "八达通",
       "reading": "Bā dá tōng",
       "subtitle": "Octopus (hệ thống thẻ thông minh ở Hong Kong dùng cho thanh toán điện tử)",
@@ -1746,40 +756,10 @@
       "detail": "thẻ Octopus (thẻ thông minh ở Hong Kong dùng cho thanh toán điện tử)"
     },
     {
-      "title": "公休",
-      "reading": "gōng xiū",
-      "subtitle": "có ngày nghỉ lễ",
-      "detail": "có ngày nghỉ lễ; có kỳ nghỉ chính thức; (Đài Loan) (cơ sở kinh doanh) đóng cửa định kỳ vào một số ngày nhất định, theo quy định của hiệp hội thương mại"
-    },
-    {
-      "title": "公共事业",
-      "reading": "gōng gòng shì yè",
-      "subtitle": "tiện ích công cộng",
-      "detail": "tiện ích công cộng; doanh nghiệp nhà nước; tổ chức hoặc doanh nghiệp công, thường là từ thiện"
-    },
-    {
-      "title": "公司债",
-      "reading": "gōng sī zhài",
-      "subtitle": "trái phiếu doanh nghiệp (tài chính)",
-      "detail": "trái phiếu doanh nghiệp (tài chính)"
-    },
-    {
-      "title": "公司会议",
-      "reading": "gōng sī huì yì",
-      "subtitle": "cuộc họp công ty",
-      "detail": "cuộc họp công ty"
-    },
-    {
       "title": "公司治理",
       "reading": "gōng sī zhì lǐ",
       "subtitle": "quản trị công ty",
       "detail": "quản trị công ty"
-    },
-    {
-      "title": "公司法",
-      "reading": "gōng sī fǎ",
-      "subtitle": "luật công ty",
-      "detail": "luật công ty; luật doanh nghiệp; luật pháp về công ty"
     },
     {
       "title": "公司理财",
@@ -1794,24 +774,6 @@
       "detail": "thương mại công bằng"
     },
     {
-      "title": "公营企业",
-      "reading": "gōng yíng qǐ yè",
-      "subtitle": "doanh nghiệp nhà nước, trái ngược với doanh nghiệp tư nhân 私营企业 (sī yíng qǐ yè)",
-      "detail": "doanh nghiệp nhà nước, trái ngược với doanh nghiệp tư nhân 私营企业 (sī yíng qǐ yè)"
-    },
-    {
-      "title": "公粮",
-      "reading": "gōng liáng",
-      "subtitle": "lương thực thu từ thuế của chính phủ",
-      "detail": "lương thực thu từ thuế của chính phủ"
-    },
-    {
-      "title": "公车",
-      "reading": "gōng chē",
-      "subtitle": "xe buýt",
-      "detail": "xe buýt; viết tắt của 公共汽车 (gōng gòng qì chē); xe thuộc tổ chức và được dùng bởi thành viên (xe công, xe cảnh sát, xe công ty, v.v.); viết tắt của 公务用车 (gōng wù yòng chē)"
-    },
-    {
       "title": "六方会谈",
       "reading": "Liù fāng Huì tán",
       "subtitle": "đàm phán sáu bên (về Bắc Triều Tiên)",
@@ -1824,22 +786,10 @@
       "detail": "tái bảo hiểm (biện pháp hợp đồng phân tán rủi ro giữa các công ty bảo hiểm)"
     },
     {
-      "title": "凋敝",
-      "reading": "diāo bì",
-      "subtitle": "nghèo nàn",
-      "detail": "nghèo nàn; khốn cùng; khó khăn; tiêu điều (về kinh doanh); rách nát; tả tơi"
-    },
-    {
       "title": "冻柜",
       "reading": "dòng guì",
       "subtitle": "container lạnh (container vận chuyển có hệ thống làm lạnh)",
       "detail": "container lạnh (container vận chuyển có hệ thống làm lạnh)"
-    },
-    {
-      "title": "凡士通",
-      "reading": "Fán shì tōng",
-      "subtitle": "Công ty Lốp và Cao su Firestone",
-      "detail": "Công ty Lốp và Cao su Firestone"
     },
     {
       "title": "出包",
@@ -1874,8 +824,8 @@
     {
       "title": "出场",
       "reading": "chū chǎng",
-      "subtitle": "[HSK6]",
-      "detail": "[HSK6]; (biểu diễn viên) ra sân khấu biểu diễn; (vận động viên) vào sân thi đấu; (nghĩa bóng) xuất hiện trên thị trường (ví dụ: sản phẩm mới); (thí sinh, v.v.) rời khỏi địa điểm"
+      "subtitle": "(biểu diễn viên) ra sân khấu biểu diễn; xuất hiện trên thị trường",
+      "detail": "Hán-Việt: XUẤT TRƯỜNG • Cấp độ: HSK6 • Ví dụ: 这款新产品一出场就受到了市场欢迎。 (Zhè kuǎn xīn chǎnpǐn yì chūchǎng jiù shòudàole shìchǎng huānyíng.) — Mẫu sản phẩm mới này vừa xuất hiện trên thị trường đã được đón nhận."
     },
     {
       "title": "出海",
@@ -1910,8 +860,8 @@
     {
       "title": "出台",
       "reading": "chū tái",
-      "subtitle": "[HSK6]",
-      "detail": "[HSK6]; chính thức ra mắt (chính sách, chương trình,...); xuất hiện trên sân khấu; xuất hiện trước công chúng; (cô gái quán bar) rời đi với khách hàng"
+      "subtitle": "chính thức ra mắt; xuất hiện trước công chúng",
+      "detail": "Hán-Việt: XUẤT ĐÀI • Cấp độ: HSK6 • Ví dụ: 政府出台了多项鼓励进出口贸易的新政策。 (Zhèngfǔ chūtáile duō xiàng gǔlì jìnchūkǒu màoyì de xīn zhèngcè.) — Chính phủ đã ban hành nhiều chính sách mới khuyến khích thương mại xuất nhập khẩu."
     },
     {
       "title": "出货",
@@ -1932,64 +882,10 @@
       "detail": "Hakodate, cảng chính ở phía nam Hokkaidō 北海道 (Běi hǎi dào), Nhật Bản"
     },
     {
-      "title": "分公司",
-      "reading": "fēn gōng sī",
-      "subtitle": "công ty con",
-      "detail": "công ty con; văn phòng chi nhánh"
-    },
-    {
-      "title": "分所",
-      "reading": "fēn suǒ",
-      "subtitle": "chi nhánh (của công ty, v.v.)",
-      "detail": "chi nhánh (của công ty, v.v.)"
-    },
-    {
-      "title": "分支",
-      "reading": "fēn zhī",
-      "subtitle": "chi nhánh (công ty, sông ngòi, v.v.)",
-      "detail": "chi nhánh (công ty, sông ngòi, v.v.); phân nhánh; rẽ nhánh; phân thành; phân chia"
-    },
-    {
       "title": "分期付款",
       "reading": "fēn qī fù kuǎn",
       "subtitle": "trả góp",
       "detail": "trả góp; thanh toán trả góp"
-    },
-    {
-      "title": "分立",
-      "reading": "fēn lì",
-      "subtitle": "thiết lập thành các thực thể riêng biệt",
-      "detail": "thiết lập thành các thực thể riêng biệt; chia (một công ty,...) thành các thực thể độc lập; rời rạc; riêng biệt; phân chia (quyền lực,...)"
-    },
-    {
-      "title": "初创",
-      "reading": "chū chuàng",
-      "subtitle": "khởi nghiệp (công ty, giai đoạn, v.v.)",
-      "detail": "khởi nghiệp (công ty, giai đoạn, v.v.); mới thành lập"
-    },
-    {
-      "title": "初创公司",
-      "reading": "chū chuàng gōng sī",
-      "subtitle": "công ty khởi nghiệp",
-      "detail": "công ty khởi nghiệp"
-    },
-    {
-      "title": "初探",
-      "reading": "chū tàn",
-      "subtitle": "tiến hành thăm dò (một lĩnh vực nghiên cứu, thị trường, v.v.)",
-      "detail": "tiến hành thăm dò (một lĩnh vực nghiên cứu, thị trường, v.v.); nghiên cứu sơ bộ"
-    },
-    {
-      "title": "利基",
-      "reading": "lì jī",
-      "subtitle": "tài sản mang lại lợi thế cạnh tranh",
-      "detail": "tài sản mang lại lợi thế cạnh tranh; một điểm mạnh; thị trường ngách"
-    },
-    {
-      "title": "利市",
-      "reading": "lì shì",
-      "subtitle": "lợi nhuận kinh doanh",
-      "detail": "lợi nhuận kinh doanh; cát tường; may mắn; một khoản tiền nhỏ mừng ngày lễ"
     },
     {
       "title": "利得税",
@@ -1998,22 +894,10 @@
       "detail": "thuế lợi nhuận"
     },
     {
-      "title": "利眠宁",
-      "reading": "lì mián níng",
-      "subtitle": "chlordiazepoxide",
-      "detail": "chlordiazepoxide; (tên thương mại) Librium (từ mượn)"
-    },
-    {
       "title": "到付",
       "reading": "dào fù",
       "subtitle": "thanh toán khi giao hàng (COD)",
       "detail": "thanh toán khi giao hàng (COD)"
-    },
-    {
-      "title": "制服",
-      "reading": "zhì fú",
-      "subtitle": "[HSK6]",
-      "detail": "[HSK6]; chế ngự; kiểm soát; đưa vào tầm kiểm soát; (thời trước) trang phục tùy theo địa vị xã hội; đồng phục (quân đội, đảng phái, trường học v.v.); trang phục công ty"
     },
     {
       "title": "刷单",
@@ -2028,40 +912,10 @@
       "detail": "nhà kinh doanh chứng khoán; môi giới cổ phiếu"
     },
     {
-      "title": "副总裁",
-      "reading": "fù zǒng cái",
-      "subtitle": "phó chủ tịch (một tổ chức)",
-      "detail": "phó chủ tịch (một tổ chức); phó chủ tịch (một công ty); phó thống đốc (ngân hàng)"
-    },
-    {
-      "title": "创牌子",
-      "reading": "chuàng pái zi",
-      "subtitle": "(của công ty) tạo dựng thương hiệu",
-      "detail": "(của công ty) tạo dựng thương hiệu"
-    },
-    {
-      "title": "加多宝",
-      "reading": "Jiā duō bǎo",
-      "subtitle": "JDB (công ty nước giải khát Trung Quốc)",
-      "detail": "JDB (công ty nước giải khát Trung Quốc)"
-    },
-    {
       "title": "加工贸易",
       "reading": "jiā gōng mào yì",
       "subtitle": "thương mại gia công",
       "detail": "thương mại gia công; thương mại liên quan đến lắp ráp"
-    },
-    {
-      "title": "加急",
-      "reading": "jiā jí",
-      "subtitle": "giục làm gấp",
-      "detail": "giục làm gấp; (về giao hàng, v.v.) giao gấp; chuyển phát nhanh; khẩn cấp"
-    },
-    {
-      "title": "加码",
-      "reading": "jiā mǎ",
-      "subtitle": "tăng cường",
-      "detail": "tăng cường; tăng (kỳ vọng, v.v.); tăng (hạn ngạch, vị trí thị trường, v.v.); nâng mức; (tin học) mã hóa"
     },
     {
       "title": "劳动合同",
@@ -2082,22 +936,10 @@
       "detail": "hợp đồng dịch vụ"
     },
     {
-      "title": "劳务市场",
-      "reading": "láo wù shì chǎng",
-      "subtitle": "thị trường lao động",
-      "detail": "thị trường lao động"
-    },
-    {
       "title": "包干制",
       "reading": "bāo gān zhì",
       "subtitle": "một hệ thống thanh toán một phần bằng hiện vật và một phần bằng tiền mặt",
       "detail": "một hệ thống thanh toán một phần bằng hiện vật và một phần bằng tiền mặt"
-    },
-    {
-      "title": "包工",
-      "reading": "bāo gōng",
-      "subtitle": "nhận làm công việc trong thời hạn và theo yêu cầu",
-      "detail": "nhận làm công việc trong thời hạn và theo yêu cầu; ký hợp đồng công việc; nhà thầu"
     },
     {
       "title": "包月",
@@ -2130,58 +972,10 @@
       "detail": "tiền thù lao hợp đồng (đặc biệt là lương diễn viên thời trước)"
     },
     {
-      "title": "包销",
-      "reading": "bāo xiāo",
-      "subtitle": "có quyền bán độc quyền",
-      "detail": "có quyền bán độc quyền; là đại lý độc quyền cho một đơn vị sản xuất hoặc công ty"
-    },
-    {
-      "title": "北汽",
-      "reading": "Běi qì",
-      "subtitle": "Công ty Ô tô Bắc Kinh (BAW)",
-      "detail": "Công ty Ô tô Bắc Kinh (BAW); viết tắt của 北京汽车制造厂有限公司 (Běi jīng Qì chē Zhì zào chǎng Yǒu xiàn Gōng sī)"
-    },
-    {
-      "title": "北海",
-      "reading": "Běi hǎi",
-      "subtitle": "Bắc Hải, công viên ở Bắc Kinh phía tây bắc Tử Cấm Thành",
-      "detail": "Bắc Hải, công viên ở Bắc Kinh phía tây bắc Tử Cấm Thành; Bắc Hải (châu Âu); thành phố cấp địa khu và cảng ở Quảng Tây; Bột Hải; hồ Baikal"
-    },
-    {
       "title": "北海市",
       "reading": "Běi hǎi Shì",
       "subtitle": "thành phố cấp địa khu và cảng Beihai ở Quảng Tây",
       "detail": "thành phố cấp địa khu và cảng Beihai ở Quảng Tây"
-    },
-    {
-      "title": "匹克",
-      "reading": "Pǐ kè",
-      "subtitle": "Công ty TNHH Sản phẩm Thể thao Peak, công ty đồ thể thao Trung Quốc",
-      "detail": "Công ty TNHH Sản phẩm Thể thao Peak, công ty đồ thể thao Trung Quốc"
-    },
-    {
-      "title": "区处",
-      "reading": "qū chù",
-      "subtitle": "(văn học) nơi ở",
-      "detail": "(văn học) nơi ở; cư trú; (Đài Loan) văn phòng khu vực của công ty"
-    },
-    {
-      "title": "区隔",
-      "reading": "qū gé",
-      "subtitle": "đánh dấu",
-      "detail": "đánh dấu; ngăn cách; phân đoạn (ví dụ: thị trường); ngăn; phân khúc"
-    },
-    {
-      "title": "升市",
-      "reading": "shēng shì",
-      "subtitle": "giá tăng",
-      "detail": "giá tăng; thị trường tăng trưởng"
-    },
-    {
-      "title": "协约",
-      "reading": "xié yuē",
-      "subtitle": "hiệp định",
-      "detail": "hiệp định; thỏa thuận; hợp đồng; dàn xếp thông qua đàm phán"
     },
     {
       "title": "南京路",
@@ -2208,52 +1002,10 @@
       "detail": "Quận Nam Cảng của thành phố Đài Bắc 台北市 (Tái běi Shì), Đài Loan"
     },
     {
-      "title": "南涧彝族自治县",
-      "reading": "Nán jiàn Yí zú Zì zhì xiàn",
-      "subtitle": "huyện tự trị dân tộc Di Nam Giản trong châu tự trị Bạch Đại Lý 大理白族自治州 (Dà lǐ Bái zú zì zh",
-      "detail": "huyện tự trị dân tộc Di Nam Giản trong châu tự trị Bạch Đại Lý 大理白族自治州 (Dà lǐ Bái zú zì zhì zhōu), Vân Nam"
-    },
-    {
       "title": "南胶河",
       "reading": "Nán jiāo Hé",
       "subtitle": "Sông Nanjiao (tỉnh Sơn Đông, chảy vào cảng Thanh Đảo)",
       "detail": "Sông Nanjiao (tỉnh Sơn Đông, chảy vào cảng Thanh Đảo)"
-    },
-    {
-      "title": "博世",
-      "reading": "Bó shì",
-      "subtitle": "Bosch (họ)",
-      "detail": "Bosch (họ); Bosch, công ty công nghệ của Đức"
-    },
-    {
-      "title": "博福斯",
-      "reading": "Bó fú sī",
-      "subtitle": "Bofors, công ty vũ khí Thụy Điển liên quan đến vụ tham nhũng lớn trong những năm 1980",
-      "detail": "Bofors, công ty vũ khí Thụy Điển liên quan đến vụ tham nhũng lớn trong những năm 1980"
-    },
-    {
-      "title": "卡位",
-      "reading": "kǎ wèi",
-      "subtitle": "(thể thao) tranh giành vị trí",
-      "detail": "(thể thao) tranh giành vị trí; (bóng rổ) chặn đối phương; (thương mại) tạo dựng vị thế trên thị trường cạnh tranh (cũng đọc là qiǎ wèi); chỗ ngồi dạng buồng (luôn đọc là kǎ wèi trong nghĩa này)"
-    },
-    {
-      "title": "卡夫",
-      "reading": "Kǎ fū",
-      "subtitle": "Kraft, công ty thực phẩm Mỹ",
-      "detail": "Kraft, công ty thực phẩm Mỹ"
-    },
-    {
-      "title": "印刷业",
-      "reading": "yìn shuā yè",
-      "subtitle": "ngành in ấn",
-      "detail": "ngành in ấn; kinh doanh in ấn"
-    },
-    {
-      "title": "印花",
-      "reading": "yìn huā",
-      "subtitle": "tem thuế",
-      "detail": "tem thuế"
     },
     {
       "title": "印花税",
@@ -2268,46 +1020,10 @@
       "detail": "một hình thức thuế vận chuyển ở Trung Quốc được giới thiệu để tài trợ quân đội đàn áp cuộc Nổi dậy Thái Bình"
     },
     {
-      "title": "原地",
-      "reading": "yuán dì",
-      "subtitle": "(ở) nơi ban đầu",
-      "detail": "(ở) nơi ban đầu; nơi hiện tại; nơi xuất xứ; sản phẩm địa phương"
-    },
-    {
-      "title": "原产国",
-      "reading": "yuán chǎn guó",
-      "subtitle": "quốc gia xuất xứ",
-      "detail": "quốc gia xuất xứ"
-    },
-    {
-      "title": "原产地",
-      "reading": "yuán chǎn dì",
-      "subtitle": "nguồn gốc ban đầu",
-      "detail": "nguồn gốc ban đầu; nơi xuất xứ; nơi sản xuất"
-    },
-    {
       "title": "友谊商店",
       "reading": "Yǒu yì Shāng diàn",
       "subtitle": "Cửa hàng Hữu Nghị, cửa hàng quốc doanh của Trung Quốc ban đầu dành cho người nước ngoài, n",
       "detail": "Cửa hàng Hữu Nghị, cửa hàng quốc doanh của Trung Quốc ban đầu dành cho người nước ngoài, nhà ngoại giao, v.v., chuyên bán hàng nhập khẩu phương Tây và thủ công mỹ nghệ chất lượng của Trung Quốc"
-    },
-    {
-      "title": "友邦保险",
-      "reading": "Yǒu bāng Bǎo xiǎn",
-      "subtitle": "Tập đoàn AIA, công ty bảo hiểm",
-      "detail": "Tập đoàn AIA, công ty bảo hiểm"
-    },
-    {
-      "title": "反弹",
-      "reading": "fǎn tán",
-      "subtitle": "nảy",
-      "detail": "nảy; phản ứng trở lại; gây tác dụng ngược; dội lại; phục hồi (thị trường chứng khoán, v.v.); phản ứng ngược; hệ quả tiêu cực"
-    },
-    {
-      "title": "受保人",
-      "reading": "shòu bǎo rén",
-      "subtitle": "người được bảo hiểm",
-      "detail": "người được bảo hiểm; người được một hợp đồng bảo hiểm bao phủ"
     },
     {
       "title": "口岸",
@@ -2320,24 +1036,6 @@
       "reading": "tái shāng",
       "subtitle": "Doanh nhân người Đài Loan",
       "detail": "Doanh nhân người Đài Loan; Công ty Đài Loan"
-    },
-    {
-      "title": "台积电",
-      "reading": "Tái jī diàn",
-      "subtitle": "Công ty Sản xuất Chất bán dẫn Đài Loan (TSMC), thành lập năm 1987 (tên viết tắt)",
-      "detail": "Công ty Sản xuất Chất bán dẫn Đài Loan (TSMC), thành lập năm 1987 (tên viết tắt)"
-    },
-    {
-      "title": "史威士",
-      "reading": "Shǐ wēi shì",
-      "subtitle": "Schweppes (công ty nước giải khát)",
-      "detail": "Schweppes (công ty nước giải khát)"
-    },
-    {
-      "title": "吃大户",
-      "reading": "chī dà hù",
-      "subtitle": "cướp bóc nhà giàu để lấy lương thực (trong thời kỳ nạn đói)",
-      "detail": "cướp bóc nhà giàu để lấy lương thực (trong thời kỳ nạn đói); (người không có thu nhập) dựa vào người khác; đòi \"đóng góp\" hoặc \"cho vay\" từ doanh nghiệp hoặc cá nhân giàu có"
     },
     {
       "title": "合作伙伴",
@@ -2412,12 +1110,6 @@
       "detail": "hiệp hội thương mại"
     },
     {
-      "title": "名帖",
-      "reading": "míng tiě",
-      "subtitle": "danh thiếp",
-      "detail": "danh thiếp; thẻ kinh doanh"
-    },
-    {
       "title": "含税",
       "reading": "hán shuì",
       "subtitle": "đã bao gồm thuế",
@@ -2436,40 +1128,16 @@
       "detail": "đàm phán hòa bình"
     },
     {
-      "title": "和记黄埔",
-      "reading": "Hé jì Huáng pǔ",
-      "subtitle": "Tập đoàn Hutchison Whampoa (công ty đầu tư thành lập năm 1863 tại Hồng Kông, ngừng hoạt độ",
-      "detail": "Tập đoàn Hutchison Whampoa (công ty đầu tư thành lập năm 1863 tại Hồng Kông, ngừng hoạt động năm 2015)"
-    },
-    {
       "title": "和谈",
       "reading": "hé tán",
       "subtitle": "đàm phán hòa bình",
       "detail": "đàm phán hòa bình"
     },
     {
-      "title": "哈利伯顿",
-      "reading": "Hā lì bó dùn",
-      "subtitle": "Halliburton (công ty xây dựng Hoa Kỳ)",
-      "detail": "Halliburton (công ty xây dựng Hoa Kỳ)"
-    },
-    {
       "title": "哥尼斯堡",
       "reading": "Gē ní sī bǎo",
       "subtitle": "Königsberg, thành phố cảng Baltic, thủ đô Đông Phổ (đến Thế chiến II)",
       "detail": "Königsberg, thành phố cảng Baltic, thủ đô Đông Phổ (đến Thế chiến II)"
-    },
-    {
-      "title": "唇齿",
-      "reading": "chún chǐ",
-      "subtitle": "nghĩa đen: môi và răng (thành ngữ)",
-      "detail": "nghĩa đen: môi và răng (thành ngữ); nghĩa bóng: đối tác gần gũi; phụ thuộc lẫn nhau"
-    },
-    {
-      "title": "唐纳·川普",
-      "reading": "Táng nà · Chuān pǔ",
-      "subtitle": "(Đài Loan) Donald Trump (1946-), ông trùm kinh doanh người Mỹ, tổng thống Hoa Kỳ 2017-2021",
-      "detail": "(Đài Loan) Donald Trump (1946-), ông trùm kinh doanh người Mỹ, tổng thống Hoa Kỳ 2017-2021"
     },
     {
       "title": "商人银行",
@@ -2524,6 +1192,1338 @@
       "reading": "shāng xué",
       "subtitle": "nghiên cứu kinh doanh",
       "detail": "nghiên cứu kinh doanh; thương mại như một môn học"
+    },
+    {
+      "title": "以物易物",
+      "reading": "yǐ wù yì wù",
+      "subtitle": "trao đổi hàng hóa; trao đổi",
+      "detail": "Hán-Việt: DĨ VẬT DỊCH VẬT"
+    },
+    {
+      "title": "供应商",
+      "reading": "gōng yìng shāng",
+      "subtitle": "nhà cung cấp",
+      "detail": "Hán-Việt: CUNG ỨNG THƯƠNG • Phồn thể: 供應商"
+    },
+    {
+      "title": "供应者",
+      "reading": "gōng yìng zhě",
+      "subtitle": "nhà cung cấp",
+      "detail": "Hán-Việt: CUNG ỨNG GIẢ • Phồn thể: 供應者"
+    },
+    {
+      "title": "供货",
+      "reading": "gōng huò",
+      "subtitle": "cung cấp hàng hóa",
+      "detail": "Hán-Việt: CUNG HÓA • Phồn thể: 供貨"
+    },
+    {
+      "title": "供货商",
+      "reading": "gōng huò shāng",
+      "subtitle": "nhà cung cấp; người bán",
+      "detail": "Hán-Việt: CUNG HÓA THƯƠNG • Phồn thể: 供貨商"
+    },
+    {
+      "title": "俏货",
+      "reading": "qiào huò",
+      "subtitle": "hàng hóa bán chạy",
+      "detail": "Hán-Việt: TIẾU HÓA • Phồn thể: 俏貨"
+    },
+    {
+      "title": "价值量",
+      "reading": "jià zhí liàng",
+      "subtitle": "đại lượng giá trị; giá trị lao động (trong kinh tế, lao động vốn có trong một hàng hóa)",
+      "detail": "Hán-Việt: GIÁ TRỊ LƯỢNG • Phồn thể: 價值量"
+    },
+    {
+      "title": "冷藏箱",
+      "reading": "lěng cáng xiāng",
+      "subtitle": "thùng lạnh; thùng đá; container lạnh",
+      "detail": "Hán-Việt: LÃNH TÀNG TƯƠNG"
+    },
+    {
+      "title": "出厂",
+      "reading": "chū chǎng",
+      "subtitle": "rời khỏi nhà máy (của hàng hóa hoàn thành)",
+      "detail": "Hán-Việt: XUẤT XƯỞNG • Phồn thể: 出廠"
+    },
+    {
+      "title": "出活",
+      "reading": "chū huó",
+      "subtitle": "hoàn thành công việc đúng hạn; sản xuất hàng hóa",
+      "detail": "Hán-Việt: XUẤT HOẠT"
+    },
+    {
+      "title": "卸货",
+      "reading": "xiè huò",
+      "subtitle": "dỡ hàng; bốc dỡ hàng hóa",
+      "detail": "Hán-Việt: TÁ HÓA • Phồn thể: 卸貨"
+    },
+    {
+      "title": "同款",
+      "reading": "tóng kuǎn",
+      "subtitle": "tương tự (mẫu mã); hàng hóa tương tự như của người nổi tiếng sử dụng, v.v.",
+      "detail": "Hán-Việt: ĐỒNG KHOẢN"
+    },
+    {
+      "title": "周边商品",
+      "reading": "zhōu biān shāng pǐn",
+      "subtitle": "hàng hóa phái sinh",
+      "detail": "Hán-Việt: CHU BIÊN THƯƠNG PHẨM • Phồn thể: 周邊商品"
+    },
+    {
+      "title": "商品",
+      "reading": "shāng pǐn",
+      "subtitle": "hàng hóa; sản phẩm; thương phẩm",
+      "detail": "Hán-Việt: THƯƠNG PHẨM • Cấp độ: HSK5 • Ví dụ: 展销会上的商品林林总总，不下数万种。 (Zhǎn xiāo huì shàng de shāng pǐn lín lín zǒng zǒng, bù xià shù wàn zhǒng.) — sản phẩm bày bán ở hội triển lãm nhiều vô số, không dưới mười ngàn loại."
+    },
+    {
+      "title": "商品价值",
+      "reading": "shāng pǐn jià zhí",
+      "subtitle": "giá trị hàng hóa",
+      "detail": "Hán-Việt: THƯƠNG PHẨM GIÁ TRỊ • Phồn thể: 商品價值"
+    },
+    {
+      "title": "商品粮",
+      "reading": "shāng pǐn liáng",
+      "subtitle": "lương thực hàng hóa (ngũ cốc được sản xuất như hàng hóa thay vì tự cung tự cấp)",
+      "detail": "Hán-Việt: THƯƠNG PHẨM LƯƠNG • Phồn thể: 商品糧"
+    },
+    {
+      "title": "商品经济",
+      "reading": "shāng pǐn jīng jì",
+      "subtitle": "nền kinh tế hàng hóa",
+      "detail": "Hán-Việt: THƯƠNG PHẨM KINH TỂ • Phồn thể: 商品經濟"
+    },
+    {
+      "title": "商展",
+      "reading": "shāng zhǎn",
+      "subtitle": "hội chợ thương mại; triển lãm hàng hóa",
+      "detail": "Hán-Việt: THƯƠNG TRIỂN"
+    },
+    {
+      "title": "商战",
+      "reading": "shāng zhàn",
+      "subtitle": "chiến tranh thương mại",
+      "detail": "Hán-Việt: THƯƠNG CHIẾN • Phồn thể: 商戰"
+    },
+    {
+      "title": "商旅",
+      "reading": "shāng lǚ",
+      "subtitle": "doanh nhân và du khách; thương nhân du hành; (Đài Loan) khách sạn thương mại",
+      "detail": "Hán-Việt: THƯƠNG LỮ"
+    },
+    {
+      "title": "商会",
+      "reading": "shāng huì",
+      "subtitle": "phòng thương mại",
+      "detail": "Hán-Việt: THƯƠNG HỘI • Phồn thể: 商會"
+    },
+    {
+      "title": "商业中心",
+      "reading": "shāng yè zhōng xīn",
+      "subtitle": "trung tâm kinh doanh; trung tâm thương mại",
+      "detail": "Hán-Việt: THƯƠNG NGHIỆP TRUNG TÂM • Phồn thể: 商業中心"
+    },
+    {
+      "title": "商业化",
+      "reading": "shāng yè huà",
+      "subtitle": "thương mại hóa",
+      "detail": "Hán-Việt: THƯƠNG NGHIỆP HÓA • Phồn thể: 商業化"
+    },
+    {
+      "title": "商业区",
+      "reading": "shāng yè qū",
+      "subtitle": "khu thương mại; trung tâm thành phố",
+      "detail": "Hán-Việt: THƯƠNG NGHIỆP KHU • Phồn thể: 商業區"
+    },
+    {
+      "title": "商业机构",
+      "reading": "shāng yè jī gòu",
+      "subtitle": "tổ chức thương mại",
+      "detail": "Hán-Việt: THƯƠNG NGHIỆP CƠ CẤU • Phồn thể: 商業機構"
+    },
+    {
+      "title": "商业版本",
+      "reading": "shāng yè bǎn běn",
+      "subtitle": "phiên bản thương mại (của phần mềm)",
+      "detail": "Hán-Việt: THƯƠNG NGHIỆP BẢN BẢN • Phồn thể: 商業版本"
+    },
+    {
+      "title": "商业发票",
+      "reading": "shāng yè fā piào",
+      "subtitle": "hóa đơn thương mại",
+      "detail": "Hán-Việt: THƯƠNG NGHIỆP PHÁT PHIẾU • Phồn thể: 商業發票"
+    },
+    {
+      "title": "商业行为",
+      "reading": "shāng yè xíng wéi",
+      "subtitle": "hoạt động kinh doanh; hoạt động thương mại",
+      "detail": "Hán-Việt: THƯƠNG NGHIỆP HÀNH VI • Phồn thể: 商業行為"
+    },
+    {
+      "title": "商业银行",
+      "reading": "shāng yè yín háng",
+      "subtitle": "ngân hàng thương mại",
+      "detail": "Hán-Việt: THƯƠNG NGHIỆP NGÂN HÀNG • Phồn thể: 商業銀行"
+    },
+    {
+      "title": "商机",
+      "reading": "shāng jī",
+      "subtitle": "cơ hội kinh doanh; cơ hội thương mại",
+      "detail": "Hán-Việt: THƯƠNG CƠ • Phồn thể: 商機"
+    },
+    {
+      "title": "商检",
+      "reading": "shāng jiǎn",
+      "subtitle": "kiểm tra hàng hóa",
+      "detail": "Hán-Việt: THƯƠNG KIỂM • Phồn thể: 商檢"
+    },
+    {
+      "title": "商港",
+      "reading": "shāng gǎng",
+      "subtitle": "cảng thương mại; hải cảng buôn bán",
+      "detail": "Hán-Việt: THƯƠNG CẢNG"
+    },
+    {
+      "title": "商演",
+      "reading": "shāng yǎn",
+      "subtitle": "biểu diễn thương mại",
+      "detail": "Hán-Việt: THƯƠNG DIỄN"
+    },
+    {
+      "title": "商用",
+      "reading": "shāng yòng",
+      "subtitle": "(định ngữ) thương mại",
+      "detail": "Hán-Việt: THƯƠNG DỤNG"
+    },
+    {
+      "title": "商税",
+      "reading": "shāng shuì",
+      "subtitle": "thuế thương mại",
+      "detail": "Hán-Việt: THƯƠNG THUẾ • Phồn thể: 商稅"
+    },
+    {
+      "title": "商约",
+      "reading": "shāng yuē",
+      "subtitle": "hiệp ước thương mại (viết tắt của 通商条约 (tōng shāng tiáo yuē))",
+      "detail": "Hán-Việt: THƯƠNG ƯỚC • Phồn thể: 商約"
+    },
+    {
+      "title": "商行",
+      "reading": "shāng háng",
+      "subtitle": "công ty thương mại",
+      "detail": "Hán-Việt: THƯƠNG HÀNG"
+    },
+    {
+      "title": "商誉",
+      "reading": "shāng yù",
+      "subtitle": "(thương mại) uy tín; danh tiếng; (kế toán) thiện chí",
+      "detail": "Hán-Việt: THƯƠNG DỰ • Phồn thể: 商譽"
+    },
+    {
+      "title": "商贸",
+      "reading": "shāng mào",
+      "subtitle": "thương mại và mậu dịch",
+      "detail": "Hán-Việt: THƯƠNG MẬU • Phồn thể: 商貿"
+    },
+    {
+      "title": "商路",
+      "reading": "shāng lù",
+      "subtitle": "tuyến đường thương mại",
+      "detail": "Hán-Việt: THƯƠNG LỘ"
+    },
+    {
+      "title": "商办",
+      "reading": "shāng bàn",
+      "subtitle": "thảo luận và thực hiện; tư nhân vận hành; thương mại",
+      "detail": "Hán-Việt: THƯƠNG BIỆN • Phồn thể: 商辦"
+    },
+    {
+      "title": "启运",
+      "reading": "qǐ yùn",
+      "subtitle": "vận chuyển (hàng hóa)",
+      "detail": "Hán-Việt: KHẢI VẬN • Phồn thể: 啟運"
+    },
+    {
+      "title": "单张汇票",
+      "reading": "dān zhāng huì piào",
+      "subtitle": "hối phiếu đơn (thương mại quốc tế)",
+      "detail": "Hán-Việt: ĐƠN TRƯƠNG HỐI PHIẾU • Phồn thể: 單張匯票"
+    },
+    {
+      "title": "单据",
+      "reading": "dān jù",
+      "subtitle": "biên nhận; hóa đơn; ghi chép giao dịch",
+      "detail": "Hán-Việt: ĐƠN CỨ • Phồn thể: 單據"
+    },
+    {
+      "title": "单证",
+      "reading": "dān zhèng",
+      "subtitle": "(thương mại quốc tế) chứng từ (ví dụ: vận đơn)",
+      "detail": "Hán-Việt: ĐƠN CHỨNG • Phồn thể: 單證"
+    },
+    {
+      "title": "回款",
+      "reading": "huí kuǎn",
+      "subtitle": "thanh toán số tiền nợ",
+      "detail": "Hán-Việt: HỒI KHOẢN"
+    },
+    {
+      "title": "囤货",
+      "reading": "tún huò",
+      "subtitle": "tích trữ; dự trữ hàng hóa",
+      "detail": "Hán-Việt: ĐỘN HÓA • Phồn thể: 囤貨"
+    },
+    {
+      "title": "国货",
+      "reading": "guó huò",
+      "subtitle": "hàng hóa sản xuất trong nước",
+      "detail": "Hán-Việt: QUỐC HÓA • Phồn thể: 國貨"
+    },
+    {
+      "title": "国际商会",
+      "reading": "Guó jì Shāng huì",
+      "subtitle": "Phòng Thương mại Quốc tế (ICC)",
+      "detail": "Hán-Việt: QUỐC TẾ THƯƠNG HỘI • Phồn thể: 國際商會"
+    },
+    {
+      "title": "国际贸易",
+      "reading": "guó jì mào yì",
+      "subtitle": "thương mại quốc tế",
+      "detail": "Hán-Việt: QUỐC TẾ MẬU DỊCH • Phồn thể: 國際貿易"
+    },
+    {
+      "title": "地面零点",
+      "reading": "Dì miàn Líng diǎn",
+      "subtitle": "Ground Zero (chỉ địa điểm Trung tâm Thương mại Thế giới bị phá hủy trong vụ tấn công ngày 11-9-2001)",
+      "detail": "Hán-Việt: ĐỊA DIỆN LINH ĐIỂM • Phồn thể: 地面零點"
+    },
+    {
+      "title": "埋单",
+      "reading": "mái dān",
+      "subtitle": "trả hóa đơn (ở nhà hàng, v.v.) (từ mượn tiếng Quảng Đông); (nghĩa bóng) chịu trách nhiệm",
+      "detail": "Hán-Việt: MAI ĐƠN • Phồn thể: 埋單"
+    },
+    {
+      "title": "报盘",
+      "reading": "bào pán",
+      "subtitle": "chào hàng; đưa ra chào hàng (thương mại)",
+      "detail": "Hán-Việt: BÁO BÀN • Phồn thể: 報盤"
+    },
+    {
+      "title": "报税",
+      "reading": "bào shuì",
+      "subtitle": "khai báo thuế thu nhập; khai báo hàng chịu thuế (tại hải quan)",
+      "detail": "Hán-Việt: BÁO THUẾ • Phồn thể: 報稅"
+    },
+    {
+      "title": "报税单",
+      "reading": "bào shuì dān",
+      "subtitle": "khai báo hải quan hoặc với nhân viên thuế",
+      "detail": "Hán-Việt: BÁO THUẾ ĐƠN • Phồn thể: 報稅單"
+    },
+    {
+      "title": "外来货",
+      "reading": "wài lái huò",
+      "subtitle": "sản phẩm nhập khẩu",
+      "detail": "Hán-Việt: NGOẠI LAI HÓA • Phồn thể: 外來貨"
+    },
+    {
+      "title": "外贸",
+      "reading": "wài mào",
+      "subtitle": "thương mại quốc tế",
+      "detail": "Hán-Việt: NGOẠI MẬU • Phồn thể: 外貿"
+    },
+    {
+      "title": "外贸协会",
+      "reading": "Wài mào Xié huì",
+      "subtitle": "Hội đồng Phát triển Thương mại Ngoại thương Đài Loan (TAITRA), viết tắt của 中华民国对外贸易发展协会",
+      "detail": "Hán-Việt: NGOẠI MẬU HIỆP HỘI • Phồn thể: 外貿協會"
+    },
+    {
+      "title": "多哈回合",
+      "reading": "Duō hā Huí hé",
+      "subtitle": "Vòng đàm phán Doha (đàm phán thương mại thế giới bắt đầu tại Doha, Qatar năm 2001)",
+      "detail": "Hán-Việt: ĐA CÁP HỒI HỢP"
+    },
+    {
+      "title": "大港",
+      "reading": "Dà gǎng",
+      "subtitle": "Đại Cảng, khu vực trước đây của Thiên Tân, nay là một phần của khu phó tỉnh Tân khu Tân Hải 滨海新区 (Bīn hǎi xīn qū)",
+      "detail": "Hán-Việt: ĐẠI CẢNG"
+    },
+    {
+      "title": "大港区",
+      "reading": "Dà gǎng qū",
+      "subtitle": "Khu Đại Cảng trước đây của Thiên Tân, nay là một phần của khu phó tỉnh Tân khu Tân Hải 滨海新区 (Bīn hǎi xīn qū)",
+      "detail": "Hán-Việt: ĐẠI CẢNG KHU • Phồn thể: 大港區"
+    },
+    {
+      "title": "大众捷运",
+      "reading": "dà zhòng jié yùn",
+      "subtitle": "hệ thống vận chuyển nhanh đại chúng MRT",
+      "detail": "Hán-Việt: ĐẠI CHÚNG TIỆP VẬN • Phồn thể: 大眾捷運"
+    },
+    {
+      "title": "大路货",
+      "reading": "dà lù huò",
+      "subtitle": "hàng hóa phổ thông",
+      "detail": "Hán-Việt: ĐẠI LỘ HÓA • Phồn thể: 大路貨"
+    },
+    {
+      "title": "大进大出",
+      "reading": "dà jìn dà chū",
+      "subtitle": "xuất nhập khẩu quy mô lớn",
+      "detail": "Hán-Việt: ĐẠI TIẾN ĐẠI XUẤT • Phồn thể: 大進大出"
+    },
+    {
+      "title": "好物",
+      "reading": "hǎo wù",
+      "subtitle": "hàng hóa tốt",
+      "detail": "Hán-Việt: HẢO VẬT"
+    },
+    {
+      "title": "安全港",
+      "reading": "ān quán gǎng",
+      "subtitle": "bến cảng an toàn; nơi ẩn náu an toàn",
+      "detail": "Hán-Việt: AN TOÀN CẢNG"
+    },
+    {
+      "title": "客运",
+      "reading": "kè yùn",
+      "subtitle": "vận chuyển hành khách; xe buýt liên tỉnh (Đài Loan)",
+      "detail": "Hán-Việt: KHÁCH VẬN • Phồn thể: 客運"
+    },
+    {
+      "title": "客运量",
+      "reading": "kè yùn liàng",
+      "subtitle": "lượng vận chuyển hành khách",
+      "detail": "Hán-Việt: KHÁCH VẬN LƯỢNG • Phồn thể: 客運量"
+    },
+    {
+      "title": "封港",
+      "reading": "fēng gǎng",
+      "subtitle": "phong tỏa cảng",
+      "detail": "Hán-Việt: PHONG CẢNG"
+    },
+    {
+      "title": "对外贸易",
+      "reading": "duì wài mào yì",
+      "subtitle": "thương mại nước ngoài",
+      "detail": "Hán-Việt: ĐỐI NGOẠI MẬU DỊCH • Phồn thể: 對外貿易"
+    },
+    {
+      "title": "小港",
+      "reading": "Xiǎo gǎng",
+      "subtitle": "quận Tiểu Cảng của thành phố Cao Hùng 高雄市 (Gāo xióng shì), nam Đài Loan",
+      "detail": "Hán-Việt: TIỂU CẢNG"
+    },
+    {
+      "title": "小港区",
+      "reading": "Xiǎo gǎng qū",
+      "subtitle": "quận Tiểu Cảng của thành phố Cao Hùng 高雄市 (Gāo xióng shì), nam Đài Loan",
+      "detail": "Hán-Việt: TIỂU CẢNG KHU • Phồn thể: 小港區"
+    },
+    {
+      "title": "履约保证金",
+      "reading": "lǚ yuē bǎo zhèng jīn",
+      "subtitle": "bảo chứng thực hiện (thương mại quốc tế)",
+      "detail": "Hán-Việt: LÝ ƯỚC BẢO CHỨNG KIM • Phồn thể: 履約保證金"
+    },
+    {
+      "title": "山海关",
+      "reading": "Shān hǎi guān",
+      "subtitle": "Sơn Hải Quan ở Hà Bắc, điểm tận cùng phía đông của Vạn Lý Trường Thành thời Minh",
+      "detail": "Hán-Việt: SƠN HẢI QUAN • Phồn thể: 山海關"
+    },
+    {
+      "title": "帐单",
+      "reading": "zhàng dān",
+      "subtitle": "hóa đơn; phiếu tính tiền",
+      "detail": "Hán-Việt: TRƯỚNG ĐƠN • Phồn thể: 帳單"
+    },
+    {
+      "title": "年货",
+      "reading": "nián huò",
+      "subtitle": "hàng hóa bán cho Tết Nguyên Đán",
+      "detail": "Hán-Việt: NIÊN HÓA • Phồn thể: 年貨"
+    },
+    {
+      "title": "延期付款",
+      "reading": "yán qī fù kuǎn",
+      "subtitle": "trì hoãn thanh toán; trả góp dài hạn",
+      "detail": "Hán-Việt: DIÊN KỲ PHÓ KHOẢN"
+    },
+    {
+      "title": "张家港",
+      "reading": "Zhāng jiā gǎng",
+      "subtitle": "Trương Gia Cảng, thành phố cấp huyện ở Tô Châu 苏州 (Sū zhōu), Giang Tô",
+      "detail": "Hán-Việt: TRƯƠNG GIA CẢNG • Phồn thể: 張家港"
+    },
+    {
+      "title": "张家港市",
+      "reading": "Zhāng jiā gǎng Shì",
+      "subtitle": "Trương Gia Cảng, thành phố cấp huyện ở Tô Châu 苏州 (Sū zhōu), Giang Tô",
+      "detail": "Hán-Việt: TRƯƠNG GIA CẢNG THỊ • Phồn thể: 張家港市"
+    },
+    {
+      "title": "形式发票",
+      "reading": "xíng shì fā piào",
+      "subtitle": "hóa đơn chiếu lệ",
+      "detail": "Hán-Việt: HÌNH THỨC PHÁT PHIẾU • Phồn thể: 形式發票"
+    },
+    {
+      "title": "应用文",
+      "reading": "yìng yòng wén",
+      "subtitle": "viết ứng dụng; viết cho mục đích thực tiễn (thư tín thương mại, quảng cáo, v.v.)",
+      "detail": "Hán-Việt: ỨNG DỤNG VĂN • Phồn thể: 應用文"
+    },
+    {
+      "title": "批价",
+      "reading": "pī jià",
+      "subtitle": "giá bán buôn; quyết toán thanh toán; trả hoá đơn",
+      "detail": "Hán-Việt: PHÊ GIÁ • Phồn thể: 批價"
+    },
+    {
+      "title": "批发业",
+      "reading": "pī fā yè",
+      "subtitle": "kinh doanh bán buôn; thương mại số lượng lớn",
+      "detail": "Hán-Việt: PHÊ PHÁT NGHIỆP • Phồn thể: 批發業"
+    },
+    {
+      "title": "承运",
+      "reading": "chéng yùn",
+      "subtitle": "cung cấp vận chuyển; nhận Mệnh Trời; thừa nhận sứ mệnh làm hoàng đế",
+      "detail": "Hán-Việt: THỪA VẬN • Phồn thể: 承運"
+    },
+    {
+      "title": "承运人",
+      "reading": "chéng yùn rén",
+      "subtitle": "người vận chuyển (hàng hóa, v.v.)",
+      "detail": "Hán-Việt: THỪA VẬN NHÂN • Phồn thể: 承運人"
+    },
+    {
+      "title": "抹零",
+      "reading": "mǒ líng",
+      "subtitle": "(người bán) làm tròn xuống phần lẻ của hóa đơn",
+      "detail": "Hán-Việt: MẠT LINH"
+    },
+    {
+      "title": "押运",
+      "reading": "yā yùn",
+      "subtitle": "hộ tống (hàng hóa hoặc tiền); vận chuyển có bảo vệ",
+      "detail": "Hán-Việt: ÁP VẬN • Phồn thể: 押運"
+    },
+    {
+      "title": "押运员",
+      "reading": "yā yùn yuán",
+      "subtitle": "nhân viên áp tải (trong luật hàng hải); người chịu trách nhiệm hàng hóa; người hộ tống",
+      "detail": "Hán-Việt: ÁP VẬN VIÊN • Phồn thể: 押運員"
+    },
+    {
+      "title": "捐物",
+      "reading": "juān wù",
+      "subtitle": "quyên góp hàng hóa (cho nỗ lực cứu trợ); đóng góp vật chất",
+      "detail": "Hán-Việt: QUYÊN VẬT"
+    },
+    {
+      "title": "捐税",
+      "reading": "juān shuì",
+      "subtitle": "thuế phí; thuế quan; thuế áp đặt",
+      "detail": "Hán-Việt: QUYÊN THUẾ • Phồn thể: 捐稅"
+    },
+    {
+      "title": "捷运",
+      "reading": "jié yùn",
+      "subtitle": "(Đài Loan) hệ thống vận chuyển nhanh (MRT); tàu điện ngầm",
+      "detail": "Hán-Việt: TIỆP VẬN • Phồn thể: 捷運"
+    },
+    {
+      "title": "提供商",
+      "reading": "tí gōng shāng",
+      "subtitle": "nhà cung cấp (công ty)",
+      "detail": "Hán-Việt: ĐỀ CUNG THƯƠNG"
+    },
+    {
+      "title": "提供者",
+      "reading": "tí gōng zhě",
+      "subtitle": "nhà cung cấp; người cung cấp",
+      "detail": "Hán-Việt: ĐỀ CUNG GIẢ"
+    },
+    {
+      "title": "提示付款",
+      "reading": "tí shì fù kuǎn",
+      "subtitle": "xuất trình (hối phiếu, v.v.) để thanh toán",
+      "detail": "Hán-Việt: ĐỀ THỊ PHÓ KHOẢN"
+    },
+    {
+      "title": "提示承兑",
+      "reading": "tí shì chéng duì",
+      "subtitle": "xuất trình (hối phiếu) để chấp nhận (thương mại)",
+      "detail": "Hán-Việt: ĐỀ THỊ THỪA ĐOÁI • Phồn thể: 提示承兌"
+    },
+    {
+      "title": "换单",
+      "reading": "huàn dān",
+      "subtitle": "hối phiếu (thương mại quốc tế)",
+      "detail": "Hán-Việt: HOÁN ĐƠN • Phồn thể: 換單"
+    },
+    {
+      "title": "搬运",
+      "reading": "bān yùn",
+      "subtitle": "chở; vận chuyển; khuân vác; mang",
+      "detail": "Hán-Việt: BÀN VẬN • Phồn thể: 搬運"
+    },
+    {
+      "title": "收款",
+      "reading": "shōu kuǎn",
+      "subtitle": "nhận thanh toán; thu tiền",
+      "detail": "Hán-Việt: THU KHOẢN"
+    },
+    {
+      "title": "收款台",
+      "reading": "shōu kuǎn tái",
+      "subtitle": "quầy thanh toán; bàn thu ngân",
+      "detail": "Hán-Việt: THU KHOẢN ĐÀI • Phồn thể: 收款臺"
+    },
+    {
+      "title": "收盘价",
+      "reading": "shōu pán jià",
+      "subtitle": "giá đóng cửa (cổ phiếu, hàng hóa, v.v.)",
+      "detail": "Hán-Việt: THU BÀN GIÁ • Phồn thể: 收盤價"
+    },
+    {
+      "title": "放款",
+      "reading": "fàng kuǎn",
+      "subtitle": "cho vay tiền (như một khoản vay thương mại)",
+      "detail": "Hán-Việt: PHÓNG KHOẢN"
+    },
+    {
+      "title": "散装",
+      "reading": "sǎn zhuāng",
+      "subtitle": "hàng hóa rời; hàng bán lẻ; chưa đóng chai (như bia tươi, so với bia chai)",
+      "detail": "Hán-Việt: TẢN TRANG • Phồn thể: 散裝"
+    },
+    {
+      "title": "断供",
+      "reading": "duàn gōng",
+      "subtitle": "ngừng thanh toán khoản thế chấp; ngừng cung cấp thứ gì đó",
+      "detail": "Hán-Việt: ĐOẠN CUNG • Phồn thể: 斷供"
+    },
+    {
+      "title": "旅顺港",
+      "reading": "Lǚ shùn gǎng",
+      "subtitle": "cảng Lüshun, nằm ở mũi bán đảo Liêu Ninh",
+      "detail": "Hán-Việt: LỮ THUẬN CẢNG • Phồn thể: 旅順港"
+    },
+    {
+      "title": "日货",
+      "reading": "Rì huò",
+      "subtitle": "hàng hóa Nhật Bản",
+      "detail": "Hán-Việt: NHẬT HÓA • Phồn thể: 日貨"
+    },
+    {
+      "title": "春运",
+      "reading": "chūn yùn",
+      "subtitle": "vận chuyển hành khách (tăng cường) dịp Tết Nguyên Đán",
+      "detail": "Hán-Việt: XUÂN VẬN • Phồn thể: 春運"
+    },
+    {
+      "title": "月供",
+      "reading": "yuè gōng",
+      "subtitle": "khoản trả góp hàng tháng; khoản thanh toán thế chấp",
+      "detail": "Hán-Việt: NGUYỆT CUNG"
+    },
+    {
+      "title": "服务提供商",
+      "reading": "fú wù tí gōng shāng",
+      "subtitle": "nhà cung cấp dịch vụ (Internet)",
+      "detail": "Hán-Việt: PHỤC VỤ ĐỀ CUNG THƯƠNG • Phồn thể: 服務提供商"
+    },
+    {
+      "title": "服务提供者",
+      "reading": "fú wù tí gōng zhě",
+      "subtitle": "nhà cung cấp dịch vụ",
+      "detail": "Hán-Việt: PHỤC VỤ ĐỀ CUNG GIẢ • Phồn thể: 服務提供者"
+    },
+    {
+      "title": "服贸",
+      "reading": "Fú Mào",
+      "subtitle": "Hiệp định Thương mại Dịch vụ qua Eo biển; viết tắt của 两岸服务贸易协议 (Liǎng àn Fú wù Mào yì Xié yì)",
+      "detail": "Hán-Việt: PHỤC MẬU • Phồn thể: 服貿"
+    },
+    {
+      "title": "期货",
+      "reading": "qī huò",
+      "subtitle": "viết tắt của 期货合约 (qī huò hé yuē), hợp đồng tương lai (tài chính)",
+      "detail": "Hán-Việt: KỲ HÓA • Phồn thể: 期貨"
+    },
+    {
+      "title": "期货合约",
+      "reading": "qī huò hé yuē",
+      "subtitle": "hợp đồng tương lai (tài chính)",
+      "detail": "Hán-Việt: KỲ HÓA HỢP ƯỚC • Phồn thể: 期貨合約"
+    },
+    {
+      "title": "东港",
+      "reading": "Dōng gǎng",
+      "subtitle": "thị trấn Đông Cảng ở huyện Bình Đông 屏东县 (Píng dōng Xiàn), Đài Loan",
+      "detail": "Hán-Việt: ĐÔNG CẢNG • Phồn thể: 東港"
+    },
+    {
+      "title": "东港区",
+      "reading": "Dōng gǎng Qū",
+      "subtitle": "quận Đông Cảng của thành phố Nhật Chiếu 日照市 (Rì zhào shì), Sơn Đông",
+      "detail": "Hán-Việt: ĐÔNG CẢNG KHU • Phồn thể: 東港區"
+    },
+    {
+      "title": "东港市",
+      "reading": "Dōng gǎng Shì",
+      "subtitle": "Đông Cảng, thành phố cấp huyện ở Đan Đông 丹东 (Dān dōng), Liêu Ninh",
+      "detail": "Hán-Việt: ĐÔNG CẢNG THỊ • Phồn thể: 東港市"
+    },
+    {
+      "title": "核出口控制",
+      "reading": "hé chū kǒu kòng zhì",
+      "subtitle": "kiểm soát xuất khẩu hạt nhân",
+      "detail": "Hán-Việt: HẠCH XUẤT KHẨU KHỐNG CHẾ"
+    },
+    {
+      "title": "栈单",
+      "reading": "zhàn dān",
+      "subtitle": "biên lai hàng hóa; bản kê hạ cánh; biên lai kho hoặc lưu trữ",
+      "detail": "Hán-Việt: SẠN ĐƠN • Phồn thể: 棧單"
+    },
+    {
+      "title": "款到发货",
+      "reading": "kuǎn dào fā huò",
+      "subtitle": "gửi hàng sau khi nhận thanh toán",
+      "detail": "Hán-Việt: KHOẢN ĐÁO PHÁT HÓA • Phồn thể: 款到發貨"
+    },
+    {
+      "title": "母港",
+      "reading": "mǔ gǎng",
+      "subtitle": "cảng nhà (của một con tàu hoặc hạm đội)",
+      "detail": "Hán-Việt: MẪU CẢNG"
+    },
+    {
+      "title": "河港",
+      "reading": "hé gǎng",
+      "subtitle": "cảng sông",
+      "detail": "Hán-Việt: HÀ CẢNG"
+    },
+    {
+      "title": "泉港",
+      "reading": "Quán gǎng",
+      "subtitle": "Toàn Cảng, một quận của thành phố Tuyền Châu 泉州市 (Quan2zhou1 Shì), Phúc Kiến",
+      "detail": "Hán-Việt: TOÀN CẢNG"
+    },
+    {
+      "title": "泉港区",
+      "reading": "Quán gǎng Qū",
+      "subtitle": "Toàn Cảng, một quận của thành phố Tuyền Châu 泉州市 (Quan2zhou1 Shì), Phúc Kiến",
+      "detail": "Hán-Việt: TUYỀN CẢNG KHU • Phồn thể: 泉港區"
+    },
+    {
+      "title": "泡货",
+      "reading": "pāo huò",
+      "subtitle": "hàng hóa nhẹ nhưng cồng kềnh",
+      "detail": "Hán-Việt: PHAO HÓA • Phồn thể: 泡貨"
+    },
+    {
+      "title": "洋山深水港",
+      "reading": "Yáng shān Shēn shuǐ gǎng",
+      "subtitle": "Cảng nước sâu Dương Sơn (gần Thượng Hải)",
+      "detail": "Hán-Việt: DƯƠNG SƠN THÂM THỦY CẢNG"
+    },
+    {
+      "title": "洋货",
+      "reading": "yáng huò",
+      "subtitle": "hàng hóa phương Tây; hàng nhập khẩu (thời trước)",
+      "detail": "Hán-Việt: DƯƠNG HÓA • Phồn thể: 洋貨"
+    },
+    {
+      "title": "活期存款",
+      "reading": "huó qī cún kuǎn",
+      "subtitle": "tiền gửi thanh toán",
+      "detail": "Hán-Việt: HOẠT KỲ TỒN KHOẢN"
+    },
+    {
+      "title": "流转",
+      "reading": "liú zhuǎn",
+      "subtitle": "di chuyển; đi lang thang hoặc phiêu bạt; lưu thông (hàng hóa hoặc vốn)",
+      "detail": "Hán-Việt: LƯU CHUYỂN • Phồn thể: 流轉"
+    },
+    {
+      "title": "海港",
+      "reading": "hǎi gǎng",
+      "subtitle": "cảng biển; hải cảng",
+      "detail": "Hán-Việt: HẢI CẢNG"
+    },
+    {
+      "title": "海港区",
+      "reading": "Hǎi gǎng Qū",
+      "subtitle": "quận cảng; quận Haigang của thành phố Tần Hoàng Đảo 秦皇岛市 (Qín huáng dǎo shì), Hà Bắc",
+      "detail": "Hán-Việt: HẢI CẢNG KHU • Phồn thể: 海港區"
+    },
+    {
+      "title": "海运",
+      "reading": "hǎi yùn",
+      "subtitle": "vận chuyển bằng đường biển",
+      "detail": "Hán-Việt: HẢI VẬN • Phồn thể: 海運"
+    },
+    {
+      "title": "海运费",
+      "reading": "hǎi yùn fèi",
+      "subtitle": "cước phí vận chuyển; chi phí vận tải biển",
+      "detail": "Hán-Việt: HẢI VẬN PHÍ • Phồn thể: 海運費"
+    },
+    {
+      "title": "海关总署",
+      "reading": "hǎi guān zǒng shǔ",
+      "subtitle": "Tổng cục Hải quan (GAC)",
+      "detail": "Hán-Việt: HẢI QUAN TỔNG THỰ • Phồn thể: 海關總署"
+    },
+    {
+      "title": "海关部门",
+      "reading": "hǎi guān bù mén",
+      "subtitle": "bộ phận hải quan",
+      "detail": "Hán-Việt: HẢI QUAN BỘ MÔN • Phồn thể: 海關部門"
+    },
+    {
+      "title": "港务局",
+      "reading": "gǎng wù jú",
+      "subtitle": "cơ quan quản lý cảng",
+      "detail": "Hán-Việt: CẢNG VỤ CỤC • Phồn thể: 港務局"
+    },
+    {
+      "title": "港口区",
+      "reading": "Gǎng kǒu Qū",
+      "subtitle": "quận Cảng Khẩu của thành phố Phòng Thành Cảng 防城港市 (Fáng chéng gǎng shì), Quảng Tây",
+      "detail": "Hán-Việt: CẢNG KHẨU KHU • Phồn thể: 港口區"
+    },
+    {
+      "title": "港口城市",
+      "reading": "gǎng kǒu chéng shì",
+      "subtitle": "thành phố cảng",
+      "detail": "Hán-Việt: CẢNG KHẨU THÀNH THỊ"
+    },
+    {
+      "title": "港埠",
+      "reading": "gǎng bù",
+      "subtitle": "cảng; bến cảng; ga hàng hải",
+      "detail": "Hán-Việt: CẢNG PHỤ"
+    },
+    {
+      "title": "渔港",
+      "reading": "yú gǎng",
+      "subtitle": "cảng đánh bắt cá",
+      "detail": "Hán-Việt: NGƯ CẢNG • Phồn thể: 漁港"
+    },
+    {
+      "title": "漕运",
+      "reading": "cáo yùn",
+      "subtitle": "(cổ) vận chuyển bằng đường thủy; chở lương thực nộp thuế",
+      "detail": "Hán-Việt: TÀO VẬN • Phồn thể: 漕運"
+    },
+    {
+      "title": "无形贸易",
+      "reading": "wú xíng mào yì",
+      "subtitle": "thương mại vô hình",
+      "detail": "Hán-Việt: VÔ HÌNH MẬU DỊCH • Phồn thể: 無形貿易"
+    },
+    {
+      "title": "无形输出",
+      "reading": "wú xíng shū chū",
+      "subtitle": "xuất khẩu vô hình",
+      "detail": "Hán-Việt: VÔ HÌNH THÂU XUẤT • Phồn thể: 無形輸出"
+    },
+    {
+      "title": "无船承运人",
+      "reading": "wú chuán chéng yùn rén",
+      "subtitle": "người vận chuyển không sở hữu tàu (NVOCC) (vận tải)",
+      "detail": "Hán-Việt: VÔ THUYỀN THỪA VẬN NHÂN • Phồn thể: 無船承運人"
+    },
+    {
+      "title": "热门货",
+      "reading": "rè mén huò",
+      "subtitle": "hàng hóa có nhu cầu lớn",
+      "detail": "Hán-Việt: NHIỆT MÔN HÓA • Phồn thể: 熱門貨"
+    },
+    {
+      "title": "物事",
+      "reading": "wù shì",
+      "subtitle": "công việc; vấn đề; sự việc; kinh doanh; hàng hóa; vật liệu; đồ đạc; thứ",
+      "detail": "Hán-Việt: VẬT SỰ"
+    },
+    {
+      "title": "物价",
+      "reading": "wù jià",
+      "subtitle": "giá cả (hàng hóa)",
+      "detail": "Hán-Việt: VẬT GIÁ • Cấp độ: HSK5 • Ví dụ: 调整物价是关乎人民生活的一件大事。 (Tiáo zhěng wù jià shì guān hū rén mín shēng huó de yī jiàn dà shì.) — điều chỉnh vật giá là việc quan trọng có liên quan đến cuộc sống của người dân."
+    },
+    {
+      "title": "物品",
+      "reading": "wù pǐn",
+      "subtitle": "hàng hóa; hàng",
+      "detail": "Hán-Việt: VẬT PHẨM • Cấp độ: HSK6 • Ví dụ: 调度大厅内严禁带入手机或其它娱乐物品。 (Diào dù dà tīng nèi yán jìn dài rù shǒu jī huò qí tā yú lè wù pǐn.) — Cấm mang điện thoại và các thiết bị giải trí vào trong sảnh điều độ."
+    },
+    {
+      "title": "物流",
+      "reading": "wù liú",
+      "subtitle": "phân phối (kinh doanh); logistics",
+      "detail": "Hán-Việt: VẬT LƯU"
+    },
+    {
+      "title": "物资",
+      "reading": "wù zī",
+      "subtitle": "hàng hóa; nguồn cung",
+      "detail": "Hán-Việt: VẬT TƯ • Cấp độ: HSK6 • Ví dụ: u.n。想把人和物资运送到这个地区。 (U. n. xiǎng bǎ rén hé wù zī yùn sòng dào zhè ge dì qū.) — Liên Hiệp Quốc muốn nhanh chóng đưa người và hàng hoá tới vùng bị nạn."
+    },
+    {
+      "title": "珍珠港",
+      "reading": "Zhēn zhū Gǎng",
+      "subtitle": "Trân Châu Cảng (Hawaii)",
+      "detail": "Hán-Việt: TRÂN CHÂU CẢNG"
+    },
+    {
+      "title": "现货",
+      "reading": "xiàn huò",
+      "subtitle": "hàng hóa hoặc sản phẩm có sẵn ngay sau khi bán; hàng có sẵn; mặt hàng có sẵn; hàng thực tế (đầu tư); hàng hóa thực tế",
+      "detail": "Hán-Việt: HIỆN HÓA • Phồn thể: 現貨"
+    },
+    {
+      "title": "理赔",
+      "reading": "lǐ péi",
+      "subtitle": "giải quyết bồi thường; giải quyết khiếu nại; thanh toán bồi thường",
+      "detail": "Hán-Việt: LÝ BỒI • Phồn thể: 理賠"
+    },
+    {
+      "title": "瓜达尔港",
+      "reading": "Guā dá ěr Gǎng",
+      "subtitle": "Cảng Gwadar trên biển Ả Rập ở tỉnh Baluchistan, Pakistan",
+      "detail": "Hán-Việt: QUA ĐẠT NHĨ CẢNG • Phồn thể: 瓜達爾港"
+    },
+    {
+      "title": "产地证",
+      "reading": "chǎn dì zhèng",
+      "subtitle": "giấy chứng nhận xuất xứ (CO hoặc CoO) (thương mại)",
+      "detail": "Hán-Việt: SẢN ĐỊA CHỨNG • Phồn thể: 產地證"
+    },
+    {
+      "title": "用品",
+      "reading": "yòng pǐn",
+      "subtitle": "đồ dùng; sản phẩm; hàng hóa",
+      "detail": "Hán-Việt: DỤNG PHẨM • Cấp độ: HSK6 • Ví dụ: 御寒用品电话铃声截断了他的话。暑天。 (Yù hán yòng pǐn diàn huà líng shēng jié duàn le tā de huà. shǔ tiān.) — vật dụng chống rét chuông điện thoại đã cắt đứt lời nói chuyện của anh ấy. trời nóng."
+    },
+    {
+      "title": "发运",
+      "reading": "fā yùn",
+      "subtitle": "(hàng hóa) gửi đi; lô hàng; vận chuyển",
+      "detail": "Hán-Việt: PHÁT VẬN • Phồn thể: 發運"
+    },
+    {
+      "title": "百货",
+      "reading": "bǎi huò",
+      "subtitle": "hàng hóa tổng hợp",
+      "detail": "Hán-Việt: BÁCH HÓA • Cấp độ: HSK4 • Ví dụ: 林老板用甩卖小百货的方法来兜揽顾客。 (Lín lǎo bǎn yòng shuǎi mài xiǎo bǎi huò de fāng fǎ lái dōu lǎn gù kè.) — ông Lâm bán giảm giá đồ dùng hàng ngày để câu khách."
+    },
+    {
+      "title": "盘货",
+      "reading": "pán huò",
+      "subtitle": "kiểm kê hàng hóa; lập bảng kiểm kê",
+      "detail": "Hán-Việt: BÀN HÓA • Phồn thể: 盤貨"
+    },
+    {
+      "title": "禁运",
+      "reading": "jìn yùn",
+      "subtitle": "cấm vận; cấm xuất khẩu (ví dụ: vũ khí)",
+      "detail": "Hán-Việt: CẤM VẬN • Phồn thể: 禁運"
+    },
+    {
+      "title": "税官",
+      "reading": "shuì guān",
+      "subtitle": "nhân viên thuế; nhân viên hải quan",
+      "detail": "Hán-Việt: THUẾ QUAN • Phồn thể: 稅官"
+    },
+    {
+      "title": "税关",
+      "reading": "shuì guān",
+      "subtitle": "hải quan (thời cổ đại)",
+      "detail": "Hán-Việt: THUẾ QUAN • Phồn thể: 稅關"
+    },
+    {
+      "title": "空运",
+      "reading": "kōng yùn",
+      "subtitle": "vận chuyển hàng không",
+      "detail": "Hán-Việt: KHÔNG VẬN • Phồn thể: 空運"
+    },
+    {
+      "title": "空运费",
+      "reading": "kōng yùn fèi",
+      "subtitle": "cước phí hàng không (chi phí vận chuyển hàng không)",
+      "detail": "Hán-Việt: KHÔNG VẬN PHÍ • Phồn thể: 空運費"
+    },
+    {
+      "title": "统一发票",
+      "reading": "tǒng yī fā piào",
+      "subtitle": "hóa đơn thống nhất, một loại hóa đơn do chính phủ Đài Loan phát hành được tiêu chuẩn hóa để ghi chép giao dịch tài chính",
+      "detail": "Hán-Việt: THỐNG NHẤT PHÁT PHIẾU • Phồn thể: 統一發票"
+    },
+    {
+      "title": "统货",
+      "reading": "tǒng huò",
+      "subtitle": "hàng hóa thống nhất; hàng hóa trong nền kinh tế kế hoạch không phân loại chất lượng và định giá đồng nhất",
+      "detail": "Hán-Việt: THỐNG HÓA • Phồn thể: 統貨"
+    },
+    {
+      "title": "经济作物",
+      "reading": "jīng jì zuò wù",
+      "subtitle": "cây trồng thương mại (kinh tế)",
+      "detail": "Hán-Việt: KINH TỂ TÁC VẬT • Phồn thể: 經濟作物"
+    },
+    {
+      "title": "经贸",
+      "reading": "jīng mào",
+      "subtitle": "kinh tế và thương mại",
+      "detail": "Hán-Việt: KINH MẬU • Phồn thể: 經貿"
+    },
+    {
+      "title": "维多利亚港",
+      "reading": "Wéi duō lì yà Gǎng",
+      "subtitle": "Cảng Victoria, Hồng Kông",
+      "detail": "Hán-Việt: DUY ĐA LỢI Á CẢNG • Phồn thể: 維多利亞港"
+    },
+    {
+      "title": "维港",
+      "reading": "Wéi Gǎng",
+      "subtitle": "Cảng Victoria, Hồng Kông; viết tắt của 维多利亚港 (Wéi duō lì yà Gǎng)",
+      "detail": "Hán-Việt: DUY CẢNG • Phồn thể: 維港"
+    },
+    {
+      "title": "缓期付款",
+      "reading": "huǎn qī fù kuǎn",
+      "subtitle": "trì hoãn thanh toán",
+      "detail": "Hán-Việt: HOÃN KỲ PHÓ KHOẢN • Phồn thể: 緩期付款"
+    },
+    {
+      "title": "总运单",
+      "reading": "zǒng yùn dān",
+      "subtitle": "vận đơn chủ (MAWB) (vận chuyển)",
+      "detail": "Hán-Việt: TỔNG VẬN ĐƠN • Phồn thể: 總運單"
+    },
+    {
+      "title": "考克斯报告",
+      "reading": "Kǎo kè sī Bào gào",
+      "subtitle": "Báo cáo Cox; Báo cáo của Ủy ban Lựa chọn về An ninh Quốc gia và Mối quan ngại Quân sự-Thương mại với Trung Quốc của Mỹ (",
+      "detail": "Hán-Việt: KHẢO KHẮC TƯ BÁO CÁO • Phồn thể: 考克斯報告"
+    },
+    {
+      "title": "耐用品",
+      "reading": "nài yòng pǐn",
+      "subtitle": "hàng hóa bền",
+      "detail": "Hán-Việt: NẠI DỤNG PHẨM"
+    },
+    {
+      "title": "联运",
+      "reading": "lián yùn",
+      "subtitle": "vận chuyển thông suốt; giao thông thông suốt do các doanh nghiệp khác nhau tổ chức chung",
+      "detail": "Hán-Việt: LIÊN VẬN • Phồn thể: 聯運"
+    },
+    {
+      "title": "自由港",
+      "reading": "zì yóu gǎng",
+      "subtitle": "cảng tự do",
+      "detail": "Hán-Việt: TỰ DO CẢNG"
+    },
+    {
+      "title": "自由贸易",
+      "reading": "zì yóu mào yì",
+      "subtitle": "thương mại tự do",
+      "detail": "Hán-Việt: TỰ DO MẬU DỊCH • Phồn thể: 自由貿易"
+    },
+    {
+      "title": "自由贸易区",
+      "reading": "zì yóu mào yì qū",
+      "subtitle": "khu thương mại tự do; vùng thương mại tự do",
+      "detail": "Hán-Việt: TỰ DO MẬU DỊCH KHU • Phồn thể: 自由貿易區"
+    },
+    {
+      "title": "旧货",
+      "reading": "jiù huò",
+      "subtitle": "hàng hóa cũ; đồ đã qua sử dụng để bán",
+      "detail": "Hán-Việt: CỰU HÓA • Phồn thể: 舊貨"
+    },
+    {
+      "title": "旧货市场",
+      "reading": "jiù huò shì chǎng",
+      "subtitle": "bán hàng hóa cũ; chợ đồ cũ",
+      "detail": "Hán-Việt: CỰU HÓA THỊ TRƯỜNG • Phồn thể: 舊貨市場"
+    },
+    {
+      "title": "航运",
+      "reading": "háng yùn",
+      "subtitle": "vận tải hàng hải; vận chuyển",
+      "detail": "Hán-Việt: HÀNG VẬN • Phồn thể: 航運"
+    },
+    {
+      "title": "船埠",
+      "reading": "chuán bù",
+      "subtitle": "bến tàu; bến cảng",
+      "detail": "Hán-Việt: THUYỀN PHỤ"
+    },
+    {
+      "title": "船方",
+      "reading": "chuán fāng",
+      "subtitle": "tàu (thương mại)",
+      "detail": "Hán-Việt: THUYỀN PHƯƠNG"
+    },
+    {
+      "title": "船籍港",
+      "reading": "chuán jí gǎng",
+      "subtitle": "cảng đăng ký tàu",
+      "detail": "Hán-Việt: THUYỀN TỊCH CẢNG"
+    },
+    {
+      "title": "船舷",
+      "reading": "chuán xián",
+      "subtitle": "hai bên mạn thuyền; (nghĩa bóng) ranh giới giữa chi phí trên tàu và phí vận chuyển trên bờ",
+      "detail": "Hán-Việt: THUYỀN HUYỀN"
+    },
+    {
+      "title": "船货",
+      "reading": "chuán huò",
+      "subtitle": "hàng hóa trên tàu",
+      "detail": "Hán-Việt: THUYỀN HÓA • Phồn thể: 船貨"
+    },
+    {
+      "title": "良港",
+      "reading": "liáng gǎng",
+      "subtitle": "cảng tốt",
+      "detail": "Hán-Việt: LƯƠNG CẢNG"
+    },
+    {
+      "title": "芭乐票",
+      "reading": "bā lè piào",
+      "subtitle": "tiền giả; hóa đơn khống; xem cũng 芭乐 (bā lè)",
+      "detail": "Hán-Việt: BA LẠC PHIẾU • Phồn thể: 芭樂票"
+    },
+    {
+      "title": "莫尔兹比港",
+      "reading": "Mò ěr zī bǐ gǎng",
+      "subtitle": "Cảng Moresby, thủ đô của Papua New Guinea",
+      "detail": "Hán-Việt: MẠC NHĨ TƯ BỈ CẢNG • Phồn thể: 莫爾茲比港"
+    },
+    {
+      "title": "华商报",
+      "reading": "Huá Shāng Bào",
+      "subtitle": "Tin Thương mại Trung Quốc (báo)",
+      "detail": "Hán-Việt: HOA THƯƠNG BÁO • Phồn thể: 華商報"
+    },
+    {
+      "title": "华商晨报",
+      "reading": "Huá shāng Chén bào",
+      "subtitle": "Tin Sáng Thương mại Trung Quốc (bản sáng của Tin Thương mại Trung Quốc 华商报)",
+      "detail": "Hán-Việt: HOA THƯƠNG THẦN BÁO • Phồn thể: 華商晨報"
+    },
+    {
+      "title": "装卸工",
+      "reading": "zhuāng xiè gōng",
+      "subtitle": "công nhân bốc xếp; công nhân bến cảng",
+      "detail": "Hán-Việt: TRANG TÁ CÔNG • Phồn thể: 裝卸工"
+    },
+    {
+      "title": "装运",
+      "reading": "zhuāng yùn",
+      "subtitle": "vận chuyển; lô hàng",
+      "detail": "Hán-Việt: TRANG VẬN • Phồn thể: 裝運"
+    },
+    {
+      "title": "见票即付",
+      "reading": "jiàn piào jí fù",
+      "subtitle": "thanh toán ngay khi thấy phiếu; thanh toán cho người cầm phiếu",
+      "detail": "Hán-Việt: KIẾN PHIẾU TỨC PHÓ • Phồn thể: 見票即付"
+    },
+    {
+      "title": "订立",
+      "reading": "dìng lì",
+      "subtitle": "ký kết (hiệp ước, hợp đồng, thỏa thuận, v.v.); thiết lập (quy tắc, v.v.)",
+      "detail": "Hán-Việt: ĐÍNH LẬP • Phồn thể: 訂立"
+    },
+    {
+      "title": "订金",
+      "reading": "dìng jīn",
+      "subtitle": "khoản thanh toán ban đầu; tiền cọc; tiền đặt cọc",
+      "detail": "Hán-Việt: ĐÍNH KIM • Phồn thể: 訂金"
+    },
+    {
+      "title": "请款",
+      "reading": "qǐng kuǎn",
+      "subtitle": "yêu cầu thanh toán (hoặc hoàn trả); lập hóa đơn",
+      "detail": "Hán-Việt: THỈNH KHOẢN • Phồn thể: 請款"
+    },
+    {
+      "title": "财贸",
+      "reading": "cái mào",
+      "subtitle": "tài chính và thương mại",
+      "detail": "Hán-Việt: TÀI MẬU • Phồn thể: 財貿"
+    },
+    {
+      "title": "货值",
+      "reading": "huò zhí",
+      "subtitle": "giá trị hàng hóa",
+      "detail": "Hán-Việt: HÓA TRỊ • Phồn thể: 貨值"
+    },
+    {
+      "title": "货到付款",
+      "reading": "huò dào fù kuǎn",
+      "subtitle": "thanh toán khi nhận hàng (COD)",
+      "detail": "Hán-Việt: HÓA ĐÁO PHÓ KHOẢN • Phồn thể: 貨到付款"
+    },
+    {
+      "title": "货品",
+      "reading": "huò pǐn",
+      "subtitle": "hàng hóa",
+      "detail": "Hán-Việt: HÓA PHẨM • Phồn thể: 貨品"
+    },
+    {
+      "title": "中盘商",
+      "reading": "zhōng pán shāng",
+      "subtitle": "nhà phân phối; bán sỉ; trung gian",
+      "detail": "Hán-Việt: TRUNG BÀN THƯƠNG • Phồn thể: 中盤商"
+    },
+    {
+      "title": "交通管理局",
+      "reading": "jiāo tōng guǎn lǐ jú",
+      "subtitle": "sở giao thông vận tải",
+      "detail": "Hán-Việt: GIAO THÔNG QUẢN LÝ CỤC"
+    },
+    {
+      "title": "交通运输部",
+      "reading": "Jiāo tōng Yùn shū bù",
+      "subtitle": "Bộ Giao thông Vận tải Trung Quốc (MOT)",
+      "detail": "Hán-Việt: GIAO THÔNG VẬN THÂU BỘ • Phồn thể: 交通運輸部"
+    },
+    {
+      "title": "出清",
+      "reading": "chū qīng",
+      "subtitle": "dọn sạch các mặt hàng tồn đọng; (bán lẻ) tổ chức bán xả hàng tồn kho",
+      "detail": "Hán-Việt: XUẤT THANH"
+    },
+    {
+      "title": "到岸价",
+      "reading": "dào àn jià",
+      "subtitle": "giá thành, bảo hiểm và cước phí (CIF) (vận tải)",
+      "detail": "Hán-Việt: ĐÁO NGẠN GIÁ • Phồn thể: 到岸價"
+    },
+    {
+      "title": "商洽",
+      "reading": "shāng qià",
+      "subtitle": "thương lượng; đàm phán; thảo luận",
+      "detail": "Hán-Việt: THƯƠNG HIỆP"
+    },
+    {
+      "title": "商调",
+      "reading": "shāng diào",
+      "subtitle": "đàm phán điều chuyển nhân sự",
+      "detail": "Hán-Việt: THƯƠNG ĐIỆU • Phồn thể: 商調"
+    },
+    {
+      "title": "商谈",
+      "reading": "shāng tán",
+      "subtitle": "hội đàm; thảo luận; tiến hành đàm phán",
+      "detail": "Hán-Việt: THƯƠNG ĐÀM • Phồn thể: 商談"
+    },
+    {
+      "title": "商议",
+      "reading": "shāng yì",
+      "subtitle": "đàm phán; thảo luận; đề xuất",
+      "detail": "Hán-Việt: THƯƠNG NGHỊ • Phồn thể: 商議"
+    },
+    {
+      "title": "国际货运代理",
+      "reading": "guó jì huò yùn dài lǐ",
+      "subtitle": "đại lý vận tải quốc tế",
+      "detail": "Hán-Việt: QUỐC TẾ HÓA VẬN ĐẠI LÝ • Phồn thể: 國際貨運代理"
+    },
+    {
+      "title": "报价",
+      "reading": "bào jià",
+      "subtitle": "báo giá; giá được báo; bảng báo giá",
+      "detail": "Hán-Việt: BÁO GIÁ • Phồn thể: 報價"
+    },
+    {
+      "title": "婚前财产公证",
+      "reading": "hūn qián cái chǎn gōng zhèng",
+      "subtitle": "thỏa thuận tiền hôn nhân; hợp đồng hồi môn",
+      "detail": "Hán-Việt: HÔN TIỀN TÀI SẢN CÔNG CHỨNG • Phồn thể: 婚前財產公證"
+    },
+    {
+      "title": "媒合",
+      "reading": "méi hé",
+      "subtitle": "kết nối (nhà tuyển dụng và người tìm việc, nam và nữ tìm kiếm đối tác, người mù và chó dẫn đường, v.v.)",
+      "detail": "Hán-Việt: MÔI HỢP"
+    },
+    {
+      "title": "密商",
+      "reading": "mì shāng",
+      "subtitle": "đàm phán bí mật; thảo luận bảo mật",
+      "detail": "Hán-Việt: MẬT THƯƠNG"
+    },
+    {
+      "title": "建议售价",
+      "reading": "jiàn yì shòu jià",
+      "subtitle": "giá bán lẻ đề nghị (RRP)",
+      "detail": "Hán-Việt: KIẾN NGHỊ THỤ GIÁ • Phồn thể: 建議售價"
+    },
+    {
+      "title": "凭证",
+      "reading": "píng zhèng",
+      "subtitle": "bằng chứng; chứng chỉ; biên lai; chứng từ",
+      "detail": "Hán-Việt: BẰNG CHỨNG • Phồn thể: 憑證"
+    },
+    {
+      "title": "批发",
+      "reading": "pī fā",
+      "subtitle": "bán buôn; buôn bán số lượng lớn; phân phối",
+      "detail": "Hán-Việt: PHÊ PHÁT • Cấp độ: HSK6 • Ví dụ: 他们缺乏保留；你发现自己在三个月后重新解释概念，批发。 (Tā men quē fá bǎo liú; nǐ fā xiàn zì jǐ zài sān gè yuè hòu chóng xīn jiě shì gài niàn, pī fā.) — Họ thiếu đi sự khả năng ghi nhớ, bạn nhận ra rằng sẽ phải giải thích lại toàn bộ các định nghĩa sau 3 tháng nữa."
+    },
+    {
+      "title": "批发价",
+      "reading": "pī fā jià",
+      "subtitle": "giá bán buôn",
+      "detail": "Hán-Việt: PHÊ PHÁT GIÁ • Phồn thể: 批發價"
+    },
+    {
+      "title": "批发商",
+      "reading": "pī fā shāng",
+      "subtitle": "doanh nghiệp bán buôn; nhà phân phối",
+      "detail": "Hán-Việt: PHÊ PHÁT THƯƠNG • Phồn thể: 批發商"
+    },
+    {
+      "title": "抵用金",
+      "reading": "dǐ yòng jīn",
+      "subtitle": "tín dụng cửa hàng (số tiền được chi tại một nhà bán lẻ cụ thể)",
+      "detail": "Hán-Việt: ĐỂ DỤNG KIM"
+    },
+    {
+      "title": "接单",
+      "reading": "jiē dān",
+      "subtitle": "nhận đơn hàng; (đối với tài xế taxi) nhận cuốc; (đối với người giao hàng) nhận đơn giao",
+      "detail": "Hán-Việt: TIẾP ĐƠN • Phồn thể: 接單"
+    },
+    {
+      "title": "提货单",
+      "reading": "tí huò dān",
+      "subtitle": "vận đơn",
+      "detail": "Hán-Việt: ĐỀ HÓA ĐƠN • Phồn thể: 提貨單"
+    },
+    {
+      "title": "朝鲜核谈",
+      "reading": "Cháo xiǎn hé tán",
+      "subtitle": "đàm phán về chương trình hạt nhân của Triều Tiên",
+      "detail": "Hán-Việt: TRIỀU TIÊN HẠCH ĐÀM • Phồn thể: 朝鮮核談"
     }
   ]
 }

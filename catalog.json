@@ -5,7 +5,7 @@
     "title": "Tiếng Trung Thương mại & Xuất nhập khẩu",
     "subtitle": "Hợp đồng, báo giá, hải quan, thanh toán L/C, vận chuyển container & đàm phán",
     "itemCount": 420,
-    "sizeLabel": "~118 KB",
+    "sizeLabel": "~99 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_business_trade.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -15,7 +15,7 @@
     "title": "Tiếng Trung Công xưởng, Nhà máy & Kỹ thuật",
     "subtitle": "Dây chuyền sản xuất, QC/QA, 5S, cơ khí, điện tử, xây dựng & an toàn lao động",
     "itemCount": 420,
-    "sizeLabel": "~187 KB",
+    "sizeLabel": "~99 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_factory.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -25,7 +25,7 @@
     "title": "Tiếng Trung IT, Lập trình, Máy tính & AI",
     "subtitle": "Phần mềm, lập trình, cơ sở dữ liệu, mạng, bảo mật, Cloud & trí tuệ nhân tạo",
     "itemCount": 420,
-    "sizeLabel": "~128 KB",
+    "sizeLabel": "~96 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_it_tech.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -35,7 +35,7 @@
     "title": "Tiếng Trung Nhà hàng – Khách sạn – Ẩm thực",
     "subtitle": "Lễ tân, đặt phòng, gọi món, đặc sản Trung Hoa, pha chế & phục vụ khách hàng",
     "itemCount": 420,
-    "sizeLabel": "~186 KB",
+    "sizeLabel": "~93 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_hospitality.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -45,7 +45,7 @@
     "title": "Tiếng Trung TMĐT, Bán hàng & Marketing",
     "subtitle": "Nhập hàng Taobao/1688, livestream, quảng cáo, thương hiệu & chăm sóc khách hàng",
     "itemCount": 420,
-    "sizeLabel": "~118 KB",
+    "sizeLabel": "~100 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_ecommerce.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -55,7 +55,7 @@
     "title": "Tiếng Trung Y tế, Bệnh viện & Sức khỏe",
     "subtitle": "Khám chữa bệnh, triệu chứng, khoa phòng, thuốc men & chăm sóc sức khỏe",
     "itemCount": 420,
-    "sizeLabel": "~189 KB",
+    "sizeLabel": "~95 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_medical.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -65,7 +65,7 @@
     "title": "Tiếng Trung Tài chính, Ngân hàng & Kế toán",
     "subtitle": "Ngân hàng, chứng khoán, đầu tư, báo cáo tài chính, kiểm toán & thuế vụ",
     "itemCount": 420,
-    "sizeLabel": "~113 KB",
+    "sizeLabel": "~97 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_finance_accounting.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -75,7 +75,7 @@
     "title": "Tiếng Trung Pháp luật, Hợp đồng & Hành chính",
     "subtitle": "Luật pháp, tòa án, tranh chấp, sở hữu trí tuệ, hồ sơ & thủ tục hành chính",
     "itemCount": 420,
-    "sizeLabel": "~126 KB",
+    "sizeLabel": "~102 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_law_admin.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -85,7 +85,7 @@
     "title": "Tiếng Trung Du lịch, Hàng không & Giao thông",
     "subtitle": "Sân bay, đặt vé, tàu cao tốc, hỏi đường, khách sạn & thủ tục xuất nhập cảnh",
     "itemCount": 420,
-    "sizeLabel": "~135 KB",
+    "sizeLabel": "~104 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_travel_transport.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -125,7 +125,7 @@
     "title": "Tiếng Trung Giáo dục, Trường học & Du học",
     "subtitle": "Đại học, học bổng, ký túc xá, môn học, thi cử, nghiên cứu & đời sống du học sinh",
     "itemCount": 420,
-    "sizeLabel": "~123 KB",
+    "sizeLabel": "~108 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_education_study.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -135,7 +135,7 @@
     "title": "Tiếng Trung Thời trang, Mỹ phẩm & Làm đẹp",
     "subtitle": "Quần áo, phụ kiện, chăm sóc da, trang điểm, salon tóc & xu hướng thời trang",
     "itemCount": 420,
-    "sizeLabel": "~152 KB",
+    "sizeLabel": "~89 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_beauty_fashion.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -145,7 +145,7 @@
     "title": "Tiếng Trung Bất động sản, Kiến trúc & Nội thất",
     "subtitle": "Mua bán nhà đất, thuê căn hộ, bản vẽ kiến trúc, trang trí nội thất & vật liệu xây dựng",
     "itemCount": 420,
-    "sizeLabel": "~105 KB",
+    "sizeLabel": "~97 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_real_estate_design.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -155,7 +155,7 @@
     "title": "Tiếng Trung Thể thao, Giải trí & Mạng xã hội",
     "subtitle": "Bóng đá, gym, âm nhạc, phim ảnh, trò chơi điện tử, idol & ngôn ngữ mạng Trung Quốc",
     "itemCount": 420,
-    "sizeLabel": "~128 KB",
+    "sizeLabel": "~104 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_sports_entertainment.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -165,7 +165,7 @@
     "title": "Tiếng Trung Nông nghiệp, Thực phẩm & Môi trường",
     "subtitle": "Trồng trọt, chăn nuôi, nông sản, chế biến thực phẩm, sinh thái & bảo vệ môi trường",
     "itemCount": 420,
-    "sizeLabel": "~108 KB",
+    "sizeLabel": "~93 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_agriculture_food.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   },
@@ -175,7 +175,7 @@
     "title": "Tiếng Trung Nhân sự, Văn phòng & Quản trị",
     "subtitle": "Tuyển dụng, phỏng vấn, lương thưởng, họp hành, email công sở & quản lý dự án",
     "itemCount": 420,
-    "sizeLabel": "~145 KB",
+    "sizeLabel": "~104 KB",
     "url": "https://tudien-viettrung-data.pages.dev/pack_hr_office.json",
     "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)"
   }

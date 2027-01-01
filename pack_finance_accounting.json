@@ -6,36 +6,6 @@
   "source": "Tổng hợp & biên soạn cho Từ Điển Ngữ Pháp Việt Trung (CVDICT CC BY-SA 4.0 / CC-CEDICT)",
   "items": [
     {
-      "title": "上市",
-      "reading": "shàng shì",
-      "subtitle": "ra mắt thị trường (sản phẩm mới); niêm yết (công ty trên thị trường chứng khoán)",
-      "detail": "Hán-Việt: THƯỢNG THỊ • Cấp độ: HSK6 • Ví dụ: 你们中的许多人对下一代平板电脑上市感到兴奋。 (Nǐ men zhōng de xǔ duō rén duì xià yí dài píng bǎn diàn nǎo shàng shì gǎn dào xīng fèn.) — Và nhiều người đang rất háo hức đón chờ máy tính bảng thế hệ tiếp theo được tung ra thị trường."
-    },
-    {
-      "title": "事务",
-      "reading": "shì wù",
-      "subtitle": "(chính trị, kinh tế, v.v.) công việc; công tác; giao dịch (trong cơ sở dữ liệu máy tính)",
-      "detail": "Hán-Việt: SỰ VỤ • Cấp độ: HSK6 • Ví dụ: 加强在地区多边安全事务中的沟通与协调。 (Jiā qiáng zài dì qū duō biān ān quán shì wù zhōng de gōu tōng yǔ xié tiáo.) — Tăng cường trao đổi và điều phối trong các vấn đề an ninh đa phương khu vực."
-    },
-    {
-      "title": "交易",
-      "reading": "jiāo yì",
-      "subtitle": "giao dịch; buôn bán; thực hiện giao dịch; giao dịch; thỏa thuận",
-      "detail": "Hán-Việt: GIAO DỊCH • Cấp độ: HSK6 • Ví dụ: 在他20岁的时候，他是个期权交易商。 (Zài tā 20 suì de shí hòu, tā shì gè qī quán jiāo yì shāng.) — Tới 20 tuổi ông ấy đã là một nhà môi giới chứng khoán."
-    },
-    {
-      "title": "付出",
-      "reading": "fù chū",
-      "subtitle": "trả; bỏ ra; đầu tư (năng lượng hoặc thời gian)",
-      "detail": "Hán-Việt: PHÓ XUẤT • Cấp độ: HSK4 • Ví dụ: 收益的含义是:你必须付出正确的代价。 (Shōu yì de hán yì shì: nǐ bì xū fù chū zhèng què de dài jià.) — Ý nghĩa của biển này là: các bạn phải nhường đường."
-    },
-    {
-      "title": "代价",
-      "reading": "dài jià",
-      "subtitle": "giá; xem xét (trong giao dịch cổ phiếu)",
-      "detail": "Hán-Việt: ĐẠI GIÁ • Cấp độ: HSK6 • Ví dụ: 收益的含义是:你必须付出正确的代价。 (Shōu yì de hán yì shì: nǐ bì xū fù chū zhèng què de dài jià.) — Ý nghĩa của biển này là: các bạn phải nhường đường."
-    },
-    {
       "title": "保险",
       "reading": "bǎo xiǎn",
       "subtitle": "bảo hiểm; an toàn; bảo đảm",
@@ -54,48 +24,6 @@
       "detail": "Hán-Việt: TÍN DỤNG TẠP • Cấp độ: HSK4 • Ví dụ: 信用卡、水电煤气、电话费，都是在她名下。 (Xìn yòng kǎ, shuǐ diàn méi qì, diàn huà fèi, dōu shì zài tā míng xià.) — Thẻ tín dụng, chi tiêu, hóa đơn điện thoại đều đứng tên cô ta."
     },
     {
-      "title": "债",
-      "reading": "zhài",
-      "subtitle": "nợ",
-      "detail": "Hán-Việt: TRÁI • Cấp độ: HSK6 • Ví dụ: 人民币贬值将增加偿还这些债务的负担。 (Rén mín bì biǎn zhí jiāng zēng jiā cháng huán zhè xiē zhài wù de fù dān.) — Đồng tệ yếu đi sẽ tăng gánh nặng trả các khoản nợ này."
-    },
-    {
-      "title": "储蓄",
-      "reading": "chǔ xù",
-      "subtitle": "tiết kiệm tiền (trong ngân hàng); tiền tiết kiệm",
-      "detail": "Hán-Việt: TRỮ SÚC • Cấp độ: HSK6 • Ví dụ: 我们的客户可以享受巨大的co2储蓄。 (Wǒ men de kè hù kě yǐ xiǎng shòu jù dà de co2 chǔ xù.) — Người sử dụng có thể tham gia vào việc tiết kiệm một lượng lớn CO2."
-    },
-    {
-      "title": "元",
-      "reading": "yuán",
-      "subtitle": "đơn vị tiền tệ (đặc biệt là nhân dân tệ Trung Quốc); (hình vị liên kết) đầu tiên; nguyên thủy; sơ cấp…",
-      "detail": "Hán-Việt: NGUYÊN • Cấp độ: HSK2 • Ví dụ: 这只是生命中的一个神经元的一种反射。 (Zhè zhǐ shì shēng mìng zhòng de yí gè shén jīng yuán de yī zhǒng fǎn shè.) — Thay vào đó là một phản xạ cho cuộc sống với một tế bào thần kinh đó"
-    },
-    {
-      "title": "先",
-      "reading": "xiān",
-      "subtitle": "trước; đầu tiên; sớm hơn; lúc đầu; vốn dĩ; tạm thời; hiện tại",
-      "detail": "Hán-Việt: TIÊN • Cấp độ: HSK3 • Ví dụ: 我们先把公民放在第一位，而不是文员。 (Wǒ men xiān bǎ gōng mín fàng zài dì yī wèi, ér bú shì wén yuán.) — Chúng tôi đặt người dân lên hàng đầu, và không phải là nhân viên."
-    },
-    {
-      "title": "内在",
-      "reading": "nèi zài",
-      "subtitle": "bên trong; nội tại; vốn có",
-      "detail": "Hán-Việt: NỘI TẠI • Cấp độ: HSK6 • Ví dụ: 全民族大团结力量将形成国家内在力量。 (Quán mín zú dà tuán jié lì liàng jiāng xíng chéng guó jiā nèi zài lì liàng.) — Sức mạnh khối đại đoàn kết toàn dân tộc sẽ làm nên nội lực quốc gia."
-    },
-    {
-      "title": "冻结",
-      "reading": "dòng jié",
-      "subtitle": "đóng băng (nước, v.v.); (nghĩa bóng) đóng băng (tài sản, giá cả, v.v.)",
-      "detail": "Hán-Việt: ĐỐNG KẾT • Cấp độ: HSK6 • Ví dụ: 人们冻结和逃避，因为我们正在使用恐惧。 (Rén men dòng jié hé táo bì, yīn wèi wǒ men zhèng zài shǐ yòng kǒng jù.) — Mọi người đang thấy sợ và sắp bỏ chạy bởi vì chúng ta đang dùng sự sợ hãi."
-    },
-    {
-      "title": "出入",
-      "reading": "chū rù",
-      "subtitle": "đi ra và đi vào; lối vào và lối ra; chi tiêu và thu nhập",
-      "detail": "Hán-Việt: XUẤT NHẬP • Cấp độ: HSK6 • Ví dụ: 他是凭着一张伪造的出入证堂而皇之进来的。 (Tā shì píng zhe yī zhāng wěi zào de chū rù zhèng táng ér huáng zhī jìn lái de.) — anh ấy đưa ra thẻ ra vào nguỵ tạo công khai đi vào."
-    },
-    {
       "title": "利息",
       "reading": "lì xī",
       "subtitle": "lãi (trên khoản vay)",
@@ -108,76 +36,16 @@
       "detail": "Hán-Việt: LỢI SUẤT • Cấp độ: HSK6 • Ví dụ: 信用增长呈良好太势；利率、汇率稳定。 (Xìn yòng zēng zhǎng chéng liáng hǎo tài shì; lì lǜ, huì lǜ wěn dìng.) — Tăng trưởng tín dụng đạt khá; mặt bằng lãi suất, tỷ giá ổn định."
     },
     {
-      "title": "到期",
-      "reading": "dào qī",
-      "subtitle": "đến hạn (khoản vay, v.v.); hết hạn (thị thực, v.v.); đáo hạn (trái phiếu đầu tư, v.v.)",
-      "detail": "Hán-Việt: ĐÁO KỲ • Cấp độ: HSK6 • Ví dụ: 我的租金星期三才到期。痛苦万状。 (Wǒ de zū jīn xīng qī sān cái dào qī. tòng kǔ wàn zhuàng.) — Đến thứ tư mới tới hạn tôi trả tiền thuê nhà. vô cùng đau khổ."
-    },
-    {
-      "title": "制裁",
-      "reading": "zhì cái",
-      "subtitle": "trừng phạt; sự trừng phạt; biện pháp trừng phạt (bao gồm kinh tế)",
-      "detail": "Hán-Việt: CHẾ TÀI • Cấp độ: HSK6 • Ví dụ: 华盛顿也正考虑对俄采取新的制裁措施。 (Huá shèng dùn yě zhèng kǎo lǜ duì é cǎi qǔ xīn de zhì cái cuò shī.) — Washington cũng đang cân nhắc áp đặt các biện pháp trừng phạt mới đối với Nga."
-    },
-    {
       "title": "汇率",
       "reading": "huì lǜ",
       "subtitle": "tỷ giá hối đoái",
       "detail": "Hán-Việt: HỐI SUẤT • Cấp độ: HSK5 • Ví dụ: 信用增长呈良好太势；利率、汇率稳定。 (Xìn yòng zēng zhǎng chéng liáng hǎo tài shì; lì lǜ, huì lǜ wěn dìng.) — Tăng trưởng tín dụng đạt khá; mặt bằng lãi suất, tỷ giá ổn định."
     },
     {
-      "title": "原来",
-      "reading": "yuán lái",
-      "subtitle": "gốc; trước đây; vốn dĩ; lúc đầu; thì ra, hóa ra",
-      "detail": "Hán-Việt: NGUYÊN LAI • Cấp độ: HSK4 • Ví dụ: 我以为有多大呢，原来只有这么一点儿。 (Wǒ yǐ wéi yǒu duō dà ne, yuán lái zhǐ yǒu zhè me yì diǎn ér.) — tôi cứ tưởng có rất nhiều, thì ra chỉ có một ít như vậy."
-    },
-    {
       "title": "取款",
       "reading": "qǔ kuǎn",
       "subtitle": "rút tiền từ ngân hàng",
       "detail": "Hán-Việt: THỦ KHOẢN • Cấp độ: HSK6 • Ví dụ: 请把您的名字和账号填在这张取款单上。 (Qǐng bǎ nín de míng zì hé zhàng hào tián zài zhè zhāng qǔ kuǎn dān shàng.) — Ông vui lòng ghi tên và số tài khoản vào phiếu rút tiền này."
-    },
-    {
-      "title": "合算",
-      "reading": "hé suàn",
-      "subtitle": "đáng giá; là một giao dịch tốt; là một món hời",
-      "detail": "Hán-Việt: HỢP TOÁN • Cấp độ: HSK6 • Ví dụ: 适于种花生的地用来种棉花，当然不合算。 (Shì yú zhòng huā shēng de dì yòng lái zhǒng mián huā, dāng rán bù hé suàn.) — đất trồng đậu phộng đem đi trồng bông vải, đýőng nhiên không có hiệu quả rồi."
-    },
-    {
-      "title": "周转",
-      "reading": "zhōu zhuǎn",
-      "subtitle": "quay vòng; luân chuyển (tiền mặt, cổ phiếu, v.v.); doanh thu",
-      "detail": "Hán-Việt: CHU CHUYỂN • Cấp độ: HSK6"
-    },
-    {
-      "title": "品质",
-      "reading": "pǐn zhì",
-      "subtitle": "tính cách; chất lượng vốn có (của một người); chất lượng (của sản phẩm hoặc dịch vụ, hoặc như trong \"chất lượn…",
-      "detail": "Hán-Việt: PHẨM CHẤT • Cấp độ: HSK6 • Ví dụ: 但是,国内企业则难以满足产品质量标准。 (Dàn shì, guó nèi qǐ yè zé nán yǐ mǎn zú chǎn pǐn zhì liàng biāo zhǔn.) — Tuy nhiên, các doanh nghiệp nội địa lại rất khó đáp ứng được các tiêu chuẩn, quy chuẩn chất lượng sản phẩm."
-    },
-    {
-      "title": "固有",
-      "reading": "gù yǒu",
-      "subtitle": "vốn có; sẵn có, cố hữu; bản địa",
-      "detail": "Hán-Việt: CỐ HỮU • Cấp độ: HSK6 • Ví dụ: 快来看这种体制下固有的暴政！ (Kuài lái kàn zhè zhǒng tǐ zhì xià gù yǒu de bào zhèng!) — - Hãy nhìn bản chất bạo lực cố hữu của chế độ!"
-    },
-    {
-      "title": "基金",
-      "reading": "jī jīn",
-      "subtitle": "quỹ",
-      "detail": "Hán-Việt: CƠ KIM • Cấp độ: HSK6 • Ví dụ: 希望基金继续发挥首都畜牧界靠山的作用。 (Xī wàng jī jīn jì xù fā huī shǒu dū xù mù jiè kào shān de zuò yòng.) — Với những thành tích đáng khích lệ trên, hi vọng Quỹ Khuyến nông Hà Nội sẽ tiếp tục là người bạn đồng hành đáng tin cậy của người chăn nuôi Thủ đô trên những chặng đường phát triển sắp tới."
-    },
-    {
-      "title": "增值",
-      "reading": "zēng zhí",
-      "subtitle": "tăng giá trị (về tài chính); tăng lên về giá trị; giá trị gia tăng (kế toán)",
-      "detail": "Hán-Việt: TĂNG TRỊ • Cấp độ: HSK6 • Ví dụ: 增值税(以企业的增值额为征税依据的税种)。 (Zēng zhí shuì( yǐ qǐ yè de zēng zhí é wèi zhēng shuì yī jù de shuì zhǒng).) — thuế giá trị gia tăng; thuế trị giá gia tăng (một loại thuế căn cứ vào ngạch tăng giá trị tài sản của xí nghiệp để tính)."
-    },
-    {
-      "title": "外向",
-      "reading": "wài xiàng",
-      "subtitle": "hướng ngoại (tính cách); (kinh tế, v.v.) định hướng xuất khẩu",
-      "detail": "Hán-Việt: NGOẠI HƯỚNG • Cấp độ: HSK6 • Ví dụ: 这么外向的人，也许你的行李箱也装满了书。 (Zhè me wài xiàng de rén, yě xǔ nǐ de xíng lǐ xiāng yě zhuāng mǎn le shū.) — Những người hướng ngoại, có lẽ hành lý của bạn cũng đầy sách."
     },
     {
       "title": "外资",
@@ -192,76 +60,16 @@
       "detail": "Hán-Việt: TỒN KHOẢN • Cấp độ: HSK5 • Ví dụ: 我的手机没存款了，在这没有人卖电话卡。 (Wǒ de shǒu jī méi cún kuǎn le, zài zhè méi yǒu rén mài diàn huà kǎ.) — Điện thoại của anh hết tiền rồi, ở đây không có ai bán thẻ cả."
     },
     {
-      "title": "年度",
-      "reading": "nián dù",
-      "subtitle": "năm (ví dụ: năm học, năm tài chính); hằng năm",
-      "detail": "Hán-Việt: NIÊN ĐỘ • Cấp độ: HSK6 • Ví dụ: 两国制定了高层领导人年度互访机制。 (Liǎng guó zhì dìng le gāo céng lǐng dǎo rén nián dù hù fǎng jī zhì.) — Việt Nam-Liên bang Nga đã thiết lập cơ chế tiếp xúc cấp cao thường niên."
-    },
-    {
-      "title": "往来",
-      "reading": "wǎng lái",
-      "subtitle": "giao dịch; liên hệ; đi đi lại lại",
-      "detail": "Hán-Việt: VÃNG LAI • Cấp độ: HSK6 • Ví dụ: 往来这篇评论说得头头是道，真够意思。 (Wǎng lái zhè piān píng lùn shuō dé tóu tóu shì dào, zhēn gòu yì si.) — đi lại; đi lại bài bình luận này mạch lạc rõ ràng, rất hay."
-    },
-    {
-      "title": "复苏",
-      "reading": "fù sū",
-      "subtitle": "phục hồi (sức khỏe, kinh tế); hồi sức; phục sinh",
-      "detail": "Hán-Việt: PHỤC TÔ • Cấp độ: HSK6 • Ví dụ: 该国经济强劲复苏，今年有望增长3%。 (Gāi guó jīng jì qiáng jìng fù sū, jīn nián yǒu wàng zēng zhǎng 3%.) — Kinh tế Mỹ phục hồi tương đối mạnh mẽ, đạt mức tăng trưởng GDP 3% trong năm 2017."
-    },
-    {
-      "title": "心血",
-      "reading": "xīn xuè",
-      "subtitle": "tâm huyết; sự đầu tư (cho một dự án); sự chăm sóc tỉ mỉ",
-      "detail": "Hán-Việt: TÂM HUYẾT • Cấp độ: HSK6 • Ví dụ: 她把心血全部灌注在孩子的身上。 (Tā bǎ xīn xuè quán bù guàn zhù zài hái zi de shēn shàng.) — toàn bộ tâm huyết của cô ấy đều dồn vào con cái."
-    },
-    {
       "title": "成本",
       "reading": "chéng běn",
       "subtitle": "chi phí (sản xuất, chế tạo, v.v.)",
       "detail": "Hán-Việt: THÀNH BẢN • Cấp độ: HSK6 • Ví dụ: 该技术正在进一步发展-成本必须降低。 (Gāi jì shù zhèng zài jìn yí bù fā zhǎn- chéng běn bì xū jiàng dī.) — Công nghệ này sẽ được phát triển hơn nữa -- và giá thành phải giảm xuống."
     },
     {
-      "title": "房价",
-      "reading": "fáng jià",
-      "subtitle": "giá nhà; chi phí nhà ở",
-      "detail": "Hán-Việt: PHÒNG GIÁ • Cấp độ: HSK6 • Ví dụ: 现在房价一天比一天高，早买早好啊。 (Xiàn zài fáng jià yī tiān bǐ yī tiān gāo, zǎo mǎi zǎo hǎo a.) — Bây giờ giá nhà ngày càng cao, mua càng sớm càng tốt mà."
-    },
-    {
       "title": "投资",
       "reading": "tóu zī",
       "subtitle": "đầu tư",
       "detail": "Hán-Việt: ĐẦU TƯ • Cấp độ: HSK5 • Ví dụ: 其中，７０％的投资来自越南中央财政。 (Qí zhōng,７０％ de tóu zī lái zì yuè nán zhōng yāng cái zhèng.) — Trong đó, 70% vốn đầu tư từ nguồn ngân sách Trung ương."
-    },
-    {
-      "title": "拾",
-      "reading": "shí",
-      "subtitle": "nhặt lên; sắp xếp hoặc chỉnh lý; mười (chữ số chống gian lận của ngân hàng)",
-      "detail": "Hán-Việt: THẬP • Cấp độ: HSK6 • Ví dụ: 他将绘制出一个机器人拾取对象的区域。 (Tā jiāng huì zhì chū yí gè jī qì rén shí qǔ duì xiàng de qū yù.) — Anh ấy sẽ vạch ra phần diện tích nơi con robot nên chọn đồ vật để nâng lên."
-    },
-    {
-      "title": "支出",
-      "reading": "zhī chū",
-      "subtitle": "chi tiêu; chi trả; chi phí; khoản chi",
-      "detail": "Hán-Việt: CHI XUẤT • Cấp độ: HSK6 • Ví dụ: 严密管理预算支出，彻底节省、防止浪费。 (Yán mì guǎn lǐ yù suàn zhī chū, chè dǐ jié shěng, fáng zhǐ làng fèi.) — Quản lý chi ngân sách chặt chẽ, triệt để tiết kiệm, chống lãng phí."
-    },
-    {
-      "title": "支票",
-      "reading": "zhī piào",
-      "subtitle": "séc (ngân hàng); séc",
-      "detail": "Hán-Việt: CHI PHIẾU • Cấp độ: HSK5 • Ví dụ: 你想他们会这样把支票簿给我们并附带午餐吗？ (Nǐ xiǎng tā men huì zhè yàng bǎ zhī piào bù gěi wǒ men bìng fù dài wǔ cān ma?) — Và ông nghĩ rằng họ sẽ chỉ mở sổ chi phiếu mà bao ăn trưa cho toàn thể chúng ta sao?"
-    },
-    {
-      "title": "收入",
-      "reading": "shōu rù",
-      "subtitle": "thu vào; thu nhập; doanh thu",
-      "detail": "Hán-Việt: THU NHẬP • Cấp độ: HSK4 • Ví dụ: 其他养殖户每年也有一至二亿盾的收入。 (Qí tā yǎng zhí hù měi nián yě yǒu yī zhì èr yì dùn de shōu rù.) — Các hộ chăn nuôi khác cũng có thu nhập vào khoảng 100 - 200 triệu đồng mỗi năm"
-    },
-    {
-      "title": "收益",
-      "reading": "shōu yì",
-      "subtitle": "thu nhập; lợi nhuận",
-      "detail": "Hán-Việt: THU ÍCH • Cấp độ: HSK6 • Ví dụ: 如果应用科学技术，收益会大得多。 (Rú guǒ yìng yòng kē xué jì shù, shōu yì huì dà dé duō.) — Nếu được đầu tư công nghệ đúng hướng, nghề chăn nuôi chắc chắn sẽ mang lại hiệu quả kinh tế cao hơn rất nhiều"
     },
     {
       "title": "会计",
@@ -294,82 +102,16 @@
       "detail": "Hán-Việt: BẢN TIỀN • Cấp độ: HSK6 • Ví dụ: 这回好了，那笔钱连本钱都别想要回来了。 (Zhè huí hǎo le, nà bǐ qián lián běn qián dōu bié xiǎng yào huí lái le.) — Lần này tốt rồi, món tiền đó ngay cả vốn cũng đừng mong lấy về."
     },
     {
-      "title": "欠",
-      "reading": "qiàn",
-      "subtitle": "nợ; thiếu; (văn học) bị thiếu",
-      "detail": "Hán-Việt: KHIẾM • Cấp độ: HSK5 • Ví dụ: 由于经费欠缺，刚开始的实验又夭折了。 (Yóu yú jīng fèi qiàn quē, gāng kāi shǐ de shí yàn yòu yāo zhé le.) — do thiếu kinh phí, thí nghiệm vừa mới bắt đầu đã thất bại nửa chừng."
-    },
-    {
-      "title": "泡沫",
-      "reading": "pào mò",
-      "subtitle": "bọt; bọt (xà phòng); bong bóng (kinh tế)",
-      "detail": "Hán-Việt: PHAO MẠT • Cấp độ: HSK6 • Ví dụ: 在这种情况下，你和APOS看到了氧气泡沫。 (Zài zhè zhǒng qíng kuàng xià, nǐ hé APOS kàn dào le yǎng qì pào mò.) — Trong trường hợp này, bạn có thể thấy những bọt khí oxy nổi lên."
-    },
-    {
       "title": "炒股",
       "reading": "chǎo gǔ",
       "subtitle": "(thông tục) đầu cơ cổ phiếu",
       "detail": "Hán-Việt: SAO CỔ • Cấp độ: HSK6 • Ví dụ: 我还是去问老李吧，他可是个炒股高手。 (Wǒ hái shì qù wèn lǎo lǐ ba, tā kě shì gè chǎo gǔ gāo shǒu.) — Mình đi hỏi lão Lý vậy, ổng là tay cao thủ đầu cơ cổ phiếu."
     },
     {
-      "title": "无偿",
-      "reading": "wú cháng",
-      "subtitle": "miễn phí; không tính tiền; không tốn chi phí",
-      "detail": "Hán-Việt: VÔ THƯỜNG • Cấp độ: HSK6 • Ví dụ: 免费风险评估、免费政策培训、无偿贷款担保以及部分税费减免。 (Miǎn fèi fēng xiǎn píng gū, miǎn fèi zhèng cè péi xùn, wú cháng dài kuǎn dān bǎo yǐ jí bù fèn shuì fèi jiǎn miǎn.) — Miễn đánh giá rủi ro, miễn phí chính sách đào tạo, đảm bảo khoản vay không hoàn lại và giảm một phần thuế."
-    },
-    {
-      "title": "物业",
-      "reading": "wù yè",
-      "subtitle": "tài sản; bất động sản; viết tắt của 物业管理 (wù yè guǎn lǐ), quản lý bất động sản",
-      "detail": "Hán-Việt: VẬT NGHIỆP • Cấp độ: HSK5 • Ví dụ: 还有，你出门总是忘带家里的钥匙，我交了一把钥匙在物业，下次再忘了就去那里取。 (Hái yǒu, nǐ chū mén zǒng shì wàng dài jiā lǐ de yào shi, wǒ jiāo le yī bǎ yào shi zài wù yè, xià cì zài wàng le jiù qù nà lǐ qǔ.) — Còn nữa, anh ra khỏi nhà thường quên mang chìa khóa, em đã đưa chìa khóa cho ban quản lý tài sản, lần sau có quên thì đến đó mà lấy."
-    },
-    {
       "title": "理财",
       "reading": "lǐ cái",
       "subtitle": "quản lý tài sản; quản lý tài chính; quản lý tiền bạc",
       "detail": "Hán-Việt: LÝ TÀI • Cấp độ: HSK6 • Ví dụ: 怎么样理财才是最划算的？ (Zěn me yàng lǐ cái cái shì zuì huá suàn de?) — Quản lý tài vụ như thế nào mới là có lợi nhất?"
-    },
-    {
-      "title": "生活费",
-      "reading": "shēng huó fèi",
-      "subtitle": "chi phí sinh hoạt; chi tiêu sinh hoạt; tiền cấp dưỡng",
-      "detail": "Hán-Việt: SINH HOẠT PHÍ • Cấp độ: HSK6 • Ví dụ: 生活费之外，又发给五十块钱做零用。 (Shēng huó fèi zhī wài, yòu fā gěi wǔ shí kuài qián zuò líng yòng.) — ngoài chi phí sinh hoạt ra còn phát cho 50 đồng để tiêu vặt."
-    },
-    {
-      "title": "产业",
-      "reading": "chǎn yè",
-      "subtitle": "công nghiệp; tài sản; bất động sản",
-      "detail": "Hán-Việt: SẢN NGHIỆP • Cấp độ: HSK6 • Ví dụ: 加强在文化产业、人力资源等领域合作。 (Jiā qiáng zài wén huà chǎn yè, rén lì zī yuán děng lǐng yù hé zuò.) — tăng cường hợp tác trong các lĩnh vực sản nghiệp văn hóa, nguồn nhân lực."
-    },
-    {
-      "title": "省",
-      "reading": "shěng",
-      "subtitle": "tiết kiệm; kinh tế; tằn tiện; lược bỏ; xoá; bỏ ra; tỉnh",
-      "detail": "Hán-Việt: TỈNH • Cấp độ: HSK4 • Ví dụ: 图为芹苴省凤协水上集市的皇后火龙果。 (Tú wèi qín jū shěng fèng xié shuǐ shàng jí shì de huáng hòu huǒ lóng guǒ.) — Trong ảnh là đặc sản thanh long Hoàng Hậu ở chợ nổi Phụng Hiệp (Cần Thơ)."
-    },
-    {
-      "title": "经济",
-      "reading": "jīng jì",
-      "subtitle": "kinh tế; thuộc về kinh tế",
-      "detail": "Hán-Việt: KINH TẾ • Cấp độ: HSK4 • Ví dụ: 甚至有人认定，美国经济陷入衰退阶段。 (Shèn zhì yǒu rén rèn dìng, měi guó jīng jì xiàn rù shuāi tuì jiē duàn.) — Thậm chí, có những nhận định cho rằng, kinh tế Mỹ đã bước vào giai đoạn suy thoái."
-    },
-    {
-      "title": "经费",
-      "reading": "jīng fèi",
-      "subtitle": "quỹ; chi tiêu",
-      "detail": "Hán-Việt: KINH PHÍ • Cấp độ: HSK6 • Ví dụ: 由于经费欠缺，刚开始的实验又夭折了。 (Yóu yú jīng fèi qiàn quē, gāng kāi shǐ de shí yàn yòu yāo zhé le.) — do thiếu kinh phí, thí nghiệm vừa mới bắt đầu đã thất bại nửa chừng."
-    },
-    {
-      "title": "繁荣",
-      "reading": "fán róng",
-      "subtitle": "thịnh vượng; phát đạt (kinh tế)",
-      "detail": "Hán-Việt: PHỒN VINH • Cấp độ: HSK5 • Ví dụ: 在英国统治下，该岛的繁荣程度大为提高。 (Zài yīng guó tǒng zhì xià, gāi dǎo de fán róng chéng dù dà wèi tí gāo.) — Dưới sự cai trị của nước Anh, sự phát triển của hòn đảo này được nâng cao."
-    },
-    {
-      "title": "股",
-      "reading": "gǔ",
-      "subtitle": "đùi; một phần của tổng thể; phần của một tổng; (cổ phiếu) cổ phần",
-      "detail": "Hán-Việt: CỔ • Cấp độ: HSK6 • Ví dụ: 统计数据公司，我们显示，股市的异常。 (Tǒng jì shù jù gōng sī, wǒ men xiǎn shì, gǔ shì de yì cháng.) — Số liệu thống kê cho thấy, thị trường chứng khoán đang biến động bất thường."
     },
     {
       "title": "股份",
@@ -382,24 +124,6 @@
       "reading": "gǔ piào",
       "subtitle": "giấy chứng nhận cổ phần; cổ phiếu (tài chính)",
       "detail": "Hán-Việt: CỔ PHIẾU • Cấp độ: HSK5 • Ví dụ: 我会告诉你我对这个和股票市场的看法。 (Wǒ huì gào sù nǐ wǒ duì zhè ge hé gǔ piào shì chǎng de kàn fǎ.) — Tôi sẽ nói với bạn điều tôi nghĩ về điều này và về thị trường chứng khoán trong 1 phút tới"
-    },
-    {
-      "title": "花费",
-      "reading": "huā fèi",
-      "subtitle": "chi phí; hao tốn; tiêu (thời gian hoặc tiền bạc)",
-      "detail": "Hán-Việt: HOA PHÍ • Cấp độ: HSK6 • Ví dụ: 他们还声称我们花费太多的资源在他们的康复。 (Tā men hái shēng chēng wǒ men huā fèi tài duō de zī yuán zài tā men de kāng fù.) — Họ đồng thời khẳng định rằng chúng ta tiêu tốn quá nhiều tài nguyên trong việc phục hồi."
-    },
-    {
-      "title": "亏损",
-      "reading": "kuī sǔn",
-      "subtitle": "thâm hụt; lỗ (tài chính)",
-      "detail": "Hán-Việt: KHUY TỔN • Cấp độ: HSK6 • Ví dụ: 因为公司亏损要削减开支，所以他们把我给解雇了。 (Yīn wèi gōng sī kuī sǔn yào xuē jiǎn kāi zhī, suǒ yǐ tā men bǎ wǒ gěi jiě gù le.) — Vì thua lỗ công ty phải cắt giảm chi tiêu cho nên họ đã cho tôi nghỉ việc."
-    },
-    {
-      "title": "负担",
-      "reading": "fù dān",
-      "subtitle": "gánh chịu (chi phí, trách nhiệm,...); gánh nặng",
-      "detail": "Hán-Việt: PHỤ ĐẢM • Cấp độ: HSK6 • Ví dụ: 人民币贬值将增加偿还这些债务的负担。 (Rén mín bì biǎn zhí jiāng zēng jiā cháng huán zhè xiē zhài wù de fù dān.) — Đồng tệ yếu đi sẽ tăng gánh nặng trả các khoản nợ này."
     },
     {
       "title": "财务",
@@ -420,18 +144,6 @@
       "detail": "Hán-Việt: TÀI SẢN • Cấp độ: HSK5 • Ví dụ: 奶牛正在死去，奶牛是最珍贵的财产。 (Nǎi niú zhèng zài sǐ qù, nǎi niú shì zuì zhēn guì de cái chǎn.) — Rất nhiều bò đã chết, và bò là tài sản giá trị nhất của họ."
     },
     {
-      "title": "货币",
-      "reading": "huò bì",
-      "subtitle": "tiền tệ; thuộc về tiền tệ; tiền",
-      "detail": "Hán-Việt: HÓA TỆ • Cấp độ: HSK6 • Ví dụ: “今年来讲，（货币政策）偏宽松不可能。 (“ jīn nián lái jiǎng,( huò bì zhèng cè) piān kuān sōng bù kě néng.) — \"\"\"Đơn cử như năm nay, không thể nới lỏng chính sách tiền tệ.\""
-    },
-    {
-      "title": "买卖",
-      "reading": "mǎi mài",
-      "subtitle": "mua bán; kinh doanh; giao dịch kinh doanh",
-      "detail": "Hán-Việt: MÃI MẠI • Cấp độ: HSK5 • Ví dụ: 她砸了自己的饭碗，干起了个体经商买卖。 (Tā zá le zì jǐ de fàn wǎn, gàn qǐ le gè tǐ jīng shāng mǎi mài.) — cô ấy đã bỏ việc (đập nồi cơm) và bắt đầu kinh doanh tư nhân."
-    },
-    {
       "title": "贷款",
       "reading": "dài kuǎn",
       "subtitle": "một khoản vay; cung cấp khoản vay (ví dụ: ngân hàng); huy động khoản vay (từ ví dụ: ngân hàng)",
@@ -442,12 +154,6 @@
       "reading": "fèi yòng",
       "subtitle": "chi phí; kinh phí; số tiền cần trả",
       "detail": "Hán-Việt: PHÍ DỤNG • Cấp độ: HSK5 • Ví dụ: 要接受人体冷冻，需要支付高昂的费用。 (Yào jiē shòu rén tǐ lěng dòng, xū yào zhī fù gāo áng de fèi yòng.) — Muốn chấp nhận đông lạnh cơ thể, cần phải trả chi phí rất cao."
-    },
-    {
-      "title": "贸易",
-      "reading": "mào yì",
-      "subtitle": "(giao dịch) thương mại",
-      "detail": "Hán-Việt: MẬU DỊCH • Cấp độ: HSK5 • Ví dụ: 因为世界经济和国际贸易增长非常低迷。 (Yīn wèi shì jiè jīng jì hé guó jì mào yì zēng zhǎng fēi cháng dī mí.) — Do tăng trưởng kinh tế thế giới và thương mại quốc tế vẫn hết sức ảm đạm"
     },
     {
       "title": "资助",
@@ -462,28 +168,10 @@
       "detail": "Hán-Việt: TƯ BẢN • Cấp độ: HSK6 • Ví dụ: 地主、资本家都是过着寄生生活的人。 (Dì zhǔ, zī běn jiā dōu shì guò zhe jì shēng shēng huó de rén.) — những nhà địa chủ, tư bản đều là những người có cuộc sống ăn bám."
     },
     {
-      "title": "资产",
-      "reading": "zī chǎn",
-      "subtitle": "tài sản",
-      "detail": "Hán-Việt: TƯ SẢN • Cấp độ: HSK6 • Ví dụ: 国有资产要得到保障并更好地发挥作用。 (Guó yǒu zī chǎn yào de dào bǎo zhàng bìng gèng hǎo dì fā huī zuò yòng.) — Vốn Nhà nước phải được bảo toàn, phát huy tác dụng tốt hơn."
-    },
-    {
       "title": "资金",
       "reading": "zī jīn",
       "subtitle": "quỹ; vốn",
       "detail": "Hán-Việt: TƯ KIM • Cấp độ: HSK5 • Ví dụ: 资金壁垒:另一个值得关注的重要领域。 (Zī jīn bì lěi: lìng yí gè zhí de guān zhù de zhòng yào lǐng yù.) — Rào cản về tài trợ: Một vấn đề to tát khác cần lo tới."
-    },
-    {
-      "title": "赔",
-      "reading": "péi",
-      "subtitle": "bồi thường tổn thất; bồi thường; chịu tổn thất tài chính",
-      "detail": "Hán-Việt: BỒI • Cấp độ: HSK5 • Ví dụ: 他违反交通规则居然还有脸要求赔偿。 (Tā wéi fǎn jiāo tōng guī zé jū rán hái yǒu liǎn yāo qiú péi cháng.) — Anh ấy vi phạm luật giao thông lại còn dám yêu cầu bồi thường."
-    },
-    {
-      "title": "账",
-      "reading": "zhàng",
-      "subtitle": "tài khoản; hóa đơn; nợ",
-      "detail": "Hán-Việt: TRƯỚNG • Cấp độ: HSK6 • Ví dụ: 您确定要删除账户 “% 1” 吗 ？ (Nín què dìng yào shān chú zhàng hù“% 1” ma?) — Bạn có chắc muốn xoá tài khoản «% 1 » không?"
     },
     {
       "title": "账户",
@@ -492,52 +180,10 @@
       "detail": "Hán-Việt: TRƯỚNG HỘ • Cấp độ: HSK5 • Ví dụ: 您确定要删除账户 “% 1” 吗 ？ (Nín què dìng yào shān chú zhàng hù“% 1” ma?) — Bạn có chắc muốn xoá tài khoản «% 1 » không?"
     },
     {
-      "title": "赤字",
-      "reading": "chì zì",
-      "subtitle": "thâm hụt (tài chính); chữ đỏ",
-      "detail": "Hán-Việt: XÍCH TỰ • Cấp độ: HSK6 • Ví dụ: 出口保持增长态势，赤字仍在可控范围。 (Chū kǒu bǎo chí zēng zhǎng tài shì, chì zì réng zài kě kòng fàn wéi.) — Xuất khẩu duy trì đà tăng trưởng; tỷ lệ nhập siêu vẫn giữ ở mức kiểm soát."
-    },
-    {
-      "title": "轨道",
-      "reading": "guǐ dào",
-      "subtitle": "đường ray (cho tàu hỏa, v.v.); quỹ đạo (của vệ tinh); (nghĩa bóng) con đường đã định trong đời người",
-      "detail": "Hán-Việt: QUỸ ĐẠO • Cấp độ: HSK6 • Ví dụ: 我们设了一个停车标志我们阻止他们进入轨道。 (Wǒ men shè le yí gè tíng chē biāo zhì wǒ men zǔ zhǐ tā men jìn rù guǐ dào.) — Chúng ta đặt bản chỉ dẫn dừng lại, và chúng ta dừng họ trên con đường sự nghiệp của họ."
-    },
-    {
-      "title": "通货",
-      "reading": "tōng huò",
-      "subtitle": "tiền tệ; (cũ) trao đổi hàng hóa",
-      "detail": "Hán-Việt: THÔNG HÓA • Cấp độ: HSK6 • Ví dụ: 宏观经济稳定，通货膨胀抑制在低水平。 (Hóng guān jīng jì wěn dìng, tōng huò péng zhàng yì zhì zài dī shuǐ píng.) — Kinh tế vĩ mô ổn định, lạm phát được kiểm soát ở mức thấp."
-    },
-    {
-      "title": "运行",
-      "reading": "yùn xíng",
-      "subtitle": "(thiên thể, v.v.) di chuyển trên quỹ đạo; (bóng) hoạt động; vận hành; (dịch vụ tàu xe, v.v.) vận hành; chạy",
-      "detail": "Hán-Việt: VẬN HÀNH • Cấp độ: HSK6 • Ví dụ: 他把它当作一种运行模拟器的机械装置。 (Tā bǎ tā dàng zuò yī zhǒng yùn xíng mó nǐ qì de jī xiè zhuāng zhì.) — Rồi ông ta dùng nó như là một bộ phận máy tính của một hệ thống mô phỏng mô hình bay."
-    },
-    {
       "title": "金融",
       "reading": "jīn róng",
       "subtitle": "ngân hàng; tài chính",
       "detail": "Hán-Việt: KIM DUNG • Cấp độ: HSK6 • Ví dụ: 我创办了几家我认为是金融自由的公司。 (Wǒ chuàng bàn le jǐ jiā wǒ rèn wéi shì jīn róng zì yóu de gōng sī.) — Tôi bắt đầu với một vài việc kinh doanh mà tôi nghĩ đó là vé cho việc độc lập kinh tế."
-    },
-    {
-      "title": "金钱",
-      "reading": "jīn qián",
-      "subtitle": "tiền; tiền tệ",
-      "detail": "Hán-Việt: KIM TIỀN • Cấp độ: HSK6 • Ví dụ: 中国人认为好朋友之间，不能太计较金钱。 (Zhōng guó rén rèn wéi hǎo péng yǒu zhī jiān, bù néng tài jì jiào jīn qián.) — Người Trung Quốc cho rằng giữa tình cảm bạn thân thì không nên quá tính toán về tiền bạc."
-    },
-    {
-      "title": "金额",
-      "reading": "jīn é",
-      "subtitle": "số tiền; giá trị tiền tệ",
-      "detail": "Hán-Việt: KIM NGẠCH • Cấp độ: HSK6 • Ví dụ: 或者一半的金额做惊人的好吗？ (Huò zhě yí bàn de jīn é zuò jīng rén de hǎo ma?) — Hay một nửa khoản tiền đó để làm những điều tốt đẹp khác?"
-    },
-    {
-      "title": "银",
-      "reading": "yín",
-      "subtitle": "bạc; màu bạc; liên quan đến tiền bạc hoặc tiền tệ",
-      "detail": "Hán-Việt: NGÂN • Cấp độ: HSK5 • Ví dụ: 国家银行有依据保持第一季度利率稳定。 (Guó jiā yín háng yǒu yī jù bǎo chí dì yī jì dù lì lǜ wěn dìng.) — Ngân hàng Nhà nước đang có cơ sở để giữ mức lãi suất ổn định trong quý 1 / 2014."
     },
     {
       "title": "银行",
@@ -552,40 +198,10 @@
       "detail": "Hán-Việt: NGÂN HÀNG TẠP • Cấp độ: HSK2 • Ví dụ: 中国政府希望人们多用银行卡，少用现金。 (Zhōng guó zhèng fǔ xī wàng rén men duō yòng yín háng kǎ, shǎo yòng xiàn jīn.) — Nhà nước Trung Quốc mong muốn người dân sử dụng thẻ ngân hàng nhiều hơn, ít dùng tiền mặt."
     },
     {
-      "title": "需求",
-      "reading": "xū qiú",
-      "subtitle": "yêu cầu; cần; (kinh tế) nhu cầu",
-      "detail": "Hán-Việt: NHU CẦU • Cấp độ: HSK6 • Ví dụ: 市场需求是促进陈富织网业发展的因素。 (Shì chǎng xū qiú shì cù jìn chén fù zhī wǎng yè fā zhǎn de yīn sù.) — Chính nhu cầu sử dụng cao của thị trường đã là yếu tố thúc đẩy nghề lưới cước của làng Trần Phú có những thay đổi vượt bậc."
-    },
-    {
       "title": "预算",
       "reading": "yù suàn",
       "subtitle": "ngân sách",
       "detail": "Hán-Việt: DỰ TOÁN • Cấp độ: HSK6 • Ví dụ: 这个预算是打了埋伏的，要认真核查一下。 (Zhè ge yù suàn shì dǎ le mái fú de, yào rèn zhēn hé chá yī xià.) — mái nhà này có thể ẩn nấp, nên kiểm tra cẩn thận."
-    },
-    {
-      "title": "风暴",
-      "reading": "fēng bào",
-      "subtitle": "bão; cơn bão; chấn động dữ dội; bóng: khủng hoảng (ví dụ: cách mạng, nổi dậy, khủng hoảng tài chính,...)",
-      "detail": "Hán-Việt: PHONG BẠO • Cấp độ: HSK6 • Ví dụ: 直至今日，狂怒风暴仍未出现平息迹象。 (Zhí zhì jīn rì, kuáng nù fēng bào réng wèi chū xiàn píng xī jì xiàng.) — Cơn bão giận dữ, cho đến thời điểm này, chưa thấy có bất cứ dấu hiệu nào tạm ngưng trong những ngày tới."
-    },
-    {
-      "title": "3Q",
-      "reading": "sān Q",
-      "subtitle": "(tiếng lóng Internet) cảm ơn (từ vay mượn)",
-      "detail": "(tiếng lóng Internet) cảm ơn (từ vay mượn)"
-    },
-    {
-      "title": "BP机",
-      "reading": "BP jī",
-      "subtitle": "(từ vay mượn) máy nhắn tin",
-      "detail": "(từ vay mượn) máy nhắn tin"
-    },
-    {
-      "title": "C位",
-      "reading": "C wèi",
-      "subtitle": "(từ mới, khoảng năm 2015) (thông tục) vị trí nổi bật nhất (ví dụ: trong ảnh nhóm của nghệ ",
-      "detail": "(từ mới, khoảng năm 2015) (thông tục) vị trí nổi bật nhất (ví dụ: trong ảnh nhóm của nghệ sĩ) (từ vay mượn từ \"carry\" hoặc \"center\" hoặc \"core\")"
     },
     {
       "title": "T字帐",
@@ -628,54 +244,6 @@
       "reading": "yī cì zǒng fù",
       "subtitle": "thanh toán một lần (tài chính)",
       "detail": "thanh toán một lần (tài chính)"
-    },
-    {
-      "title": "一穷二白",
-      "reading": "yī qióng èr bái",
-      "subtitle": "nghèo nàn",
-      "detail": "nghèo nàn; lạc hậu cả về kinh tế lẫn văn hóa"
-    },
-    {
-      "title": "一级棒",
-      "reading": "yī jí bàng",
-      "subtitle": "hạng nhất",
-      "detail": "hạng nhất; tuyệt vời (từ vay mượn từ tiếng Nhật 一番, ichiban)"
-    },
-    {
-      "title": "丁克",
-      "reading": "dīng kè",
-      "subtitle": "Hai thu nhập, không con (DINK) (từ mượn)",
-      "detail": "Hai thu nhập, không con (DINK) (từ mượn)"
-    },
-    {
-      "title": "丁宠家庭",
-      "reading": "dīng chǒng jiā tíng",
-      "subtitle": "gia đình hai thu nhập nuôi thú cưng thay vì có con (xem thêm 丁克 (dīng kè))",
-      "detail": "gia đình hai thu nhập nuôi thú cưng thay vì có con (xem thêm 丁克 (dīng kè))"
-    },
-    {
-      "title": "三公经费",
-      "reading": "sān gōng jīng fèi",
-      "subtitle": "\"ba khoản chi công\" của chính phủ Trung Quốc, tức là di chuyển hàng không, chi phí ăn uống",
-      "detail": "\"ba khoản chi công\" của chính phủ Trung Quốc, tức là di chuyển hàng không, chi phí ăn uống và giải trí, và xe công"
-    },
-    {
-      "title": "三浦梅园",
-      "reading": "Sān pǔ Méi yuán",
-      "subtitle": "MIURA Baien (1723-1789), triết gia tân Nho học và nhà kinh tế học tiên phong Nhật Bản, tác",
-      "detail": "MIURA Baien (1723-1789), triết gia tân Nho học và nhà kinh tế học tiên phong Nhật Bản, tác giả của Giá nguyên 价原 (Jià yuán)"
-    },
-    {
-      "title": "三无人员",
-      "reading": "sān wú rén yuán",
-      "subtitle": "người không có giấy tờ tuỳ thân, giấy phép cư trú hợp lệ hoặc nguồn thu nhập",
-      "detail": "người không có giấy tờ tuỳ thân, giấy phép cư trú hợp lệ hoặc nguồn thu nhập"
-    },
-    {
-      "title": "三无企业",
-      "reading": "sān wú qǐ yè",
-      "subtitle": "doanh nghiệp không có trụ sở, vốn hoặc nhân viên cố định",
-      "detail": "doanh nghiệp không có trụ sở, vốn hoặc nhân viên cố định"
     },
     {
       "title": "三角债",
@@ -756,30 +324,6 @@
       "detail": "thư tín dụng không thể hủy ngang"
     },
     {
-      "title": "不菲",
-      "reading": "bù fěi",
-      "subtitle": "đáng kể (chi phí, v.v.)",
-      "detail": "đáng kể (chi phí, v.v.); dồi dào (mùa màng, v.v.); cao (địa vị xã hội, v.v.)"
-    },
-    {
-      "title": "不该",
-      "reading": "bù gāi",
-      "subtitle": "không nên",
-      "detail": "không nên; không nợ gì"
-    },
-    {
-      "title": "世界经济",
-      "reading": "shì jiè jīng jì",
-      "subtitle": "kinh tế toàn cầu",
-      "detail": "kinh tế toàn cầu; kinh tế thế giới"
-    },
-    {
-      "title": "世界经济论坛",
-      "reading": "Shì jiè Jīng jì Lùn tán",
-      "subtitle": "Diễn đàn Kinh tế Thế giới",
-      "detail": "Diễn đàn Kinh tế Thế giới"
-    },
-    {
       "title": "世界自然基金会",
       "reading": "Shì jiè Zì rán Jī jīn huì",
       "subtitle": "Quỹ Quốc tế Bảo vệ Thiên nhiên WWF",
@@ -840,12 +384,6 @@
       "detail": "Ngân hàng Xây dựng Trung Quốc"
     },
     {
-      "title": "中国特色社会主义",
-      "reading": "Zhōng guó tè sè shè huì zhǔ yì",
-      "subtitle": "chủ nghĩa xã hội đặc sắc Trung Quốc, cụm từ được ĐCSTQ giới thiệu năm 1986 để chỉ mô hình ",
-      "detail": "chủ nghĩa xã hội đặc sắc Trung Quốc, cụm từ được ĐCSTQ giới thiệu năm 1986 để chỉ mô hình tư tưởng của họ, bao gồm cả cải cách kinh tế thời kỳ hậu Mao Trạch Đông"
-    },
-    {
       "title": "中国证券报",
       "reading": "Zhōng guó Zhèng quàn bào",
       "subtitle": "Nhật báo Chứng khoán Trung Quốc",
@@ -900,12 +438,6 @@
       "detail": "cổ phiếu khái niệm Trung Quốc (cổ phiếu của công ty Trung Quốc giao dịch trên sàn giao dịch ngoài Trung Quốc hoặc ở Hồng Kông) (viết tắt của 中国概念股 (Zhōng guó gài niàn gǔ))"
     },
     {
-      "title": "中盘",
-      "reading": "zhōng pán",
-      "subtitle": "trung cuộc (trong cờ vây hoặc cờ vua)",
-      "detail": "trung cuộc (trong cờ vây hoặc cờ vua); (giao dịch cổ phiếu) giữa phiên; (viết tắt của 中盘商 (zhōng pán shāng)) nhà phân phối; bán sỉ; trung gian"
-    },
-    {
       "title": "中盘股",
       "reading": "zhōng pán gǔ",
       "subtitle": "(giao dịch cổ phiếu) vốn hoá trung bình",
@@ -936,18 +468,6 @@
       "detail": "Ngân hàng Trung Quốc (viết tắt của 中国银行 (Zhōng guó Yín háng))"
     },
     {
-      "title": "中饱",
-      "reading": "zhōng bǎo",
-      "subtitle": "tham ô",
-      "detail": "tham ô; lạm dụng; quỹ công để làm giàu cho túi riêng"
-    },
-    {
-      "title": "主板",
-      "reading": "zhǔ bǎn",
-      "subtitle": "(máy tính) bo mạch chủ",
-      "detail": "(máy tính) bo mạch chủ; (thị trường chứng khoán) sàn chính"
-    },
-    {
       "title": "主计",
       "reading": "zhǔ jì",
       "subtitle": "giám đốc kế toán",
@@ -960,46 +480,16 @@
       "detail": "phòng kiểm toán; phòng kế toán; văn phòng kiểm soát tài chính"
     },
     {
-      "title": "主体思想",
-      "reading": "Zhǔ tǐ Sī xiǎng",
-      "subtitle": "Tư tưởng Chủ thể (ý thức hệ của Bắc Triều Tiên về độc lập chính trị, kinh tế và quân sự)",
-      "detail": "Tư tưởng Chủ thể (ý thức hệ của Bắc Triều Tiên về độc lập chính trị, kinh tế và quân sự)"
-    },
-    {
       "title": "乞贷",
       "reading": "qǐ dài",
       "subtitle": "cầu xin một khoản vay",
       "detail": "cầu xin một khoản vay"
     },
     {
-      "title": "干俸",
-      "reading": "gān fèng",
-      "subtitle": "thu nhập từ chức vị nhàn rỗi",
-      "detail": "thu nhập từ chức vị nhàn rỗi"
-    },
-    {
       "title": "了债",
       "reading": "liǎo zhài",
       "subtitle": "trả nợ",
       "detail": "trả nợ"
-    },
-    {
-      "title": "事业",
-      "reading": "shì yè",
-      "subtitle": "[HSK6]",
-      "detail": "[HSK6]; công việc; dự án; hoạt động; sự nghiệp (từ thiện, chính trị hoặc cách mạng); cơ quan, doanh nghiệp hoặc quỹ công lập; nghề nghiệp"
-    },
-    {
-      "title": "亚太经合会",
-      "reading": "Yà Tài jīng hé huì",
-      "subtitle": "APEC (Hợp tác kinh tế châu Á-Thái Bình Dương)",
-      "detail": "APEC (Hợp tác kinh tế châu Á-Thái Bình Dương)"
-    },
-    {
-      "title": "亚太经济合作组织",
-      "reading": "Yà Tài Jīng jì Hé zuò Zǔ zhī",
-      "subtitle": "Tổ chức Hợp tác Kinh tế Châu Á - Thái Bình Dương",
-      "detail": "Tổ chức Hợp tác Kinh tế Châu Á - Thái Bình Dương; APEC"
     },
     {
       "title": "亚投行",
@@ -1014,34 +504,10 @@
       "detail": "Ngân hàng Phát triển Châu Á"
     },
     {
-      "title": "亚当·斯密",
-      "reading": "Yà dāng · Sī mì",
-      "subtitle": "Adam Smith (1723-1790), triết gia đạo đức và nhà kinh tế tiên phong người Scotland, tác gi",
-      "detail": "Adam Smith (1723-1790), triết gia đạo đức và nhà kinh tế tiên phong người Scotland, tác giả của \"Sự giàu có của các quốc gia\" 国富论"
-    },
-    {
       "title": "交强险",
       "reading": "jiāo qiáng xiǎn",
       "subtitle": "bảo hiểm xe cơ giới bắt buộc (viết tắt của 机动车交通事故责任强制保险 (jī dòng chē jiāo tōng shì gù zé ",
       "detail": "bảo hiểm xe cơ giới bắt buộc (viết tắt của 机动车交通事故责任强制保险 (jī dòng chē jiāo tōng shì gù zé rèn qiáng zhì bǎo xiǎn))"
-    },
-    {
-      "title": "交易员",
-      "reading": "jiāo yì yuán",
-      "subtitle": "người giao dịch",
-      "detail": "người giao dịch; nhà giao dịch"
-    },
-    {
-      "title": "交易市场",
-      "reading": "jiāo yì shì chǎng",
-      "subtitle": "sàn giao dịch",
-      "detail": "sàn giao dịch"
-    },
-    {
-      "title": "交易所",
-      "reading": "jiāo yì suǒ",
-      "subtitle": "sàn giao dịch",
-      "detail": "sàn giao dịch; sở giao dịch chứng khoán"
     },
     {
       "title": "交易所交易基金",
@@ -1054,24 +520,6 @@
       "reading": "jiāo yì rì",
       "subtitle": "(tài chính) ngày giao dịch",
       "detail": "(tài chính) ngày giao dịch"
-    },
-    {
-      "title": "交易者",
-      "reading": "jiāo yì zhě",
-      "subtitle": "người giao dịch",
-      "detail": "người giao dịch"
-    },
-    {
-      "title": "交易额",
-      "reading": "jiāo yì é",
-      "subtitle": "tổng hoặc khối lượng giao dịch",
-      "detail": "tổng hoặc khối lượng giao dịch; doanh thu"
-    },
-    {
-      "title": "交通费",
-      "reading": "jiāo tōng fèi",
-      "subtitle": "chi phí vận chuyển",
-      "detail": "chi phí vận chuyển"
     },
     {
       "title": "交通银行",
@@ -1098,22 +546,10 @@
       "detail": "bảo hiểm nhân thọ"
     },
     {
-      "title": "人工费",
-      "reading": "rén gōng fèi",
-      "subtitle": "chi phí lao động",
-      "detail": "chi phí lao động"
-    },
-    {
       "title": "人情债",
       "reading": "rén qíng zhài",
       "subtitle": "món nợ ân tình",
       "detail": "món nợ ân tình"
-    },
-    {
-      "title": "人民币元",
-      "reading": "rén mín bì yuán",
-      "subtitle": "đồng nhân dân tệ (RMB), đơn vị tiền tệ của Trung Quốc",
-      "detail": "đồng nhân dân tệ (RMB), đơn vị tiền tệ của Trung Quốc"
     },
     {
       "title": "人民银行",
@@ -1134,40 +570,10 @@
       "detail": "bên có (của bảng cân đối kế toán), trái với 收方 (shōu fāng)"
     },
     {
-      "title": "付费",
-      "reading": "fù fèi",
-      "subtitle": "trả tiền",
-      "detail": "trả tiền; chi trả chi phí"
-    },
-    {
       "title": "仙股",
       "reading": "xiān gǔ",
       "subtitle": "cổ phiếu rác",
       "detail": "cổ phiếu rác"
-    },
-    {
-      "title": "代偿",
-      "reading": "dài cháng",
-      "subtitle": "(y học) bù trừ",
-      "detail": "(y học) bù trừ; trả nợ hoặc nghĩa vụ thay cho người khác"
-    },
-    {
-      "title": "代管",
-      "reading": "dài guǎn",
-      "subtitle": "quản lý",
-      "detail": "quản lý; thay mặt quản lý; giữ dưới dạng tín thác hoặc ký quỹ"
-    },
-    {
-      "title": "代销",
-      "reading": "dài xiāo",
-      "subtitle": "bán đại lý",
-      "detail": "bán đại lý; bán hoa hồng (ví dụ: hợp đồng bảo hiểm); bán ủy thác (cổ phiếu)"
-    },
-    {
-      "title": "令吉",
-      "reading": "lìng jí",
-      "subtitle": "ringgit (đơn vị tiền tệ Malaysia)",
-      "detail": "ringgit (đơn vị tiền tệ Malaysia)"
     },
     {
       "title": "以债养债",
@@ -1180,30 +586,6 @@
       "reading": "yǐ shēn dǐ zhài",
       "subtitle": "lao động cưỡng bức để trả nợ",
       "detail": "lao động cưỡng bức để trả nợ"
-    },
-    {
-      "title": "份子",
-      "reading": "fèn zi",
-      "subtitle": "phần đóng góp chi phí (ví dụ: khi mua quà chung)",
-      "detail": "phần đóng góp chi phí (ví dụ: khi mua quà chung); tiền mừng"
-    },
-    {
-      "title": "企稳",
-      "reading": "qǐ wěn",
-      "subtitle": "(về kinh tế, giá cả, v.v.) ổn định",
-      "detail": "(về kinh tế, giá cả, v.v.) ổn định"
-    },
-    {
-      "title": "伙食费",
-      "reading": "huǒ shí fèi",
-      "subtitle": "chi phí ăn uống",
-      "detail": "chi phí ăn uống; chi phí ăn ở; tiền ăn (chi phí)"
-    },
-    {
-      "title": "伯南克",
-      "reading": "Bó nán kè",
-      "subtitle": "Bernanke (tên)",
-      "detail": "Bernanke (tên); Ben Shalom Bernanke (1953-), nhà kinh tế học Mỹ, Chủ tịch Cục Dự trữ Liên bang 2006-2014"
     },
     {
       "title": "估产",
@@ -1236,58 +618,10 @@
       "detail": "chi phí thấp; giá rẻ"
     },
     {
-      "title": "低收入",
-      "reading": "dī shōu rù",
-      "subtitle": "thu nhập thấp",
-      "detail": "thu nhập thấp"
-    },
-    {
-      "title": "低端人口",
-      "reading": "dī duān rén kǒu",
-      "subtitle": "lao động thu nhập thấp trong các ngành công nghiệp không đòi hỏi kỹ năng",
-      "detail": "lao động thu nhập thấp trong các ngành công nghiệp không đòi hỏi kỹ năng; cách viết tắt mang tính miệt thị của 低端产业从业人口"
-    },
-    {
-      "title": "低迷",
-      "reading": "dī mí",
-      "subtitle": "mờ mịt (cảnh vật, v.v.)",
-      "detail": "mờ mịt (cảnh vật, v.v.); thấp (tinh thần); suy thoái (kinh tế)"
-    },
-    {
-      "title": "占便宜",
-      "reading": "zhàn pián yi",
-      "subtitle": "có lợi",
-      "detail": "có lợi; thuận lợi; hưởng lợi từ chi phí của người khác; lợi dụng không công bằng"
-    },
-    {
-      "title": "占压",
-      "reading": "zhàn yā",
-      "subtitle": "để chiếm dụng (quỹ hoặc tài nguyên, v.v. mà lẽ ra có thể được sử dụng)",
-      "detail": "để chiếm dụng (quỹ hoặc tài nguyên, v.v. mà lẽ ra có thể được sử dụng)"
-    },
-    {
       "title": "何厚铧",
       "reading": "Hé Hòu huá",
       "subtitle": "Hà Hậu Hoa (1955-), nhà tài chính và chính trị gia Ma Cao, Trưởng Đặc khu 1999-2009",
       "detail": "Hà Hậu Hoa (1955-), nhà tài chính và chính trị gia Ma Cao, Trưởng Đặc khu 1999-2009"
-    },
-    {
-      "title": "来项",
-      "reading": "lái xiang",
-      "subtitle": "thu nhập",
-      "detail": "thu nhập"
-    },
-    {
-      "title": "供求",
-      "reading": "gōng qiú",
-      "subtitle": "cung và cầu (kinh tế)",
-      "detail": "cung và cầu (kinh tế)"
-    },
-    {
-      "title": "俘获",
-      "reading": "fú huò",
-      "subtitle": "bắt giữ (tài sản hoặc nhân sự địch)",
-      "detail": "bắt giữ (tài sản hoặc nhân sự địch); bắt giữ (vật lý: hấp thụ hạt hạ nguyên tử bởi nguyên tử hoặc hạt nhân)"
     },
     {
       "title": "保底",
@@ -1440,12 +774,6 @@
       "detail": "hoán đổi nợ xấu (tài chính)"
     },
     {
-      "title": "仓位",
-      "reading": "cāng wèi",
-      "subtitle": "(logistics) vị trí lưu trữ",
-      "detail": "(logistics) vị trí lưu trữ; nơi lưu trữ hàng hóa; (tài chính) vị thế"
-    },
-    {
       "title": "个税",
       "reading": "gè shuì",
       "subtitle": "thuế thu nhập cá nhân (viết tắt của 个人所得税)",
@@ -1456,30 +784,6 @@
       "reading": "gè gǔ",
       "subtitle": "cổ phiếu (trong công ty niêm yết)",
       "detail": "cổ phiếu (trong công ty niêm yết)"
-    },
-    {
-      "title": "个体经济学",
-      "reading": "gè tǐ jīng jì xué",
-      "subtitle": "kinh tế học vi mô",
-      "detail": "kinh tế học vi mô"
-    },
-    {
-      "title": "倒帐",
-      "reading": "dǎo zhàng",
-      "subtitle": "khoản vay không trả",
-      "detail": "khoản vay không trả; nợ xấu; từ chối trả nợ"
-    },
-    {
-      "title": "倒把",
-      "reading": "dǎo bǎ",
-      "subtitle": "đầu cơ thị trường",
-      "detail": "đầu cơ thị trường; đầu cơ (trên thị trường tài chính); trục lợi"
-    },
-    {
-      "title": "倒挂",
-      "reading": "dào guà",
-      "subtitle": "nghĩa đen: treo ngược",
-      "detail": "nghĩa đen: treo ngược; nghĩa bóng: lộn xộn và không công bằng, ví dụ: chi phí sản xuất và thương mại vượt quá giá bán (một số hàng hóa); nợ nhiều hơn khả năng trả"
     },
     {
       "title": "倒账",
@@ -1500,58 +804,10 @@
       "detail": "người mắc nợ; người vay"
     },
     {
-      "title": "借入方",
-      "reading": "jiè rù fāng",
-      "subtitle": "người vay",
-      "detail": "người vay; bên nợ (trong bảng cân đối kế toán)"
-    },
-    {
-      "title": "借单",
-      "reading": "jiè dān",
-      "subtitle": "biên nhận vay",
-      "detail": "biên nhận vay; nợ bằng văn bản; giấy ghi nợ"
-    },
-    {
-      "title": "借单儿",
-      "reading": "jiè dān r",
-      "subtitle": "biên nhận vay",
-      "detail": "biên nhận vay; nợ bằng văn bản; giấy ghi nợ"
-    },
-    {
-      "title": "借契",
-      "reading": "jiè qì",
-      "subtitle": "hợp đồng vay mượn",
-      "detail": "hợp đồng vay mượn"
-    },
-    {
-      "title": "借字儿",
-      "reading": "jiè zì r",
-      "subtitle": "giấy nợ",
-      "detail": "giấy nợ; biên nhận khoản vay"
-    },
-    {
-      "title": "借据",
-      "reading": "jiè jù",
-      "subtitle": "biên nhận khoản vay",
-      "detail": "biên nhận khoản vay"
-    },
-    {
-      "title": "借方",
-      "reading": "jiè fāng",
-      "subtitle": "người vay",
-      "detail": "người vay; bên nợ (của bảng cân đối kế toán)"
-    },
-    {
       "title": "借方差额",
       "reading": "jiè fāng chā é",
       "subtitle": "số dư bên nợ (kế toán)",
       "detail": "số dư bên nợ (kế toán)"
-    },
-    {
-      "title": "借条",
-      "reading": "jiè tiáo",
-      "subtitle": "giấy vay nợ",
-      "detail": "giấy vay nợ; biên nhận nợ"
     },
     {
       "title": "借款",
@@ -1570,36 +826,6 @@
       "reading": "jiè ké",
       "subtitle": "(tài chính) thâu tóm một công ty làm vỏ bọc",
       "detail": "(tài chính) thâu tóm một công ty làm vỏ bọc"
-    },
-    {
-      "title": "借花献佛",
-      "reading": "jiè huā xiàn Fó",
-      "subtitle": "nghĩa đen: dâng Phật hoa mượn (thành ngữ)",
-      "detail": "nghĩa đen: dâng Phật hoa mượn (thành ngữ); nghĩa bóng: lấy lòng hoặc gây ảnh hưởng bằng tài sản của người khác; đạo văn"
-    },
-    {
-      "title": "借记",
-      "reading": "jiè jì",
-      "subtitle": "ghi nợ",
-      "detail": "ghi nợ"
-    },
-    {
-      "title": "借记卡",
-      "reading": "jiè jì kǎ",
-      "subtitle": "thẻ ghi nợ",
-      "detail": "thẻ ghi nợ"
-    },
-    {
-      "title": "借词",
-      "reading": "jiè cí",
-      "subtitle": "từ vay",
-      "detail": "từ vay; mượn cớ"
-    },
-    {
-      "title": "借译",
-      "reading": "jiè yì",
-      "subtitle": "dịch vay",
-      "detail": "dịch vay; mô phỏng"
     },
     {
       "title": "借贷",
@@ -1626,18 +852,6 @@
       "detail": "Sở Giao dịch Chứng khoán London (LSE)"
     },
     {
-      "title": "假借",
-      "reading": "jiǎ jiè",
-      "subtitle": "lợi dụng",
-      "detail": "lợi dụng; lấy cớ; giả mạo; dưới danh nghĩa; nguỵ trang là; khoan dung; tha thứ; chuỗi vay mượn (một trong Lục Thư 六书, sáu phương pháp cấu thành chữ Hán)"
-    },
-    {
-      "title": "假借字",
-      "reading": "jiǎ jiè zì",
-      "subtitle": "chữ vay mượn (một trong Lục Thư 六书 về cấu tạo chữ Hán)",
-      "detail": "chữ vay mượn (một trong Lục Thư 六书 về cấu tạo chữ Hán); chữ có nghĩa nhờ hình thức phát âm tương tự; còn gọi là chữ giả tá"
-    },
-    {
       "title": "假报告",
       "reading": "jiǎ bào gào",
       "subtitle": "báo cáo sai",
@@ -1656,22 +870,10 @@
       "detail": "bán khống (tài chính)"
     },
     {
-      "title": "做买卖",
-      "reading": "zuò mǎi mài",
-      "subtitle": "mua và bán",
-      "detail": "mua và bán; kinh doanh; buôn bán; giao dịch"
-    },
-    {
       "title": "停损单",
       "reading": "tíng sǔn dān",
       "subtitle": "lệnh cắt lỗ (tài chính)",
       "detail": "lệnh cắt lỗ (tài chính)"
-    },
-    {
-      "title": "停机",
-      "reading": "tíng jī",
-      "subtitle": "(máy móc) ngừng",
-      "detail": "(máy móc) ngừng; dừng hoạt động; đỗ máy bay; quay xong (chương trình TV, v.v.); tạm ngừng đường dây điện thoại; (điện thoại trả trước) hết tín dụng"
     },
     {
       "title": "停盘",
@@ -1690,24 +892,6 @@
       "reading": "jiàn kāng bǎo xiǎn",
       "subtitle": "bảo hiểm sức khỏe",
       "detail": "bảo hiểm sức khỏe"
-    },
-    {
-      "title": "备抵",
-      "reading": "bèi dǐ",
-      "subtitle": "một khoản dự phòng",
-      "detail": "một khoản dự phòng; dự phòng (sự giảm giá trị) (kế toán)"
-    },
-    {
-      "title": "催收",
-      "reading": "cuī shōu",
-      "subtitle": "thúc giục ai đó cung cấp gì đó",
-      "detail": "thúc giục ai đó cung cấp gì đó; (đặc biệt) thu đòi (khoản nợ); thu nợ"
-    },
-    {
-      "title": "催讨",
-      "reading": "cuī tǎo",
-      "subtitle": "đòi nợ",
-      "detail": "đòi nợ"
     },
     {
       "title": "催证",
@@ -1788,40 +972,16 @@
       "detail": "nghĩa đen: xây đài nợ cao (thành ngữ); nợ nần chồng chất"
     },
     {
-      "title": "价值量",
-      "reading": "jià zhí liàng",
-      "subtitle": "đại lượng giá trị",
-      "detail": "đại lượng giá trị; giá trị lao động (trong kinh tế, lao động vốn có trong một hàng hóa)"
-    },
-    {
       "title": "价款",
       "reading": "jià kuǎn",
       "subtitle": "chi phí",
       "detail": "chi phí"
     },
     {
-      "title": "俭省",
-      "reading": "jiǎn shěng",
-      "subtitle": "tiết kiệm",
-      "detail": "tiết kiệm; kinh tế; dè sẻn"
-    },
-    {
-      "title": "俭约",
-      "reading": "jiǎn yuē",
-      "subtitle": "tiết kiệm",
-      "detail": "tiết kiệm; kinh tế; tằn tiện"
-    },
-    {
       "title": "偿债",
       "reading": "cháng zhài",
       "subtitle": "trả nợ",
       "detail": "trả nợ"
-    },
-    {
-      "title": "偿清",
-      "reading": "cháng qīng",
-      "subtitle": "trả xong",
-      "detail": "trả xong; thanh toán nợ"
     },
     {
       "title": "优先股",
@@ -1854,64 +1014,10 @@
       "detail": "người gửi tiền (ngân hàng)"
     },
     {
-      "title": "储蓄卡",
-      "reading": "chǔ xù kǎ",
-      "subtitle": "thẻ ghi nợ",
-      "detail": "thẻ ghi nợ"
-    },
-    {
-      "title": "元宝",
-      "reading": "yuán bǎo",
-      "subtitle": "thỏi bạc hoặc vàng",
-      "detail": "thỏi bạc hoặc vàng; thỏi giả (đốt làm lễ vật cúng bái); một tên gọi cho tiền tệ cổ; một thiên tài hiếm có"
-    },
-    {
-      "title": "先天不足",
-      "reading": "xiān tiān bù zú",
-      "subtitle": "bị thiếu hụt bẩm sinh",
-      "detail": "bị thiếu hụt bẩm sinh; có nhược điểm vốn có"
-    },
-    {
-      "title": "先天性",
-      "reading": "xiān tiān xìng",
-      "subtitle": "bẩm sinh",
-      "detail": "bẩm sinh; nội tại; vốn có"
-    },
-    {
-      "title": "光大",
-      "reading": "guāng dà",
-      "subtitle": "rực rỡ",
-      "detail": "rực rỡ; tráng lệ; viết tắt của 中国光大银行 (Zhōng guó Guāng dà Yín háng), Ngân hàng Quang Đại Trung Quốc"
-    },
-    {
-      "title": "克勒",
-      "reading": "Kè lè",
-      "subtitle": "Keller hoặc Köhler (tên)",
-      "detail": "Keller hoặc Köhler (tên); Horst Köhler (1943-), nhà kinh tế và chính trị gia CDU của Đức, lãnh đạo IMF 2000-2004, tổng thống Đức 2004-2010"
-    },
-    {
-      "title": "克朗",
-      "reading": "kè lǎng",
-      "subtitle": "krone (đơn vị tiền tệ của Na Uy, Đan Mạch, Iceland và Thụy Điển) (từ mượn)",
-      "detail": "krone (đơn vị tiền tệ của Na Uy, Đan Mạch, Iceland và Thụy Điển) (từ mượn)"
-    },
-    {
-      "title": "克难",
-      "reading": "kè nán",
-      "subtitle": "xoay xở trong hoàn cảnh khó khăn bằng cách tháo vát",
-      "detail": "xoay xở trong hoàn cảnh khó khăn bằng cách tháo vát; (hoàn cảnh) khó khăn; thử thách; (ngân sách) eo hẹp; (đồ vật nhân tạo) tạm bợ; sơ sài và nhanh gọn"
-    },
-    {
       "title": "兑换率",
       "reading": "duì huàn lǜ",
       "subtitle": "tỷ giá hối đoái",
       "detail": "tỷ giá hối đoái"
-    },
-    {
-      "title": "免费搭车",
-      "reading": "miǎn fèi dā chē",
-      "subtitle": "hành vi hưởng miễn phí (kinh tế)",
-      "detail": "hành vi hưởng miễn phí (kinh tế)"
     },
     {
       "title": "免赔",
@@ -1926,46 +1032,16 @@
       "detail": "điều khoản miễn bồi thường (bảo hiểm)"
     },
     {
-      "title": "免除",
-      "reading": "miǎn chú",
-      "subtitle": "ngăn chặn",
-      "detail": "ngăn chặn; tránh; miễn; trừ; giảm nhẹ; (khoản nợ) miễn trả"
-    },
-    {
       "title": "儿童基金会",
       "reading": "Ér tóng Jī jīn huì",
       "subtitle": "UNICEF (Quỹ Nhi đồng Liên Hợp Quốc)",
       "detail": "UNICEF (Quỹ Nhi đồng Liên Hợp Quốc)"
     },
     {
-      "title": "入息",
-      "reading": "rù xī",
-      "subtitle": "thu nhập (Hồng Kông)",
-      "detail": "thu nhập (Hồng Kông)"
-    },
-    {
       "title": "入股",
       "reading": "rù gǔ",
       "subtitle": "đầu tư",
       "detail": "đầu tư"
-    },
-    {
-      "title": "入轨",
-      "reading": "rù guǐ",
-      "subtitle": "đi vào quỹ đạo",
-      "detail": "đi vào quỹ đạo"
-    },
-    {
-      "title": "内向",
-      "reading": "nèi xiàng",
-      "subtitle": "kín đáo (tính cách)",
-      "detail": "kín đáo (tính cách); hướng nội; (kinh tế, v.v.) hướng nội địa"
-    },
-    {
-      "title": "内幕交易",
-      "reading": "nèi mù jiāo yì",
-      "subtitle": "giao dịch nội gián",
-      "detail": "giao dịch nội gián; mua bán nội gián"
     },
     {
       "title": "内线交易",
@@ -1986,24 +1062,6 @@
       "detail": "Bảo hiểm Y tế Quốc gia (Đài Loan)"
     },
     {
-      "title": "两不相欠",
-      "reading": "liǎng bù xiāng qiàn",
-      "subtitle": "ngang bằng",
-      "detail": "ngang bằng; không ai nợ ai; hòa nhau"
-    },
-    {
-      "title": "两清",
-      "reading": "liǎng qīng",
-      "subtitle": "thanh toán sòng phẳng (giữa người vay và người cho vay hoặc giữa người mua và người bán)",
-      "detail": "thanh toán sòng phẳng (giữa người vay và người cho vay hoặc giữa người mua và người bán)"
-    },
-    {
-      "title": "八字方针",
-      "reading": "bā zì fāng zhēn",
-      "subtitle": "chính sách được diễn đạt bằng khẩu hiệu tám chữ",
-      "detail": "chính sách được diễn đạt bằng khẩu hiệu tám chữ; (đặc biệt) khẩu hiệu tám chữ cho chính sách kinh tế do Li Fuchun 李富春 (Lǐ Fu4chun1) đề xuất năm 1961: 調整、鞏固、充實、调整、巩固、充实、提高 \"điều chỉnh, củng cố, làm phong phú và nâng cao\""
-    },
-    {
       "title": "公允价值",
       "reading": "gōng yǔn jià zhí",
       "subtitle": "giá trị hợp lý (kế toán)",
@@ -2014,12 +1072,6 @@
       "reading": "gōng gòng cái chǎn",
       "subtitle": "tài sản công cộng",
       "detail": "tài sản công cộng"
-    },
-    {
-      "title": "公募",
-      "reading": "gōng mù",
-      "subtitle": "phát hành công khai (đầu tư)",
-      "detail": "phát hành công khai (đầu tư)"
     },
     {
       "title": "公司债",
@@ -2034,42 +1086,6 @@
       "detail": "tài chính công ty; tài chính doanh nghiệp"
     },
     {
-      "title": "公地悲剧",
-      "reading": "gōng dì bēi jù",
-      "subtitle": "bi kịch của tài nguyên chung (kinh tế)",
-      "detail": "bi kịch của tài nguyên chung (kinh tế)"
-    },
-    {
-      "title": "公家",
-      "reading": "gōng jiā",
-      "subtitle": "công chúng",
-      "detail": "công chúng; nhà nước; xã hội; ngân sách nhà nước"
-    },
-    {
-      "title": "公平交易",
-      "reading": "gōng píng jiāo yì",
-      "subtitle": "giao dịch công bằng",
-      "detail": "giao dịch công bằng"
-    },
-    {
-      "title": "公有化",
-      "reading": "gōng yǒu huà",
-      "subtitle": "quốc hữu hóa",
-      "detail": "quốc hữu hóa; chuyển thành tài sản chung"
-    },
-    {
-      "title": "公营经济",
-      "reading": "gōng yíng jīng jì",
-      "subtitle": "khu vực kinh tế công",
-      "detail": "khu vực kinh tế công"
-    },
-    {
-      "title": "公物",
-      "reading": "gōng wù",
-      "subtitle": "tài sản công",
-      "detail": "tài sản công"
-    },
-    {
       "title": "公益金",
       "reading": "gōng yì jīn",
       "subtitle": "quỹ phúc lợi công cộng",
@@ -2080,18 +1096,6 @@
       "reading": "gōng jī jīn",
       "subtitle": "quỹ dự trữ",
       "detail": "quỹ dự trữ; quỹ tích lũy"
-    },
-    {
-      "title": "公费",
-      "reading": "gōng fèi",
-      "subtitle": "chi phí công",
-      "detail": "chi phí công"
-    },
-    {
-      "title": "公转",
-      "reading": "gōng zhuàn",
-      "subtitle": "sự quay quanh quỹ đạo",
-      "detail": "sự quay quanh quỹ đạo"
     },
     {
       "title": "共同基金",
@@ -2118,12 +1122,6 @@
       "detail": "tái cấp vốn; tái cấu trúc (một khoản vay)"
     },
     {
-      "title": "冗费",
-      "reading": "rǒng fèi",
-      "subtitle": "chi phí không cần thiết",
-      "detail": "chi phí không cần thiết"
-    },
-    {
       "title": "冤有头，债有主",
       "reading": "yuān yǒu tóu , zhài yǒu zhǔ",
       "subtitle": "mỗi nỗi oan có người chịu trách nhiệm, mỗi món nợ có người mắc (thành ngữ)",
@@ -2142,70 +1140,10 @@
       "detail": "ra khỏi hôn nhân mà không có gì (không tài sản hay của cải)"
     },
     {
-      "title": "凯恩斯",
-      "reading": "Kǎi ēn sī",
-      "subtitle": "Keynes (tên)",
-      "detail": "Keynes (tên); John Maynard Keynes (1883-1946), nhà kinh tế học người Anh có tầm ảnh hưởng lớn; Cairns, thành phố ở Queensland, Úc"
-    },
-    {
-      "title": "出借",
-      "reading": "chū jiè",
-      "subtitle": "cho mượn",
-      "detail": "cho mượn; cho vay"
-    },
-    {
-      "title": "出汁",
-      "reading": "chū zhī",
-      "subtitle": "dashi (nước dùng trong ẩm thực Nhật Bản) (vay mượn chính tả từ tiếng Nhật)",
-      "detail": "dashi (nước dùng trong ẩm thực Nhật Bản) (vay mượn chính tả từ tiếng Nhật)"
-    },
-    {
-      "title": "出盘",
-      "reading": "chū pán",
-      "subtitle": "bán hết",
-      "detail": "bán hết; thoái vốn kinh doanh"
-    },
-    {
-      "title": "出纳员",
-      "reading": "chū nà yuán",
-      "subtitle": "thu ngân",
-      "detail": "thu ngân; giao dịch viên; thủ quỹ"
-    },
-    {
-      "title": "出脱",
-      "reading": "chū tuō",
-      "subtitle": "xoay xở để bán",
-      "detail": "xoay xở để bán; xử lý bằng cách bán; tống khứ tài sản; tìm cách thoái thác (tội danh); giải thoát ai đó (khỏi rắc rối); minh oan; trở nên xinh đẹp hơn (với trẻ em)"
-    },
-    {
-      "title": "出让",
-      "reading": "chū ràng",
-      "subtitle": "chuyển nhượng (tài sản hoặc quyền lợi cho người khác)",
-      "detail": "chuyển nhượng (tài sản hoặc quyền lợi cho người khác)"
-    },
-    {
       "title": "出资",
       "reading": "chū zī",
       "subtitle": "cấp vốn",
       "detail": "cấp vốn; bỏ tiền vào cái gì; đầu tư"
-    },
-    {
-      "title": "分封",
-      "reading": "fēn fēng",
-      "subtitle": "phân chia và ban tặng (tài sản cho hậu duệ)",
-      "detail": "phân chia và ban tặng (tài sản cho hậu duệ)"
-    },
-    {
-      "title": "分担",
-      "reading": "fēn dān",
-      "subtitle": "chia sẻ (gánh nặng, chi phí, trách nhiệm)",
-      "detail": "chia sẻ (gánh nặng, chi phí, trách nhiệm)"
-    },
-    {
-      "title": "分摊",
-      "reading": "fēn tān",
-      "subtitle": "chia sẻ (chi phí, trách nhiệm)",
-      "detail": "chia sẻ (chi phí, trách nhiệm); phân bổ"
     },
     {
       "title": "分产主义",
@@ -2244,18 +1182,6 @@
       "detail": "tính toán; cân nhắc (lợi và hại); xem là có lợi; đáng giá; đáng đồng tiền; hiệu quả chi phí"
     },
     {
-      "title": "列克",
-      "reading": "liè kè",
-      "subtitle": "lek (đơn vị tiền tệ của Albania)",
-      "detail": "lek (đơn vị tiền tệ của Albania)"
-    },
-    {
-      "title": "列弗",
-      "reading": "liè fú",
-      "subtitle": "lev (đơn vị tiền tệ của Bulgaria)",
-      "detail": "lev (đơn vị tiền tệ của Bulgaria)"
-    },
-    {
       "title": "利基",
       "reading": "lì jī",
       "subtitle": "tài sản mang lại lợi thế cạnh tranh",
@@ -2286,12 +1212,6 @@
       "detail": "tiền lãi (của khoản vay, v.v.)"
     },
     {
-      "title": "删减",
-      "reading": "shān jiǎn",
-      "subtitle": "rút gọn (một văn bản)",
-      "detail": "rút gọn (một văn bản); cắt bỏ (trong phim); cắt giảm (ngân sách, chương trình học)"
-    },
-    {
       "title": "到岸价",
       "reading": "dào àn jià",
       "subtitle": "giá thành, bảo hiểm và cước phí (CIF) (vận tải)",
@@ -2310,12 +1230,6 @@
       "detail": "sử dụng thẻ tín dụng (hoặc thẻ quẹt, thẻ thông minh, v.v.)"
     },
     {
-      "title": "刷单",
-      "reading": "shuā dān",
-      "subtitle": "tạo giao dịch giả để lừa một nền tảng trực tuyến thương mại (nền tảng thưởng cho người dùn",
-      "detail": "tạo giao dịch giả để lừa một nền tảng trực tuyến thương mại (nền tảng thưởng cho người dùng thực hiện nhiều giao dịch)"
-    },
-    {
       "title": "刷爆",
       "reading": "shuā bào",
       "subtitle": "quẹt tối đa hạn mức (thẻ tín dụng)",
@@ -2328,52 +1242,10 @@
       "detail": "nhà kinh doanh chứng khoán; môi giới cổ phiếu"
     },
     {
-      "title": "刚需",
-      "reading": "gāng xū",
-      "subtitle": "(kinh tế) nhu cầu cứng nhắc",
-      "detail": "(kinh tế) nhu cầu cứng nhắc; nhu cầu không co giãn (viết tắt của 刚性需求 (gāng xìng xū qiú))"
-    },
-    {
-      "title": "剥夺",
-      "reading": "bō duó",
-      "subtitle": "tước đoạt",
-      "detail": "tước đoạt; trưng dụng; tước bỏ (tài sản của ai đó)"
-    },
-    {
-      "title": "剩余价值",
-      "reading": "shèng yú jià zhí",
-      "subtitle": "(kinh tế) giá trị thặng dư",
-      "detail": "(kinh tế) giá trị thặng dư"
-    },
-    {
-      "title": "剪刀差",
-      "reading": "jiǎn dāo chā",
-      "subtitle": "kéo giá (mắc kẹt giữa thu nhập thấp và giá cao)",
-      "detail": "kéo giá (mắc kẹt giữa thu nhập thấp và giá cao)"
-    },
-    {
-      "title": "副省级城市",
-      "reading": "fù shěng jí chéng shì",
-      "subtitle": "thành phố phó tỉnh cấp (có địa vị kinh tế độc lập trong một tỉnh)",
-      "detail": "thành phố phó tỉnh cấp (có địa vị kinh tế độc lập trong một tỉnh)"
-    },
-    {
-      "title": "副总裁",
-      "reading": "fù zǒng cái",
-      "subtitle": "phó chủ tịch (một tổ chức)",
-      "detail": "phó chủ tịch (một tổ chức); phó chủ tịch (một công ty); phó thống đốc (ngân hàng)"
-    },
-    {
       "title": "创投基金",
       "reading": "chuàng tóu jī jīn",
       "subtitle": "quỹ vốn đầu tư mạo hiểm",
       "detail": "quỹ vốn đầu tư mạo hiểm"
-    },
-    {
-      "title": "创收",
-      "reading": "chuàng shōu",
-      "subtitle": "tạo doanh thu",
-      "detail": "tạo doanh thu; tạo thêm thu nhập"
     },
     {
       "title": "创业投资",
@@ -2406,22 +1278,10 @@
       "detail": "tăng lãi suất"
     },
     {
-      "title": "劣币驱逐良币",
-      "reading": "liè bì qū zhú liáng bì",
-      "subtitle": "tiền xấu đuổi tiền tốt (kinh tế)",
-      "detail": "tiền xấu đuổi tiền tốt (kinh tế)"
-    },
-    {
       "title": "助学贷款",
       "reading": "zhù xué dài kuǎn",
       "subtitle": "khoản vay sinh viên",
       "detail": "khoản vay sinh viên"
-    },
-    {
-      "title": "助推",
-      "reading": "zhù tuī",
-      "subtitle": "(hàng không vũ trụ) tăng cường",
-      "detail": "(hàng không vũ trụ) tăng cường; chất đẩy (tên lửa); (kinh tế học hành vi) thúc đẩy nhẹ"
     },
     {
       "title": "动产",
@@ -2434,12 +1294,6 @@
       "reading": "láo dòng bǎo xiǎn",
       "subtitle": "bảo hiểm lao động",
       "detail": "bảo hiểm lao động"
-    },
-    {
-      "title": "劳埃德",
-      "reading": "Láo āi dé",
-      "subtitle": "Lloyd (tên)",
-      "detail": "Lloyd (tên); Lloyd's (tập đoàn bảo hiểm có trụ sở tại London)"
     },
     {
       "title": "劳资",
@@ -2524,6 +1378,1152 @@
       "reading": "shēng xī",
       "subtitle": "tăng lãi suất",
       "detail": "tăng lãi suất"
+    },
+    {
+      "title": "付账",
+      "reading": "fù zhàng",
+      "subtitle": "thanh toán hóa đơn",
+      "detail": "Hán-Việt: PHÓ TRƯỚNG • Phồn thể: 付賬"
+    },
+    {
+      "title": "债券",
+      "reading": "zhài quàn",
+      "subtitle": "trái phiếu; tín phiếu",
+      "detail": "Hán-Việt: TRÁI KHOÁN • Cấp độ: HSK6 • Ví dụ: 报告须附带董事会有关债券发行决定之說明书及相关资料。 (Bào gào xū fù dài dǒng shì huì yǒu guān zhài quàn fā行 jué dìng zhī說 míng shū jí xiāng guān zī料.) — Báo cáo phải kèm theo tài liệu và hồ sơ giải trình quyết định của Hội đồng quản trị về phát hành trái phiếu."
+    },
+    {
+      "title": "公债",
+      "reading": "gōng zhài",
+      "subtitle": "trái phiếu chính phủ",
+      "detail": "Hán-Việt: CÔNG TRÁI • Phồn thể: 公債"
+    },
+    {
+      "title": "公债券",
+      "reading": "gōng zhài quàn",
+      "subtitle": "trái phiếu công",
+      "detail": "Hán-Việt: CÔNG TRÁI KHOÁN • Phồn thể: 公債券"
+    },
+    {
+      "title": "利市",
+      "reading": "lì shì",
+      "subtitle": "lợi nhuận kinh doanh; cát tường; may mắn; một khoản tiền nhỏ mừng ngày lễ",
+      "detail": "Hán-Việt: LỢI THỊ"
+    },
+    {
+      "title": "利得",
+      "reading": "lì dé",
+      "subtitle": "lợi nhuận; kiếm được",
+      "detail": "Hán-Việt: LỢI ĐẮC"
+    },
+    {
+      "title": "利得税",
+      "reading": "lì dé shuì",
+      "subtitle": "thuế lợi nhuận",
+      "detail": "Hán-Việt: LỢI ĐẮC THUẾ • Phồn thể: 利得稅"
+    },
+    {
+      "title": "利润",
+      "reading": "lì rùn",
+      "subtitle": "lợi nhuận",
+      "detail": "Hán-Việt: LỢI NHUẬN • Cấp độ: HSK5 • Ví dụ: 实现产值、利润和财政收入同步增长。 (Shí xiàn chǎn zhí, lì rùn hé cái zhèng shōu rù tóng bù zēng zhǎng.) — thực hiện tăng giá trị sản lượng, lợi nhuận và thu nhập phải đồng bộ."
+    },
+    {
+      "title": "利润率",
+      "reading": "lì rùn lǜ",
+      "subtitle": "tỷ suất lợi nhuận",
+      "detail": "Hán-Việt: LỢI NHUẬN SUẤT • Phồn thể: 利潤率"
+    },
+    {
+      "title": "到账",
+      "reading": "dào zhàng",
+      "subtitle": "(của tiền) đến tài khoản",
+      "detail": "Hán-Việt: ĐÁO TRƯỚNG • Phồn thể: 到賬"
+    },
+    {
+      "title": "创利",
+      "reading": "chuàng lì",
+      "subtitle": "tạo lợi nhuận",
+      "detail": "Hán-Việt: SÁNG LỢI • Phồn thể: 創利"
+    },
+    {
+      "title": "汇款",
+      "reading": "huì kuǎn",
+      "subtitle": "chuyển tiền; chuyển khoản",
+      "detail": "Hán-Việt: HỐI KHOẢN • Cấp độ: HSK5 • Ví dụ: 外商直接投资和汇款是越南美元储备的重要来源。 (Wài shāng zhí jiē tóu zī hé huì kuǎn shì yuè nán měi yuán chǔ bèi de zhòng yào lái yuán.) — Đầu tư trực tiếp nước ngoài và lượng kiều hối gửi về nước là nguồn dự trữ đồng đô-la Mỹ quan trọng của Việt Nam."
+    },
+    {
+      "title": "卡债",
+      "reading": "kǎ zhài",
+      "subtitle": "nợ thẻ tín dụng",
+      "detail": "Hán-Việt: TẠP TRÁI • Phồn thể: 卡債"
+    },
+    {
+      "title": "印子钱",
+      "reading": "yìn zi qián",
+      "subtitle": "cho vay nặng lãi; khoản vay lãi suất cao (thời trước)",
+      "detail": "Hán-Việt: ẤN TỬ TIỀN • Phồn thể: 印子錢"
+    },
+    {
+      "title": "参股",
+      "reading": "cān gǔ",
+      "subtitle": "tham gia cổ phần (tài chính)",
+      "detail": "Hán-Việt: THAM CỔ • Phồn thể: 參股"
+    },
+    {
+      "title": "友邦保险",
+      "reading": "Yǒu bāng Bǎo xiǎn",
+      "subtitle": "Tập đoàn AIA, công ty bảo hiểm",
+      "detail": "Hán-Việt: HỮU BANG BẢO HIỂM • Phồn thể: 友邦保險"
+    },
+    {
+      "title": "受保人",
+      "reading": "shòu bǎo rén",
+      "subtitle": "người được bảo hiểm; người được một hợp đồng bảo hiểm bao phủ",
+      "detail": "Hán-Việt: THỤ BẢO NHÂN"
+    },
+    {
+      "title": "可转债",
+      "reading": "kě zhuǎn zhài",
+      "subtitle": "nợ chuyển đổi; trái phiếu chuyển đổi",
+      "detail": "Hán-Việt: KHẢ CHUYỂN TRÁI • Phồn thể: 可轉債"
+    },
+    {
+      "title": "可转让证券",
+      "reading": "kě zhuǎn ràng zhèng quàn",
+      "subtitle": "chứng khoán chuyển nhượng được",
+      "detail": "Hán-Việt: KHẢ CHUYỂN NHƯỢNG CHỨNG KHOÁN • Phồn thể: 可轉讓證券"
+    },
+    {
+      "title": "台股",
+      "reading": "tái gǔ",
+      "subtitle": "Sở Giao dịch Chứng khoán Đài Bắc, viết tắt của 台北股市 (Tái běi Gǔ shì)",
+      "detail": "Hán-Việt: ĐÀI CỔ"
+    },
+    {
+      "title": "合众银行",
+      "reading": "Hé zhòng Yín háng",
+      "subtitle": "Bancorp, một ngân hàng Mỹ",
+      "detail": "Hán-Việt: HỢP CHÚNG NGÂN HÀNG • Phồn thể: 合眾銀行"
+    },
+    {
+      "title": "名义账户",
+      "reading": "míng yì zhàng hù",
+      "subtitle": "tài khoản ngân hàng danh nghĩa",
+      "detail": "Hán-Việt: DANH NGHĨA TRƯỚNG HỘ • Phồn thể: 名義賬戶"
+    },
+    {
+      "title": "唯利是图",
+      "reading": "wéi lì shì tú",
+      "subtitle": "(thành ngữ) chỉ mưu cầu lợi lộc; đặt lợi nhuận lên trên hết",
+      "detail": "Hán-Việt: DUY LỢI THỊ ĐỒ • Phồn thể: 唯利是圖"
+    },
+    {
+      "title": "商人银行",
+      "reading": "shāng rén yín háng",
+      "subtitle": "ngân hàng thương mại",
+      "detail": "Hán-Việt: THƯƠNG NHÂN NGÂN HÀNG • Phồn thể: 商人銀行"
+    },
+    {
+      "title": "商业银行",
+      "reading": "shāng yè yín háng",
+      "subtitle": "ngân hàng thương mại",
+      "detail": "Hán-Việt: THƯƠNG NGHIỆP NGÂN HÀNG • Phồn thể: 商業銀行"
+    },
+    {
+      "title": "单位信托",
+      "reading": "dān wèi xìn tuō",
+      "subtitle": "quỹ đầu tư đơn vị (tài chính)",
+      "detail": "Hán-Việt: ĐƠN VỊ TÍN THÁC • Phồn thể: 單位信托"
+    },
+    {
+      "title": "国库券",
+      "reading": "guó kù quàn",
+      "subtitle": "trái phiếu chính phủ",
+      "detail": "Hán-Việt: QUỐC KHỐ KHOÁN • Phồn thể: 國庫券"
+    },
+    {
+      "title": "国防预算",
+      "reading": "guó fáng yù suàn",
+      "subtitle": "ngân sách quốc phòng",
+      "detail": "Hán-Việt: QUỐC PHÒNG DỰ TOÁN • Phồn thể: 國防預算"
+    },
+    {
+      "title": "地下钱庄",
+      "reading": "dì xià qián zhuāng",
+      "subtitle": "ngân hàng ngầm; ngân hàng tư nhân bất hợp pháp; cho vay nặng lãi",
+      "detail": "Hán-Việt: ĐỊA HẠ TIỀN TRANG • Phồn thể: 地下錢莊"
+    },
+    {
+      "title": "垃圾股",
+      "reading": "lā jī gǔ",
+      "subtitle": "trái phiếu rác; trái phiếu lợi suất cao",
+      "detail": "Hán-Việt: LẠP NGẬP CỔ"
+    },
+    {
+      "title": "基因库",
+      "reading": "jī yīn kù",
+      "subtitle": "ngân hàng gen",
+      "detail": "Hán-Việt: CƠ NHÂN KHỐ • Phồn thể: 基因庫"
+    },
+    {
+      "title": "基本利率",
+      "reading": "jī běn lì lǜ",
+      "subtitle": "lãi suất cơ bản (ví dụ: lãi suất do ngân hàng trung ương thiết lập)",
+      "detail": "Hán-Việt: CƠ BẢN LỢI SUẤT"
+    },
+    {
+      "title": "基本点",
+      "reading": "jī běn diǎn",
+      "subtitle": "điểm mấu chốt; cốt lõi; điểm cơ bản (tài chính), viết tắt của 基点 (jī diǎn)",
+      "detail": "Hán-Việt: CƠ BẢN ĐIỂM • Phồn thể: 基本點"
+    },
+    {
+      "title": "基线",
+      "reading": "jī xiàn",
+      "subtitle": "đường cơ sở (trắc địa, ngân sách, kiểu chữ, v.v.); (toán) đáy (của tam giác)",
+      "detail": "Hán-Việt: CƠ TUYẾN • Phồn thể: 基線"
+    },
+    {
+      "title": "基点",
+      "reading": "jī diǎn",
+      "subtitle": "cơ sở; trung tâm; cơ điểm; điểm xuất phát; điểm bắt đầu; (tài chính) điểm cơ bản",
+      "detail": "Hán-Việt: CƠ ĐIỂM • Phồn thể: 基點"
+    },
+    {
+      "title": "报帐",
+      "reading": "bào zhàng",
+      "subtitle": "nộp báo cáo tài chính; nộp bảng kê chi tiêu; xin hoàn trả chi phí",
+      "detail": "Hán-Việt: BÁO TRƯỚNG • Phồn thể: 報帳"
+    },
+    {
+      "title": "报收",
+      "reading": "bào shōu",
+      "subtitle": "(cổ phiếu trên thị trường chứng khoán) đóng cửa ở (mức giá nhất định)",
+      "detail": "Hán-Việt: BÁO THU • Phồn thể: 報收"
+    },
+    {
+      "title": "报账",
+      "reading": "bào zhàng",
+      "subtitle": "báo cáo chi tiêu; nộp báo cáo tài chính",
+      "detail": "Hán-Việt: BÁO TRƯỚNG • Phồn thể: 報賬"
+    },
+    {
+      "title": "寿险",
+      "reading": "shòu xiǎn",
+      "subtitle": "bảo hiểm nhân thọ; viết tắt của 人寿保险",
+      "detail": "Hán-Việt: THỌ HIỂM • Phồn thể: 壽險"
+    },
+    {
+      "title": "大计",
+      "reading": "dà jì",
+      "subtitle": "chương trình quy mô lớn có tầm quan trọng lâu dài; dự án quan trọng hàng đầu; suy nghĩ lớn; kiểm toán quốc gia hàng năm",
+      "detail": "Hán-Việt: ĐẠI KẾ • Phồn thể: 大計"
+    },
+    {
+      "title": "央财",
+      "reading": "Yāng Cái",
+      "subtitle": "Đại học Tài chính và Kinh tế Trung ương, Bắc Kinh; viết tắt của 中央财经大学 (Zhōng yāng Cái jīng Dà xué)",
+      "detail": "Hán-Việt: ƯƠNG TÀI • Phồn thể: 央財"
+    },
+    {
+      "title": "存入",
+      "reading": "cún rù",
+      "subtitle": "gửi vào (ví dụ: tài khoản ngân hàng)",
+      "detail": "Hán-Việt: TỒN NHẬP"
+    },
+    {
+      "title": "存户",
+      "reading": "cún hù",
+      "subtitle": "người gửi tiền (trong ngân hàng hoặc cổ phiếu)",
+      "detail": "Hán-Việt: TỒN HỘ • Phồn thể: 存戶"
+    },
+    {
+      "title": "存折",
+      "reading": "cún zhé",
+      "subtitle": "sổ tiết kiệm; sổ ngân hàng",
+      "detail": "Hán-Việt: TỒN TRIỆP • Phồn thể: 存摺"
+    },
+    {
+      "title": "存款准备金",
+      "reading": "cún kuǎn zhǔn bèi jīn",
+      "subtitle": "dự trữ bắt buộc (tài chính)",
+      "detail": "Hán-Việt: TỒN KHOẢN CHUẨN BỊ KIM • Phồn thể: 存款准備金"
+    },
+    {
+      "title": "存款单",
+      "reading": "cún kuǎn dān",
+      "subtitle": "chứng chỉ tiền gửi",
+      "detail": "Hán-Việt: TỒN KHOẢN ĐƠN • Phồn thể: 存款單"
+    },
+    {
+      "title": "存款证",
+      "reading": "cún kuǎn zhèng",
+      "subtitle": "chứng chỉ tiền gửi",
+      "detail": "Hán-Việt: TỒN KHOẢN CHỨNG • Phồn thể: 存款證"
+    },
+    {
+      "title": "存簿",
+      "reading": "cún bù",
+      "subtitle": "sổ tiết kiệm; sổ tài khoản ngân hàng",
+      "detail": "Hán-Việt: TỒN BỘ"
+    },
+    {
+      "title": "存托凭证",
+      "reading": "cún tuō píng zhèng",
+      "subtitle": "cổ phiếu lưu ký; chứng chỉ lưu ký (DR)",
+      "detail": "Hán-Việt: TỒN THÁC BẰNG CHỨNG • Phồn thể: 存託憑證"
+    },
+    {
+      "title": "存贷",
+      "reading": "cún dài",
+      "subtitle": "tiền gửi và khoản vay",
+      "detail": "Hán-Việt: TỒN THẢI • Phồn thể: 存貸"
+    },
+    {
+      "title": "存贷款",
+      "reading": "cún dài kuǎn",
+      "subtitle": "tiền gửi tiết kiệm và khoản vay",
+      "detail": "Hán-Việt: TỒN THẢI KHOẢN • Phồn thể: 存貸款"
+    },
+    {
+      "title": "定存",
+      "reading": "dìng cún",
+      "subtitle": "chứng chỉ tiền gửi; tiền gửi có kỳ hạn; viết tắt của 定期存款 (dìng qī cún kuǎn)",
+      "detail": "Hán-Việt: ĐỊNH TỒN"
+    },
+    {
+      "title": "定期存款",
+      "reading": "dìng qī cún kuǎn",
+      "subtitle": "tiền gửi cố định; tiền gửi có kỳ hạn; chứng chỉ tiền gửi (ngân hàng)",
+      "detail": "Hán-Việt: ĐỊNH KỲ TỒN KHOẢN"
+    },
+    {
+      "title": "实利",
+      "reading": "shí lì",
+      "subtitle": "lợi thế; lợi ích; lợi nhuận ròng",
+      "detail": "Hán-Việt: THỰC LỢI • Phồn thể: 實利"
+    },
+    {
+      "title": "实收资本",
+      "reading": "shí shōu zī běn",
+      "subtitle": "vốn góp; vốn đã nộp (tài chính)",
+      "detail": "Hán-Việt: THỰC THU TƯ BẢN • Phồn thể: 實收資本"
+    },
+    {
+      "title": "实缴资本",
+      "reading": "shí jiǎo zī běn",
+      "subtitle": "vốn đã góp; vốn đã nộp (tài chính)",
+      "detail": "Hán-Việt: THỰC CHƯỚC TƯ BẢN • Phồn thể: 實繳資本"
+    },
+    {
+      "title": "审核",
+      "reading": "shěn hé",
+      "subtitle": "kiểm toán; điều tra kỹ lưỡng",
+      "detail": "Hán-Việt: THẨM HẠCH • Phồn thể: 審核"
+    },
+    {
+      "title": "审计",
+      "reading": "shěn jì",
+      "subtitle": "kiểm toán; kiểm tra tài chính",
+      "detail": "Hán-Việt: THẨM KẾ • Phồn thể: 審計"
+    },
+    {
+      "title": "审计员",
+      "reading": "shěn jì yuán",
+      "subtitle": "kế toán; kiểm toán viên",
+      "detail": "Hán-Việt: THẨM KẾ VIÊN • Phồn thể: 審計員"
+    },
+    {
+      "title": "审计署",
+      "reading": "shěn jì shǔ",
+      "subtitle": "văn phòng kiểm toán; ủy ban kiểm toán công",
+      "detail": "Hán-Việt: THẨM KẾ THỰ • Phồn thể: 審計署"
+    },
+    {
+      "title": "审计长",
+      "reading": "shěn jì zhǎng",
+      "subtitle": "kiểm toán trưởng",
+      "detail": "Hán-Việt: THẨM KẾ TRƯỞNG • Phồn thể: 審計長"
+    },
+    {
+      "title": "封存",
+      "reading": "fēng cún",
+      "subtitle": "niêm phong; lưu trữ (để bảo quản); đóng băng (tài khoản); bảo quản dài hạn",
+      "detail": "Hán-Việt: PHONG TỒN"
+    },
+    {
+      "title": "对本",
+      "reading": "duì běn",
+      "subtitle": "(lợi nhuận) bằng với vốn; Bằng 100 phần trăm lợi nhuận",
+      "detail": "Hán-Việt: ĐỐI BẢN • Phồn thể: 對本"
+    },
+    {
+      "title": "小额融资",
+      "reading": "xiǎo é róng zī",
+      "subtitle": "tài chính vi mô",
+      "detail": "Hán-Việt: TIỂU NGẠCH DUNG TƯ • Phồn thể: 小額融資"
+    },
+    {
+      "title": "工商银行",
+      "reading": "Gōng Shāng Yín háng",
+      "subtitle": "Ngân hàng Công thương Trung Quốc",
+      "detail": "Hán-Việt: CÔNG THƯƠNG NGÂN HÀNG • Phồn thể: 工商銀行"
+    },
+    {
+      "title": "巴克莱银行",
+      "reading": "Bā kè lái Yín háng",
+      "subtitle": "Ngân hàng Barclays",
+      "detail": "Hán-Việt: BA KHẮC LAI NGÂN HÀNG • Phồn thể: 巴克萊銀行"
+    },
+    {
+      "title": "市净率",
+      "reading": "shì jìng lǜ",
+      "subtitle": "tỷ lệ giá trên sổ sách (tài chính)",
+      "detail": "Hán-Việt: THỊ TỊNH SUẤT • Phồn thể: 市淨率"
+    },
+    {
+      "title": "帐户",
+      "reading": "zhàng hù",
+      "subtitle": "tài khoản (ngân hàng, máy tính, v.v.)",
+      "detail": "Hán-Việt: TRƯỚNG HỘ • Phồn thể: 帳戶"
+    },
+    {
+      "title": "平均成本法",
+      "reading": "píng jūn chéng běn fǎ",
+      "subtitle": "(tài chính) phương pháp trung bình giá",
+      "detail": "Hán-Việt: BÌNH QUÂN THÀNH BẢN PHÁP"
+    },
+    {
+      "title": "平账",
+      "reading": "píng zhàng",
+      "subtitle": "(kế toán) cân bằng sổ sách",
+      "detail": "Hán-Việt: BÌNH TRƯỚNG • Phồn thể: 平賬"
+    },
+    {
+      "title": "年度预算",
+      "reading": "nián dù yù suàn",
+      "subtitle": "ngân sách hàng năm",
+      "detail": "Hán-Việt: NIÊN ĐỘ DỰ TOÁN • Phồn thể: 年度預算"
+    },
+    {
+      "title": "年表",
+      "reading": "nián biǎo",
+      "subtitle": "mốc thời gian; niên biểu; sử biên niên; năm tài chính; năm",
+      "detail": "Hán-Việt: NIÊN BIỂU"
+    },
+    {
+      "title": "往来帐户",
+      "reading": "wǎng lái zhàng hù",
+      "subtitle": "tài khoản vãng lai (trong ngân hàng)",
+      "detail": "Hán-Việt: VÃNG LAI TRƯỚNG HỘ • Phồn thể: 往來帳戶"
+    },
+    {
+      "title": "后账",
+      "reading": "hòu zhàng",
+      "subtitle": "tài khoản không công khai; giải quyết sau; đổ lỗi sau sự kiện",
+      "detail": "Hán-Việt: HẬU TRƯỚNG • Phồn thể: 後賬"
+    },
+    {
+      "title": "征信",
+      "reading": "zhēng xìn",
+      "subtitle": "kiểm tra độ tin cậy; đáng tin cậy; báo cáo tín dụng",
+      "detail": "Hán-Việt: TRƯNG TÍN • Phồn thể: 徵信"
+    },
+    {
+      "title": "征信社",
+      "reading": "zhēng xìn shè",
+      "subtitle": "(Đài Loan) điều tra viên tư nhân; công ty tín dụng",
+      "detail": "Hán-Việt: TRƯNG TÍN XÃ • Phồn thể: 徵信社"
+    },
+    {
+      "title": "德意志银行",
+      "reading": "Dé yì zhì Yín háng",
+      "subtitle": "Ngân hàng Deutsche",
+      "detail": "Hán-Việt: ĐỨC Ý CHÍ NGÂN HÀNG • Phồn thể: 德意志銀行"
+    },
+    {
+      "title": "恒生银行",
+      "reading": "Héng shēng Yín háng",
+      "subtitle": "Ngân hàng Hang Seng, Hồng Kông",
+      "detail": "Hán-Việt: HẰNG SINH NGÂN HÀNG • Phồn thể: 恒生銀行"
+    },
+    {
+      "title": "息率",
+      "reading": "xī lǜ",
+      "subtitle": "lãi suất",
+      "detail": "Hán-Việt: TỨC SUẤT"
+    },
+    {
+      "title": "应计",
+      "reading": "yīng jì",
+      "subtitle": "cơ sở dồn tích (kế toán)",
+      "detail": "Hán-Việt: ƯNG KẾ • Phồn thể: 應計"
+    },
+    {
+      "title": "应计基础",
+      "reading": "yīng jì jī chǔ",
+      "subtitle": "cơ sở dồn tích (kế toán)",
+      "detail": "Hán-Việt: ƯNG KẾ CƠ SỞ • Phồn thể: 應計基礎"
+    },
+    {
+      "title": "成份股",
+      "reading": "chéng fèn gǔ",
+      "subtitle": "cổ phiếu được bao gồm trong chỉ số tổng hợp",
+      "detail": "Hán-Việt: THÀNH PHÂN CỔ"
+    },
+    {
+      "title": "户部",
+      "reading": "Hù bù",
+      "subtitle": "Bộ Hộ, cơ quan phụ trách tài chính thời Trung Quốc cổ đại",
+      "detail": "Hán-Việt: HỘ BỘ • Phồn thể: 戶部"
+    },
+    {
+      "title": "户头",
+      "reading": "hù tóu",
+      "subtitle": "tài khoản ngân hàng",
+      "detail": "Hán-Việt: HỘ ĐẦU • Phồn thể: 戶頭"
+    },
+    {
+      "title": "承销利差",
+      "reading": "chéng xiāo lì chā",
+      "subtitle": "chênh lệch lãi suất bảo lãnh phát hành",
+      "detail": "Hán-Việt: THỪA TIÊU LỢI SAI • Phồn thể: 承銷利差"
+    },
+    {
+      "title": "投保",
+      "reading": "tóu bǎo",
+      "subtitle": "mua bảo hiểm; bảo hiểm",
+      "detail": "Hán-Việt: ĐẦU BẢO"
+    },
+    {
+      "title": "投保人",
+      "reading": "tóu bǎo rén",
+      "subtitle": "người giữ hợp đồng bảo hiểm; người được bảo hiểm",
+      "detail": "Hán-Việt: ĐẦU BẢO NHÂN"
+    },
+    {
+      "title": "投保方",
+      "reading": "tóu bǎo fāng",
+      "subtitle": "bên mua bảo hiểm (bảo hiểm)",
+      "detail": "Hán-Việt: ĐẦU BẢO PHƯƠNG"
+    },
+    {
+      "title": "投契",
+      "reading": "tóu qì",
+      "subtitle": "hòa hợp (với ai đó); tâm đầu ý hợp; đầu cơ (thị trường tài chính)",
+      "detail": "Hán-Việt: ĐẦU KHẾ"
+    },
+    {
+      "title": "抵用金",
+      "reading": "dǐ yòng jīn",
+      "subtitle": "tín dụng cửa hàng (số tiền được chi tại một nhà bán lẻ cụ thể)",
+      "detail": "Hán-Việt: ĐỂ DỤNG KIM"
+    },
+    {
+      "title": "拆账",
+      "reading": "chāi zhàng",
+      "subtitle": "làm việc trong một doanh nghiệp để chia sẻ lợi nhuận",
+      "detail": "Hán-Việt: SÁCH TRƯỚNG • Phồn thể: 拆賬"
+    },
+    {
+      "title": "抛补套利",
+      "reading": "pāo bǔ tào lì",
+      "subtitle": "kinh doanh chênh lệch giá có bảo hiểm",
+      "detail": "Hán-Việt: PHAO BỔ SÁO LỢI • Phồn thể: 拋補套利"
+    },
+    {
+      "title": "拒保",
+      "reading": "jù bǎo",
+      "subtitle": "từ chối bảo hiểm; loại trừ khỏi phạm vi bảo hiểm",
+      "detail": "Hán-Việt: CỰ BẢO"
+    },
+    {
+      "title": "持股",
+      "reading": "chí gǔ",
+      "subtitle": "nắm giữ cổ phiếu",
+      "detail": "Hán-Việt: TRÌ CỔ"
+    },
+    {
+      "title": "授信",
+      "reading": "shòu xìn",
+      "subtitle": "cấp tín dụng (tài chính); tín dụng",
+      "detail": "Hán-Việt: THỤ TÍN"
+    },
+    {
+      "title": "提款",
+      "reading": "tí kuǎn",
+      "subtitle": "rút tiền; lấy tiền từ ngân hàng",
+      "detail": "Hán-Việt: ĐỀ KHOẢN"
+    },
+    {
+      "title": "换算",
+      "reading": "huàn suàn",
+      "subtitle": "chuyển đổi; (trong kế toán, liên quan đến chuyển đổi tiền tệ) chuyển đổi",
+      "detail": "Hán-Việt: HOÁN TOÁN • Phồn thể: 換算"
+    },
+    {
+      "title": "损益表",
+      "reading": "sǔn yì biǎo",
+      "subtitle": "báo cáo thu nhập (Mỹ); tài khoản lãi lỗ (Anh)",
+      "detail": "Hán-Việt: TỔN ÍCH BIỂU • Phồn thể: 損益表"
+    },
+    {
+      "title": "摩根士丹利",
+      "reading": "Mó gēn Shì dān lì",
+      "subtitle": "Công ty dịch vụ tài chính Morgan Stanley",
+      "detail": "Hán-Việt: MA CĂN SĨ ĐAN LỢI"
+    },
+    {
+      "title": "扩表",
+      "reading": "kuò biǎo",
+      "subtitle": "mở rộng bảng cân đối kế toán",
+      "detail": "Hán-Việt: KHOÁCH BIỂU • Phồn thể: 擴表"
+    },
+    {
+      "title": "收汇",
+      "reading": "shōu huì",
+      "subtitle": "thu ngoại hối (tài chính)",
+      "detail": "Hán-Việt: THU HỐI • Phồn thể: 收匯"
+    },
+    {
+      "title": "收益帐户",
+      "reading": "shōu yì zhàng hù",
+      "subtitle": "tài khoản thu nhập (kế toán)",
+      "detail": "Hán-Việt: THU ÍCH TRƯỚNG HỘ • Phồn thể: 收益帳戶"
+    },
+    {
+      "title": "收益率",
+      "reading": "shōu yì lǜ",
+      "subtitle": "tỷ suất thu nhập; tỷ suất lợi nhuận (tài chính)",
+      "detail": "Hán-Việt: THU ÍCH SUẤT"
+    },
+    {
+      "title": "政府债券",
+      "reading": "zhèng fǔ zhài quàn",
+      "subtitle": "trái phiếu chính phủ (khoản đầu tư)",
+      "detail": "Hán-Việt: CHÍNH PHỦ TRÁI KHOÁN • Phồn thể: 政府債券"
+    },
+    {
+      "title": "旅平险",
+      "reading": "lǚ píng xiǎn",
+      "subtitle": "bảo hiểm du lịch bao gồm chi phí y tế (viết tắt của 旅游平安险 (lǚ yóu píng ān))",
+      "detail": "Hán-Việt: LỮ BÌNH HIỂM • Phồn thể: 旅平險"
+    },
+    {
+      "title": "日本银行",
+      "reading": "Rì běn Yín háng",
+      "subtitle": "Ngân hàng Nhật Bản",
+      "detail": "Hán-Việt: NHẬT BẢN NGÂN HÀNG • Phồn thể: 日本銀行"
+    },
+    {
+      "title": "普通股",
+      "reading": "pǔ tōng gǔ",
+      "subtitle": "cổ phiếu phổ thông",
+      "detail": "Hán-Việt: PHỔ THÔNG CỔ"
+    },
+    {
+      "title": "暴利",
+      "reading": "bào lì",
+      "subtitle": "lợi nhuận khổng lồ đột ngột",
+      "detail": "Hán-Việt: BẠO LỢI"
+    },
+    {
+      "title": "暴利税",
+      "reading": "bào lì shuì",
+      "subtitle": "thuế lợi nhuận bất ngờ",
+      "detail": "Hán-Việt: BẠO LỢI THUẾ • Phồn thể: 暴利稅"
+    },
+    {
+      "title": "会计制度",
+      "reading": "kuài jì zhì dù",
+      "subtitle": "hệ thống kế toán",
+      "detail": "Hán-Việt: CỐI KẾ CHẾ ĐỘ • Phồn thể: 會計制度"
+    },
+    {
+      "title": "会计学",
+      "reading": "kuài jì xué",
+      "subtitle": "kế toán; ngành kế toán",
+      "detail": "Hán-Việt: CỐI KẾ HỌC • Phồn thể: 會計學"
+    },
+    {
+      "title": "会计师",
+      "reading": "kuài jì shī",
+      "subtitle": "kế toán viên",
+      "detail": "Hán-Việt: CỐI KẾ SƯ • Phồn thể: 會計師"
+    },
+    {
+      "title": "会计科目",
+      "reading": "kuài jì kē mù",
+      "subtitle": "tài khoản kế toán",
+      "detail": "Hán-Việt: CỐI KẾ KHOA MỤC • Phồn thể: 會計科目"
+    },
+    {
+      "title": "月利",
+      "reading": "yuè lì",
+      "subtitle": "lãi suất hàng tháng",
+      "detail": "Hán-Việt: NGUYỆT LỢI"
+    },
+    {
+      "title": "有价证券",
+      "reading": "yǒu jià zhèng quàn",
+      "subtitle": "(tài chính) chứng khoán có thể giao dịch",
+      "detail": "Hán-Việt: HỮU GIÁ CHỨNG KHOÁN • Phồn thể: 有價證券"
+    },
+    {
+      "title": "有利可图",
+      "reading": "yǒu lì kě tú",
+      "subtitle": "có lợi nhuận",
+      "detail": "Hán-Việt: HỮU LỢI KHẢ ĐỒ • Phồn thể: 有利可圖"
+    },
+    {
+      "title": "本利",
+      "reading": "běn lì",
+      "subtitle": "gốc và lãi; vốn và lợi nhuận",
+      "detail": "Hán-Việt: BẢN LỢI"
+    },
+    {
+      "title": "本小利微",
+      "reading": "běn xiǎo lì wēi",
+      "subtitle": "(đối với một doanh nghiệp nhỏ) vốn rất ít và lợi nhuận khiêm tốn",
+      "detail": "Hán-Việt: BẢN TIỂU LỢI VI"
+    },
+    {
+      "title": "本益比",
+      "reading": "běn yì bǐ",
+      "subtitle": "tỷ số P; E (tỷ số giá trên lợi nhuận)",
+      "detail": "Hán-Việt: BẢN ÍCH BỈ"
+    },
+    {
+      "title": "本票",
+      "reading": "běn piào",
+      "subtitle": "séc ngân hàng; giấy hứa trả tiền",
+      "detail": "Hán-Việt: BẢN PHIẾU"
+    },
+    {
+      "title": "东亚银行",
+      "reading": "Dōng yà Yín háng",
+      "subtitle": "Ngân hàng Đông Á",
+      "detail": "Hán-Việt: ĐÔNG Á NGÂN HÀNG • Phồn thể: 東亞銀行"
+    },
+    {
+      "title": "核算",
+      "reading": "hé suàn",
+      "subtitle": "tính toán; kế toán",
+      "detail": "Hán-Việt: HẠCH TOÁN"
+    },
+    {
+      "title": "梯式配股",
+      "reading": "tī shì pèi gǔ",
+      "subtitle": "bán cổ phiếu theo kiểu bậc thang",
+      "detail": "Hán-Việt: THÊ THỨC PHỐI CỔ"
+    },
+    {
+      "title": "横财",
+      "reading": "hèng cái",
+      "subtitle": "tiền dễ kiếm; món hời; lợi bất chính; tài sản không xứng đáng; lợi nhuận phi pháp",
+      "detail": "Hán-Việt: HOÀNH TÀI • Phồn thể: 橫財"
+    },
+    {
+      "title": "权证",
+      "reading": "quán zhèng",
+      "subtitle": "chứng quyền (tài chính)",
+      "detail": "Hán-Việt: QUYỀN CHỨNG • Phồn thể: 權證"
+    },
+    {
+      "title": "正常成本",
+      "reading": "zhèng cháng chéng běn",
+      "subtitle": "chi phí bình thường (kế toán)",
+      "detail": "Hán-Việt: CHÍNH THƯỜNG THÀNH BẢN"
+    },
+    {
+      "title": "岁计",
+      "reading": "suì jì",
+      "subtitle": "ngân sách hằng năm",
+      "detail": "Hán-Việt: TUẾ KẾ • Phồn thể: 歲計"
+    },
+    {
+      "title": "岁计余绌",
+      "reading": "suì jì yú chù",
+      "subtitle": "thặng dư hoặc thâm hụt ngân sách hằng năm (kế toán)",
+      "detail": "Hán-Việt: TUẾ KẾ DƯ TRUẤT • Phồn thể: 歲計餘絀"
+    },
+    {
+      "title": "历史成本",
+      "reading": "lì shǐ chéng běn",
+      "subtitle": "giá gốc (kế toán)",
+      "detail": "Hán-Việt: LỊCH SỬ THÀNH BẢN • Phồn thể: 歷史成本"
+    },
+    {
+      "title": "死账",
+      "reading": "sǐ zhàng",
+      "subtitle": "tài khoản ngân hàng không hoạt động",
+      "detail": "Hán-Việt: TỬ TRƯỚNG • Phồn thể: 死賬"
+    },
+    {
+      "title": "殖利",
+      "reading": "zhí lì",
+      "subtitle": "tạo ra lợi nhuận; lợi nhuận; lợi tức",
+      "detail": "Hán-Việt: THỰC LỢI"
+    },
+    {
+      "title": "毛利",
+      "reading": "máo lì",
+      "subtitle": "lợi nhuận gộp",
+      "detail": "Hán-Việt: MAO LỢI"
+    },
+    {
+      "title": "决算",
+      "reading": "jué suàn",
+      "subtitle": "quyết toán; tính toán hóa đơn cuối cùng; nghĩa bóng lập kế hoạch để xử lý việc gì đó",
+      "detail": "Hán-Việt: QUYẾT TOÁN • Phồn thể: 決算"
+    },
+    {
+      "title": "冲账",
+      "reading": "chōng zhàng",
+      "subtitle": "(kế toán) cân đối tài khoản; đảo ngược bút toán; xoá sổ",
+      "detail": "Hán-Việt: XUNG TRƯỚNG • Phồn thể: 沖賬"
+    },
+    {
+      "title": "活存",
+      "reading": "huó cún",
+      "subtitle": "tiền gửi không kỳ hạn (viết tắt của 活期存款 (huó qī cún kuǎn))",
+      "detail": "Hán-Việt: HOẠT TỒN"
+    },
+    {
+      "title": "活期存款",
+      "reading": "huó qī cún kuǎn",
+      "subtitle": "tiền gửi thanh toán",
+      "detail": "Hán-Việt: HOẠT KỲ TỒN KHOẢN"
+    },
+    {
+      "title": "活期帐户",
+      "reading": "huó qī zhàng hù",
+      "subtitle": "tài khoản vãng lai (trong ngân hàng)",
+      "detail": "Hán-Việt: HOẠT KỲ TRƯỚNG HỘ • Phồn thể: 活期帳戶"
+    },
+    {
+      "title": "流动资产",
+      "reading": "liú dòng zī chǎn",
+      "subtitle": "(báo cáo tài chính) tài sản lưu động; tài sản thanh khoản",
+      "detail": "Hán-Việt: LƯU ĐỘNG TƯ SẢN • Phồn thể: 流動資產"
+    },
+    {
+      "title": "流水账",
+      "reading": "liú shuǐ zhàng",
+      "subtitle": "sổ sách hàng ngày; tài khoản vãng lai",
+      "detail": "Hán-Việt: LƯU THỦY TRƯỚNG • Phồn thể: 流水賬"
+    },
+    {
+      "title": "消费金融",
+      "reading": "xiāo fèi jīn róng",
+      "subtitle": "tài chính tiêu dùng",
+      "detail": "Hán-Việt: TIÊU PHÍ KIM DUNG • Phồn thể: 消費金融"
+    },
+    {
+      "title": "消金",
+      "reading": "xiāo jīn",
+      "subtitle": "tài chính tiêu dùng (viết tắt của 消费金融 (xiāo fèi jīn róng))",
+      "detail": "Hán-Việt: TIÊU KIM"
+    },
+    {
+      "title": "净利",
+      "reading": "jìng lì",
+      "subtitle": "lợi nhuận ròng",
+      "detail": "Hán-Việt: TỊNH LỢI • Phồn thể: 淨利"
+    },
+    {
+      "title": "净利润",
+      "reading": "jìng lì rùn",
+      "subtitle": "lợi nhuận ròng",
+      "detail": "Hán-Việt: TỊNH LỢI NHUẬN • Phồn thể: 淨利潤"
+    },
+    {
+      "title": "清算行",
+      "reading": "qīng suàn háng",
+      "subtitle": "ngân hàng thanh toán bù trừ",
+      "detail": "Hán-Việt: THANH TOÁN HÀNG"
+    },
+    {
+      "title": "渣打银行",
+      "reading": "Zhā dǎ Yín háng",
+      "subtitle": "Ngân hàng Standard Chartered",
+      "detail": "Hán-Việt: TRA ĐẢ NGÂN HÀNG • Phồn thể: 渣打銀行"
+    },
+    {
+      "title": "港股",
+      "reading": "Gǎng gǔ",
+      "subtitle": "cổ phiếu Hồng Kông",
+      "detail": "Hán-Việt: CẢNG CỔ"
+    },
+    {
+      "title": "潜力股",
+      "reading": "qián lì gǔ",
+      "subtitle": "cổ phiếu có tiềm năng tăng giá; (ví dụ) người có triển vọng",
+      "detail": "Hán-Việt: TIỀM LỰC CỔ • Phồn thể: 潛力股"
+    },
+    {
+      "title": "炒股票",
+      "reading": "chǎo gǔ piào",
+      "subtitle": "đầu cơ cổ phiếu",
+      "detail": "Hán-Việt: SAO CỔ PHIẾU"
+    },
+    {
+      "title": "无利",
+      "reading": "wú lì",
+      "subtitle": "không lợi nhuận; không có lời; một trở ngại; cho vay không lấy lãi",
+      "detail": "Hán-Việt: VÔ LỢI • Phồn thể: 無利"
+    },
+    {
+      "title": "营利",
+      "reading": "yíng lì",
+      "subtitle": "vì lợi nhuận; tìm kiếm lợi nhuận",
+      "detail": "Hán-Việt: DOANH LỢI • Phồn thể: 營利"
+    },
+    {
+      "title": "获利",
+      "reading": "huò lì",
+      "subtitle": "lợi nhuận; thu được lợi ích; lợi ích thu được",
+      "detail": "Hán-Việt: HOẠCH LỢI • Phồn thể: 獲利"
+    },
+    {
+      "title": "现金基础",
+      "reading": "xiàn jīn jī chǔ",
+      "subtitle": "cơ sở tiền mặt (kế toán)",
+      "detail": "Hán-Việt: HIỆN KIM CƠ SỞ • Phồn thể: 現金基礎"
+    },
+    {
+      "title": "理财学",
+      "reading": "lǐ cái xué",
+      "subtitle": "khoa học quản lý tài chính",
+      "detail": "Hán-Việt: LÝ TÀI HỌC • Phồn thể: 理財學"
+    },
+    {
+      "title": "用人经费",
+      "reading": "yòng rén jīng fèi",
+      "subtitle": "chi phí nhân sự (kế toán)",
+      "detail": "Hán-Việt: DỤNG NHÂN KINH PHÍ • Phồn thể: 用人經費"
+    },
+    {
+      "title": "留存收益",
+      "reading": "liú cún shōu yì",
+      "subtitle": "lợi nhuận giữ lại",
+      "detail": "Hán-Việt: LƯU TỒN THU ÍCH"
+    },
+    {
+      "title": "留成",
+      "reading": "liú chéng",
+      "subtitle": "giữ lại một phần (lợi nhuận, v.v.)",
+      "detail": "Hán-Việt: LƯU THÀNH"
+    },
+    {
+      "title": "白马股",
+      "reading": "bái mǎ gǔ",
+      "subtitle": "chứng khoán hạng nhất",
+      "detail": "Hán-Việt: BẠCH MÃ CỔ • Phồn thể: 白馬股"
+    },
+    {
+      "title": "盈利",
+      "reading": "yíng lì",
+      "subtitle": "lợi nhuận; lợi ích; kiếm lời",
+      "detail": "Hán-Việt: DOANH LỢI • Cấp độ: HSK6 • Ví dụ: 对老板而言，盈利是最终目标。 (Duì lǎo bǎn ér yán, yíng lì shì zuì zhōng mù biāo.) — Đối với ông chủ mà nói, lợi nhuận là mục đích cuối cùng."
+    },
+    {
+      "title": "破发",
+      "reading": "pò fā",
+      "subtitle": "(cổ phiếu) rơi xuống dưới giá phát hành; (vận động viên tennis) bẻ gãy ván giao bóng (viết tắt của 破发球局 (pò fā qiú jú))",
+      "detail": "Hán-Việt: PHÁ PHÁT • Phồn thể: 破發"
+    },
+    {
+      "title": "破财",
+      "reading": "pò cái",
+      "subtitle": "phá sản; chịu tổn thất tài chính",
+      "detail": "Hán-Việt: PHÁ TÀI • Phồn thể: 破財"
+    },
+    {
+      "title": "社保",
+      "reading": "shè bǎo",
+      "subtitle": "bảo hiểm xã hội (viết tắt của 社会保险 (shè huì bǎo xiǎn))",
+      "detail": "Hán-Việt: XÃ BẢO"
+    },
+    {
+      "title": "社融",
+      "reading": "shè róng",
+      "subtitle": "tài chính tư nhân (viết tắt của 社会融资 (shè huì róng zī))",
+      "detail": "Hán-Việt: XÃ DUNG"
+    },
+    {
+      "title": "第一桶金",
+      "reading": "dì yī tǒng jīn",
+      "subtitle": "nồi vàng đầu tiên; lợi nhuận ban đầu từ một nỗ lực kinh tế",
+      "detail": "Hán-Việt: ĐỆ NHẤT DŨNG KIM"
+    },
+    {
+      "title": "算账",
+      "reading": "suàn zhàng",
+      "subtitle": "(kế toán) cân đối sổ sách; làm sổ sách; (nghĩa bóng) thanh toán; trả thù",
+      "detail": "Hán-Việt: TOÁN TRƯỚNG • Phồn thể: 算賬"
+    },
+    {
+      "title": "筹算",
+      "reading": "chóu suàn",
+      "subtitle": "tính toán (sử dụng thẻ tre trên bàn tính); đếm hạt; (nghĩa bóng) lên ngân sách; lập kế hoạch (đầu tư)",
+      "detail": "Hán-Việt: TRÙ TOÁN • Phồn thể: 籌算"
+    },
+    {
+      "title": "精算",
+      "reading": "jīng suàn",
+      "subtitle": "thuộc về tính toán bảo hiểm",
+      "detail": "Hán-Việt: TINH TOÁN"
+    },
+    {
+      "title": "精算师",
+      "reading": "jīng suàn shī",
+      "subtitle": "chuyên viên tính toán bảo hiểm",
+      "detail": "Hán-Việt: TINH TOÁN SƯ • Phồn thể: 精算師"
+    },
+    {
+      "title": "糊涂账",
+      "reading": "hú tu zhàng",
+      "subtitle": "sổ sách lộn xộn; mớ bòng bong kế toán",
+      "detail": "Hán-Việt: HỒ ĐỒ TRƯỚNG • Phồn thể: 糊塗賬"
+    },
+    {
+      "title": "约当现金",
+      "reading": "yuē dāng xiàn jīn",
+      "subtitle": "tương đương tiền mặt (kế toán)",
+      "detail": "Hán-Việt: ƯỚC ĐƯƠNG HIỆN KIM • Phồn thể: 約當現金"
+    },
+    {
+      "title": "红利股票",
+      "reading": "hóng lì gǔ piào",
+      "subtitle": "cổ phiếu thưởng (phát hành như trả cổ tức)",
+      "detail": "Hán-Việt: HỒNG LỢI CỔ PHIẾU • Phồn thể: 紅利股票"
+    },
+    {
+      "title": "红筹股",
+      "reading": "hóng chóu gǔ",
+      "subtitle": "cổ phiếu red chip (cổ phiếu công ty Trung Quốc đăng ký ngoài Trung Quốc đại lục và niêm yết trên sàn chứng khoán Hồng Kô",
+      "detail": "Hán-Việt: HỒNG TRÙ CỔ • Phồn thể: 紅籌股"
+    },
+    {
+      "title": "上税",
+      "reading": "shàng shuì",
+      "subtitle": "nộp thuế",
+      "detail": "Hán-Việt: THƯỢNG THUẾ • Phồn thể: 上稅"
+    },
+    {
+      "title": "人头税",
+      "reading": "rén tóu shuì",
+      "subtitle": "thuế thân",
+      "detail": "Hán-Việt: NHÂN ĐẦU THUẾ • Phồn thể: 人頭稅"
+    },
+    {
+      "title": "保税",
+      "reading": "bǎo shuì",
+      "subtitle": "hàng hóa, nhà máy, v.v. thuộc diện bảo thuế",
+      "detail": "Hán-Việt: BẢO THUẾ • Phồn thể: 保稅"
+    },
+    {
+      "title": "保税区",
+      "reading": "bǎo shuì qū",
+      "subtitle": "khu phi thuế quan; khu vực miễn thuế; khu bảo thuế",
+      "detail": "Hán-Việt: BẢO THUẾ KHU • Phồn thể: 保稅區"
+    },
+    {
+      "title": "偷税",
+      "reading": "tōu shuì",
+      "subtitle": "trốn thuế",
+      "detail": "Hán-Việt: THÂU THUẾ • Phồn thể: 偷稅"
+    },
+    {
+      "title": "免税",
+      "reading": "miǎn shuì",
+      "subtitle": "không chịu thuế (của chùa, hoàng gia, v.v.); miễn thuế; cửa hàng miễn thuế",
+      "detail": "Hán-Việt: MIỄN THUẾ • Phồn thể: 免稅"
+    },
+    {
+      "title": "创汇",
+      "reading": "chuàng huì",
+      "subtitle": "kiếm ngoại tệ",
+      "detail": "Hán-Việt: SÁNG HỐI • Phồn thể: 創匯"
+    },
+    {
+      "title": "印花税",
+      "reading": "yìn huā shuì",
+      "subtitle": "thuế tem",
+      "detail": "Hán-Việt: ẤN HOA THUẾ • Phồn thể: 印花稅"
+    },
+    {
+      "title": "厘金",
+      "reading": "lí jīn",
+      "subtitle": "một hình thức thuế vận chuyển ở Trung Quốc được giới thiệu để tài trợ quân đội đàn áp cuộc Nổi dậy Thái Bình",
+      "detail": "Hán-Việt: LY KIM"
+    },
+    {
+      "title": "台资",
+      "reading": "Tái zī",
+      "subtitle": "vốn đầu tư của Đài Loan",
+      "detail": "Hán-Việt: ĐÀI TƯ • Phồn thể: 台資"
+    },
+    {
+      "title": "含税",
+      "reading": "hán shuì",
+      "subtitle": "đã bao gồm thuế",
+      "detail": "Hán-Việt: HÀM THUẾ • Phồn thể: 含稅"
+    },
+    {
+      "title": "周转金",
+      "reading": "zhōu zhuǎn jīn",
+      "subtitle": "quỹ quay vòng; vốn lưu động; tiền mặt nhỏ; doanh thu",
+      "detail": "Hán-Việt: CHU CHUYỂN KIM • Phồn thể: 周轉金"
+    },
+    {
+      "title": "商税",
+      "reading": "shāng shuì",
+      "subtitle": "thuế thương mại",
+      "detail": "Hán-Việt: THƯƠNG THUẾ • Phồn thể: 商稅"
+    },
+    {
+      "title": "善后借款",
+      "reading": "shàn hòu jiè kuǎn",
+      "subtitle": "khoản vay tái thiết do liệt cường cung cấp cho Viên Thế Khải năm 1913",
+      "detail": "Hán-Việt: THIỆN HẬU TÁ KHOẢN • Phồn thể: 善後借款"
+    },
+    {
+      "title": "回本",
+      "reading": "huí běn",
+      "subtitle": "thu hồi vốn đầu tư",
+      "detail": "Hán-Việt: HỒI BẢN"
+    },
+    {
+      "title": "国家开发银行",
+      "reading": "Guó jiā Kāi fā Yín háng",
+      "subtitle": "Ngân hàng Phát triển Trung Quốc",
+      "detail": "Hán-Việt: QUỐC GIA KHAI PHÁT NGÂN HÀNG • Phồn thể: 國家開發銀行"
+    },
+    {
+      "title": "国民年金保险",
+      "reading": "Guó mín Nián jīn Bǎo xiǎn",
+      "subtitle": "(Đài Loan) Bảo hiểm Lương hưu Quốc dân, một hệ thống an sinh xã hội ở Đài Loan",
+      "detail": "Hán-Việt: QUỐC DÂN NIÊN KIM BẢO HIỂM • Phồn thể: 國民年金保險"
+    },
+    {
+      "title": "国际清算银行",
+      "reading": "Guó jì Qīng suàn Yín háng",
+      "subtitle": "Ngân hàng Thanh toán Quốc tế",
+      "detail": "Hán-Việt: QUỐC TẾ THANH TOÁN NGÂN HÀNG • Phồn thể: 國際清算銀行"
+    },
+    {
+      "title": "国际金融公司",
+      "reading": "Guó jì Jīn róng Gōng sī",
+      "subtitle": "Tập đoàn Tài chính Quốc tế",
+      "detail": "Hán-Việt: QUỐC TẾ KIM DUNG CÔNG TƯ • Phồn thể: 國際金融公司"
+    },
+    {
+      "title": "地产税",
+      "reading": "dì chǎn shuì",
+      "subtitle": "thuế bất động sản",
+      "detail": "Hán-Việt: ĐỊA SẢN THUẾ • Phồn thể: 地產稅"
     }
   ]
 }

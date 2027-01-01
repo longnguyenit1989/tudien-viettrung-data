@@ -30,18 +30,6 @@
       "detail": "人工智能大幅提升了软件测试效率。(AI giúp nâng cao mạnh mẽ hiệu suất kiểm thử phần mềm.)"
     },
     {
-      "title": "上线",
-      "reading": "shàngxiàn",
-      "subtitle": "Phát hành / Go-live",
-      "detail": "新版本预计下周一凌晨两点正式上线。(Phiên bản mới dự kiến go-live lúc 2 giờ sáng thứ Hai tới.)"
-    },
-    {
-      "title": "回滚",
-      "reading": "huígǔn",
-      "subtitle": "Khôi phục phiên bản cũ (Rollback)",
-      "detail": "如果监控发现异常，立即执行版本回滚。(Nếu giám sát thấy bất thường, lập tức rollback.)"
-    },
-    {
       "title": "单元测试",
       "reading": "dānyuán cèshì",
       "subtitle": "Kiểm thử đơn vị (Unit Test)",
@@ -72,12 +60,6 @@
       "detail": "排查后发现是未释放监听器导致的内存泄漏。(Kiểm tra ra là memory leak do chưa hủy listener.)"
     },
     {
-      "title": "需求评审",
-      "reading": "xūqiú píngshěn",
-      "subtitle": "Duyệt yêu cầu (Requirement review)",
-      "detail": "下午三点产品经理组织新版本需求评审。(3 giờ chiều PM tổ chức họp duyệt yêu cầu bản mới.)"
-    },
-    {
       "title": "架构",
       "reading": "jiàgòu",
       "subtitle": "Kiến trúc hệ thống",
@@ -90,28 +72,10 @@
       "detail": "优化搜索算法后响应时间缩短了一半。(Sau khi tối ưu thuật toán tìm kiếm, thời gian phản hồi giảm một nửa.)"
     },
     {
-      "title": "对不起",
-      "reading": "duìbuqǐ",
-      "subtitle": "Xin lỗi",
-      "detail": "Hán-Việt: ĐỐI BẤT KHỞI • Cấp độ: HSK1 • Ví dụ: 对不起，我来晚了。 (Duìbuqǐ, wǒ lái wǎn le.) — Xin lỗi, tôi đến muộn rồi."
-    },
-    {
-      "title": "电话",
-      "reading": "diànhuà",
-      "subtitle": "Điện thoại",
-      "detail": "Hán-Việt: ĐIỆN THOẠI • Cấp độ: HSK1 • Ví dụ: 你的电话号码是多少？ (Nǐ de diànhuà hàomǎ shì duōshao?) — Số điện thoại của bạn là bao nhiêu?"
-    },
-    {
       "title": "上网",
       "reading": "shàng wǎng",
       "subtitle": "lên mạng; kết nối Internet; (tài liệu,...) được tải lên Internet",
       "detail": "Hán-Việt: THƯỢNG VÕNG • Cấp độ: HSK3 • Ví dụ: 七成以上网民每天手机阅读１—３小时。 (Qī chéng yǐ shàng wǎng mín měi tiān shǒu jī yuè dú１—３ xiǎo shí.) — Trên 70% cư dân mạng mỗi ngày đọc 1 - 3 tiếng đồng hồ qua điện thoại di động."
-    },
-    {
-      "title": "中级",
-      "reading": "zhōng jí",
-      "subtitle": "cấp trung (trong hệ thống phân cấp)",
-      "detail": "Hán-Việt: TRUNG CẤP • Cấp độ: HSK2 • Ví dụ: 当地政府一名官员星期五说，合肥中级人民法院将于下星期一对谷开来案进行宣判。 (Dāng dì zhèng fǔ yī míng guān yuán xīng qī wǔ shuō, hé féi zhōng jí rén mín fǎ yuàn jiāng yú xià xīng qī yī duì gǔ kāi lái àn jìn xíng xuān pàn.) — Hôm thứ sáu, một quan chức của chính quyền địa phương cho biết, toà án nhân dân trung cấp Hợp Phì sẽ đưa ra phán quyết vào thứ hai tuần sau."
     },
     {
       "title": "事务",
@@ -126,142 +90,10 @@
       "detail": "Hán-Việt: HỖ LIÊN VÕNG • Cấp độ: HSK6 • Ví dụ: 这说明我们可能有关于互联网错误的报道。 (Zhè shuō míng wǒ men kě néng yǒu guān yú hù lián wǎng cuò wù de bào dào.) — Qua đó chúng ta có thể thấy rằng thực tế chúng ta có vấn đề với những sai lầm của Internet."
     },
     {
-      "title": "占线",
-      "reading": "zhàn xiàn",
-      "subtitle": "bận (đường dây điện thoại)",
-      "detail": "Hán-Việt: CHIẾM TUYẾN • Cấp độ: HSK5 • Ví dụ: 一连拨了几次，他家的电话都占线。 (Yī lián bō le jǐ cì, tā jiā de diàn huà dōu zhàn xiàn.) — gọi liền mấy lần mà điện thoại nhà anh ấy đều bận."
-    },
-    {
-      "title": "系",
-      "reading": "xì",
-      "subtitle": "hệ thống; khoa; ban",
-      "detail": "Hán-Việt: HỆ • Cấp độ: HSK5 • Ví dụ: 或者，只是或者， 少啲就系等于多啲。 (Huò zhě, zhǐ shì huò zhě, shǎo dī jiù xì děng yú duō dī.) — Có thể, chỉ có thể là có thể ít hơn có nghĩa là nhiều hơn."
-    },
-    {
-      "title": "保",
-      "reading": "bǎo",
-      "subtitle": "phòng thủ; bảo vệ; giữ; bảo đảm; đảm bảo; (cũ) đơn vị hành chính trong hệ thống bảo giáp 保甲 (bao3jia3)",
-      "detail": "Hán-Việt: BẢO • Cấp độ: HSK3 • Ví dụ: 这刚刚在d.c的一个保健会议上提出。 (Zhè gāng gāng zài d. c de yí gè bǎo jiàn huì yì shàng tí chū.) — Và nó được trình bày tại một hội nghị chăm sóc y tế ở D. C."
-    },
-    {
       "title": "保密",
       "reading": "bǎo mì",
       "subtitle": "giữ bí mật; duy trì sự bảo mật",
       "detail": "Hán-Việt: BẢO MẬT • Cấp độ: HSK6 • Ví dụ: 这事一定要保密，千万不能露了底。睡着了。 (Zhè shì yí dìng yào bǎo mì, qiān wàn bù néng lù le dǐ. shuì zháo le.) — chuyện này nhất định phải giữ bí mật, nhất quyết không để lộ nội tình. ngủ say rồi."
-    },
-    {
-      "title": "修复",
-      "reading": "xiū fù",
-      "subtitle": "khôi phục; trùng tu; (máy tính) sửa chữa (tệp bị hỏng, v.v.)",
-      "detail": "Hán-Việt: TU PHỤC • Cấp độ: HSK6 • Ví dụ: 它应该与建筑强度一样，与修复损伤有关。 (Tā yīng gāi yǔ jiàn zhù qiáng dù yī yàng, yǔ xiū fù sǔn shāng yǒu guān.) — Nó nên đặt việc tạo ra sức mạnh ngang bằng với việc chữa trị tổn thương."
-    },
-    {
-      "title": "充电",
-      "reading": "chōng diàn",
-      "subtitle": "sạc (pin); (ví von) nạp lại năng lượng (qua nghỉ ngơi); cập nhật kỹ năng và kiến thức",
-      "detail": "Hán-Việt: SUNG ĐIỆN • Cấp độ: HSK4 • Ví dụ: 它会让你的车安全高效地充电。 (Tā huì ràng nǐ de chē ān quán gāo xiào dì chōng diàn.) — Và nó sạc điện cho xe của bạn một cách an toàn và năng suất."
-    },
-    {
-      "title": "先进",
-      "reading": "xiān jìn",
-      "subtitle": "tiên tiến (công nghệ, v.v.); xuất sắc; gương mẫu (hành động, v.v.)",
-      "detail": "Hán-Việt: TIÊN TIẾN • Cấp độ: HSK6 • Ví dụ: 一开始，该厂就在生产中应用先进工艺。 (Yī kāi shǐ, gāi chǎng jiù zài shēng chǎn zhōng yìng yòng xiān jìn gōng yì.) — Ngay từ đầu, Nhà máy đã áp dụng công nghệ tiên tiến vào sản xuất xi măng."
-    },
-    {
-      "title": "制度",
-      "reading": "zhì dù",
-      "subtitle": "hệ thống (ví dụ: chính trị, hành chính, v.v.); thiết chế",
-      "detail": "Hán-Việt: CHẾ ĐỘ • Cấp độ: HSK5 • Ví dụ: 保管的人和使用的人有明确的交接制度。 (Bǎo guǎn de rén hé shǐ yòng de rén yǒu míng què de jiāo jiē zhì dù.) — người bảo quản và người sử dụng có chế độ giao nhận rõ ràng."
-    },
-    {
-      "title": "升级",
-      "reading": "shēng jí",
-      "subtitle": "lên một cấp; được thăng chức; tăng cấp (về cường độ); (máy tính) nâng cấp",
-      "detail": "Hán-Việt: THĂNG CẤP • Cấp độ: HSK6 • Ví dụ: 最近几个星期，伊拉克暴力活动升级。 (Zuì jìn jǐ gè xīng qī, yī lā kè bào lì huó dòng shēng jí.) — Vài tuần gần đây, bạo động ở Iraq tiếp tục leo thang."
-    },
-    {
-      "title": "原谅",
-      "reading": "yuán liàng",
-      "subtitle": "tha lỗi; tha thứ; xóa lỗi",
-      "detail": "Hán-Việt: NGUYÊN LƯỢNG • Cấp độ: HSK4 • Ví dụ: 殿下，请原谅我献上这般菲薄的礼品。 (Diàn xià, qǐng yuán liàng wǒ xiàn shàng zhè bān fěi bó de lǐ pǐn.) — Điện hạ, xin thứ lỗi hạ thần chỉ có thể dâng lên lễ vật nhỏ bé này."
-    },
-    {
-      "title": "反动",
-      "reading": "fǎn dòng",
-      "subtitle": "phản động; phản cách mạng",
-      "detail": "Hán-Việt: PHẢN ĐỘNG • Cấp độ: HSK6 • Ví dụ: 反动统治集团内部勾心斗角，四分五裂。 (Fǎn dòng tǒng zhì jí tuán nèi bù gōu xīn dòu jiǎo, sì fēn wǔ liè.) — Nội bộ tập đoàn thống trị phản động đang đấu đá nhau, chia năm xẻ bảy."
-    },
-    {
-      "title": "司法",
-      "reading": "sī fǎ",
-      "subtitle": "tư pháp; (hệ thống thực thi) công lý",
-      "detail": "Hán-Việt: TƯ PHÁP • Cấp độ: HSK6 • Ví dụ: d-1）公司法人代表之姓名及签名。 (D- 1) gōng sī fǎ rén dài biǎo zhī xìng míng jí qiān míng.) — đ) Họ, tên, chữ ký của người đại diện theo pháp luật của công ty."
-    },
-    {
-      "title": "吧",
-      "reading": "bā",
-      "subtitle": "quán bar (từ mượn) (phục vụ đồ uống, hoặc cung cấp truy cập Internet, v.v.); hút (thuốc lá, tẩu thuốc, v.v.)…",
-      "detail": "Hán-Việt: VÀ • Cấp độ: HSK2 • Ví dụ: 酒吧街的夜生活相当有趣并且丰富多彩。 (Jiǔ bā jiē de yè shēng huó xiāng dāng yǒu qù bìng qiě fēng fù duō cǎi.) — Sinh hoạt về đêm của đường quán rượu khá thú vị và phong phú nhiều màu sắc."
-    },
-    {
-      "title": "启事",
-      "reading": "qǐ shì",
-      "subtitle": "thông báo (bằng văn bản, trên bảng tin, thư, báo hoặc trang web); đăng tin; một thông báo",
-      "detail": "Hán-Việt: KHẢI SỰ • Cấp độ: HSK6 • Ví dụ: 玛格丽特·光照路过并见到了（罗伯特贴的）寻人启事，并明白了他的家人就在附近。 (Mǎ gé lì tè· guāng zhào lù guò bìng jiàn dào le( luó bó tè tiē de) xún rén qǐ shì, bìng míng bái le tā de jiā rén jiù zài fù jìn.) — Sam cho Carl biết được sự hiện diện của anh, người đã sớm nhận ra rằng những gì đang xảy ra."
-    },
-    {
-      "title": "喷",
-      "reading": "pēn",
-      "subtitle": "phun ra; bắn ra; xịt ra; phụt; (lóng) chỉ trích dữ dội (đặc biệt là trên mạng)",
-      "detail": "Hán-Việt: PHÚN • Cấp độ: HSK5 • Ví dụ: 它有一点咳嗽和打嗝，出来的青蛙喷雾。 (Tā yǒu yì diǎn ké sòu hé dǎ gé, chū lái de qīng wā pēn wù.) — Nó sẽ bị ho và nấc cục, và rồi bắn ra từng dải ếch con"
-    },
-    {
-      "title": "墙",
-      "reading": "qiáng",
-      "subtitle": "tường (LT: 面 (miàn), 堵 (dǔ)); (tiếng lóng) chặn (trang web) (thường ở dạng bị động: 被墙 (bèi qiáng))",
-      "detail": "Hán-Việt: TƯỜNG • Cấp độ: HSK4 • Ví dụ: 我想分享一些人们在这面墙上写的东西。 (Wǒ xiǎng fēn xiǎng yī xiē rén men zài zhè miàn qiáng shàng xiě de dōng xī.) — Và tôi muốn chia sẻ một vài điều về cái mọi người viết trên bức tường đó."
-    },
-    {
-      "title": "多少",
-      "reading": "duō shao",
-      "subtitle": "bao nhiêu?; mấy?; (số điện thoại, mã sinh viên, v.v.) số bao nhiêu?",
-      "detail": "Hán-Việt: ĐA THIỂU • Cấp độ: HSK1 • Ví dụ: 出于好奇，你觉得他的收藏可以值多少？ (Chū yú hào qí, nǐ jué de tā de shōu cáng kě yǐ zhí duō shǎo?) — Chỉ là tò mò, ông nghĩ bộ sưu tập của bố tôi có giá trị bao nhiêu?"
-    },
-    {
-      "title": "失误",
-      "reading": "shī wù",
-      "subtitle": "sai sót; lỗi; phạm lỗi",
-      "detail": "Hán-Việt: THẤT NGỘ • Cấp độ: HSK6 • Ví dụ: 欲修正操作失误，须征得裁判长同意。 (Yù xiū zhèng cāo zuò shī wù, xū zhēng dé cái pàn zhǎng tóng yì.) — Mọi sửa đổi bổ sung đều không được chấp thuận nếu có sự đồng ý của Chính phủ."
-    },
-    {
-      "title": "套餐",
-      "reading": "tào cān",
-      "subtitle": "bữa ăn set; (ví von) gói sản phẩm hoặc dịch vụ (ví dụ: cho gói cước điện thoại)",
-      "detail": "Hán-Việt: SÁO XAN • Cấp độ: HSK4"
-    },
-    {
-      "title": "好友",
-      "reading": "hǎo yǒu",
-      "subtitle": "bạn thân; người bạn; (trên mạng xã hội) bạn",
-      "detail": "Hán-Việt: HẢO HỮU • Cấp độ: HSK4 • Ví dụ: 后来他们还有在这天划着独木舟拜访亲朋好友的做法。 (Hòu lái tā men hái yǒu zài zhè tiān huà zhe dú mù zhōu bài fǎng qīn péng hǎo yǒu de zuò fǎ.) — Sau này họ còn chèo thuyền độc mộc đi thăm viếng người thân trong ngày này."
-    },
-    {
-      "title": "安全",
-      "reading": "ān quán",
-      "subtitle": "an toàn; bảo mật; an ninh",
-      "detail": "Hán-Việt: AN TOÀN • Cấp độ: HSK4 • Ví dụ: 是谁打的，对了，四次安全的每10次。 (Shì shuí dǎ dī, duì le, sì cì ān quán de měi 10 cì.) — Tiện thể, đó là một cầu thủ đập bóng cứ 10 lần được 4 lần an toàn."
-    },
-    {
-      "title": "完善",
-      "reading": "wán shàn",
-      "subtitle": "(hệ thống, cơ sở vật chất, v.v.) toàn diện; phát triển tốt; xuất sắc",
-      "detail": "Hán-Việt: HOÀN THIỆN • Cấp độ: HSK5 • Ví dụ: 这个工厂由小到大，由简陋趋向完善。 (Zhè ge gōng chǎng yóu xiǎo dào dà, yóu jiǎn lòu qū xiàng wán shàn.) — nhà máy này phát triển từ nhỏ đến lớn, từ sơ sài cho đến hoàn thiện."
-    },
-    {
-      "title": "密",
-      "reading": "mì",
-      "subtitle": "bí mật; bảo mật; gần gũi",
-      "detail": "Hán-Việt: MẬT • Cấp độ: HSK4 • Ví dụ: 更高的密度意味着大脑中有更多的活动。 (Gèng gāo de mì dù yì wèi zhe dà nǎo zhōng yǒu gèng duō de huó dòng.) — Mức độ đậm đặc cao hơn có nghĩa là điểm đó có nhiều hoạt động hơn."
     },
     {
       "title": "密码",
@@ -270,190 +102,10 @@
       "detail": "Hán-Việt: MẬT MÃ • Cấp độ: HSK4 • Ví dụ: 这是一个群，它是按照遗传密码建立的。 (Zhè shì yí gè qún, tā shì àn zhào yí chuán mì mǎ jiàn lì de.) — Jansen: Đây là một đàn và chúng được tạo ra theo cùng mã gen,"
     },
     {
-      "title": "屏幕",
-      "reading": "píng mù",
-      "subtitle": "màn hình (TV, máy tính hoặc phim)",
-      "detail": "Hán-Việt: BÌNH MẠC • Cấp độ: HSK6 • Ví dụ: 设定屏幕保护程序在多少秒后启动 。 (Shè dìng píng mù bǎo hù chéng xù zài duō shǎo miǎo hòu qǐ dòng.) — Đặt số giây sau đó trình bảo vệ màn hình khởi chạy."
-    },
-    {
-      "title": "弊端",
-      "reading": "bì duān",
-      "subtitle": "vấn đề hệ thống (đôi khi chỉ các hành vi tham nhũng)",
-      "detail": "Hán-Việt: TỆ ĐOAN • Cấp độ: HSK6 • Ví dụ: 这个弊端可以通过提高组相联路数来改善。 (Zhè ge bì duān kě yǐ tōng guò tí gāo zǔ xiāng lián lù shù lái gǎi shàn.) — Điều này có thể gây ra sự nhầm lẫn về mức độ liên kết giữa các khu vực của nó."
-    },
-    {
-      "title": "得罪",
-      "reading": "dé zui",
-      "subtitle": "xúc phạm ai; làm mất lòng; một lỗi lầm",
-      "detail": "Hán-Việt: ĐẮC TỘI • Cấp độ: HSK6 • Ví dụ: 她只想做个好人，连说句话也怕得罪人。 (Tā zhǐ xiǎng zuò gè hǎo rén, lián shuō jù huà yě pà dé zuì rén.) — cô ấy chỉ muốn làm người dĩ hoà vi quý, nói một câu cũng sợ làm mất lòng người khác."
-    },
-    {
-      "title": "怨",
-      "reading": "yuàn",
-      "subtitle": "đổ lỗi; (dạng kết hợp) oán hận; căm ghét; mối hận",
-      "detail": "Hán-Việt: OÁN • Cấp độ: HSK5 • Ví dụ: 许多人抱怨说计算机正在接管人的工作。 (Xǔ duō rén bào yuàn shuō jì suàn jī zhèng zài jiē guǎn rén de gōng zuò.) — Nhiều người than thở là máy tính đang cướp việc của họ."
-    },
-    {
-      "title": "应用",
-      "reading": "yìng yòng",
-      "subtitle": "đưa vào sử dụng; áp dụng; thực tiễn; ứng dụng (khoa học, ngôn ngữ học, v.v.); ứng dụng; sử dụng thực tế",
-      "detail": "Hán-Việt: ỨNG DỤNG • Cấp độ: HSK5 • Ví dụ: 一开始，该厂就在生产中应用先进工艺。 (Yī kāi shǐ, gāi chǎng jiù zài shēng chǎn zhōng yìng yòng xiān jìn gōng yì.) — Ngay từ đầu, Nhà máy đã áp dụng công nghệ tiên tiến vào sản xuất xi măng."
-    },
-    {
-      "title": "悬挂",
-      "reading": "xuán guà",
-      "subtitle": "treo; móc treo; hệ thống treo (xe cộ)",
-      "detail": "Hán-Việt: HUYỀN QUẢI • Cấp độ: HSK6 • Ví dụ: 上月底，巴勒斯坦方面联合近20个国家提交草案，要求联合国总部悬挂巴勒斯坦国旗。 (Shàng yuè dǐ, bā lè sī tǎn fāng miàn lián hé jìn 20 gè guó jiā tí jiāo cǎo àn, yāo qiú lián hé guó zǒng bù xuán guà bā lè sī tǎn guó qí.) — Cuối tháng trước, Pa-le-xtin liên hợp gần 20 nước trình dự thảo, đề nghị trụ sở Liên Hợp Quốc treo Quốc kỳ Pa-le-xtin."
-    },
-    {
-      "title": "手机",
-      "reading": "shǒu jī",
-      "subtitle": "điện thoại di động",
-      "detail": "Hán-Việt: THỦ CƠ • Cấp độ: HSK2 • Ví dụ: 因为医生最初的想法是他妻子的手机响。 (Yīn wèi yī shēng zuì chū de xiǎng fǎ shì tā qī zǐ de shǒu jī xiǎng.) — Bởi vì nên nhớ là ý tưởng đầu tiên của tiến sỹ Soljacic là về máy di động của vợ ông ta kêu bíp bíp."
-    },
-    {
-      "title": "打包",
-      "reading": "dǎ bāo",
-      "subtitle": "gói; đóng gói; mang đồ ăn thừa về nhà (đóng gói mang đi); (tin học) đóng gói (tức là tạo tệp lưu trữ)",
-      "detail": "Hán-Việt: ĐẢ BAO • Cấp độ: HSK6 • Ví dụ: 妈妈：那我们走吧？服务员，结账。帮我打包。 (Mā mā: nà wǒ men zǒu ba? fú wù yuán, jié zhàng. bāng wǒ dǎ bāo.) — Mẹ: Vậy chúng ta đi thôi? Phục vụ, tính tiền. Giúp tôi gói lại."
-    },
-    {
-      "title": "打电话",
-      "reading": "dǎ diàn huà",
-      "subtitle": "gọi điện thoại",
-      "detail": "Hán-Việt: ĐẢ ĐIỆN THOẠI • Cấp độ: HSK1 • Ví dụ: 曼迪，你知道希瑟今天打电话给你了吗？ (Màn dí, nǐ zhī dào xī sè jīn tiān dǎ diàn huà gěi nǐ le ma?) — Mandy, bạn có biết là Heather đã gọi điện cho bạn không?"
-    },
-    {
-      "title": "技术",
-      "reading": "jì shù",
-      "subtitle": "công nghệ; kỹ thuật; kỹ năng",
-      "detail": "Hán-Việt: KĨ THUẬT • Cấp độ: HSK4 • Ví dụ: 我们现在的发展方向是标准化这种技术。 (Wǒ men xiàn zài de fā zhǎn fāng xiàng shì biāo zhǔn huà zhè zhǒng jì shù.) — Con đường tiếp theo của chúng tôi là chuẩn hoá công nghệ này"
-    },
-    {
-      "title": "抱歉",
-      "reading": "bào qiàn",
-      "subtitle": "xin lỗi; cảm thấy có lỗi; xin lỗi!",
-      "detail": "Hán-Việt: BÃO KHIỂM • Cấp độ: HSK4 • Ví dụ: 抱歉，你不喜欢我之前寄去的那些提案？ (Bào qiàn, nǐ bù xǐ huān wǒ zhī qián jì qù de nà xiē tí àn?) — Xin lỗi. Vậy là sếp không có ấn tượng gì với những ý tưởng tôi đã gửi sao?"
-    },
-    {
-      "title": "拼命",
-      "reading": "pīn mìng",
-      "subtitle": "làm hết sức mình; dốc toàn lực; bằng mọi giá; (làm việc hoặc chiến đấu) như thể phụ thuộc vào mạng sống",
-      "detail": "Hán-Việt: BÍNH MỆNH • Cấp độ: HSK6 • Ví dụ: 热情的球迷们拼命地敲着锣鼓为我队加油。 (Rè qíng de qiú mí men pīn mìng dì qiāo zhe luó gǔ wèi wǒ duì jiā yóu.) — những người hâm mộ bóng đá nhiệt tình khua chiêng trống cổ vũ đội tôi."
-    },
-    {
-      "title": "指责",
-      "reading": "zhǐ zé",
-      "subtitle": "chỉ trích; tìm lỗi; lên án",
-      "detail": "Hán-Việt: CHỈ TRÁCH • Cấp độ: HSK6 • Ví dụ: 永远不要指责我再次背叛我们，好吗？ (Yǒng yuǎn bú yào zhǐ zé wǒ zài cì bèi pàn wǒ men, hǎo ma?) — đừng bao giờ buộc tội tôi phản bội chúng ta một lần nào nữa nhé?"
-    },
-    {
-      "title": "挂",
-      "reading": "guà",
-      "subtitle": "treo; móc (từ móc v.v.); gác máy (điện thoại); (đường dây) bị ngắt",
-      "detail": "Hán-Việt: QUẢI • Cấp độ: HSK4 • Ví dụ: 我要杀了谁才能摘掉挂在我头上的赏金？ (Wǒ yào shā le shuí cái néng zhāi diào guà zài wǒ tóu shàng de shǎng jīn?) — Bây giờ tôi phải giết ai để khỏi bị treo giải nữa?"
-    },
-    {
-      "title": "接",
-      "reading": "jiē",
-      "subtitle": "nhận; trả lời (điện thoại); gặp hoặc chào đón ai",
-      "detail": "Hán-Việt: TIẾP • Cấp độ: HSK3 • Ví dụ: 通过学者，我接触到了我的一部分遗产。 (Tōng guò xué zhě, wǒ jiē chù dào le wǒ de yī bù fèn yí chǎn.) — Qua việc làm cung tôi có thể liên hệ với tổ tiên tôi."
-    },
-    {
-      "title": "搜索",
-      "reading": "sōu suǒ",
-      "subtitle": "tìm kiếm (một địa điểm); tìm kiếm (cơ sở dữ liệu); tìm kiếm (thứ gì đó)",
-      "detail": "Hán-Việt: SƯU TÁC • Cấp độ: HSK6 • Ví dụ: 搜索索引不存在。 您要现在创建吗 ？ (Sōu suǒ suǒ yǐn bù cún zài. nín yào xiàn zài chuàng jiàn ma?) — Chưa có phụ lục tìm kiếm. Bạn có muốn tạo phụ lục ngay bây giờ không?"
-    },
-    {
-      "title": "收藏",
-      "reading": "shōu cáng",
-      "subtitle": "sưu tầm (tác phẩm nghệ thuật, búp bê, đồ cổ, v.v.); cất giữ an toàn; (Internet) đánh dấu; trang sưu tập",
-      "detail": "Hán-Việt: THU TÀNG • Cấp độ: HSK6 • Ví dụ: 出于好奇，你觉得他的收藏可以值多少？ (Chū yú hào qí, nǐ jué de tā de shōu cáng kě yǐ zhí duō shǎo?) — Chỉ là tò mò, ông nghĩ bộ sưu tập của bố tôi có giá trị bao nhiêu?"
-    },
-    {
-      "title": "改良",
-      "reading": "gǎi liáng",
-      "subtitle": "cải thiện (cái gì đó); cải cách (một hệ thống)",
-      "detail": "Hán-Việt: CẢI LƯƠNG • Cấp độ: HSK6 • Ví dụ: 他在品种改良上面下了很多功夫。 (Tā zài pǐn zhǒng gǎi liáng shàng miàn xià le hěn duō gōng fu.) — anh ấy có nhiều đóng góp trong phương diện cải tiến chủng loại sản phẩm."
-    },
-    {
-      "title": "救命",
-      "reading": "jiù mìng",
-      "subtitle": "cứu mạng; (thán từ) Cứu!; Cứu tôi!",
-      "detail": "Hán-Việt: CỨU MỆNH • Cấp độ: HSK6 • Ví dụ: - 救命。 - 看起来我们搞定了。 (- jiù mìng.- kàn qǐ lái wǒ men gǎo dìng le.) — - Có vẻ như chúng ta đã xong việc ở đây rồi."
-    },
-    {
       "title": "数据",
       "reading": "shù jù",
       "subtitle": "dữ liệu",
       "detail": "Hán-Việt: SỐ CỨ • Cấp độ: HSK5 • Ví dụ: 现在我们实际上可以看到数据的位置了。 (Xiàn zài wǒ men shí jì shàng kě yǐ kàn dào shù jù de wèi zhì le.) — Bây giờ chúng ta thực sự thấy dữ liệu đang đi đâu."
-    },
-    {
-      "title": "文件",
-      "reading": "wén jiàn",
-      "subtitle": "tài liệu; tệp",
-      "detail": "Hán-Việt: VĂN KIỆN • Cấp độ: HSK5 • Ví dụ: 这只动物的文件追溯到拉斯科洞穴壁画。 (Zhè zhǐ dòng wù de wén jiàn zhuī sù dào lā sī kē dòng xué bì huà.) — Các tài liệu về động vật này đưa chúng ta về với những hình vẽ tại hang động Lascaux, Tây Nam nước Pháp, cách đây 16.000 năm."
-    },
-    {
-      "title": "智能",
-      "reading": "zhì néng",
-      "subtitle": "thông minh; có khả năng; khôn ngoan (điện thoại thông minh, hệ thống thông minh, bom thông minh, v.v.)",
-      "detail": "Hán-Việt: TRÍ NĂNG • Cấp độ: HSK6 • Ví dụ: 现在，智能代理可能解决这个问题吗？ (Xiàn zài, zhì néng dài lǐ kě néng jiě jué zhè ge wèn tí ma?) — Giờ thì tác nhân có thể giải được bài toán này không?"
-    },
-    {
-      "title": "暖气",
-      "reading": "nuǎn qì",
-      "subtitle": "hệ thống sưởi trung tâm; máy sưởi; khí ấm",
-      "detail": "Hán-Việt: NOÃN KHÍ • Cấp độ: HSK4 • Ví dụ: 请问您可以开暖气吗？这儿真的很冷。 (Qǐng wèn nín kě yǐ kāi nuǎn qì ma? zhè ér zhēn de hěn lěng.) — Bạn có thể bật máy sưởi được không? Trong này lạnh quá."
-    },
-    {
-      "title": "材料",
-      "reading": "cái liào",
-      "subtitle": "(nguyên) liệu; dữ liệu; (bóng) người có tiềm năng làm việc",
-      "detail": "Hán-Việt: TÀI LIỆU • Cấp độ: HSK4 • Ví dụ: 根据现有的材料还不能得出肯定的结论。 (Gēn jù xiàn yǒu de cái liào hái bù néng dé chū kěn dìng de jié lùn.) — Căn cứ vào những tài liệu hiện có vẫn còn chưa thể đưa ra kết luận quyết định."
-    },
-    {
-      "title": "楼上",
-      "reading": "lóu shàng",
-      "subtitle": "tầng trên; (tiếng lóng Internet) người đăng trước trong một chủ đề diễn đàn",
-      "detail": "Hán-Việt: LÂU THƯỢNG • Cấp độ: HSK1 • Ví dụ: 你能和我一起把这个箱子抬到楼上吗？ (Nǐ néng hé wǒ yì qǐ bǎ zhè ge xiāng zi tái dào lóu shàng ma?) — Anh có thể cùng tôi cùng khiêng cái rương này lên lầu không?"
-    },
-    {
-      "title": "机场",
-      "reading": "jī chǎng",
-      "subtitle": "sân bay; phi trường; (tiếng lóng) nhà cung cấp dịch vụ cho Shadowsocks hoặc phần mềm tương tự để vượt kiểm duy…",
-      "detail": "Hán-Việt: CƠ TRƯỜNG • Cấp độ: HSK2 • Ví dụ: 当我们从机场起飞时，美国处于和平状态。 (Dāng wǒ men cóng jī chǎng qǐ fēi shí, měi guó chǔ yú hé píng zhuàng tài.) — Khi chúng tôi cất cánh khỏi trường bay, nước Mỹ vẫn còn hoà bình."
-    },
-    {
-      "title": "次品",
-      "reading": "cì pǐn",
-      "subtitle": "sản phẩm kém chất lượng; lỗi; hàng loại hai",
-      "detail": "Hán-Việt: THỨ PHẨM • Cấp độ: HSK6 • Ví dụ: 他们也会在每次品尝美食的时候拍摄诱人的照片，发到社交网上和朋友分享。 (Tā men yě huì zài měi cì pǐn cháng měi shí de shí hòu pāi shè yòu rén de zhào piān, fā dào shè jiāo wǎng shàng hé péng yǒu fēn xiǎng.) — Khi mỗi lần thưởng thức món ngon, họ chụp hình khiêu khích, đăng lên mạng xã hội và chia sẻ cùng bạn bè."
-    },
-    {
-      "title": "杀毒",
-      "reading": "shā dú",
-      "subtitle": "khử trùng; (tin học) tiêu diệt virus máy tính",
-      "detail": "Hán-Việt: SÁT ĐỘC • Cấp độ: HSK5"
-    },
-    {
-      "title": "毛病",
-      "reading": "máo bìng",
-      "subtitle": "lỗi; sai sót; khuyết điểm",
-      "detail": "Hán-Việt: MAO BỆNH • Cấp độ: HSK5 • Ví dụ: 其他环节都没问题，单单这里出了毛病。 (Qí tā huán jié dōu méi wèn tí, dān dān zhè lǐ chū le máo bìng.) — các khâu khác không có vấn đề gì, chỉ riêng ở đây xảy ra sự cố."
-    },
-    {
-      "title": "气功",
-      "reading": "qì gōng",
-      "subtitle": "khí công, một hệ thống truyền thống của Trung Quốc để tu luyện năng lượng sống 气 (qì) thông qua thở phối hợp,…",
-      "detail": "Hán-Việt: KHÍ CÔNG • Cấp độ: HSK6 • Ví dụ: 老徐热衷于练气功，每天都要练个把小时。 (Lǎo xú rè zhōng yú liàn qì gōng, měi tiān dōu yào liàn gè bǎ xiǎo shí.) — Ông Từ đam mê tập khí công, ngày nào cũng phải tập 1 tiếng."
-    },
-    {
-      "title": "汗",
-      "reading": "hàn",
-      "subtitle": "mồ hôi; chảy mồ hôi; cạn lời (vì bất lực, xấu hổ, v.v.) (tiếng lóng Internet dùng như thán từ)",
-      "detail": "Hán-Việt: HÃN • Cấp độ: HSK4 • Ví dụ: 所以他说是的我们在阿富汗发现了自己。 (Suǒ yǐ tā shuō shì de wǒ men zài ā fù hàn fā xiàn le zì jǐ.) — Anh ta nói đồng ý, và chúng tôi đã tìm thấy chính mình tại Afghanistan."
     },
     {
       "title": "沙发",
@@ -462,100 +114,10 @@
       "detail": "Hán-Việt: SA PHÁT • Cấp độ: HSK4 • Ví dụ: 如果人坐沙发中，茶几高不过膝，则合乎理想。 (Rú guǒ rén zuò shā fā zhōng, chá jī gāo bù guò xī, zé hé hū lǐ xiǎng.) — Nếu người ngồi trên sa lon, bàn nước cao không quá đầu gối là lý tưởng nhất."
     },
     {
-      "title": "法制",
-      "reading": "fǎ zhì",
-      "subtitle": "hệ thống và thể chế pháp luật",
-      "detail": "Hán-Việt: PHÁP CHẾ • Cấp độ: HSK5 • Ví dụ: 汉宣帝时，渤海各郡收成不好，盗贼纷纷出现，官府无法制服。 (Hàn xuān dì shí, bó hǎi gè jùn shōu chéng bù hǎo, dào zéi fēn fēn chū xiàn, guān fǔ wú fǎ zhì fú.) — Thời Hán Tuyên Đế, các quận ở Bột Hải mất mùa, đạo tặc xuất hiện hoành hành, quan phủ không cách nào khống chế."
-    },
-    {
-      "title": "荧屏",
-      "reading": "yíng píng",
-      "subtitle": "màn hình huỳnh quang; màn hình TV",
-      "detail": "Hán-Việt: HUỲNH BÌNH • Cấp độ: HSK6 • Ví dụ: 他帅气的荧屏形象也将永远留在世界各地的影迷心中。 (Tā shuài qì de yíng píng xíng xiàng yě jiāng yǒng yuǎn liú zài shì jiè gè dì de yǐng mí xīn zhōng.) — Hình tượng hào quang với vẻ điển trai của ông cũng sẽ vĩnh viễn lưu lại trong lòng người đam mê điện ảnh của các nơi trên thế giới."
-    },
-    {
-      "title": "牺牲",
-      "reading": "xī shēng",
-      "subtitle": "hy sinh tính mạng; hy sinh (điều gì quý giá); con vật bị giết để cúng tế",
-      "detail": "Hán-Việt: HY SINH • Cấp độ: HSK6 • Ví dụ: 你准备好... 牺牲自己的安全了吗？ (Nǐ zhǔn bèi hǎo... xī shēng zì jǐ de ān quán le ma?) — Liệu cô có sẵn sàng đưa... chính mình vào vòng nguy hiểm không?"
-    },
-    {
-      "title": "用途",
-      "reading": "yòng tú",
-      "subtitle": "công dụng; ứng dụng",
-      "detail": "Hán-Việt: DỤNG ĐỒ • Cấp độ: HSK5 • Ví dụ: 以前，网只用于捕鱼，而今用途更广泛。 (Yǐ qián, wǎng zhǐ yòng yú bǔ yú, ér jīn yòng tú gèng guǎng fàn.) — Nếu ngày trước người dân sản xuất lưới chủ yếu sử dụng cho đánh bắt cá thì hiện nay nhu cầu sử dụng lưới đã phong phú hơn rất nhiều."
-    },
-    {
-      "title": "目录",
-      "reading": "mù lù",
-      "subtitle": "mục lục; bảng mục lục; danh bạ (trên ổ cứng máy tính)",
-      "detail": "Hán-Việt: MỤC LỤC • Cấp độ: HSK5 • Ví dụ: 警告：您指定的主目录 %s 已存在。 (Jǐng gào: nín zhǐ dìng de zhǔ mù lù% s yǐ cún zài.) — Cảnh báo : bạn đã ghi rõ một thư mục chính %s đã có."
-    },
-    {
-      "title": "直播",
-      "reading": "zhí bō",
-      "subtitle": "(TV, radio) phát sóng trực tiếp; phát trực tiếp; (Internet) phát livestream",
-      "detail": "Hán-Việt: TRỰC BÁ • Cấp độ: HSK6 • Ví dụ: 你很幸运，这不是他们现在的直播。 (Nǐ hěn xìng yùn, zhè bú shì tā men xiàn zài de zhí bō.) — CP: May cho các anh là chương trình này không được truyền trực tiếp tới họ lúc này."
-    },
-    {
-      "title": "睡眠",
-      "reading": "shuì mián",
-      "subtitle": "giấc ngủ; ngủ; (máy tính) vào chế độ ngủ",
-      "detail": "Hán-Việt: THỤY MIÊN • Cấp độ: HSK5 • Ví dụ: 寿眉入肺经，茶性平和，也不会影响睡眠。 (Shòu méi rù fèi jīng, chá xìng píng hé, yě bú huì yǐng xiǎng shuì mián.) — Trà Thọ My nhập kinh phế, trà tính bình hòa cũng sẽ không ảnh hưởng đến giấc ngủ."
-    },
-    {
-      "title": "短处",
-      "reading": "duǎn chù",
-      "subtitle": "khuyết điểm; thiếu sót; lỗi",
-      "detail": "Hán-Việt: ĐOẢN XỨ • Cấp độ: HSK3 • Ví dụ: 大家各有长处，各有短处，应该取长补短，互相学习。 (Dà jiā gè yǒu cháng chù, gè yǒu duǎn chù, yīng gāi qǔ cháng bǔ duǎn, hù xiāng xué xí.) — người ta ai cũng có điểm mạnh, điểm yếu, nên lấy ưu bù khuyết, học tập lẫn nhau."
-    },
-    {
-      "title": "科技",
-      "reading": "kē jì",
-      "subtitle": "khoa học và công nghệ",
-      "detail": "Hán-Việt: KHOA KĨ • Cấp độ: HSK3 • Ví dụ: 美国科技巨头苹果公司推出两款新手机。 (Měi guó kē jì jù tóu píng guǒ gōng sī tuī chū liǎng kuǎn xīn shǒu jī.) — Apple – công ty công nghệ hàng đầu Hoa Kỳ – đã giới thiệu hai thiết bị di động mới."
-    },
-    {
       "title": "窗口",
       "reading": "chuāng kǒu",
       "subtitle": "cửa sổ; khe hở cung cấp lối tiếp cận hạn chế (ví dụ: quầy dịch vụ khách hàng); cửa sổ hệ điều hành máy tính",
       "detail": "Hán-Việt: SONG KHẨU • Cấp độ: HSK6 • Ví dụ: 他从窗口探头看了一下，屋内不见有人。 (Tā cóng chuāng kǒu tàn tóu kàn le yī xià, wū nèi bú jiàn yǒu rén.) — anh ấy thò đầu vào cửa sổ nhìn, trong nhà không có ai cả."
-    },
-    {
-      "title": "笔记本",
-      "reading": "bǐ jì běn",
-      "subtitle": "sổ tay (văn phòng phẩm); máy tính xách tay",
-      "detail": "Hán-Việt: BÚT KÍ BẢN • Cấp độ: HSK4 • Ví dụ: 这是一个教育项目，不是笔记本电脑项目。 (Zhè shì yí gè jiào yù xiàng mù, bú shì bǐ jì běn diàn nǎo xiàng mù.) — Đây là dự án giáo dục, không phải là dự án laptop."
-    },
-    {
-      "title": "系统",
-      "reading": "xì tǒng",
-      "subtitle": "hệ thống",
-      "detail": "Hán-Việt: HỆ THỐNG • Cấp độ: HSK5 • Ví dụ: 系统的主要监控管理功能设置于车站级。 (Xì tǒng de zhǔ yào jiān kòng guǎn lǐ gōng néng shè zhì yú chē zhàn jí.) — Chức năng quản lý giám sát chính của hệ thống được thiết đặt ở cấp nhà ga."
-    },
-    {
-      "title": "红",
-      "reading": "hóng",
-      "subtitle": "đỏ; phổ biến; cách mạng",
-      "detail": "Hán-Việt: HỒNG • Cấp độ: HSK2 • Ví dụ: 她一时答不上，急得满脸飞红。黑龙江。 (Tā yī shí dá bù shàng, jí dé mǎn liǎn fēi hóng. hēi lóng jiāng.) — nhất thời trả lời không được, cô ấy đỏ cả mặt. Hắc Long Giang."
-    },
-    {
-      "title": "红色",
-      "reading": "hóng sè",
-      "subtitle": "màu đỏ (màu sắc); cách mạng",
-      "detail": "Hán-Việt: HỒNG SẮC • Cấp độ: HSK2 • Ví dụ: 为了突出重点，老师用红色标注了内容。 (Wèi le tū chū zhòng diǎn, lǎo shī yòng hóng sè biāo zhù le nèi róng.) — Để nổi bật trọng điểm, giáo viên dùng màu đỏ đánh dấu nội dung."
-    },
-    {
-      "title": "绿化",
-      "reading": "lǜ huà",
-      "subtitle": "phủ xanh bằng cây trồng; tái trồng rừng; (tiếng lóng Internet) Hồi giáo hóa",
-      "detail": "Hán-Việt: LỤC HÓA • Cấp độ: HSK6 • Ví dụ: 我们需要能够确定哪些地区应该被重新绿化。 (Wǒ men xū yào néng gòu què dìng nǎ xiē dì qū yīng gāi bèi chóng xīn lǜ huà.) — Chúng ta cần tập trung vào các vùng cần được tái xanh."
-    },
-    {
-      "title": "网",
-      "reading": "wǎng",
-      "subtitle": "lưới; mạng lưới",
-      "detail": "Hán-Việt: VÕNG • Cấp độ: HSK2 • Ví dụ: 陈富渔网行业为陈富村民创造稳定工作。 (Chén fù yú wǎng háng yè wèi chén fù cūn mín chuàng zào wěn dìng gōng zuò.) — mỗi xưởng sản xuất lưới cước thường mang lại công việc ổn định cho 9 đến 10 người dân làng Trần Phú."
     },
     {
       "title": "网友",
@@ -570,82 +132,10 @@
       "detail": "Hán-Việt: VÕNG VÀ • Cấp độ: HSK6 • Ví dụ: 互联网在中国的使用越来越普遍，城市里到处都是网吧。 (Hù lián wǎng zài zhōng guó de shǐ yòng yuè lái yuè pǔ biàn, chéng shì lǐ dào chù dōu shì wǎng ba.) — Internet ở Trung Quốc ngày càng sử dụng phổ biến, ở thành thị đâu đâu cũng có mạng."
     },
     {
-      "title": "网址",
-      "reading": "wǎng zhǐ",
-      "subtitle": "trang web; địa chỉ web; URL",
-      "detail": "Hán-Việt: VÕNG CHỈ • Cấp độ: HSK4"
-    },
-    {
-      "title": "网站",
-      "reading": "wǎng zhàn",
-      "subtitle": "trang web",
-      "detail": "Hán-Việt: VÕNG TRẠM • Cấp độ: HSK4 • Ví dụ: 我们有机会在这个网站上建一栋楼。 (Wǒ men yǒu jī huì zài zhè ge wǎng zhàn shàng jiàn yī dòng lóu.) — Và chúng tôi có cơ hội xây dựng 1 toà nhà ở khu vực này."
-    },
-    {
       "title": "网络",
       "reading": "wǎng luò",
       "subtitle": "mạng lưới (máy tính, viễn thông, vận tải,...)",
       "detail": "Hán-Việt: VÕNG LẠC • Cấp độ: HSK6 • Ví dụ: 这是当今网络问题的主要三个来源之一。 (Zhè shì dāng jīn wǎng luò wèn tí de zhǔ yào sān gè lái yuán zhī yī.) — Và đây cũng chính là một trong ba nguồn gốc chính cho những vấn đề trên mạng hiện nay."
-    },
-    {
-      "title": "网页",
-      "reading": "wǎng yè",
-      "subtitle": "trang web",
-      "detail": "Hán-Việt: VÕNG HIỆT • Cấp độ: HSK6 • Ví dụ: 这是用来显示网页中普通文字的字体 。 (Zhè shì yòng lái xiǎn shì wǎng yè zhōng pǔ tōng wén zì de zì tǐ.) — Đây là phông chữ được dùng để hiển thị các chữ chuẩn trên trang Mạng."
-    },
-    {
-      "title": "缺点",
-      "reading": "quē diǎn",
-      "subtitle": "điểm yếu; lỗi; khuyết điểm",
-      "detail": "Hán-Việt: KHUYẾT ĐIỂM • Cấp độ: HSK4 • Ví dụ: 从科学的角度分析，会餐制有两个缺点。 (Cóng kē xué de jiǎo dù fēn xī, huì cān zhì yǒu liǎng gè quē diǎn.) — Phân tích từ góc độ khoa học, ăn chung có hai khuyết điểm."
-    },
-    {
-      "title": "罪",
-      "reading": "zuì",
-      "subtitle": "tội; phạm tội; lỗi",
-      "detail": "Hán-Việt: TỘI • Cấp độ: HSK6 • Ví dụ: 她只想做个好人，连说句话也怕得罪人。 (Tā zhǐ xiǎng zuò gè hǎo rén, lián shuō jù huà yě pà dé zuì rén.) — cô ấy chỉ muốn làm người dĩ hoà vi quý, nói một câu cũng sợ làm mất lòng người khác."
-    },
-    {
-      "title": "罪恶",
-      "reading": "zuì è",
-      "subtitle": "tội ác; điều ác; tội lỗi",
-      "detail": "Hán-Việt: TỘI ÁC • Cấp độ: HSK6 • Ví dụ: 人口拐卖是严重的罪恶和侵犯人权的行为。 (Rén kǒu guǎi mài shì yán zhòng de zuì è hé qīn fàn rén quán de xíng wéi.) — Buôn bán người là một tội ác nghiêm trọng và vi phạm quyền con người."
-    },
-    {
-      "title": "耳机",
-      "reading": "ěr jī",
-      "subtitle": "tai nghe; ống nghe điện thoại",
-      "detail": "Hán-Việt: NHĨ CƠ • Cấp độ: HSK4 • Ví dụ: 第二个带来耳机虐待的问题是压缩。 (Dì èr gè dài lái ěr jī nüè dài de wèn tí shì yā suō.) — Vấn đề thứ 2 khi sử dụng tai nghe là sự dồn nén."
-    },
-    {
-      "title": "膝盖",
-      "reading": "xī gài",
-      "subtitle": "đầu gối; (tiếng lóng Internet) quỳ xuống (vì ngưỡng mộ)",
-      "detail": "Hán-Việt: TẤT CÁI • Cấp độ: HSK6 • Ví dụ: 谁知道，也许你的一个原子曾经是拿破仑的膝盖。 (Shuí zhī dào, yě xǔ nǐ de yí gè yuán zi céng jīng shì ná pò lún de xī gài.) — Ai mà biết được, có thể là một trong những nguyên tử của bạn đã từng là đầu gối của Napoleon."
-    },
-    {
-      "title": "落后",
-      "reading": "luò hòu",
-      "subtitle": "tụt hậu; lạc hậu (về công nghệ, v.v.); lạc hậu",
-      "detail": "Hán-Việt: LẠC HẬU • Cấp độ: HSK5 • Ví dụ: 问题是它的科学断裂和落后有两个原因。 (Wèn tí shì tā de kē xué duàn liè hé luò hòu yǒu liǎng gè yuán yīn.) — Và vấn đề là, suy nghĩ đó hoàn toàn sai lầm và kéo chúng ta tụt lại phía sau do 2 lý do."
-    },
-    {
-      "title": "薯条",
-      "reading": "shǔ tiáo",
-      "subtitle": "khoai tây chiên; khoai tây rán; món chips",
-      "detail": "Hán-Việt: THỰ ĐIỀU • Cấp độ: HSK6"
-    },
-    {
-      "title": "卫生",
-      "reading": "wèi shēng",
-      "subtitle": "sức khỏe; vệ sinh; hệ thống vệ sinh",
-      "detail": "Hán-Việt: VỆ SINH • Cấp độ: HSK3 • Ví dụ: 但我也想用好的棉花做卫生巾。不管用。 (Dàn wǒ yě xiǎng yòng hǎo de mián huā zuò wèi shēng jīn. bù guǎn yòng.) — Nhưng khi tôi cố gắng làm ra băng vệ sinh cũng từ bông gòn loại tốt. Mọi việc lại không như mong đợi."
-    },
-    {
-      "title": "装置",
-      "reading": "zhuāng zhì",
-      "subtitle": "lắp đặt; cài đặt; trang thiết bị",
-      "detail": "Hán-Việt: TRANG TRÍ • Cấp độ: HSK4 • Ví dụ: 取消您不想在桌面上看到的装置类型 。 (Qǔ xiāo nín bù xiǎng zài zhuō miàn shàng kàn dào de zhuāng zhì lèi xíng.) — Hãy bỏ chọn những kiểu thiết bị mà bạn không muốn xem trên màn hình nền."
     },
     {
       "title": "计算机",
@@ -654,124 +144,16 @@
       "detail": "Hán-Việt: KẾ TOÁN CƠ • Cấp độ: HSK2 • Ví dụ: 难怪有人说电子计算机正渐渐接管世界。 (Nán guài yǒu rén shuō diàn zi jì suàn jī zhèng jiàn jiàn jiē guǎn shì jiè.) — Thảo nào có người bảo rằng máy tính dần dần sẽ thống lĩnh thế giới."
     },
     {
-      "title": "设置",
-      "reading": "shè zhì",
-      "subtitle": "thiết lập; cài đặt",
-      "detail": "Hán-Việt: THIẾT TRÍ • Cấp độ: HSK6 • Ví dụ: 于是我们设置了它，我们称自己为g7。 (Yú shì wǒ men shè zhì le tā, wǒ men chēng zì jǐ wèi g7.) — Và chúng tôi thực đã làm vậy, và tự gọi mình là G7."
-    },
-    {
-      "title": "话筒",
-      "reading": "huà tǒng",
-      "subtitle": "microphone; ống nghe (điện thoại); loa",
-      "detail": "Hán-Việt: THOẠI ĐỒNG • Cấp độ: HSK6 • Ví dụ: 打电话拿起话筒的时候请微笑，因为对方能感觉到。 (Dǎ diàn huà ná qǐ huà tǒng de shí hòu qǐng wēi xiào, yīn wèi duì fāng néng gǎn jué dào.) — Khi gọi điện, nhấc ống điện thoại lên hãy mỉm cười, bởi vì người nghe sẽ cảm nhận được."
-    },
-    {
-      "title": "误",
-      "reading": "wù",
-      "subtitle": "nhầm lỗi; sai lầm; lỡ",
-      "detail": "Hán-Việt: NGỘ • Cấp độ: HSK6 • Ví dụ: 这孩子很要好，从来不肯无故耽误功课。 (Zhè hái zi hěn yào hǎo, cóng lái bù kěn wú gù dān wù gōng kè.) — đứa bé này có chí cầu tiến, xưa nay không bao giờ bỏ học vô cớ."
-    },
-    {
-      "title": "误差",
-      "reading": "wù chā",
-      "subtitle": "chênh lệch; lỗi; sai số",
-      "detail": "Hán-Việt: NGỘ SAI • Cấp độ: HSK6 • Ví dụ: 两次飞行任务误差都在一米以内。 (Liǎng cì fēi xíng rèn wù wù chā dōu zài yī mǐ yǐ nèi.) — Sai số của hai nhiệm vụ bay đều ở trong vòng một mét."
-    },
-    {
-      "title": "请问",
-      "reading": "qǐng wèn",
-      "subtitle": "xin lỗi, cho tôi hỏi...?",
-      "detail": "Hán-Việt: THỈNH VẤN • Cấp độ: HSK1 • Ví dụ: 小明：阿姨您好，请问，去后海怎么走？ (Xiǎo míng: ā yí nín hǎo, qǐng wèn, qù hòu hǎi zěn me zǒu?) — Tiểu Minh: Chào dì, cho con hỏi, đến Hậu Hải đi thế nào ạ?"
-    },
-    {
-      "title": "资料",
-      "reading": "zī liào",
-      "subtitle": "tài liệu; tài nguyên; dữ liệu",
-      "detail": "Hán-Việt: TƯ LIỆU • Cấp độ: HSK5 • Ví dụ: 写这篇论文，参阅了大量的图书资料。 (Xiě zhè piān lùn wén, cān yuè le dà liàng de tú shū zī liào.) — viết bài luận văn này, tôi đã tham khảo rất nhiều tư liệu sách báo"
-    },
-    {
       "title": "软件",
       "reading": "ruǎn jiàn",
       "subtitle": "phần mềm (máy tính)",
       "detail": "Hán-Việt: NHUYỄN KIỆN • Cấp độ: HSK5 • Ví dụ: 这个软件允许我们走近，看看这些部分。 (Zhè ge ruǎn jiàn yǔn xǔ wǒ men zǒu jìn, kàn kàn zhè xiē bù fèn.) — Phần mềm này cho phép chúng ta đến gần hơn và nhìn thấy các phần của nó."
     },
     {
-      "title": "通话",
-      "reading": "tōng huà",
-      "subtitle": "nói chuyện; tán gẫu qua điện thoại; cuộc gọi điện thoại",
-      "detail": "Hán-Việt: THÔNG THOẠI • Cấp độ: HSK6 • Ví dụ: 但是，求求你， 我想要跟我女儿通话。 (Dàn shì, qiú qiú nǐ, wǒ xiǎng yào gēn wǒ nǚ ér tōng huà.) — - Tao chỉ muốn nói chuyện với con gái tao... - Không nói được."
-    },
-    {
-      "title": "过失",
-      "reading": "guò shī",
-      "subtitle": "lỗi; sai sót; (pháp luật) sơ suất",
-      "detail": "Hán-Việt: QUÁ THẤT • Cấp độ: HSK6 • Ví dụ: 如果没有人爱你，那当然是你自己的过失。 (Rú guǒ méi yǒu rén ài nǐ, nà dāng rán shì nǐ zì jǐ de guò shī.) — Nếu không có ai yêu bạn, thì đương nhiên đó là sai lầm của chính bạn."
-    },
-    {
-      "title": "过时",
-      "reading": "guò shí",
-      "subtitle": "lỗi thời; lạc hậu; muộn hơn thời gian quy định hoặc đã thỏa thuận",
-      "detail": "Hán-Việt: QUÁ THỜI • Cấp độ: HSK6 • Ví dụ: 3.通过时刻，以列车最前部越过出站信号机时为准。 (3. tōng guò shí kè, yǐ liè chē zuì qián bù yuè guò chū zhàn xìn hào jī shí wèi zhǔn.) — Thông qua thời gian, căn cứ vào phần đầu tiên của đoàn tàu vượt qua cột tín hiệu để làm chuẩn."
-    },
-    {
-      "title": "道教",
-      "reading": "Dào jiào",
-      "subtitle": "Đạo giáo; Hệ thống tín ngưỡng Trung Quốc",
-      "detail": "Hán-Việt: ĐẠO GIÁO • Cấp độ: HSK6 • Ví dụ: 著名的道教人物丘长春、张三丰等都曾在此修道。 (Zhù míng de dào jiào rén wù qiū cháng chūn, zhāng sān fēng děng dōu céng zài cǐ xiū dào.) — Nhân vật đạo giáo nổi tiếng có Khưu Trường Xuân, Trương Tam Phong đã từng tu luyện tại đây."
-    },
-    {
-      "title": "道歉",
-      "reading": "dào qiàn",
-      "subtitle": "xin lỗi",
-      "detail": "Hán-Việt: ĐẠO KHIỂM • Cấp độ: HSK4 • Ví dụ: 他因在课堂上发出喧哗声而向老师道歉。 (Tā yīn zài kè táng shàng fā chū xuān huá shēng ér xiàng lǎo shī dào qiàn.) — Vì trong giờ học gây ồn ào, cho nên anh ấy đã nhận lỗi với giáo viên."
-    },
-    {
-      "title": "错",
-      "reading": "cuò",
-      "subtitle": "lỗi; sai; xấu",
-      "detail": "Hán-Việt: THÁC • Cấp độ: HSK2 • Ví dụ: 因为我明白，宽容是美德，美德没有错。 (Yīn wèi wǒ míng bái, kuān róng shì měi dé, měi dé méi yǒu cuò.) — Vì tôi hiểu, khoan dung là mỹ đức, mỹ đức không sai."
-    },
-    {
-      "title": "错误",
-      "reading": "cuò wù",
-      "subtitle": "sai lầm; sai; không đúng; lỗi; sai sót",
-      "detail": "Hán-Việt: THÁC NGỘ • Cấp độ: HSK5 • Ví dụ: 当我犯了第一个错误时；我送她回家了。 (Dāng wǒ fàn le dì yí gè cuò wù shí; wǒ sòng tā huí jiā le.) — Và đó là lúc tôi phạm sai lầm đầu tiên tôi cho bà xuất viện."
-    },
-    {
-      "title": "键",
-      "reading": "jiàn",
-      "subtitle": "phím (trên đàn piano hoặc bàn phím máy tính); nút (trên chuột hoặc thiết bị khác); liên kết hóa học",
-      "detail": "Hán-Việt: KIỆN • Cấp độ: HSK5 • Ví dụ: 树苗成活的关键是及吸收到充足的水分。 (Shù miáo chéng huó de guān jiàn shì jí xī shōu dào chōng zú de shuǐ fèn.) — điều mấu chốt để cây non sống được là phải hấp thu đầy đủ nước."
-    },
-    {
-      "title": "键盘",
-      "reading": "jiàn pán",
-      "subtitle": "bàn phím",
-      "detail": "Hán-Việt: KIỆN BÀN • Cấp độ: HSK5 • Ví dụ: 好吧，我有我的小键盘上的变量。 (Hǎo ba, wǒ yǒu wǒ de xiǎo jiàn pán shàng de biàn liàng.) — Được rồi, tớ có các biến số trên bàn phím đây."
-    },
-    {
       "title": "开机",
       "reading": "kāi jī",
       "subtitle": "khởi động máy; khởi động máy tính; nhấn Ctrl-Alt-Delete",
       "detail": "Hán-Việt: KHAI CƠ • Cấp độ: HSK2 • Ví dụ: 电脑好像出问题了，有时候能开机，有时候开不了。 (Diàn nǎo hǎo xiàng chū wèn tí le, yǒu shí hòu néng kāi jī, yǒu shí hòu kāi bù liǎo.) — Máy vi tính có vấn đề rồi, có lúc mở được máy, có lúc không mở được."
-    },
-    {
-      "title": "关注",
-      "reading": "guān zhù",
-      "subtitle": "chú ý đến; theo dõi sát sao; theo dõi (trên mạng xã hội); quan tâm; hứng thú; chú ý",
-      "detail": "Hán-Việt: QUAN CHÚ • Cấp độ: HSK3 • Ví dụ: 因此，我们关注的是预防，而不是治疗。 (Yīn cǐ, wǒ men guān zhù de shì yù fáng, ér bú shì zhì liáo.) — Vì vậy, trước hết chúng ta cần tập trung vào phòng bệnh hơn là chữa bệnh."
-    },
-    {
-      "title": "附件",
-      "reading": "fù jiàn",
-      "subtitle": "phụ lục (trong tài liệu); tài liệu đính kèm; tệp đính kèm (email)",
-      "detail": "Hán-Việt: PHỤ KIỆN • Cấp độ: HSK6 • Ví dụ: 小明：哈哈，不是这样的。您应该先点“附件”，然后再点“上传文件”。 (Xiǎo míng: hā hā, bú shì zhè yàng de. nín yīng gāi xiān diǎn“ fù jiàn”, rán hòu zài diǎn“ shàng chuán wén jiàn”.) — Tiểu Minh: Ha ha, không phải như vậy. Trước tiên ba nên bấm vào “đính kèm ”, sau đó chọn“ tải lên văn kiện ”."
-    },
-    {
-      "title": "陈旧",
-      "reading": "chén jiù",
-      "subtitle": "lỗi thời",
-      "detail": "Hán-Việt: TRẦN CỰU • Cấp độ: HSK6 • Ví dụ: 当时的总部办公楼只是一幢陈旧的5层楼。 (Dāng shí de zǒng bù bàn gōng lóu zhǐ shì yī chuáng chén jiù de 5 céng lóu.) — Trụ sở lúc bấy giờ của VietinBank chỉ là một tòa nhà 5 tầng cũ kĩ đã xuống cấp."
     },
     {
       "title": "电子版",
@@ -786,82 +168,10 @@
       "detail": "Hán-Việt: ĐIỆN NÃO • Cấp độ: HSK1 • Ví dụ: 现在所有的电脑都是那台机器的复制品。 (Xiàn zài suǒ yǒu de diàn nǎo dōu shì nà tái jī qì de fù zhì pǐn.) — Tất cả các máy tính hiện này là bản copy cỗ máy đó."
     },
     {
-      "title": "革命",
-      "reading": "gé mìng",
-      "subtitle": "rút bỏ mệnh trời (và chuyển sang triều đại mới) (nghĩa gốc); cách mạng; mang tính cách mạng",
-      "detail": "Hán-Việt: CÁCH MỆNH • Cấp độ: HSK5 • Ví dụ: 在伊斯兰革命之后你们似乎都记得伊朗。 (Zài yī sī lán gé mìng zhī hòu nǐ men sì hū dōu jì de yī lǎng.) — Để các bạn nhớ đến Iran sau cuộc cách mạng hồi giáo."
-    },
-    {
-      "title": "音响",
-      "reading": "yīn xiǎng",
-      "subtitle": "âm thanh; âm học; hệ thống âm thanh",
-      "detail": "Hán-Việt: ÂM HƯỞNG • Cấp độ: HSK6 • Ví dụ: 等一下听听他的音响，嘿，别刮到皮垫。 (Děng yí xià tīng tīng tā de yīn xiǎng, hēi, bié guā dào pí diàn.) — Lát nữa em nghe dàn âm thanh của nó. Đừng làm trầy đấy."
-    },
-    {
-      "title": "类型",
-      "reading": "lèi xíng",
-      "subtitle": "loại; kiểu; loại hình; (lập trình máy tính) kiểu dữ liệu",
-      "detail": "Hán-Việt: LOẠI HÌNH • Cấp độ: HSK4 • Ví dụ: 另一个重要的变数是你居住的邻里类型。 (Lìng yí gè zhòng yào de biàn shù shì nǐ jū zhù de lín lǐ lèi xíng.) — Một biến số quan trọng khác là loại khu phố mà bạn sống."
-    },
-    {
-      "title": "风暴",
-      "reading": "fēng bào",
-      "subtitle": "bão; cơn bão; chấn động dữ dội; bóng: khủng hoảng (ví dụ: cách mạng, nổi dậy, khủng hoảng tài chính,...)",
-      "detail": "Hán-Việt: PHONG BẠO • Cấp độ: HSK6 • Ví dụ: 直至今日，狂怒风暴仍未出现平息迹象。 (Zhí zhì jīn rì, kuáng nù fēng bào réng wèi chū xiàn píng xī jì xiàng.) — Cơn bão giận dữ, cho đến thời điểm này, chưa thấy có bất cứ dấu hiệu nào tạm ngưng trong những ngày tới."
-    },
-    {
-      "title": "体系",
-      "reading": "tǐ xì",
-      "subtitle": "hệ thống",
-      "detail": "Hán-Việt: THỂ HỆ • Cấp độ: HSK6 • Ví dụ: 好消息是，紧急情况和监管工作体系。 (Hǎo xiāo xī shì, jǐn jí qíng kuàng hé jiān guǎn gōng zuò tǐ xì.) — Tin tốt là hệ thống khẩn cấp và giám sát hoạt động."
-    },
-    {
-      "title": "高科技",
-      "reading": "gāo kē jì",
-      "subtitle": "công nghệ cao; kỹ thuật cao",
-      "detail": "Hán-Việt: CAO KHOA KĨ • Cấp độ: HSK6 • Ví dụ: “应用高科技是TH真奶集团发展的金钥匙。 (“ yìng yòng gāo kē jì shì TH zhēn nǎi jí tuán fā zhǎn de jīn yào shi.) — “Ứng dụng công nghệ cao là chìa khóa vàng để phát triển Tập đoàn TH True Milk."
-    },
-    {
-      "title": "鼠标",
-      "reading": "shǔ biāo",
-      "subtitle": "chuột (máy tính)",
-      "detail": "Hán-Việt: THỬ TIÊU • Cấp độ: HSK5 • Ví dụ: 当你使用鼠标时，你的手就在鼠标垫上。 (Dāng nǐ shǐ yòng shǔ biāo shí, nǐ de shǒu jiù zài shǔ biāo diàn shàng.) — Khi chúng ta dùng chuột, tay chúng ta đặt dưới đây trên tấm lót chuột."
-    },
-    {
       "title": "3C",
       "reading": "sān C",
       "subtitle": "máy tính, truyền thông và điện tử tiêu dùng",
       "detail": "máy tính, truyền thông và điện tử tiêu dùng; Chứng nhận Bắt buộc của Trung Quốc (CCC)"
-    },
-    {
-      "title": "3Q",
-      "reading": "sān Q",
-      "subtitle": "(tiếng lóng Internet) cảm ơn (từ vay mượn)",
-      "detail": "(tiếng lóng Internet) cảm ơn (từ vay mượn)"
-    },
-    {
-      "title": "88",
-      "reading": "bā bā",
-      "subtitle": "(tiếng lóng Internet) tạm biệt (cách viết thay thế cho 拜拜 (bái bái))",
-      "detail": "(tiếng lóng Internet) tạm biệt (cách viết thay thế cho 拜拜 (bái bái))"
-    },
-    {
-      "title": "AB制",
-      "reading": "A B zhì",
-      "subtitle": "chia hóa đơn (trong đó nam trả phần lớn hơn)",
-      "detail": "chia hóa đơn (trong đó nam trả phần lớn hơn); (sân khấu) hệ thống hai diễn viên luân phiên đóng vai chính, một người thay thế nếu người kia không thể diễn"
-    },
-    {
-      "title": "B站",
-      "reading": "B zhàn",
-      "subtitle": "(thông tục) Bilibili, trang web chia sẻ video của Trung Quốc nổi bật với bình luận người d",
-      "detail": "(thông tục) Bilibili, trang web chia sẻ video của Trung Quốc nổi bật với bình luận người dùng cuộn trên màn hình 弹幕 (dàn mù) phủ lên video"
-    },
-    {
-      "title": "CJB",
-      "reading": "C J B",
-      "subtitle": "(tiếng lóng Internet) không đáng với kỳ vọng",
-      "detail": "(tiếng lóng Internet) không đáng với kỳ vọng"
     },
     {
       "title": "C盘",
@@ -870,40 +180,10 @@
       "detail": "ổ đĩa C hoặc ổ khởi động mặc định (máy tính)"
     },
     {
-      "title": "NG",
-      "reading": "NG",
-      "subtitle": "(từ mượn tiếng Nhật \"NG\", viết tắt của \"no good\") (phim và truyền hình) lỗi diễn xuất",
-      "detail": "(từ mượn tiếng Nhật \"NG\", viết tắt của \"no good\") (phim và truyền hình) lỗi diễn xuất; đóng phim lỗi"
-    },
-    {
       "title": "NG片段",
       "reading": "NG piàn duàn",
       "subtitle": "(phim và truyền hình) lỗi diễn xuất",
       "detail": "(phim và truyền hình) lỗi diễn xuất"
-    },
-    {
-      "title": "NG镜头",
-      "reading": "NG jìng tóu",
-      "subtitle": "(phim và truyền hình) lỗi diễn xuất",
-      "detail": "(phim và truyền hình) lỗi diễn xuất"
-    },
-    {
-      "title": "P图",
-      "reading": "P tú",
-      "subtitle": "(tiếng lóng Internet) chỉnh sửa ảnh bằng Photoshop",
-      "detail": "(tiếng lóng Internet) chỉnh sửa ảnh bằng Photoshop; ảnh đã chỉnh sửa Photoshop"
-    },
-    {
-      "title": "P挡",
-      "reading": "P dǎng",
-      "subtitle": "số đỗ (xe)",
-      "detail": "số đỗ (xe); chế độ lập trình (trên máy ảnh kỹ thuật số)"
-    },
-    {
-      "title": "UP主",
-      "reading": "U P zhǔ",
-      "subtitle": "(tiếng lóng Internet) người đăng tải (người đăng video hoặc nội dung khác lên Internet)",
-      "detail": "(tiếng lóng Internet) người đăng tải (người đăng video hoặc nội dung khác lên Internet); đọc là à pu zhǔ; (từ mượn từ tiếng Nhật うｐ主, \"upunushi\")"
     },
     {
       "title": "U盾",
@@ -912,94 +192,10 @@
       "detail": "khóa USB dùng làm mã bảo mật trong ngân hàng trực tuyến Trung Quốc"
     },
     {
-      "title": "cos",
-      "reading": "c o s",
-      "subtitle": "(tiếng lóng Internet) cosplay",
-      "detail": "(tiếng lóng Internet) cosplay; hóa trang thành; mặc trang phục của"
-    },
-    {
-      "title": "word",
-      "reading": "w o r d",
-      "subtitle": "của tôi (biến thể tiếng lóng Internet của 我的 (wǒ de))",
-      "detail": "của tôi (biến thể tiếng lóng Internet của 我的 (wǒ de))"
-    },
-    {
-      "title": "word姐",
-      "reading": "w o r d jiě",
-      "subtitle": "chị tôi (phiên bản tiếng lóng Internet của 我的姐 (wǒ de jiě))",
-      "detail": "chị tôi (phiên bản tiếng lóng Internet của 我的姐 (wǒ de jiě))"
-    },
-    {
-      "title": "一五一十",
-      "reading": "yī wǔ yī shí",
-      "subtitle": "nghĩa đen: đếm năm và mười (thành ngữ)",
-      "detail": "nghĩa đen: đếm năm và mười (thành ngữ); kể lại một cách có hệ thống và đầy đủ chi tiết"
-    },
-    {
-      "title": "一棍子打死",
-      "reading": "yī gùn zi dǎ sǐ",
-      "subtitle": "giáng một đòn chí mạng duy nhất",
-      "detail": "giáng một đòn chí mạng duy nhất; (nghĩa bóng) hoàn toàn phủ nhận ai đó vì một lỗi nhỏ"
-    },
-    {
-      "title": "一错再错",
-      "reading": "yī cuò zài cuò",
-      "subtitle": "lặp lại sai lầm",
-      "detail": "lặp lại sai lầm; tiếp tục mắc lỗi; phạm sai lầm liên tục"
-    },
-    {
-      "title": "丁磊",
-      "reading": "Dīng Lěi",
-      "subtitle": "Đinh Lỗi (1971-), người sáng lập và CEO của NetEase 网易 (Wǎng yì)",
-      "detail": "Đinh Lỗi (1971-), người sáng lập và CEO của NetEase 网易 (Wǎng yì)"
-    },
-    {
-      "title": "七喜",
-      "reading": "Qī xǐ",
-      "subtitle": "7 Up (nước giải khát)",
-      "detail": "7 Up (nước giải khát); nhà sản xuất máy tính Hedy Holding Co., Trung Quốc"
-    },
-    {
-      "title": "七声",
-      "reading": "qī shēng",
-      "subtitle": "các âm trong hệ thống âm nhạc",
-      "detail": "các âm trong hệ thống âm nhạc"
-    },
-    {
-      "title": "三家村",
-      "reading": "Sān jiā cūn",
-      "subtitle": "(nghĩa đen) ngôi làng ba hộ gia đình",
-      "detail": "(nghĩa đen) ngôi làng ba hộ gia đình; Tam Gia Thôn, một chuyên mục tiểu luận trên báo Bắc Kinh từ 1961-1966, do Đặng Thác 邓拓 (Dèng Tuò), Ngô Hàm 吴晗 (Wú Hán) và Liêu Mạc Sa 廖沫沙 (Liào Mò shā) viết, bị phê phán là chống Đảng trong Cách mạng Vă"
-    },
-    {
-      "title": "三班倒",
-      "reading": "sān bān dǎo",
-      "subtitle": "hệ thống làm việc ba ca (phân chia lịch làm)",
-      "detail": "hệ thống làm việc ba ca (phân chia lịch làm)"
-    },
-    {
-      "title": "三皇五帝",
-      "reading": "sān huáng wǔ dì",
-      "subtitle": "ba vị vua 三皇 (sān huáng) và năm vị đế 五帝 (wǔ dì) trong thần thoại và truyền thuyết",
-      "detail": "ba vị vua 三皇 (sān huáng) và năm vị đế 五帝 (wǔ dì) trong thần thoại và truyền thuyết; hệ thống sử học sớm nhất của Trung Quốc"
-    },
-    {
       "title": "上下文菜单",
       "reading": "shàng xià wén cài dān",
       "subtitle": "trình đơn ngữ cảnh (máy tính)",
       "detail": "trình đơn ngữ cảnh (máy tính)"
-    },
-    {
-      "title": "上热搜",
-      "reading": "shàng rè sōu",
-      "subtitle": "(Internet) (của một từ khóa tìm kiếm) đang thịnh hành",
-      "detail": "(Internet) (của một từ khóa tìm kiếm) đang thịnh hành"
-    },
-    {
-      "title": "上箭头键",
-      "reading": "shàng jiàn tóu jiàn",
-      "subtitle": "phím mũi tên lên (trên bàn phím)",
-      "detail": "phím mũi tên lên (trên bàn phím)"
     },
     {
       "title": "上网本",
@@ -1008,94 +204,16 @@
       "detail": "máy tính xách tay mini"
     },
     {
-      "title": "下场",
-      "reading": "xià chǎng",
-      "subtitle": "rời khỏi (sân khấu, phòng thi, sân đấu, v.v.)",
-      "detail": "rời khỏi (sân khấu, phòng thi, sân đấu, v.v.); tham gia một hoạt động nào đó; dự thi (trong hệ thống khoa cử)"
-    },
-    {
-      "title": "下箭头键",
-      "reading": "xià jiàn tóu jiàn",
-      "subtitle": "phím mũi tên xuống (trên bàn phím)",
-      "detail": "phím mũi tên xuống (trên bàn phím)"
-    },
-    {
       "title": "下网",
       "reading": "xià wǎng",
       "subtitle": "quăng lưới đánh cá",
       "detail": "quăng lưới đánh cá; (máy tính) rời mạng"
     },
     {
-      "title": "下线",
-      "reading": "xià xiàn",
-      "subtitle": "rời mạng",
-      "detail": "rời mạng; (sản phẩm) rời dây chuyền sản xuất; tuyến dưới (người cấp dưới trong mô hình kim tự tháp)"
-    },
-    {
-      "title": "不作死就不会死",
-      "reading": "bù zuò sǐ jiù bù huì sǐ",
-      "subtitle": "đáng đời vì làm điều gì đó ngu ngốc (tiếng lóng Internet)",
-      "detail": "đáng đời vì làm điều gì đó ngu ngốc (tiếng lóng Internet)"
-    },
-    {
-      "title": "不合时宜",
-      "reading": "bù hé shí yí",
-      "subtitle": "không phù hợp với tư duy hiện tại",
-      "detail": "không phù hợp với tư duy hiện tại; lỗi thời; không phù hợp với dịp đó"
-    },
-    {
-      "title": "不咎既往",
-      "reading": "bù jiù jì wǎng",
-      "subtitle": "không trách cứ lỗi lầm quá khứ",
-      "detail": "không trách cứ lỗi lầm quá khứ; bỏ qua sai lầm đã qua; chuyện gì qua để nó qua"
-    },
-    {
-      "title": "不明觉厉",
-      "reading": "bù míng jué lì",
-      "subtitle": "tuy không hiểu, nhưng có vẻ rất tuyệt (tiếng lóng trên mạng)",
-      "detail": "tuy không hiểu, nhưng có vẻ rất tuyệt (tiếng lóng trên mạng)"
-    },
-    {
-      "title": "不是",
-      "reading": "bù shi",
-      "subtitle": "lỗi",
-      "detail": "lỗi; đổ lỗi"
-    },
-    {
-      "title": "不兴",
-      "reading": "bù xīng",
-      "subtitle": "lỗi thời",
-      "detail": "lỗi thời; lạc hậu; không cho phép; không thể"
-    },
-    {
-      "title": "不过意",
-      "reading": "bù guò yì",
-      "subtitle": "cảm thấy tiếc",
-      "detail": "cảm thấy tiếc; cảm thấy có lỗi"
-    },
-    {
-      "title": "不韪",
-      "reading": "bù wěi",
-      "subtitle": "sai lầm",
-      "detail": "sai lầm; lỗi"
-    },
-    {
-      "title": "丑时",
-      "reading": "chǒu shí",
-      "subtitle": "1-3 giờ sáng (trong hệ thống chia khoảng hai giờ được dùng thời xưa)",
-      "detail": "1-3 giờ sáng (trong hệ thống chia khoảng hai giờ được dùng thời xưa)"
-    },
-    {
       "title": "丢包",
       "reading": "diū bāo",
       "subtitle": "(máy tính) mất gói",
       "detail": "(máy tính) mất gói; tụt gói tin"
-    },
-    {
-      "title": "丢命",
-      "reading": "diū mìng",
-      "subtitle": "mất mạng",
-      "detail": "mất mạng"
     },
     {
       "title": "并行口",
@@ -1134,18 +252,6 @@
       "detail": "Trang web của Tân Văn Xã Trung Quốc (chinanews.com)"
     },
     {
-      "title": "中国航天工业公司",
-      "reading": "Zhōng guó Háng tiān Gōng yè Gōng sī",
-      "subtitle": "Tổng công ty Công nghiệp Hàng không Vũ trụ Trung Quốc, tiền thân của Tập đoàn Khoa học Côn",
-      "detail": "Tổng công ty Công nghiệp Hàng không Vũ trụ Trung Quốc, tiền thân của Tập đoàn Khoa học Công nghệ Hàng không Vũ trụ Trung Quốc (CASC) 中国航天科技集团公司"
-    },
-    {
-      "title": "中国制造2025",
-      "reading": "Zhōng guó Zhì zào èr líng èr wǔ",
-      "subtitle": "Made in China 2025, kế hoạch chiến lược nâng cấp ngành công nghiệp Trung Quốc, đặc biệt tr",
-      "detail": "Made in China 2025, kế hoạch chiến lược nâng cấp ngành công nghiệp Trung Quốc, đặc biệt trong các lĩnh vực công nghệ cao, được Quốc vụ viện Trung Quốc phê duyệt năm 2015"
-    },
-    {
       "title": "中国电信",
       "reading": "Zhōng guó Diàn xìn",
       "subtitle": "Công ty China Telecom (công ty Trung Quốc cung cấp dịch vụ điện thoại di động)",
@@ -1156,24 +262,6 @@
       "reading": "Zhōng yāng Diàn shì tái",
       "subtitle": "Đài Truyền hình Trung ương Trung Quốc (CCTV), mạng lưới truyền hình quốc gia của Trung Quố",
       "detail": "Đài Truyền hình Trung ương Trung Quốc (CCTV), mạng lưới truyền hình quốc gia của Trung Quốc"
-    },
-    {
-      "title": "中招",
-      "reading": "zhòng zhāo",
-      "subtitle": "(võ thuật) bị đánh trúng",
-      "detail": "(võ thuật) bị đánh trúng; bị hạ gục; (nghĩa bóng) bị nhiễm (bệnh hoặc virus máy tính); (nghĩa bóng) mắc bẫy ai đó; bị lừa"
-    },
-    {
-      "title": "中枢",
-      "reading": "zhōng shū",
-      "subtitle": "trung tâm",
-      "detail": "trung tâm; đầu mối; hệ thống quản lý trung ương"
-    },
-    {
-      "title": "中等技术学校",
-      "reading": "zhōng děng jì shù xué xiào",
-      "subtitle": "trường trung cấp kỹ thuật",
-      "detail": "trường trung cấp kỹ thuật; trường trung cấp công nghệ"
     },
     {
       "title": "中继资料",
@@ -1200,12 +288,6 @@
       "detail": "phần mềm trung gian"
     },
     {
-      "title": "中体西用",
-      "reading": "Zhōng tǐ Xī yòng",
-      "subtitle": "tiếp thu kiến thức phương Tây để ứng dụng thực tiễn trong khi giữ gìn giá trị Trung Quốc l",
-      "detail": "tiếp thu kiến thức phương Tây để ứng dụng thực tiễn trong khi giữ gìn giá trị Trung Quốc làm cốt lõi"
-    },
-    {
       "title": "串口",
       "reading": "chuàn kǒu",
       "subtitle": "cổng nối tiếp (máy tính)",
@@ -1216,12 +298,6 @@
       "reading": "chuàn chǔ lǐ",
       "subtitle": "xử lý chuỗi (máy tính)",
       "detail": "xử lý chuỗi (máy tính)"
-    },
-    {
-      "title": "串行",
-      "reading": "chuàn xíng",
-      "subtitle": "nối tiếp",
-      "detail": "nối tiếp; serial (máy tính)"
     },
     {
       "title": "串行口",
@@ -1242,28 +318,10 @@
       "detail": "mạng lõi; mạng backbone"
     },
     {
-      "title": "主干线",
-      "reading": "zhǔ gàn xiàn",
-      "subtitle": "đường trục (của đường, mạng, v.v.)",
-      "detail": "đường trục (của đường, mạng, v.v.); xương sống (cáp)"
-    },
-    {
-      "title": "主播",
-      "reading": "zhǔ bō",
-      "subtitle": "người dẫn tin tức",
-      "detail": "người dẫn tin tức; dẫn chương trình; phát trực tuyến (Internet)"
-    },
-    {
       "title": "主板",
       "reading": "zhǔ bǎn",
       "subtitle": "(máy tính) bo mạch chủ",
       "detail": "(máy tính) bo mạch chủ; (thị trường chứng khoán) sàn chính"
-    },
-    {
-      "title": "主机",
-      "reading": "zhǔ jī",
-      "subtitle": "động cơ chính",
-      "detail": "động cơ chính; (quân sự) máy bay dẫn đầu; (máy tính) máy chủ; bộ xử lý chính; máy chủ"
     },
     {
       "title": "主机名",
@@ -1272,76 +330,16 @@
       "detail": "tên máy chủ (của máy tính trong mạng)"
     },
     {
-      "title": "九声六调",
-      "reading": "jiǔ shēng liù diào",
-      "subtitle": "chín thanh và sáu điệu (hệ thống thanh điệu của tiếng Quảng Đông và các ngôn ngữ miền nam ",
-      "detail": "chín thanh và sáu điệu (hệ thống thanh điệu của tiếng Quảng Đông và các ngôn ngữ miền nam khác)"
-    },
-    {
-      "title": "乳滑",
-      "reading": "rǔ huá",
-      "subtitle": "(tiếng lóng Internet) biến thể của 辱华 (rǔ Huá), lăng mạ Trung Quốc",
-      "detail": "(tiếng lóng Internet) biến thể của 辱华 (rǔ Huá), lăng mạ Trung Quốc"
-    },
-    {
       "title": "乱码",
       "reading": "luàn mǎ",
       "subtitle": "mojibake (ký tự vô nghĩa hiển thị khi phần mềm không hiển thị được văn bản theo mã hóa ký ",
       "detail": "mojibake (ký tự vô nghĩa hiển thị khi phần mềm không hiển thị được văn bản theo mã hóa ký tự dự định)"
     },
     {
-      "title": "事业",
-      "reading": "shì yè",
-      "subtitle": "[HSK6]",
-      "detail": "[HSK6]; công việc; dự án; hoạt động; sự nghiệp (từ thiện, chính trị hoặc cách mạng); cơ quan, doanh nghiệp hoặc quỹ công lập; nghề nghiệp"
-    },
-    {
-      "title": "二次革命",
-      "reading": "Èr cì Gé mìng",
-      "subtitle": "Cách mạng lần thứ hai, chiến dịch từ năm 1913 của chính phủ cách mạng lâm thời (dưới sự lã",
-      "detail": "Cách mạng lần thứ hai, chiến dịch từ năm 1913 của chính phủ cách mạng lâm thời (dưới sự lãnh đạo của Tôn Trung Sơn và Quốc dân đảng) chống lại Viên Thế Khải 袁世凯 (Yuán Shì kǎi) và các quân phiệt miền Bắc"
-    },
-    {
-      "title": "二部制",
-      "reading": "èr bù zhì",
-      "subtitle": "hệ thống hai ca (trong trường học)",
-      "detail": "hệ thống hai ca (trong trường học)"
-    },
-    {
-      "title": "互相推诿",
-      "reading": "hù xiāng tuī wěi",
-      "subtitle": "đùn đẩy trách nhiệm (thành ngữ)",
-      "detail": "đùn đẩy trách nhiệm (thành ngữ); mỗi bên đổ lỗi cho nhau; đẩy qua đẩy lại trách nhiệm; mỗi người đều cố gắng trốn tránh trách nhiệm"
-    },
-    {
       "title": "互联网络",
       "reading": "hù lián wǎng luò",
       "subtitle": "mạng lưới",
       "detail": "mạng lưới"
-    },
-    {
-      "title": "五七干校",
-      "reading": "Wǔ Qī Gàn xiào",
-      "subtitle": "trường cán bộ ngày 7 tháng 5 (nông trường nơi cán bộ thành phố phải lao động chân tay và h",
-      "detail": "trường cán bộ ngày 7 tháng 5 (nông trường nơi cán bộ thành phố phải lao động chân tay và học tập tư tưởng trong Cách mạng Văn hóa) (viết tắt của 五七干部学校 (Wǔ Qī Gàn bù Xué xiào))"
-    },
-    {
-      "title": "五七干部学校",
-      "reading": "Wǔ Qī Gàn bù Xué xiào",
-      "subtitle": "Trường Cán bộ ngày 7 tháng 5 (nông trường nơi cán bộ thành phố phải lao động chân tay và h",
-      "detail": "Trường Cán bộ ngày 7 tháng 5 (nông trường nơi cán bộ thành phố phải lao động chân tay và học tập tư tưởng trong Cách mạng Văn hóa) (viết tắt thành 五七干校 (Wǔ Qī Gàn xiào))"
-    },
-    {
-      "title": "五毛",
-      "reading": "wǔ máo",
-      "subtitle": "năm mươi xu (0,5 RMB)",
-      "detail": "năm mươi xu (0,5 RMB); (nghĩa bóng) số tiền nhỏ mọn; (viết tắt của 五毛党 (wǔ máo dǎng)) người bình luận thuê trên Internet"
-    },
-    {
-      "title": "五毛党",
-      "reading": "wǔ máo dǎng",
-      "subtitle": "đảng năm mươi xu (người được cho là truyền tải tuyên truyền của chính phủ trên các trang m",
-      "detail": "đảng năm mươi xu (người được cho là truyền tải tuyên truyền của chính phủ trên các trang mạng)"
     },
     {
       "title": "交换器",
@@ -1362,70 +360,16 @@
       "detail": "mạng chuyển mạch"
     },
     {
-      "title": "亥时",
-      "reading": "hài shí",
-      "subtitle": "9-11 giờ tối (trong hệ thống chia thời gian hai giờ được sử dụng thời xưa)",
-      "detail": "9-11 giờ tối (trong hệ thống chia thời gian hai giờ được sử dụng thời xưa)"
-    },
-    {
       "title": "人人网",
       "reading": "Rén rén Wǎng",
       "subtitle": "Renren (trang mạng xã hội Trung Quốc)",
       "detail": "Renren (trang mạng xã hội Trung Quốc)"
     },
     {
-      "title": "人命",
-      "reading": "rén mìng",
-      "subtitle": "tính mạng con người",
-      "detail": "tính mạng con người"
-    },
-    {
-      "title": "人命关天",
-      "reading": "rén mìng guān tiān",
-      "subtitle": "mạng người là vô giá (thành ngữ)",
-      "detail": "mạng người là vô giá (thành ngữ)"
-    },
-    {
       "title": "人工智慧",
       "reading": "rén gōng zhì huì",
       "subtitle": "trí tuệ nhân tạo (Đài Loan)",
       "detail": "trí tuệ nhân tạo (Đài Loan)"
-    },
-    {
-      "title": "人从众𠈌",
-      "reading": "rén cóng zhòng yú",
-      "subtitle": "(tiếng lóng Internet) đám đông khổng lồ (cách nhấn mạnh của 人 (rén))",
-      "detail": "(tiếng lóng Internet) đám đông khổng lồ (cách nhấn mạnh của 人 (rén))"
-    },
-    {
-      "title": "人性化",
-      "reading": "rén xìng huà",
-      "subtitle": "(hệ thống hoặc sản phẩm, v.v.) được điều chỉnh theo nhu cầu của con người",
-      "detail": "(hệ thống hoặc sản phẩm, v.v.) được điều chỉnh theo nhu cầu của con người; hướng đến con người; thân thiện với người dùng"
-    },
-    {
-      "title": "人肉搜索引擎",
-      "reading": "rén ròu sōu suǒ yǐn qíng",
-      "subtitle": "công cụ tìm kiếm thông tin con người",
-      "detail": "công cụ tìm kiếm thông tin con người; một nỗ lực tập thể quy mô lớn để tìm chi tiết về một người hoặc sự kiện (tiếng lóng Internet)"
-    },
-    {
-      "title": "人脉",
-      "reading": "rén mài",
-      "subtitle": "mối quan hệ",
-      "detail": "mối quan hệ; kết nối; mạng lưới"
-    },
-    {
-      "title": "人艰不拆",
-      "reading": "rén jiān bù chāi",
-      "subtitle": "cuộc sống đã đủ khó khăn rồi",
-      "detail": "cuộc sống đã đủ khó khăn rồi; đừng làm tan vỡ ảo tưởng của tôi (tiếng lóng Internet)"
-    },
-    {
-      "title": "今日头条",
-      "reading": "Jīn rì Tóu tiáo",
-      "subtitle": "Toutiao, ứng dụng đề xuất nội dung cá nhân hóa",
-      "detail": "Toutiao, ứng dụng đề xuất nội dung cá nhân hóa"
     },
     {
       "title": "介面",
@@ -1436,20 +380,14 @@
     {
       "title": "代理",
       "reading": "dài lǐ",
-      "subtitle": "[HSK6]",
-      "detail": "[HSK6]; đại diện cho ai đó trong một vị trí trách nhiệm; làm đại diện hoặc ủy quyền; thay thế; (máy tính) proxy"
+      "subtitle": "đại diện; ủy quyền; proxy",
+      "detail": "Hán-Việt: ĐẠI LÝ • Cấp độ: HSK6 • Ví dụ: 请配置代理服务器以访问内部测试环境。 (Qǐng pèizhì dàilǐ fúwùqì yǐ fǎngwèn nèibù cèshì huánjìng.) — Vui lòng cấu hình máy chủ proxy để truy cập môi trường kiểm thử nội bộ."
     },
     {
       "title": "令牌环网",
       "reading": "lìng pái huán wǎng",
       "subtitle": "mạng vòng mã thông báo",
       "detail": "mạng vòng mã thông báo"
-    },
-    {
-      "title": "以夷制夷",
-      "reading": "yǐ yí zhì yí",
-      "subtitle": "dùng người ngoại quốc để chế ngự người ngoại quốc (thành ngữ)",
-      "detail": "dùng người ngoại quốc để chế ngự người ngoại quốc (thành ngữ); để cho kẻ man di tự đánh lẫn nhau (chính sách truyền thống của các triều đại liên tiếp); Sử dụng khoa học và công nghệ phương Tây để chống lại sự xâm lược của chủ nghĩa đế quốc."
     },
     {
       "title": "任务栏",
@@ -1464,12 +402,6 @@
       "detail": "(máy tính) trình quản lý tác vụ"
     },
     {
-      "title": "仿生",
-      "reading": "fǎng shēng",
-      "subtitle": "thiết kế hệ thống nhân tạo, lấy cảm hứng từ sinh vật sống",
-      "detail": "thiết kế hệ thống nhân tạo, lấy cảm hứng từ sinh vật sống; kỹ thuật mô phỏng sinh học; mô phỏng sinh học"
-    },
-    {
       "title": "仿真服务器",
       "reading": "fǎng zhēn fú wù qì",
       "subtitle": "máy chủ mô phỏng",
@@ -1480,12 +412,6 @@
       "reading": "sì fú qì",
       "subtitle": "máy chủ (máy tính) (Đài Loan)",
       "detail": "máy chủ (máy tính) (Đài Loan)"
-    },
-    {
-      "title": "布建",
-      "reading": "bù jiàn",
-      "subtitle": "mở rộng dần (cung cấp dịch vụ, mạng lưới, v.v.) ra khu vực rộng hơn",
-      "detail": "mở rộng dần (cung cấp dịch vụ, mạng lưới, v.v.) ra khu vực rộng hơn; triển khai"
     },
     {
       "title": "位元组",
@@ -1506,40 +432,10 @@
       "detail": "ngôn ngữ bậc thấp (máy tính)"
     },
     {
-      "title": "低头族",
-      "reading": "dī tóu zú",
-      "subtitle": "nghiện điện thoại thông minh",
-      "detail": "nghiện điện thoại thông minh"
-    },
-    {
-      "title": "佛媛",
-      "reading": "fó yuán",
-      "subtitle": "cô gái lừa đảo Phật giáo (người ảnh hưởng trên mạng, nữ, lợi dụng hình ảnh Phật giáo để tự",
-      "detail": "cô gái lừa đảo Phật giáo (người ảnh hưởng trên mạng, nữ, lợi dụng hình ảnh Phật giáo để tự quảng bá hoặc kiếm tiền)"
-    },
-    {
-      "title": "作出",
-      "reading": "zuò chū",
-      "subtitle": "[HSK4]",
-      "detail": "[HSK4]; đưa ra; nghĩ ra; thực hiện (lựa chọn, quyết định, đề xuất, phản hồi, bình luận v.v.); ban hành (giấy phép, tuyên bố, giải thích, xin lỗi, trấn an công chúng v.v.); rút ra (kết luận); đưa ra (bài phát biểu, phán quyết); nghĩ ra (giải"
-    },
-    {
-      "title": "供暖",
-      "reading": "gōng nuǎn",
-      "subtitle": "cung cấp hệ thống sưởi (trong toà nhà)",
-      "detail": "cung cấp hệ thống sưởi (trong toà nhà); hệ thống sưởi"
-    },
-    {
       "title": "供油系统",
       "reading": "gōng yóu xì tǒng",
       "subtitle": "hệ thống cung cấp nhiên liệu",
       "detail": "hệ thống cung cấp nhiên liệu; hệ thống bôi trơn"
-    },
-    {
-      "title": "供热",
-      "reading": "gōng rè",
-      "subtitle": "hệ thống sưởi (cho toà nhà)",
-      "detail": "hệ thống sưởi (cho toà nhà); cung cấp hệ thống sưởi"
     },
     {
       "title": "依赖注入",
@@ -1548,22 +444,10 @@
       "detail": "(kỹ thuật phần mềm) tiêm phụ thuộc"
     },
     {
-      "title": "侵入",
-      "reading": "qīn rù",
-      "subtitle": "tiến hành xâm nhập (quân sự)",
-      "detail": "tiến hành xâm nhập (quân sự); xâm lược; xâm nhập vào; xâm phạm; truy cập trái phép (máy tính)"
-    },
-    {
-      "title": "保命",
-      "reading": "bǎo mìng",
-      "subtitle": "bảo toàn tính mạng",
-      "detail": "bảo toàn tính mạng; đảm bảo sự sống còn"
-    },
-    {
       "title": "保存",
       "reading": "bǎo cún",
-      "subtitle": "[HSK5]",
-      "detail": "[HSK5]; bảo tồn; bảo quản; giữ; lưu (tệp, v.v.) (tin học)"
+      "subtitle": "bảo quản; lưu; bảo tồn",
+      "detail": "Hán-Việt: BẢO TỒN • Cấp độ: HSK5 • Ví dụ: 修改配置文件后请记得及时保存。 (Xiūgǎi pèizhì wénjiàn hòu qǐng jìde jíshí bǎocún.) — Sau khi chỉnh sửa tệp cấu hình hãy nhớ lưu lại kịp thời."
     },
     {
       "title": "保密协议",
@@ -1578,46 +462,10 @@
       "detail": "tính bảo mật"
     },
     {
-      "title": "保甲",
-      "reading": "bǎo jiǎ",
-      "subtitle": "hệ thống hành chính cộng đồng và tự vệ lịch sử được tạo ra trong thời Tống và phục hồi tro",
-      "detail": "hệ thống hành chính cộng đồng và tự vệ lịch sử được tạo ra trong thời Tống và phục hồi trong thời Dân Quốc, trong đó các hộ gia đình được nhóm thành 甲 (jiǎ) và 甲 được nhóm thành 保 (bǎo)"
-    },
-    {
-      "title": "保长",
-      "reading": "bǎo zhǎng",
-      "subtitle": "đứng đầu của một bảo 保 (bǎo) trong hệ thống bảo giáp 保甲 (bǎo jiǎ)",
-      "detail": "đứng đầu của một bảo 保 (bǎo) trong hệ thống bảo giáp 保甲 (bǎo jiǎ)"
-    },
-    {
-      "title": "信息技术",
-      "reading": "xìn xī jì shù",
-      "subtitle": "công nghệ thông tin",
-      "detail": "công nghệ thông tin; IT"
-    },
-    {
       "title": "信息系统",
       "reading": "xìn xī xì tǒng",
       "subtitle": "hệ thống thông tin",
       "detail": "hệ thống thông tin"
-    },
-    {
-      "title": "信息茧房",
-      "reading": "xìn xī jiǎn fáng",
-      "subtitle": "(Internet) phòng vang dội",
-      "detail": "(Internet) phòng vang dội; bong bóng lọc"
-    },
-    {
-      "title": "信息与通讯技术",
-      "reading": "xìn xī yǔ tōng xùn jì shù",
-      "subtitle": "công nghệ thông tin và truyền thông, ICT",
-      "detail": "công nghệ thông tin và truyền thông, ICT"
-    },
-    {
-      "title": "修订历史",
-      "reading": "xiū dìng lì shǐ",
-      "subtitle": "lịch sử sửa đổi (của tài liệu, trang web, v.v.)",
-      "detail": "lịch sử sửa đổi (của tài liệu, trang web, v.v.)"
     },
     {
       "title": "个人数字助理",
@@ -1632,52 +480,10 @@
       "detail": "máy tính cá nhân; PC"
     },
     {
-      "title": "借光",
-      "reading": "jiè guāng",
-      "subtitle": "xin lỗi (ví dụ: cho tôi qua nhờ)",
-      "detail": "xin lỗi (ví dụ: cho tôi qua nhờ); vinh quang phản chiếu; hưởng lợi từ danh tiếng của người khác"
-    },
-    {
-      "title": "借过",
-      "reading": "jiè guò",
-      "subtitle": "xin lỗi (ví dụ: vui lòng cho qua)",
-      "detail": "xin lỗi (ví dụ: vui lòng cho qua)"
-    },
-    {
-      "title": "做为",
-      "reading": "zuò wéi",
-      "subtitle": "đóng vai trò",
-      "detail": "đóng vai trò; lỗi dùng sai của 作为"
-    },
-    {
-      "title": "做贼心虚",
-      "reading": "zuò zéi xīn xū",
-      "subtitle": "cảm thấy tội lỗi như kẻ trộm (thành ngữ)",
-      "detail": "cảm thấy tội lỗi như kẻ trộm (thành ngữ); có gì đó cắn rứt lương tâm"
-    },
-    {
-      "title": "做错",
-      "reading": "zuò cuò",
-      "subtitle": "mắc lỗi",
-      "detail": "mắc lỗi"
-    },
-    {
-      "title": "停更",
-      "reading": "tíng gēng",
-      "subtitle": "ngừng cập nhật (nội dung)",
-      "detail": "ngừng cập nhật (nội dung)"
-    },
-    {
       "title": "停服",
       "reading": "tíng fú",
       "subtitle": "ngừng hoạt động máy chủ",
       "detail": "ngừng hoạt động máy chủ; (dịch vụ) chấm dứt; ngừng uống (thuốc)"
-    },
-    {
-      "title": "停机",
-      "reading": "tíng jī",
-      "subtitle": "(máy móc) ngừng",
-      "detail": "(máy móc) ngừng; dừng hoạt động; đỗ máy bay; quay xong (chương trình TV, v.v.); tạm ngừng đường dây điện thoại; (điện thoại trả trước) hết tín dụng"
     },
     {
       "title": "停机时间",
@@ -1698,24 +504,6 @@
       "detail": "thu thập dữ liệu; ghi lén; lấy cắp dữ liệu"
     },
     {
-      "title": "侦听",
-      "reading": "zhēn tīng",
-      "subtitle": "nghe lén",
-      "detail": "nghe lén; nghe trộm (cuộc gọi điện thoại); chặn và điều tra"
-    },
-    {
-      "title": "伪基百科",
-      "reading": "Wěi jī bǎi kē",
-      "subtitle": "Uncyclopedia (trang web châm biếm nhại lại Wikipedia)",
-      "detail": "Uncyclopedia (trang web châm biếm nhại lại Wikipedia)"
-    },
-    {
-      "title": "传动",
-      "reading": "chuán dòng",
-      "subtitle": "truyền động (hệ thống truyền động trong động cơ)",
-      "detail": "truyền động (hệ thống truyền động trong động cơ)"
-    },
-    {
       "title": "传动系统",
       "reading": "chuán dòng xì tǒng",
       "subtitle": "hệ thống truyền động",
@@ -1728,52 +516,16 @@
       "detail": "truyền tham số (máy tính) (viết tắt của 传递参数 (chuán dì cān shù))"
     },
     {
-      "title": "传呼",
-      "reading": "chuán hū",
-      "subtitle": "thông báo cho ai đó có cuộc gọi",
-      "detail": "thông báo cho ai đó có cuộc gọi; gọi ai đó nghe điện thoại"
-    },
-    {
       "title": "传呼电话",
       "reading": "chuán hū diàn huà",
       "subtitle": "điện thoại khu phố, có người phụ trách thông báo khi có cuộc gọi",
       "detail": "điện thoại khu phố, có người phụ trách thông báo khi có cuộc gọi"
     },
     {
-      "title": "傻白甜",
-      "reading": "shǎ bái tián",
-      "subtitle": "(tiếng lóng Internet) cô gái ngây thơ, ngọt ngào",
-      "detail": "(tiếng lóng Internet) cô gái ngây thơ, ngọt ngào"
-    },
-    {
       "title": "僵尸网络",
       "reading": "jiāng shī wǎng luò",
       "subtitle": "mạng máy tính ma",
       "detail": "mạng máy tính ma; mạng thây ma; mạng nô lệ (được sử dụng bởi những người gửi thư rác)"
-    },
-    {
-      "title": "价值观",
-      "reading": "jià zhí guān",
-      "subtitle": "hệ thống giá trị",
-      "detail": "hệ thống giá trị"
-    },
-    {
-      "title": "儒林外史",
-      "reading": "Rú lín Wài shǐ",
-      "subtitle": "Nho Lâm Ngoại Sử, tiểu thuyết thời nhà Thanh của Ngô Kính Tử 吴敬梓 (Wú Jìng zǐ), một tác phẩ",
-      "detail": "Nho Lâm Ngoại Sử, tiểu thuyết thời nhà Thanh của Ngô Kính Tử 吴敬梓 (Wú Jìng zǐ), một tác phẩm trào phúng mở rộng về hệ thống Khoa cử"
-    },
-    {
-      "title": "偿命",
-      "reading": "cháng mìng",
-      "subtitle": "đền mạng",
-      "detail": "đền mạng"
-    },
-    {
-      "title": "优步",
-      "reading": "Yōu bù",
-      "subtitle": "Uber, công ty taxi dựa trên ứng dụng được thành lập năm 2009",
-      "detail": "Uber, công ty taxi dựa trên ứng dụng được thành lập năm 2009"
     },
     {
       "title": "储值",
@@ -1806,58 +558,16 @@
       "detail": "siêu dữ liệu"
     },
     {
-      "title": "光复会",
-      "reading": "Guāng fù huì",
-      "subtitle": "đảng cách mạng phản Thanh thành lập năm 1904 dưới sự lãnh đạo của Thái Nguyên Bồi 蔡元培 (Cài",
-      "detail": "đảng cách mạng phản Thanh thành lập năm 1904 dưới sự lãnh đạo của Thái Nguyên Bồi 蔡元培 (Cài Yuán péi); còn gọi là 复古会 (Fù gǔ huì)"
-    },
-    {
-      "title": "光荣革命",
-      "reading": "Guāng róng Gé mìng",
-      "subtitle": "Cách mạng Vinh quang (Anh, 1688)",
-      "detail": "Cách mạng Vinh quang (Anh, 1688)"
-    },
-    {
       "title": "光标",
       "reading": "guāng biāo",
       "subtitle": "con trỏ (máy tính)",
       "detail": "con trỏ (máy tính)"
     },
     {
-      "title": "光纤",
-      "reading": "guāng xiān",
-      "subtitle": "sợi quang",
-      "detail": "sợi quang; hệ thống sợi quang"
-    },
-    {
       "title": "光纤分布数据接口",
       "reading": "guāng xiān fēn bù shù jù jiē kǒu",
-      "subtitle": "FDDI",
-      "detail": "FDDI; Giao diện Dữ liệu Phân bố Sợi quang"
-    },
-    {
-      "title": "光腚肿菊",
-      "reading": "Guāng dìng Zhǒng jú",
-      "subtitle": "(tiếng lóng Internet) cách chơi chữ ám chỉ 广电总局 (Guǎng diàn Zǒng jú), Cục Quản lý Phát tha",
-      "detail": "(tiếng lóng Internet) cách chơi chữ ám chỉ 广电总局 (Guǎng diàn Zǒng jú), Cục Quản lý Phát thanh và Truyền hình Quốc gia (NRTA)"
-    },
-    {
-      "title": "克隆技术",
-      "reading": "kè lóng jì shù",
-      "subtitle": "công nghệ nhân bản",
-      "detail": "công nghệ nhân bản"
-    },
-    {
-      "title": "免持",
-      "reading": "miǎn chí",
-      "subtitle": "(Đài Loan) chức năng rảnh tay (điện thoại)",
-      "detail": "(Đài Loan) chức năng rảnh tay (điện thoại)"
-    },
-    {
-      "title": "免提",
-      "reading": "miǎn tí",
-      "subtitle": "chức năng rảnh tay (điện thoại)",
-      "detail": "chức năng rảnh tay (điện thoại)"
+      "subtitle": "Giao diện dữ liệu phân bố sợi quang (FDDI)",
+      "detail": "Hán-Việt: QUANG TIÊM PHÂN BỐ SỐ CỨ TIẾP KHẨU • Viết tắt: FDDI"
     },
     {
       "title": "免疫系统",
@@ -1876,18 +586,6 @@
       "reading": "tù bà",
       "subtitle": "thanh công cụ (trong phần mềm máy tính) (từ mượn)",
       "detail": "thanh công cụ (trong phần mềm máy tính) (từ mượn)"
-    },
-    {
-      "title": "兜底",
-      "reading": "dōu dǐ",
-      "subtitle": "cung cấp mạng lưới an toàn",
-      "detail": "cung cấp mạng lưới an toàn; (khẩu ngữ) tiết lộ; phơi bày (điều gì đó tai tiếng)"
-    },
-    {
-      "title": "入关学",
-      "reading": "rù guān xué",
-      "subtitle": "học thuyết được đề xuất năm 2019 trên mạng xã hội Trung Quốc, xoay quanh ý tưởng Trung Quố",
-      "detail": "học thuyết được đề xuất năm 2019 trên mạng xã hội Trung Quốc, xoay quanh ý tưởng Trung Quốc thay thế Hoa Kỳ trở thành quốc gia thống trị trong trật tự thế giới mới, liên hệ với việc nhà Mãn Thanh lật đổ triều Minh, đạt được sau khi quân Tha"
     },
     {
       "title": "内存",
@@ -1968,12 +666,6 @@
       "detail": "mạng toàn cầu; WWW"
     },
     {
-      "title": "全球通",
-      "reading": "quán qiú tōng",
-      "subtitle": "Hệ thống thông tin di động toàn cầu (GSM) (viễn thông)",
-      "detail": "Hệ thống thông tin di động toàn cầu (GSM) (viễn thông)"
-    },
-    {
       "title": "全端工程师",
       "reading": "quán duān gōng chéng shī",
       "subtitle": "lập trình viên full-stack (máy tính)",
@@ -1992,54 +684,6 @@
       "detail": "khoảng biến thiên (của một tập dữ liệu) (thống kê)"
     },
     {
-      "title": "全身性红斑狼疮",
-      "reading": "quán shēn xìng hóng bān láng chuāng",
-      "subtitle": "bệnh lupus ban đỏ hệ thống (SLE)",
-      "detail": "bệnh lupus ban đỏ hệ thống (SLE)"
-    },
-    {
-      "title": "两院制",
-      "reading": "liǎng yuàn zhì",
-      "subtitle": "chế độ lưỡng viện",
-      "detail": "chế độ lưỡng viện; hệ thống lập pháp hai viện"
-    },
-    {
-      "title": "八宝山革命公墓",
-      "reading": "Bā bǎo shān Gé mìng Gōng mù",
-      "subtitle": "Nghĩa trang Cách mạng núi Babao ở quận Haidian, Bắc Kinh",
-      "detail": "Nghĩa trang Cách mạng núi Babao ở quận Haidian, Bắc Kinh"
-    },
-    {
-      "title": "八旗制度",
-      "reading": "Bā qí zhì dù",
-      "subtitle": "Hệ thống Bát Kỳ, tổ chức quân sự và xã hội của người Mãn Châu khoảng từ 1500 đến 1911",
-      "detail": "Hệ thống Bát Kỳ, tổ chức quân sự và xã hội của người Mãn Châu khoảng từ 1500 đến 1911"
-    },
-    {
-      "title": "八级工资制",
-      "reading": "bā jí gōng zī zhì",
-      "subtitle": "hệ thống lương tám bậc",
-      "detail": "hệ thống lương tám bậc"
-    },
-    {
-      "title": "八达通",
-      "reading": "Bā dá tōng",
-      "subtitle": "Octopus (hệ thống thẻ thông minh ở Hong Kong dùng cho thanh toán điện tử)",
-      "detail": "Octopus (hệ thống thẻ thông minh ở Hong Kong dùng cho thanh toán điện tử)"
-    },
-    {
-      "title": "八音",
-      "reading": "bā yīn",
-      "subtitle": "hệ thống phân loại nhạc cụ cổ đại, dựa trên vật liệu chế tạo nhạc cụ (kim loại 金, đá 石, đấ",
-      "detail": "hệ thống phân loại nhạc cụ cổ đại, dựa trên vật liệu chế tạo nhạc cụ (kim loại 金, đá 石, đất 土, da革, tơ lụa 丝, gỗ 木, bầu 匏, tre 竹); tám loại âm thanh phát ra từ nhạc cụ trong các loại này; âm nhạc"
-    },
-    {
-      "title": "公差",
-      "reading": "gōng chā",
-      "subtitle": "dung sai (lỗi cho phép)",
-      "detail": "dung sai (lỗi cho phép); hiệu số chung (của cấp số cộng)"
-    },
-    {
       "title": "公测",
       "reading": "gōng cè",
       "subtitle": "(phát triển phần mềm) tiến hành kiểm thử beta",
@@ -2056,12 +700,6 @@
       "reading": "gōng yòng diàn huà",
       "subtitle": "điện thoại công cộng",
       "detail": "điện thoại công cộng"
-    },
-    {
-      "title": "公众号",
-      "reading": "gōng zhòng hào",
-      "subtitle": "tài khoản chính thức (trên nền tảng mạng xã hội)",
-      "detail": "tài khoản chính thức (trên nền tảng mạng xã hội)"
     },
     {
       "title": "公网",
@@ -2100,70 +738,10 @@
       "detail": "phần mềm chia sẻ"
     },
     {
-      "title": "共和政体",
-      "reading": "gòng hé zhèng tǐ",
-      "subtitle": "hệ thống chính trị cộng hòa",
-      "detail": "hệ thống chính trị cộng hòa"
-    },
-    {
-      "title": "兵制",
-      "reading": "bīng zhì",
-      "subtitle": "hệ thống quân sự",
-      "detail": "hệ thống quân sự"
-    },
-    {
-      "title": "典型用途",
-      "reading": "diǎn xíng yòng tú",
-      "subtitle": "sử dụng điển hình",
-      "detail": "sử dụng điển hình; ứng dụng tiêu biểu"
-    },
-    {
-      "title": "冒生命危险",
-      "reading": "mào shēng mìng wēi xiǎn",
-      "subtitle": "liều mạng",
-      "detail": "liều mạng"
-    },
-    {
-      "title": "冤孽",
-      "reading": "yuān niè",
-      "subtitle": "tội nghiệt (trong Phật giáo)",
-      "detail": "tội nghiệt (trong Phật giáo); oán hận dẫn đến tội lỗi"
-    },
-    {
-      "title": "冷暖房",
-      "reading": "lěng nuǎn fáng",
-      "subtitle": "làm mát và sưởi ấm",
-      "detail": "làm mát và sưởi ấm; điều hòa không khí và hệ thống sưởi trung tâm"
-    },
-    {
-      "title": "冻柜",
-      "reading": "dòng guì",
-      "subtitle": "container lạnh (container vận chuyển có hệ thống làm lạnh)",
-      "detail": "container lạnh (container vận chuyển có hệ thống làm lạnh)"
-    },
-    {
-      "title": "凡尔赛文学",
-      "reading": "Fán ěr sài wén xué",
-      "subtitle": "(slang) bài đăng mạng xã hội nhằm khoe khoang một cách khiêm tốn",
-      "detail": "(slang) bài đăng mạng xã hội nhằm khoe khoang một cách khiêm tốn"
-    },
-    {
       "title": "出厂设置",
       "reading": "chū chǎng shè zhì",
       "subtitle": "(máy tính) cài đặt gốc của nhà sản xuất",
       "detail": "(máy tính) cài đặt gốc của nhà sản xuất"
-    },
-    {
-      "title": "出生入死",
-      "reading": "chū shēng rù sǐ",
-      "subtitle": "từ trong nôi đến lúc qua đời (thành ngữ)",
-      "detail": "từ trong nôi đến lúc qua đời (thành ngữ); vào sinh ra tử; dũng cảm; sẵn sàng mạo hiểm tính mạng"
-    },
-    {
-      "title": "出错",
-      "reading": "chū cuò",
-      "subtitle": "mắc lỗi",
-      "detail": "mắc lỗi; lỗi"
     },
     {
       "title": "出错信息",
@@ -2190,106 +768,16 @@
       "detail": "mạng phân tán"
     },
     {
-      "title": "分封制",
-      "reading": "fēn fēng zhì",
-      "subtitle": "chế độ phong kiến",
-      "detail": "chế độ phong kiến; hệ thống phong tước"
-    },
-    {
-      "title": "分机",
-      "reading": "fēn jī",
-      "subtitle": "số máy nhánh (điện thoại)",
-      "detail": "số máy nhánh (điện thoại)"
-    },
-    {
       "title": "分系统",
       "reading": "fēn xì tǒng",
       "subtitle": "hệ thống con",
       "detail": "hệ thống con"
     },
     {
-      "title": "分组",
-      "reading": "fēn zǔ",
-      "subtitle": "[HSK3]",
-      "detail": "[HSK3]; chia thành nhóm; nhóm (hình thành từ một nhóm lớn hơn); nhóm phụ; gói (mạng máy tính)"
-    },
-    {
-      "title": "分辨率",
-      "reading": "fēn biàn lǜ",
-      "subtitle": "độ phân giải (của hình ảnh, màn hình, máy quét, v.v.)",
-      "detail": "độ phân giải (của hình ảnh, màn hình, máy quét, v.v.)"
-    },
-    {
       "title": "分销网络",
       "reading": "fēn xiāo wǎng luò",
       "subtitle": "mạng lưới phân phối",
       "detail": "mạng lưới phân phối"
-    },
-    {
-      "title": "分类学",
-      "reading": "fēn lèi xué",
-      "subtitle": "phân loại học",
-      "detail": "phân loại học; hệ thống học"
-    },
-    {
-      "title": "切换",
-      "reading": "qiē huàn",
-      "subtitle": "chuyển đổi",
-      "detail": "chuyển đổi; chuyển chế độ hoặc luồng dữ liệu; chuyển cảnh (sang cảnh mới)"
-    },
-    {
-      "title": "刊误",
-      "reading": "kān wù",
-      "subtitle": "sửa lỗi in ấn",
-      "detail": "sửa lỗi in ấn"
-    },
-    {
-      "title": "列宁",
-      "reading": "Liè níng",
-      "subtitle": "Vladimir Ilyich Lenin (1870-1924), lãnh tụ cách mạng Nga",
-      "detail": "Vladimir Ilyich Lenin (1870-1924), lãnh tụ cách mạng Nga"
-    },
-    {
-      "title": "判读",
-      "reading": "pàn dú",
-      "subtitle": "diễn giải (một tài liệu hình ảnh, một cuộc kiểm tra y tế, một sự kiện lịch sử, v.v.)",
-      "detail": "diễn giải (một tài liệu hình ảnh, một cuộc kiểm tra y tế, một sự kiện lịch sử, v.v.); phân tích dữ liệu (từ chip, hộp đen, v.v.)"
-    },
-    {
-      "title": "别人牵驴你拔橛子",
-      "reading": "bié ren qiān lǘ nǐ bá jué zi",
-      "subtitle": "nghĩa đen: người khác dắt trộm lừa",
-      "detail": "nghĩa đen: người khác dắt trộm lừa; bạn chỉ nhổ cọc buộc (thành ngữ); nghĩa bóng: bạn ít có lỗi nhất, nhưng lại là người bị trách"
-    },
-    {
-      "title": "利好",
-      "reading": "lì hǎo",
-      "subtitle": "(tài chính) điều tạo ra tâm lý lạc quan",
-      "detail": "(tài chính) điều tạo ra tâm lý lạc quan; tin tức thuận lợi; (tài chính) (về tin tức, dữ liệu, v.v.) thuận lợi; tích cực"
-    },
-    {
-      "title": "制度化",
-      "reading": "zhì dù huà",
-      "subtitle": "sự hệ thống hoá",
-      "detail": "sự hệ thống hoá"
-    },
-    {
-      "title": "制式",
-      "reading": "zhì shì",
-      "subtitle": "chuẩn hóa",
-      "detail": "chuẩn hóa; tiêu chuẩn (dịch vụ, phương pháp v.v.); quy định (trang phục v.v.); mang tính công thức; hệ thống (viễn thông v.v.); định dạng (ví dụ: hệ PAL hoặc NTSC cho tín hiệu TV)"
-    },
-    {
-      "title": "刷屏",
-      "reading": "shuā píng",
-      "subtitle": "làm loạn màn hình (trên diễn đàn Internet, v.v.)",
-      "detail": "làm loạn màn hình (trên diễn đàn Internet, v.v.)"
-    },
-    {
-      "title": "刷新",
-      "reading": "shuā xīn",
-      "subtitle": "cải tiến",
-      "detail": "cải tiến; tân trang; làm mới (cửa sổ máy tính); viết trang mới (trong lịch sử); phá vỡ (kỷ lục)"
     },
     {
       "title": "前端总线",
@@ -2302,24 +790,6 @@
       "reading": "gē jiē",
       "subtitle": "(mạng) chuyển đổi",
       "detail": "(mạng) chuyển đổi; (hệ thống) di chuyển"
-    },
-    {
-      "title": "剧本杀",
-      "reading": "jù běn shā",
-      "subtitle": "trò chơi án mạng bí ẩn (trò chơi nhập vai)",
-      "detail": "trò chơi án mạng bí ẩn (trò chơi nhập vai)"
-    },
-    {
-      "title": "刘少奇",
-      "reading": "Liú Shào qí",
-      "subtitle": "Liu Shaoqi (1898-1969), lãnh đạo cộng sản Trung Quốc, liệt sĩ của Cách mạng Văn hóa",
-      "detail": "Liu Shaoqi (1898-1969), lãnh đạo cộng sản Trung Quốc, liệt sĩ của Cách mạng Văn hóa"
-    },
-    {
-      "title": "刘师培",
-      "reading": "Liú Shī péi",
-      "subtitle": "Liu Shipei (1884-1919), nhà vô chính phủ và nhà hoạt động cách mạng Trung Quốc",
-      "detail": "Liu Shipei (1884-1919), nhà vô chính phủ và nhà hoạt động cách mạng Trung Quốc"
     },
     {
       "title": "功能表",
@@ -2376,22 +846,10 @@
       "detail": "phần mềm tống tiền (tin học)"
     },
     {
-      "title": "动L",
-      "reading": "dòng L",
-      "subtitle": "linh hoạt",
-      "detail": "linh hoạt; mềm dẻo; sinh động (tiếng lóng Internet)"
-    },
-    {
       "title": "动力系统",
       "reading": "dòng lì xì tǒng",
       "subtitle": "hệ thống động lực",
       "detail": "hệ thống động lực; (toán) hệ động lực"
-    },
-    {
-      "title": "动态更新",
-      "reading": "dòng tài gēng xīn",
-      "subtitle": "cập nhật động (Internet)",
-      "detail": "cập nhật động (Internet)"
     },
     {
       "title": "动态网页",
@@ -2406,70 +864,10 @@
       "detail": "thư viện liên kết động (DLL); thư viện dùng chung (máy tính)"
     },
     {
-      "title": "动物庄园",
-      "reading": "Dòng wù Zhuāng yuán",
-      "subtitle": "Animal Farm (1945), tiểu thuyết và tác phẩm châm biếm nổi tiếng về cách mạng cộng sản của ",
-      "detail": "Animal Farm (1945), tiểu thuyết và tác phẩm châm biếm nổi tiếng về cách mạng cộng sản của George Orwell 乔治·奥威尔 (Qiáo zhì · Ào wēi ěr); cũng được dịch là 动物农场 (Dòng wù Nóng chǎng)"
-    },
-    {
-      "title": "动物农场",
-      "reading": "Dòng wù Nóng chǎng",
-      "subtitle": "Trại Súc Vật (1945), tiểu thuyết và tác phẩm châm biếm nổi tiếng về cách mạng cộng sản của",
-      "detail": "Trại Súc Vật (1945), tiểu thuyết và tác phẩm châm biếm nổi tiếng về cách mạng cộng sản của George Orwell 乔治·奥威尔 (Qiáo zhì · Ào wēi ěr)"
-    },
-    {
       "title": "动能车",
       "reading": "dòng néng chē",
       "subtitle": "xe có hệ thống động lực kiểu mới (lai, chạy bằng hydro, v.v.)",
       "detail": "xe có hệ thống động lực kiểu mới (lai, chạy bằng hydro, v.v.)"
-    },
-    {
-      "title": "勘误",
-      "reading": "kān wù",
-      "subtitle": "sửa lỗi in ấn",
-      "detail": "sửa lỗi in ấn"
-    },
-    {
-      "title": "勿cue",
-      "reading": "wù cue",
-      "subtitle": "(tiếng lóng Internet) đừng gọi tôi",
-      "detail": "(tiếng lóng Internet) đừng gọi tôi; đừng kéo tôi vào"
-    },
-    {
-      "title": "包乘制",
-      "reading": "bāo chéng zhì",
-      "subtitle": "hệ thống thuê bao",
-      "detail": "hệ thống thuê bao"
-    },
-    {
-      "title": "包干制",
-      "reading": "bāo gān zhì",
-      "subtitle": "một hệ thống thanh toán một phần bằng hiện vật và một phần bằng tiền mặt",
-      "detail": "một hệ thống thanh toán một phần bằng hiện vật và một phần bằng tiền mặt"
-    },
-    {
-      "title": "包容",
-      "reading": "bāo róng",
-      "subtitle": "tha thứ",
-      "detail": "tha thứ; tha lỗi; thể hiện sự khoan dung; chứa đựng; có sức chứa; bao dung"
-    },
-    {
-      "title": "包换",
-      "reading": "bāo huàn",
-      "subtitle": "bảo đảm thay thế (hàng hóa bị lỗi)",
-      "detail": "bảo đảm thay thế (hàng hóa bị lỗi); bảo hành"
-    },
-    {
-      "title": "包退",
-      "reading": "bāo tuì",
-      "subtitle": "bảo đảm hoàn tiền (cho hàng hóa bị lỗi hoặc không đạt yêu cầu)",
-      "detail": "bảo đảm hoàn tiền (cho hàng hóa bị lỗi hoặc không đạt yêu cầu)"
-    },
-    {
-      "title": "包退换",
-      "reading": "bāo tuì huàn",
-      "subtitle": "bảo đảm hoàn tiền hoặc thay thế (hàng hóa bị lỗi hoặc không đạt yêu cầu)",
-      "detail": "bảo đảm hoàn tiền hoặc thay thế (hàng hóa bị lỗi hoặc không đạt yêu cầu)"
     },
     {
       "title": "包长",
@@ -2484,46 +882,1648 @@
       "detail": "công nghệ hóa học"
     },
     {
-      "title": "北京理工大学",
-      "reading": "Běi jīng Lǐ gōng Dà xué",
-      "subtitle": "Học viện Công nghệ Bắc Kinh",
-      "detail": "Học viện Công nghệ Bắc Kinh"
-    },
-    {
-      "title": "北京科技大学",
-      "reading": "Běi jīng Kē jì Dà xué",
-      "subtitle": "Đại học Khoa học và Công nghệ Bắc Kinh",
-      "detail": "Đại học Khoa học và Công nghệ Bắc Kinh"
-    },
-    {
       "title": "北斗卫星导航系统",
       "reading": "Běi Dǒu Wèi xīng Dǎo háng Xì tǒng",
       "subtitle": "Hệ thống Định vị Vệ tinh Bắc Đẩu (BDS) (tương tự GPS)",
       "detail": "Hệ thống Định vị Vệ tinh Bắc Đẩu (BDS) (tương tự GPS)"
     },
     {
-      "title": "北洋政府",
-      "reading": "Běi yáng zhèng fǔ",
-      "subtitle": "chính phủ quân phiệt Bắc Dương ở miền Bắc Trung Quốc phát triển từ quân đội Bắc Dương triề",
-      "detail": "chính phủ quân phiệt Bắc Dương ở miền Bắc Trung Quốc phát triển từ quân đội Bắc Dương triều Thanh 北洋军阀 sau cách mạng Tân Hợi năm 1911"
+      "title": "作业系统",
+      "reading": "zuò yè xì tǒng",
+      "subtitle": "hệ điều hành (Đài Loan)",
+      "detail": "Hán-Việt: TÁC NGHIỆP HỆ THỐNG • Phồn thể: 作業系統"
     },
     {
-      "title": "北洋军",
-      "reading": "Běi yáng jūn",
-      "subtitle": "quân đội miền Bắc Trung Quốc, một đội quân kiểu phương Tây hiện đại hóa được thành lập cuố",
-      "detail": "quân đội miền Bắc Trung Quốc, một đội quân kiểu phương Tây hiện đại hóa được thành lập cuối triều Thanh, và là nơi sản sinh các quân phiệt miền Bắc sau cách mạng Tân Hợi"
+      "title": "光纤接口",
+      "reading": "guāng xiān jiē kǒu",
+      "subtitle": "giao diện quang",
+      "detail": "Hán-Việt: QUANG TIÊM TIẾP KHẨU • Phồn thể: 光纖接口"
     },
     {
-      "title": "汇入",
-      "reading": "huì rù",
-      "subtitle": "chảy vào",
-      "detail": "chảy vào; hợp lưu (của sông); (máy tính) nhập (dữ liệu)"
+      "title": "原始码",
+      "reading": "yuán shǐ mǎ",
+      "subtitle": "mã nguồn (máy tính) (Đài Loan, HK)",
+      "detail": "Hán-Việt: NGUYÊN THỦY MÃ • Phồn thể: 原始碼"
     },
     {
-      "title": "汇出",
-      "reading": "huì chū",
-      "subtitle": "chuyển tiền",
-      "detail": "chuyển tiền; (máy tính) xuất (dữ liệu)"
+      "title": "反传算法",
+      "reading": "fǎn chuán suàn fǎ",
+      "subtitle": "thuật toán lan truyền ngược",
+      "detail": "Hán-Việt: PHẢN TRUYỀN TOÁN PHÁP • Phồn thể: 反傳算法"
+    },
+    {
+      "title": "另存为",
+      "reading": "lìng cún wéi",
+      "subtitle": "Lưu dưới dạng... (tùy chọn menu trong một ứng dụng phần mềm)",
+      "detail": "Hán-Việt: LÁNH TỒN VI • Phồn thể: 另存為"
+    },
+    {
+      "title": "可编程",
+      "reading": "kě biān chéng",
+      "subtitle": "có thể lập trình",
+      "detail": "Hán-Việt: KHẢ BIÊN TRÌNH • Phồn thể: 可編程"
+    },
+    {
+      "title": "台式电脑",
+      "reading": "tái shì diàn nǎo",
+      "subtitle": "máy tính để bàn",
+      "detail": "Hán-Việt: ĐÀI THỨC ĐIỆN NÃO • Phồn thể: 台式電腦"
+    },
+    {
+      "title": "单片机",
+      "reading": "dān piàn jī",
+      "subtitle": "vi điều khiển; máy tính một chip",
+      "detail": "Hán-Việt: ĐƠN PHIẾN CƠ • Phồn thể: 單片機"
+    },
+    {
+      "title": "回调函数",
+      "reading": "huí diào hán shù",
+      "subtitle": "hàm gọi lại (máy tính)",
+      "detail": "Hán-Việt: HỒI ĐIỆU HÀM SỐ • Phồn thể: 回調函數"
+    },
+    {
+      "title": "国标码",
+      "reading": "guó biāo mǎ",
+      "subtitle": "Guo Biao hay GB, mã hóa tiêu chuẩn của Trung Quốc, viết tắt của 国家标准码",
+      "detail": "Hán-Việt: QUỐC TIÊU MÃ • Phồn thể: 國標碼"
+    },
+    {
+      "title": "国际网络",
+      "reading": "guó jì wǎng luò",
+      "subtitle": "mạng lưới toàn cầu; Internet",
+      "detail": "Hán-Việt: QUỐC TẾ VÕNG LẠC • Phồn thể: 國際網絡"
+    },
+    {
+      "title": "域名编码",
+      "reading": "Yù míng Biān mǎ",
+      "subtitle": "Punycode (mã hóa cho tên miền quốc tế hoá) (viết tắt của 国际化域名编码 (Guó jì huà Yù míng Biān mǎ))",
+      "detail": "Hán-Việt: VỰC DANH BIÊN MÃ • Phồn thể: 域名編碼"
+    },
+    {
+      "title": "外加附件",
+      "reading": "wài jiā fù jiàn",
+      "subtitle": "phần bổ sung (phần mềm); plug-in (phần mềm)",
+      "detail": "Hán-Việt: NGOẠI GIA PHỤ KIỆN"
+    },
+    {
+      "title": "外挂程式",
+      "reading": "wài guà chéng shì",
+      "subtitle": "plug-in (phần mềm) (Đài Loan)",
+      "detail": "Hán-Việt: NGOẠI QUẢI TRÌNH THỨC • Phồn thể: 外掛程式"
+    },
+    {
+      "title": "外搭程式",
+      "reading": "wài dā chéng shì",
+      "subtitle": "phần mềm bổ sung (Đài Loan)",
+      "detail": "Hán-Việt: NGOẠI ĐÁP TRÌNH THỨC"
+    },
+    {
+      "title": "大五码",
+      "reading": "dà wǔ mǎ",
+      "subtitle": "mã hóa ký tự Trung Quốc Big5 (phát triển bởi các công ty Đài Loan từ năm 1984)",
+      "detail": "Hán-Việt: ĐẠI NGŨ MÃ • Phồn thể: 大五碼"
+    },
+    {
+      "title": "大数据",
+      "reading": "dà shù jù",
+      "subtitle": "dữ liệu lớn (tin học)",
+      "detail": "Hán-Việt: ĐẠI SỐ CỨ • Phồn thể: 大數據"
+    },
+    {
+      "title": "存储",
+      "reading": "cún chǔ",
+      "subtitle": "tích trữ; dự trữ; (máy tính) lưu; trữ; bộ nhớ; lưu trữ",
+      "detail": "Hán-Việt: TỒN TRỮ • Phồn thể: 存儲"
+    },
+    {
+      "title": "存储器",
+      "reading": "cún chǔ qì",
+      "subtitle": "bộ nhớ (máy tính)",
+      "detail": "Hán-Việt: TỒN TRỮ KHÍ • Phồn thể: 存儲器"
+    },
+    {
+      "title": "存取",
+      "reading": "cún qǔ",
+      "subtitle": "lưu trữ và truy xuất (tiền, đồ đạc, v.v.); (máy tính) truy cập (dữ liệu)",
+      "detail": "Hán-Việt: TỒN THỦ"
+    },
+    {
+      "title": "存档",
+      "reading": "cún dàng",
+      "subtitle": "lưu trữ; đặt vào hồ sơ; dữ liệu đã lưu (cho trò chơi điện tử, v.v.)",
+      "detail": "Hán-Việt: TỒN ĐÁNG • Phồn thể: 存檔"
+    },
+    {
+      "title": "客户机软件",
+      "reading": "kè hù jī ruǎn jiàn",
+      "subtitle": "phần mềm khách",
+      "detail": "Hán-Việt: KHÁCH HỘ CƠ NHUYỄN KIỆN • Phồn thể: 客戶機軟件"
+    },
+    {
+      "title": "客户端",
+      "reading": "kè hù duān",
+      "subtitle": "máy khách, client (máy tính)",
+      "detail": "Hán-Việt: KHÁCH HỘ ĐOAN • Phồn thể: 客戶端"
+    },
+    {
+      "title": "家用电脑",
+      "reading": "jiā yòng diàn nǎo",
+      "subtitle": "máy tính gia đình",
+      "detail": "Hán-Việt: GIA DỤNG ĐIỆN NÃO • Phồn thể: 家用電腦"
+    },
+    {
+      "title": "密商",
+      "reading": "mì shāng",
+      "subtitle": "đàm phán bí mật; thảo luận bảo mật",
+      "detail": "Hán-Việt: MẬT THƯƠNG"
+    },
+    {
+      "title": "密文",
+      "reading": "mì wén",
+      "subtitle": "văn bản mã hóa",
+      "detail": "Hán-Việt: MẬT VĂN"
+    },
+    {
+      "title": "密码电报",
+      "reading": "mì mǎ diàn bào",
+      "subtitle": "điện báo mã hóa; điện tín mã hóa",
+      "detail": "Hán-Việt: MẬT MÃ ĐIỆN BÁO • Phồn thể: 密碼電報"
+    },
+    {
+      "title": "密语",
+      "reading": "mì yǔ",
+      "subtitle": "mật mã; ngôn ngữ mã hóa; giao tiếp riêng tư",
+      "detail": "Hán-Việt: MẬT NGỮ • Phồn thể: 密語"
+    },
+    {
+      "title": "对话框",
+      "reading": "duì huà kuàng",
+      "subtitle": "hộp thoại (máy tính)",
+      "detail": "Hán-Việt: ĐỐI THOẠI KHUÔNG • Phồn thể: 對話框"
+    },
+    {
+      "title": "小笔电",
+      "reading": "xiǎo bǐ diàn",
+      "subtitle": "máy tính xách tay nhỏ hoặc notebook; netbook",
+      "detail": "Hán-Việt: TIỂU BÚT ĐIỆN • Phồn thể: 小筆電"
+    },
+    {
+      "title": "平板电脑",
+      "reading": "píng bǎn diàn nǎo",
+      "subtitle": "máy tính bảng (iPad, thiết bị Android, v.v.)",
+      "detail": "Hán-Việt: BÌNH BẢN ĐIỆN NÃO • Phồn thể: 平板電腦"
+    },
+    {
+      "title": "幻灯片",
+      "reading": "huàn dēng piàn",
+      "subtitle": "slide (nhiếp ảnh, phần mềm trình chiếu); cuộn phim; trong suốt",
+      "detail": "Hán-Việt: HUYỄN ĐĂNG PHIẾN • Phồn thể: 幻燈片"
+    },
+    {
+      "title": "序列号",
+      "reading": "xù liè hào",
+      "subtitle": "số sê-ri; mã sản phẩm (phần mềm)",
+      "detail": "Hán-Việt: TỰ LIỆT HÀO • Phồn thể: 序列號"
+    },
+    {
+      "title": "汇算",
+      "reading": "huì suàn",
+      "subtitle": "thu thập dữ liệu và quyết toán; thanh toán sổ sách",
+      "detail": "Hán-Việt: VỰNG TOÁN • Phồn thể: 彙算"
+    },
+    {
+      "title": "后端",
+      "reading": "hòu duān",
+      "subtitle": "backend (máy tính)",
+      "detail": "Hán-Việt: HẬU ĐOAN • Phồn thể: 後端"
+    },
+    {
+      "title": "快闪存储器",
+      "reading": "kuài shǎn cún chǔ qì",
+      "subtitle": "(máy tính) bộ nhớ flash",
+      "detail": "Hán-Việt: KHOÁI THIỂM TỒN TRỮ KHÍ • Phồn thể: 快閃存儲器"
+    },
+    {
+      "title": "恶意代码",
+      "reading": "è yì dài mǎ",
+      "subtitle": "mã độc (ví dụ: virus); phần mềm độc hại",
+      "detail": "Hán-Việt: ÁC Ý ĐẠI MÃ • Phồn thể: 惡意代碼"
+    },
+    {
+      "title": "恶意软件",
+      "reading": "è yì ruǎn jiàn",
+      "subtitle": "phần mềm độc hại (tin học)",
+      "detail": "Hán-Việt: ÁC Ý NHUYỄN KIỆN • Phồn thể: 惡意軟件"
+    },
+    {
+      "title": "应用程序",
+      "reading": "yìng yòng chéng xù",
+      "subtitle": "(máy tính) chương trình; ứng dụng",
+      "detail": "Hán-Việt: ỨNG DỤNG TRÌNH TỰ • Phồn thể: 應用程序"
+    },
+    {
+      "title": "应用软件",
+      "reading": "yìng yòng ruǎn jiàn",
+      "subtitle": "phần mềm ứng dụng",
+      "detail": "Hán-Việt: ỨNG DỤNG NHUYỄN KIỆN • Phồn thể: 應用軟件"
+    },
+    {
+      "title": "应用软体",
+      "reading": "yìng yòng ruǎn tǐ",
+      "subtitle": "phần mềm ứng dụng",
+      "detail": "Hán-Việt: ỨNG DỤNG NHUYỄN THỂ • Phồn thể: 應用軟體"
+    },
+    {
+      "title": "手提电脑",
+      "reading": "shǒu tí diàn nǎo",
+      "subtitle": "máy tính xách tay",
+      "detail": "Hán-Việt: THỦ ĐỀ ĐIỆN NÃO • Phồn thể: 手提電腦"
+    },
+    {
+      "title": "掌上电脑",
+      "reading": "zhǎng shàng diàn nǎo",
+      "subtitle": "máy tính cầm tay; PDA (trợ lý kỹ thuật số cá nhân); Pocket PC",
+      "detail": "Hán-Việt: CHƯỞNG THƯỢNG ĐIỆN NÃO • Phồn thể: 掌上電腦"
+    },
+    {
+      "title": "操作数",
+      "reading": "cāo zuò shù",
+      "subtitle": "toán hạng (máy tính)",
+      "detail": "Hán-Việt: THAO TÁC SỐ • Phồn thể: 操作數"
+    },
+    {
+      "title": "操作系统",
+      "reading": "cāo zuò xì tǒng",
+      "subtitle": "hệ điều hành",
+      "detail": "Hán-Việt: THAO TÁC HỆ THỐNG • Phồn thể: 操作系統"
+    },
+    {
+      "title": "教学软体",
+      "reading": "jiào xué ruǎn tǐ",
+      "subtitle": "(Đài Loan) phần mềm giáo dục; phần mềm dạy học",
+      "detail": "Hán-Việt: GIÁO HỌC NHUYỄN THỂ • Phồn thể: 教學軟體"
+    },
+    {
+      "title": "数位网路",
+      "reading": "shù wèi wǎng lù",
+      "subtitle": "mạng kỹ thuật số",
+      "detail": "Hán-Việt: SỐ VỊ VÕNG LỘ • Phồn thể: 數位網路"
+    },
+    {
+      "title": "数字网",
+      "reading": "shù zì wǎng",
+      "subtitle": "mạng kỹ thuật số",
+      "detail": "Hán-Việt: SỐ TỰ VÕNG • Phồn thể: 數字網"
+    },
+    {
+      "title": "数控机床",
+      "reading": "shù kòng jī chuáng",
+      "subtitle": "máy công cụ điều khiển số bằng máy tính (máy CNC)",
+      "detail": "Hán-Việt: SỐ KHỐNG CƠ SÀNG • Phồn thể: 數控機床"
+    },
+    {
+      "title": "数据介面",
+      "reading": "shù jù jiè miàn",
+      "subtitle": "giao diện dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ GIỚI DIỆN • Phồn thể: 數據介面"
+    },
+    {
+      "title": "数据传输",
+      "reading": "shù jù chuán shū",
+      "subtitle": "truyền dữ liệu số",
+      "detail": "Hán-Việt: SỐ CỨ TRUYỀN THÂU • Phồn thể: 數據傳輸"
+    },
+    {
+      "title": "数据压缩",
+      "reading": "shù jù yā suō",
+      "subtitle": "nén dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ ÁP SÚC • Phồn thể: 數據壓縮"
+    },
+    {
+      "title": "数据库软件",
+      "reading": "shù jù kù ruǎn jiàn",
+      "subtitle": "phần mềm cơ sở dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ KHỐ NHUYỄN KIỆN • Phồn thể: 數據庫軟件"
+    },
+    {
+      "title": "数据挖掘",
+      "reading": "shù jù wā jué",
+      "subtitle": "khai thác dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ OẠT QUẬT • Phồn thể: 數據挖掘"
+    },
+    {
+      "title": "数据接口",
+      "reading": "shù jù jiē kǒu",
+      "subtitle": "giao diện dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ TIẾP KHẨU • Phồn thể: 數據接口"
+    },
+    {
+      "title": "数据段",
+      "reading": "shù jù duàn",
+      "subtitle": "đoạn dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ ĐOẠN • Phồn thể: 數據段"
+    },
+    {
+      "title": "数据流",
+      "reading": "shù jù liú",
+      "subtitle": "luồng dữ liệu; dòng dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ LƯU • Phồn thể: 數據流"
+    },
+    {
+      "title": "数据组",
+      "reading": "shù jù zǔ",
+      "subtitle": "tập dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ TỔ • Phồn thể: 數據組"
+    },
+    {
+      "title": "数据网络",
+      "reading": "shù jù wǎng luò",
+      "subtitle": "mạng dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ VÕNG LẠC • Phồn thể: 數據網絡"
+    },
+    {
+      "title": "数据总线",
+      "reading": "shù jù zǒng xiàn",
+      "subtitle": "bus dữ liệu (máy tính)",
+      "detail": "Hán-Việt: SỐ CỨ TỔNG TUYẾN • Phồn thể: 數據總線"
+    },
+    {
+      "title": "数据处理",
+      "reading": "shù jù chǔ lǐ",
+      "subtitle": "xử lý dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ XỬ LÝ • Phồn thể: 數據處理"
+    },
+    {
+      "title": "数据通信",
+      "reading": "shù jù tōng xìn",
+      "subtitle": "truyền thông dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ THÔNG TÍN • Phồn thể: 數據通信"
+    },
+    {
+      "title": "数据链路",
+      "reading": "shù jù liàn lù",
+      "subtitle": "liên kết dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ LIÊN LỘ • Phồn thể: 數據鏈路"
+    },
+    {
+      "title": "数据链路层",
+      "reading": "shù jù liàn lù céng",
+      "subtitle": "tầng liên kết dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ LIÊN LỘ TẰNG • Phồn thể: 數據鏈路層"
+    },
+    {
+      "title": "数据集",
+      "reading": "shù jù jí",
+      "subtitle": "tập dữ liệu",
+      "detail": "Hán-Việt: SỐ CỨ TẬP • Phồn thể: 數據集"
+    },
+    {
+      "title": "文库",
+      "reading": "wén kù",
+      "subtitle": "sưu tập tài liệu; thư viện; bộ sách; trình tự dữ liệu, đặc biệt là hệ gen",
+      "detail": "Hán-Việt: VĂN KHỐ • Phồn thể: 文庫"
+    },
+    {
+      "title": "明码",
+      "reading": "míng mǎ",
+      "subtitle": "mã không bảo mật (như mã Morse, mã điện tín Trung Quốc, ASCII, v.v.); văn bản gốc (mật mã); (về giá cả) niêm yết rõ ràng",
+      "detail": "Hán-Việt: MINH MÃ • Phồn thể: 明碼"
+    },
+    {
+      "title": "服务器",
+      "reading": "fú wù qì",
+      "subtitle": "máy chủ (máy tính)",
+      "detail": "Hán-Việt: PHỤC VỤ KHÍ • Phồn thể: 服務器"
+    },
+    {
+      "title": "李开复",
+      "reading": "Lǐ Kāi fù",
+      "subtitle": "Lý Khai Phục (1961-), nhà khoa học máy tính và giám đốc điều hành CNTT người Đài Loan, chủ tịch sáng lập Google Trung Qu",
+      "detail": "Hán-Việt: LÝ KHAI PHỤC • Phồn thể: 李開復"
+    },
+    {
+      "title": "架构师",
+      "reading": "jià gòu shī",
+      "subtitle": "(máy tính) kiến trúc sư",
+      "detail": "Hán-Việt: GIÁ CẤU SƯ • Phồn thể: 架構師"
+    },
+    {
+      "title": "桌上型电脑",
+      "reading": "zhuō shàng xíng diàn nǎo",
+      "subtitle": "máy tính để bàn",
+      "detail": "Hán-Việt: TRÁC THƯỢNG HÌNH ĐIỆN NÃO • Phồn thể: 桌上型電腦"
+    },
+    {
+      "title": "桥接",
+      "reading": "qiáo jiē",
+      "subtitle": "kết nối cầu (trong mạng máy tính)",
+      "detail": "Hán-Việt: KIỀU TIẾP • Phồn thể: 橋接"
+    },
+    {
+      "title": "桥接器",
+      "reading": "qiáo jiē qì",
+      "subtitle": "thiết bị kết nối cầu (mạng máy tính)",
+      "detail": "Hán-Việt: KIỀU TIẾP KHÍ • Phồn thể: 橋接器"
+    },
+    {
+      "title": "机密性",
+      "reading": "jī mì xìng",
+      "subtitle": "tính bảo mật",
+      "detail": "Hán-Việt: CƠ MẬT TÍNH • Phồn thể: 機密性"
+    },
+    {
+      "title": "杀毒软件",
+      "reading": "shā dú ruǎn jiàn",
+      "subtitle": "phần mềm diệt virus",
+      "detail": "Hán-Việt: SÁT ĐỘC NHUYỄN KIỆN • Phồn thể: 殺毒軟件"
+    },
+    {
+      "title": "杀软",
+      "reading": "shā ruǎn",
+      "subtitle": "phần mềm diệt virus; viết tắt của 杀毒软件 (shā dú ruǎn jiàn)",
+      "detail": "Hán-Việt: SÁT NHUYỄN • Phồn thể: 殺軟"
+    },
+    {
+      "title": "流氓软件",
+      "reading": "liú máng ruǎn jiàn",
+      "subtitle": "phần mềm độc hại (tin học)",
+      "detail": "Hán-Việt: LƯU MANH NHUYỄN KIỆN • Phồn thể: 流氓軟件"
+    },
+    {
+      "title": "源码",
+      "reading": "yuán mǎ",
+      "subtitle": "mã nguồn (tin học)",
+      "detail": "Hán-Việt: NGUYÊN MÃ • Phồn thể: 源碼"
+    },
+    {
+      "title": "源程序",
+      "reading": "yuán chéng xù",
+      "subtitle": "mã nguồn (tin học)",
+      "detail": "Hán-Việt: NGUYÊN TRÌNH TỰ"
+    },
+    {
+      "title": "演算法",
+      "reading": "yǎn suàn fǎ",
+      "subtitle": "thuật toán (Đài Loan)",
+      "detail": "Hán-Việt: DIỄN TOÁN PHÁP"
+    },
+    {
+      "title": "浏览器",
+      "reading": "liú lǎn qì",
+      "subtitle": "trình duyệt (phần mềm)",
+      "detail": "Hán-Việt: LƯU LÃM KHÍ • Phồn thể: 瀏覽器"
+    },
+    {
+      "title": "浏览软件",
+      "reading": "liú lǎn ruǎn jiàn",
+      "subtitle": "trình duyệt web",
+      "detail": "Hán-Việt: LƯU LÃM NHUYỄN KIỆN • Phồn thể: 瀏覽軟件"
+    },
+    {
+      "title": "烧写器",
+      "reading": "shāo xiě qì",
+      "subtitle": "bộ lập trình (điện tử)",
+      "detail": "Hán-Việt: THIÊU TẢ KHÍ • Phồn thể: 燒寫器"
+    },
+    {
+      "title": "目标检测",
+      "reading": "mù biāo jiǎn cè",
+      "subtitle": "phát hiện đối tượng (thị giác máy tính)",
+      "detail": "Hán-Việt: MỤC TIÊU KIỂM TRẮC • Phồn thể: 目標檢測"
+    },
+    {
+      "title": "直译器",
+      "reading": "zhí yì qì",
+      "subtitle": "trình thông dịch (máy tính)",
+      "detail": "Hán-Việt: TRỰC DỊCH KHÍ • Phồn thể: 直譯器"
+    },
+    {
+      "title": "硬件",
+      "reading": "yìng jiàn",
+      "subtitle": "phần cứng",
+      "detail": "Hán-Việt: NGẠNH KIỆN • Cấp độ: HSK5 • Ví dụ: 我们黑客的硬件，软件，当然，生活代码。 (Wǒ men hēi kè de yìng jiàn, ruǎn jiàn, dāng rán, shēng huó dài mǎ.) — Chúng tôi hack phần cứng, phần mềm, phần ướt, và dĩ nhiên hack luôn mã sinh học."
+    },
+    {
+      "title": "硬件平台",
+      "reading": "yìng jiàn píng tái",
+      "subtitle": "nền tảng phần cứng",
+      "detail": "Hán-Việt: NGẠNH KIỆN BÌNH ĐÀI • Phồn thể: 硬件平臺"
+    },
+    {
+      "title": "硬编码",
+      "reading": "yìng biān mǎ",
+      "subtitle": "(máy tính) mã hóa cứng; được mã hóa cứng",
+      "detail": "Hán-Việt: NGẠNH BIÊN MÃ • Phồn thể: 硬編碼"
+    },
+    {
+      "title": "硬体",
+      "reading": "yìng tǐ",
+      "subtitle": "(máy tính) phần cứng",
+      "detail": "Hán-Việt: NGẠNH THỂ • Phồn thể: 硬體"
+    },
+    {
+      "title": "碎片整理",
+      "reading": "suì piàn zhěng lǐ",
+      "subtitle": "chống phân mảnh (máy tính)",
+      "detail": "Hán-Việt: TOÁI PHIẾN CHỈNH LÝ"
+    },
+    {
+      "title": "码表",
+      "reading": "mǎ biǎo",
+      "subtitle": "đồng hồ tốc độ; đồng hồ bấm giờ; máy tính quãng đường xe đạp; (tin học) bảng mã",
+      "detail": "Hán-Việt: MÃ BIỂU • Phồn thể: 碼表"
+    },
+    {
+      "title": "码农",
+      "reading": "mǎ nóng",
+      "subtitle": "lập trình viên làm việc lặt vặt (tin học)",
+      "detail": "Hán-Việt: MÃ NÔNG • Phồn thể: 碼農"
+    },
+    {
+      "title": "磁盘驱动器",
+      "reading": "cí pán qū dòng qì",
+      "subtitle": "ổ đĩa cứng; ổ đĩa (thiết bị có chức năng đọc, ghi dữ liệu)",
+      "detail": "Hán-Việt: TỪ BÀN KHU ĐỘNG KHÍ • Phồn thể: 磁盤驅動器"
+    },
+    {
+      "title": "示例代码",
+      "reading": "shì lì dài mǎ",
+      "subtitle": "mã mẫu (máy tính)",
+      "detail": "Hán-Việt: THỊ LỆ ĐẠI MÃ • Phồn thể: 示例代碼"
+    },
+    {
+      "title": "程序员",
+      "reading": "chéng xù yuán",
+      "subtitle": "lập trình viên",
+      "detail": "Hán-Việt: TRÌNH TỰ VIÊN • Phồn thể: 程序員"
+    },
+    {
+      "title": "程序猿",
+      "reading": "chéng xù yuán",
+      "subtitle": "(tiếng lóng Internet) lập trình viên quèn",
+      "detail": "Hán-Việt: TRÌNH TỰ VIÊN"
+    },
+    {
+      "title": "程序码",
+      "reading": "chéng xù mǎ",
+      "subtitle": "mã nguồn (tin học)",
+      "detail": "Hán-Việt: TRÌNH TỰ MÃ • Phồn thể: 程序碼"
+    },
+    {
+      "title": "程序设计",
+      "reading": "chéng xù shè jì",
+      "subtitle": "lập trình máy tính",
+      "detail": "Hán-Việt: TRÌNH TỰ THIẾT KẾ • Phồn thể: 程序設計"
+    },
+    {
+      "title": "程式码",
+      "reading": "chéng shì mǎ",
+      "subtitle": "mã nguồn (tin học) (Đài Loan)",
+      "detail": "Hán-Việt: TRÌNH THỨC MÃ • Phồn thể: 程式碼"
+    },
+    {
+      "title": "程式语言",
+      "reading": "chéng shì yǔ yán",
+      "subtitle": "ngôn ngữ lập trình (Đài Loan)",
+      "detail": "Hán-Việt: TRÌNH THỨC NGỮ NGÔN • Phồn thể: 程式語言"
+    },
+    {
+      "title": "程控",
+      "reading": "chéng kòng",
+      "subtitle": "được lập trình; dưới sự điều khiển tự động",
+      "detail": "Hán-Việt: TRÌNH KHỐNG"
+    },
+    {
+      "title": "端到端加密",
+      "reading": "duān dào duān jiā mì",
+      "subtitle": "mã hóa đầu cuối",
+      "detail": "Hán-Việt: ĐOAN ĐÁO ĐOAN GIA MẬT"
+    },
+    {
+      "title": "端口",
+      "reading": "duān kǒu",
+      "subtitle": "giao diện; cổng",
+      "detail": "Hán-Việt: ĐOAN KHẨU"
+    },
+    {
+      "title": "笔记型电脑",
+      "reading": "bǐ jì xíng diàn nǎo",
+      "subtitle": "máy tính xách tay",
+      "detail": "Hán-Việt: BÚT KÍ HÌNH ĐIỆN NÃO • Phồn thể: 筆記型電腦"
+    },
+    {
+      "title": "笔记本电脑",
+      "reading": "bǐ jì běn diàn nǎo",
+      "subtitle": "máy tính xách tay; máy tính notebook (máy tính)",
+      "detail": "Hán-Việt: BÚT KÍ BẢN ĐIỆN NÃO • Phồn thể: 筆記本電腦"
+    },
+    {
+      "title": "笔电",
+      "reading": "bǐ diàn",
+      "subtitle": "máy tính xách tay",
+      "detail": "Hán-Việt: BÚT ĐIỆN • Phồn thể: 筆電"
+    },
+    {
+      "title": "统计数据",
+      "reading": "tǒng jì shù jù",
+      "subtitle": "dữ liệu thống kê",
+      "detail": "Hán-Việt: THỐNG KẾ SỐ CỨ • Phồn thể: 統計數據"
+    },
+    {
+      "title": "网恋",
+      "reading": "wǎng liàn",
+      "subtitle": "chuyện tình trên mạng; hẹn hò qua mạng; hẹn hò trên Internet",
+      "detail": "Hán-Việt: VÕNG LUYẾN • Phồn thể: 網戀"
+    },
+    {
+      "title": "网瘾",
+      "reading": "wǎng yǐn",
+      "subtitle": "nghiện Internet; nghiện mạng; nghiện web",
+      "detail": "Hán-Việt: VÕNG ẨN • Phồn thể: 網癮"
+    },
+    {
+      "title": "网管接口",
+      "reading": "wǎng guǎn jiē kǒu",
+      "subtitle": "giao diện quản lý mạng",
+      "detail": "Hán-Việt: VÕNG QUẢN TIẾP KHẨU • Phồn thể: 網管接口"
+    },
+    {
+      "title": "网络俚语",
+      "reading": "wǎng luò lǐ yǔ",
+      "subtitle": "tiếng lóng Internet; ngôn ngữ mạng; ngôn ngữ trên mạng",
+      "detail": "Hán-Việt: VÕNG LẠC LÝ NGỮ • Phồn thể: 網絡俚語"
+    },
+    {
+      "title": "网络应用",
+      "reading": "wǎng luò yìng yòng",
+      "subtitle": "ứng dụng mạng",
+      "detail": "Hán-Việt: VÕNG LẠC ỨNG DỤNG • Phồn thể: 網絡應用"
+    },
+    {
+      "title": "网络成瘾",
+      "reading": "wǎng luò chéng yǐn",
+      "subtitle": "nghiện Internet; nghiện mạng; nghiện web",
+      "detail": "Hán-Việt: VÕNG LẠC THÀNH ẨN • Phồn thể: 網絡成癮"
+    },
+    {
+      "title": "网络浏览器",
+      "reading": "wǎng luò liú lǎn qì",
+      "subtitle": "trình duyệt mạng; trình duyệt Internet",
+      "detail": "Hán-Việt: VÕNG LẠC LƯU LÃM KHÍ • Phồn thể: 網絡瀏覽器"
+    },
+    {
+      "title": "网络语言",
+      "reading": "wǎng luò yǔ yán",
+      "subtitle": "ngôn ngữ Internet; tiếng lóng Internet; ngôn ngữ mạng; ngôn ngữ không gian mạng",
+      "detail": "Hán-Việt: VÕNG LẠC NGỮ NGÔN • Phồn thể: 網絡語言"
+    },
+    {
+      "title": "网络语音",
+      "reading": "wǎng luò yǔ yīn",
+      "subtitle": "VoIP (Voice over IP) (máy tính); nói chuyện với người khác qua Internet",
+      "detail": "Hán-Việt: VÕNG LẠC NGỮ ÂM • Phồn thể: 網絡語音"
+    },
+    {
+      "title": "网路",
+      "reading": "wǎng lù",
+      "subtitle": "mạng lưới (máy tính, viễn thông); Internet; thuật ngữ Đài Loan cho 网络 (wǎng luò)",
+      "detail": "Hán-Việt: VÕNG LỘ • Phồn thể: 網路"
+    },
+    {
+      "title": "网路应用",
+      "reading": "wǎng lù yìng yòng",
+      "subtitle": "ứng dụng mạng",
+      "detail": "Hán-Việt: VÕNG LỘ ỨNG DỤNG • Phồn thể: 網路應用"
+    },
+    {
+      "title": "网关",
+      "reading": "wǎng guān",
+      "subtitle": "bộ định tuyến mạng; cổng kết nối (tới Internet hoặc giữa các mạng)",
+      "detail": "Hán-Việt: VÕNG QUAN • Phồn thể: 網關"
+    },
+    {
+      "title": "网际",
+      "reading": "wǎng jì",
+      "subtitle": "Internet; mạng; không gian mạng-",
+      "detail": "Hán-Việt: VÕNG TẾ • Phồn thể: 網際"
+    },
+    {
+      "title": "线程",
+      "reading": "xiàn chéng",
+      "subtitle": "(máy tính) luồng",
+      "detail": "Hán-Việt: TUYẾN TRÌNH • Phồn thể: 線程"
+    },
+    {
+      "title": "编码",
+      "reading": "biān mǎ",
+      "subtitle": "mã hóa; ghi mã; mã",
+      "detail": "Hán-Việt: BIÊN MÃ • Phồn thể: 編碼"
+    },
+    {
+      "title": "编码器",
+      "reading": "biān mǎ qì",
+      "subtitle": "bộ mã hóa",
+      "detail": "Hán-Việt: BIÊN MÃ KHÍ • Phồn thể: 編碼器"
+    },
+    {
+      "title": "编程",
+      "reading": "biān chéng",
+      "subtitle": "(tin học) lập trình; lập trình",
+      "detail": "Hán-Việt: BIÊN TRÌNH • Phồn thể: 編程"
+    },
+    {
+      "title": "编辑器",
+      "reading": "biān jí qì",
+      "subtitle": "trình chỉnh sửa (phần mềm)",
+      "detail": "Hán-Việt: BIÊN TẬP KHÍ • Phồn thể: 編輯器"
+    },
+    {
+      "title": "缓冲器",
+      "reading": "huǎn chōng qì",
+      "subtitle": "bộ đệm (máy tính)",
+      "detail": "Hán-Việt: HOÃN XUNG KHÍ • Phồn thể: 緩衝器"
+    },
+    {
+      "title": "耳片",
+      "reading": "ěr piān",
+      "subtitle": "thẻ tab (của trình duyệt web)",
+      "detail": "Hán-Việt: NHĨ PHIẾN"
+    },
+    {
+      "title": "脑机接口",
+      "reading": "nǎo jī jiē kǒu",
+      "subtitle": "giao diện não-máy tính",
+      "detail": "Hán-Việt: NÃO CƠ TIẾP KHẨU • Phồn thể: 腦機接口"
+    },
+    {
+      "title": "膝上型电脑",
+      "reading": "xī shàng xíng diàn nǎo",
+      "subtitle": "máy tính xách tay",
+      "detail": "Hán-Việt: TẤT THƯỢNG HÌNH ĐIỆN NÃO • Phồn thể: 膝上型電腦"
+    },
+    {
+      "title": "自由软件",
+      "reading": "zì yóu ruǎn jiàn",
+      "subtitle": "phần mềm tự do (tức là phần mềm được phép chia sẻ, sửa đổi, v.v.)",
+      "detail": "Hán-Việt: TỰ DO NHUYỄN KIỆN • Phồn thể: 自由軟件"
+    },
+    {
+      "title": "芯片",
+      "reading": "xīn piàn",
+      "subtitle": "chip máy tính; vi mạch",
+      "detail": "Hán-Việt: TÂM PHIẾN"
+    },
+    {
+      "title": "苹果电脑",
+      "reading": "Píng guǒ diàn nǎo",
+      "subtitle": "máy tính Apple; Mac; Macintosh",
+      "detail": "Hán-Việt: TẦN QUẢ ĐIỆN NÃO • Phồn thể: 蘋果電腦"
+    },
+    {
+      "title": "行为数据",
+      "reading": "xíng wéi shù jù",
+      "subtitle": "dữ liệu hành vi (tiếp thị)",
+      "detail": "Hán-Việt: HÀNH VI SỐ CỨ • Phồn thể: 行為數據"
+    },
+    {
+      "title": "解释器",
+      "reading": "jiě shì qì",
+      "subtitle": "trình thông dịch (máy tính)",
+      "detail": "Hán-Việt: GIẢI THÍCH KHÍ • Phồn thể: 解釋器"
+    },
+    {
+      "title": "计价器",
+      "reading": "jì jià qì",
+      "subtitle": "máy tính cước; đồng hồ tính tiền",
+      "detail": "Hán-Việt: KẾ GIÁ KHÍ • Phồn thể: 計價器"
+    },
+    {
+      "title": "计算器",
+      "reading": "jì suàn qì",
+      "subtitle": "máy tính; máy tính toán",
+      "detail": "Hán-Việt: KẾ TOÁN KHÍ • Phồn thể: 計算器"
+    },
+    {
+      "title": "计算机动画",
+      "reading": "jì suàn jī dòng huà",
+      "subtitle": "hoạt hình máy tính",
+      "detail": "Hán-Việt: KẾ TOÁN CƠ ĐỘNG HỌA • Phồn thể: 計算機動畫"
+    },
+    {
+      "title": "计算机可读",
+      "reading": "jì suàn jī kě dú",
+      "subtitle": "máy tính có thể đọc; đọc được bằng máy",
+      "detail": "Hán-Việt: KẾ TOÁN CƠ KHẢ ĐỘC • Phồn thể: 計算機可讀"
+    },
+    {
+      "title": "计算机工业",
+      "reading": "jì suàn jī gōng yè",
+      "subtitle": "ngành công nghiệp máy tính",
+      "detail": "Hán-Việt: KẾ TOÁN CƠ CÔNG NGHIỆP • Phồn thể: 計算機工業"
+    },
+    {
+      "title": "计算机模拟",
+      "reading": "jì suàn jī mó nǐ",
+      "subtitle": "mô phỏng máy tính",
+      "detail": "Hán-Việt: KẾ TOÁN CƠ MÔ NGHĨ • Phồn thể: 計算機模擬"
+    },
+    {
+      "title": "计算机科学",
+      "reading": "jì suàn jī kē xué",
+      "subtitle": "khoa học máy tính",
+      "detail": "Hán-Việt: KẾ TOÁN CƠ KHOA HỌC • Phồn thể: 計算機科學"
+    },
+    {
+      "title": "计算机制图",
+      "reading": "jì suàn jī zhì tú",
+      "subtitle": "đồ họa máy tính",
+      "detail": "Hán-Việt: KẾ TOÁN CƠ CHẾ ĐỒ • Phồn thể: 計算機製圖"
+    },
+    {
+      "title": "试客",
+      "reading": "shì kè",
+      "subtitle": "người dùng phần mềm dùng thử hoặc phần mềm demo",
+      "detail": "Hán-Việt: THÍ KHÁCH • Phồn thể: 試客"
+    },
+    {
+      "title": "读数",
+      "reading": "dú shù",
+      "subtitle": "đọc số; dữ liệu từ đồng hồ đo",
+      "detail": "Hán-Việt: ĐỘC SỐ • Phồn thể: 讀數"
+    },
+    {
+      "title": "变声器",
+      "reading": "biàn shēng qì",
+      "subtitle": "máy thay đổi giọng (thiết bị hoặc phần mềm)",
+      "detail": "Hán-Việt: BIẾN THANH KHÍ • Phồn thể: 變聲器"
+    },
+    {
+      "title": "财务软件",
+      "reading": "cái wù ruǎn jiàn",
+      "subtitle": "phần mềm tài chính; phần mềm kế toán",
+      "detail": "Hán-Việt: TÀI VỤ NHUYỄN KIỆN • Phồn thể: 財務軟件"
+    },
+    {
+      "title": "贮存器",
+      "reading": "zhù cún qì",
+      "subtitle": "thiết bị lưu trữ (máy tính)",
+      "detail": "Hán-Việt: TRỮ TỒN KHÍ • Phồn thể: 貯存器"
+    },
+    {
+      "title": "资料仓储",
+      "reading": "zī liào cāng chǔ",
+      "subtitle": "kho dữ liệu (tin học)",
+      "detail": "Hán-Việt: TƯ LIỆU THƯƠNG TRỮ • Phồn thể: 資料倉儲"
+    },
+    {
+      "title": "动态存储器",
+      "reading": "dòng tài cún chǔ qì",
+      "subtitle": "bộ nhớ động",
+      "detail": "Hán-Việt: ĐỘNG THÁI TỒN TRỮ KHÍ • Phồn thể: 動態存儲器"
+    },
+    {
+      "title": "卡片机",
+      "reading": "kǎ piàn jī",
+      "subtitle": "máy ảnh kỹ thuật số compact; máy ảnh ngắm chụp",
+      "detail": "Hán-Việt: TẠP PHIẾN CƠ • Phồn thể: 卡片機"
+    },
+    {
+      "title": "国服",
+      "reading": "guó fú",
+      "subtitle": "máy chủ nội địa Trung Quốc (game/ứng dụng); trang phục truyền thống",
+      "detail": "Hán-Việt: QUỐC PHỤC • Phồn thể: 國服"
+    },
+    {
+      "title": "国际商业机器",
+      "reading": "Guó jì Shāng yè Jī qì",
+      "subtitle": "Tập đoàn Máy tính Quốc tế; IBM",
+      "detail": "Hán-Việt: QUỐC TẾ THƯƠNG NGHIỆP CƠ KHÍ • Phồn thể: 國際商業機器"
+    },
+    {
+      "title": "域名服务器",
+      "reading": "yù míng fú wù qì",
+      "subtitle": "máy chủ tên miền",
+      "detail": "Hán-Việt: VỰC DANH PHỤC VỤ KHÍ • Phồn thể: 域名服務器"
+    },
+    {
+      "title": "外网",
+      "reading": "wài wǎng",
+      "subtitle": "Internet ngoài tường lửa GFW 防火长城 (Fáng huǒ Cháng chéng)",
+      "detail": "Hán-Việt: NGOẠI VÕNG • Phồn thể: 外網"
+    },
+    {
+      "title": "尬电",
+      "reading": "gà diàn",
+      "subtitle": "(tiếng lóng Internet) chết tiệt (từ mượn) (Đài Loan)",
+      "detail": "Hán-Việt: GIỚI ĐIỆN • Phồn thể: 尬電"
+    },
+    {
+      "title": "微晶片",
+      "reading": "wēi jīng piàn",
+      "subtitle": "vi mạch",
+      "detail": "Hán-Việt: VI TINH PHIẾN"
+    },
+    {
+      "title": "微处理器",
+      "reading": "wēi chǔ lǐ qì",
+      "subtitle": "bộ vi xử lý",
+      "detail": "Hán-Việt: VI XỬ LÝ KHÍ • Phồn thể: 微處理器"
+    },
+    {
+      "title": "应用数学",
+      "reading": "yìng yòng shù xué",
+      "subtitle": "toán học ứng dụng",
+      "detail": "Hán-Việt: ỨNG DỤNG SỐ HỌC • Phồn thể: 應用數學"
+    },
+    {
+      "title": "应用程序接口",
+      "reading": "yìng yòng chéng xù jiē kǒu",
+      "subtitle": "giao diện lập trình ứng dụng (API)",
+      "detail": "Hán-Việt: ỨNG DỤNG TRÌNH TỰ TIẾP KHẨU • Phồn thể: 應用程序接口"
+    },
+    {
+      "title": "应用程式",
+      "reading": "yìng yòng chéng shì",
+      "subtitle": "(Đài Loan) (tin học) chương trình; ứng dụng",
+      "detail": "Hán-Việt: ỨNG DỤNG TRÌNH THỨC • Phồn thể: 應用程式"
+    },
+    {
+      "title": "应用程式介面",
+      "reading": "yìng yòng chéng shì jiè miàn",
+      "subtitle": "giao diện lập trình ứng dụng (API) (Đài Loan)",
+      "detail": "Hán-Việt: ỨNG DỤNG TRÌNH THỨC GIỚI DIỆN • Phồn thể: 應用程式介面"
+    },
+    {
+      "title": "挥发性存储器",
+      "reading": "huī fā xìng cún chǔ qì",
+      "subtitle": "bộ nhớ khả biến",
+      "detail": "Hán-Việt: HUY PHÁT TÍNH TỒN TRỮ KHÍ • Phồn thể: 揮發性存儲器"
+    },
+    {
+      "title": "拨接",
+      "reading": "bō jiē",
+      "subtitle": "kết nối quay số (Internet)",
+      "detail": "Hán-Việt: BÁT TIẾP • Phồn thể: 撥接"
+    },
+    {
+      "title": "数位",
+      "reading": "shù wèi",
+      "subtitle": "chữ số; (Đài Loan) kỹ thuật số",
+      "detail": "Hán-Việt: SỐ VỊ • Phồn thể: 數位"
+    },
+    {
+      "title": "数位信号",
+      "reading": "shù wèi xìn hào",
+      "subtitle": "tín hiệu kỹ thuật số",
+      "detail": "Hán-Việt: SỐ VỊ TÍN HÀO • Phồn thể: 數位信號"
+    },
+    {
+      "title": "数位货币",
+      "reading": "shù wèi huò bì",
+      "subtitle": "tiền tệ kỹ thuật số (Đài Loan)",
+      "detail": "Hán-Việt: SỐ VỊ HÓA TỆ • Phồn thể: 數位貨幣"
+    },
+    {
+      "title": "数字",
+      "reading": "shù zì",
+      "subtitle": "chữ số; số; hình",
+      "detail": "Hán-Việt: SỐ TỰ • Cấp độ: HSK4 • Ví dụ: 今年，我将告诉你数字计算诞生的故事。 (Jīn nián, wǒ jiāng gào sù nǐ shù zì jì suàn dàn shēng de gù shì.) — Năm nay tôi sẽ kể với các bạn câu chuyện về sự ra đời của điện toán số."
+    },
+    {
+      "title": "数字分频",
+      "reading": "shù zì fēn pín",
+      "subtitle": "phân chia tần số kỹ thuật số",
+      "detail": "Hán-Việt: SỐ TỰ PHÂN TẦN • Phồn thể: 數字分頻"
+    },
+    {
+      "title": "数字货币",
+      "reading": "shù zì huò bì",
+      "subtitle": "tiền tệ kỹ thuật số",
+      "detail": "Hán-Việt: SỐ TỰ HÓA TỆ • Phồn thể: 數字貨幣"
+    },
+    {
+      "title": "数字通信",
+      "reading": "shù zì tōng xìn",
+      "subtitle": "truyền thông kỹ thuật số",
+      "detail": "Hán-Việt: SỐ TỰ THÔNG TÍN • Phồn thể: 數字通信"
+    },
+    {
+      "title": "数字游民",
+      "reading": "shù zì yóu mín",
+      "subtitle": "người du mục kỹ thuật số",
+      "detail": "Hán-Việt: SỐ TỰ DU DÂN • Phồn thể: 數字遊民"
+    },
+    {
+      "title": "数字钟",
+      "reading": "shù zì zhōng",
+      "subtitle": "đồng hồ kỹ thuật số",
+      "detail": "Hán-Việt: SỐ TỰ CHUNG • Phồn thể: 數字鐘"
+    },
+    {
+      "title": "数字电视",
+      "reading": "shù zì diàn shì",
+      "subtitle": "truyền hình kỹ thuật số",
+      "detail": "Hán-Việt: SỐ TỰ ĐIỆN THỊ • Phồn thể: 數字電視"
+    },
+    {
+      "title": "数码",
+      "reading": "shù mǎ",
+      "subtitle": "số; chữ số; số liệu",
+      "detail": "Hán-Việt: SỐ MÃ • Cấp độ: HSK5 • Ví dụ: 现在我的专长是数码技术和魔术。 (Xiàn zài wǒ de zhuān cháng shì shù mǎ jì shù hé mó shù.) — Bây giờ sự đặc biệt của tôi là sự kết hợp của công nghệ kĩ thuật số và ảo thuật."
+    },
+    {
+      "title": "数码扫描",
+      "reading": "shù mǎ sǎo miáo",
+      "subtitle": "quét kỹ thuật số",
+      "detail": "Hán-Việt: SỐ MÃ TẢO MIÊU • Phồn thể: 數碼掃描"
+    },
+    {
+      "title": "数码冲印",
+      "reading": "shù mǎ chōng yìn",
+      "subtitle": "in ấn kỹ thuật số",
+      "detail": "Hán-Việt: SỐ MÃ XUNG ẤN • Phồn thể: 數碼沖印"
+    },
+    {
+      "title": "数码港",
+      "reading": "Shù mǎ gǎng",
+      "subtitle": "Công viên Kỹ thuật số",
+      "detail": "Hán-Việt: SỐ MÃ CẢNG • Phồn thể: 數碼港"
+    },
+    {
+      "title": "数码照相机",
+      "reading": "shù mǎ zhào xiàng jī",
+      "subtitle": "máy ảnh kỹ thuật số",
+      "detail": "Hán-Việt: SỐ MÃ CHIẾU TƯỚNG CƠ • Phồn thể: 數碼照相機"
+    },
+    {
+      "title": "数码相机",
+      "reading": "shù mǎ xiàng jī",
+      "subtitle": "máy ảnh kỹ thuật số",
+      "detail": "Hán-Việt: SỐ MÃ TƯỚNG CƠ • Phồn thể: 數碼相機"
+    },
+    {
+      "title": "数码货币",
+      "reading": "shù mǎ huò bì",
+      "subtitle": "tiền tệ kỹ thuật số",
+      "detail": "Hán-Việt: SỐ MÃ HÓA TỆ • Phồn thể: 數碼貨幣"
+    },
+    {
+      "title": "文件服务器",
+      "reading": "wén jiàn fú wù qì",
+      "subtitle": "máy chủ tệp",
+      "detail": "Hán-Việt: VĂN KIỆN PHỤC VỤ KHÍ • Phồn thể: 文件服務器"
+    },
+    {
+      "title": "斗内",
+      "reading": "dǒu nèi",
+      "subtitle": "(Đài Loan) (từ mới) (tiếng lóng Internet) gửi tiền cho người phát trực tiếp (để nhận phản hồi cụ thể hoặc chỉ để tài trợ",
+      "detail": "Hán-Việt: ĐẨU NỘI • Phồn thể: 斗內"
+    },
+    {
+      "title": "断网",
+      "reading": "duàn wǎng",
+      "subtitle": "mất kết nối Internet; ngừng truy cập Internet",
+      "detail": "Hán-Việt: ĐOẠN VÕNG • Phồn thể: 斷網"
+    },
+    {
+      "title": "晶片",
+      "reading": "jīng piàn",
+      "subtitle": "(Đài Loan) (tin học) chip; vi mạch",
+      "detail": "Hán-Việt: TINH PHIẾN"
+    },
+    {
+      "title": "曼彻斯特编码",
+      "reading": "Màn chè sī tè biān mǎ",
+      "subtitle": "mã hóa Manchester",
+      "detail": "Hán-Việt: MẠN TRIỆT TƯ ĐẶC BIÊN MÃ • Phồn thể: 曼徹斯特編碼"
+    },
+    {
+      "title": "服务提供商",
+      "reading": "fú wù tí gōng shāng",
+      "subtitle": "nhà cung cấp dịch vụ (Internet)",
+      "detail": "Hán-Việt: PHỤC VỤ ĐỀ CUNG THƯƠNG • Phồn thể: 服務提供商"
+    },
+    {
+      "title": "栈存储器",
+      "reading": "zhàn cún chǔ qì",
+      "subtitle": "bộ nhớ ngăn xếp (tin học)",
+      "detail": "Hán-Việt: SẠN TỒN TRỮ KHÍ • Phồn thể: 棧存儲器"
+    },
+    {
+      "title": "熨法",
+      "reading": "yùn fǎ",
+      "subtitle": "ứng dụng chườm nóng (y học cổ truyền)",
+      "detail": "Hán-Việt: UẤT PHÁP"
+    },
+    {
+      "title": "物联网",
+      "reading": "Wù lián wǎng",
+      "subtitle": "Internet vạn vật (IoT)",
+      "detail": "Hán-Việt: VẬT LIÊN VÕNG • Phồn thể: 物聯網"
+    },
+    {
+      "title": "发文",
+      "reading": "fā wén",
+      "subtitle": "ban hành văn bản; văn bản được cơ quan có thẩm quyền ban hành; tin nhắn đi; (Internet) đăng bài trực tuyến",
+      "detail": "Hán-Việt: PHÁT VĂN • Phồn thể: 發文"
+    },
+    {
+      "title": "私人服务器",
+      "reading": "sī rén fú wù qì",
+      "subtitle": "(trò chơi) giả lập máy chủ; máy chủ riêng",
+      "detail": "Hán-Việt: TƯ NHÂN PHỤC VỤ KHÍ • Phồn thể: 私人服務器"
+    },
+    {
+      "title": "私服",
+      "reading": "sī fú",
+      "subtitle": "(trong trò chơi) giả lập máy chủ; máy chủ riêng (viết tắt của 私人服务器 (sī rén fú wù qì))",
+      "detail": "Hán-Việt: TƯ PHỤC"
+    },
+    {
+      "title": "程序",
+      "reading": "chéng xù",
+      "subtitle": "quy trình; trình tự; thứ tự",
+      "detail": "Hán-Việt: TRÌNH TỰ • Cấp độ: HSK5 • Ví dụ: 所以办公室职员成了电子表格的程序员。 (Suǒ yǐ bàn gōng shì zhí yuán chéng le diàn zi biǎo gé de chéng xù yuán.) — Do đó, nhân viên văn phòng trở thành lập trình viên của bảng tính."
+    },
+    {
+      "title": "笔记本计算机",
+      "reading": "bǐ jì běn jì suàn jī",
+      "subtitle": "máy tính xách tay",
+      "detail": "Hán-Việt: BÚT KÍ BẢN KẾ TOÁN CƠ • Phồn thể: 筆記本計算機"
+    },
+    {
+      "title": "网下",
+      "reading": "wǎng xià",
+      "subtitle": "(của một hoạt động) ngoại tuyến (không thực hiện qua Internet)",
+      "detail": "Hán-Việt: VÕNG HẠ • Phồn thể: 網下"
+    },
+    {
+      "title": "网传",
+      "reading": "wǎng chuán",
+      "subtitle": "(của đoạn video, tin đồn, v.v.) lan truyền trên Internet",
+      "detail": "Hán-Việt: VÕNG TRUYỀN • Phồn thể: 網傳"
+    },
+    {
+      "title": "网咖",
+      "reading": "wǎng kā",
+      "subtitle": "quán Internet (Đài Loan)",
+      "detail": "Hán-Việt: VÕNG GIÀ • Phồn thể: 網咖"
+    },
+    {
+      "title": "网禁",
+      "reading": "wǎng jìn",
+      "subtitle": "kiểm duyệt Internet",
+      "detail": "Hán-Việt: VÕNG CẤM • Phồn thể: 網禁"
+    },
+    {
+      "title": "网约车",
+      "reading": "wǎng yuē chē",
+      "subtitle": "xe taxi đặt qua ứng dụng",
+      "detail": "Hán-Việt: VÕNG ƯỚC XA • Phồn thể: 網約車"
+    },
+    {
+      "title": "网络操作系统",
+      "reading": "wǎng luò cāo zuò xì tǒng",
+      "subtitle": "hệ điều hành mạng",
+      "detail": "Hán-Việt: VÕNG LẠC THAO TÁC HỆ THỐNG • Phồn thể: 網絡操作系統"
+    },
+    {
+      "title": "网络水军",
+      "reading": "Wǎng luò shuǐ jūn",
+      "subtitle": "\"Hải quân Internet\"; người được trả tiền để đăng bài trên Internet; dư luận viên",
+      "detail": "Hán-Việt: VÕNG LẠC THỦY QUÂN • Phồn thể: 網絡水軍"
+    },
+    {
+      "title": "网络红人",
+      "reading": "wǎng luò hóng rén",
+      "subtitle": "người nổi tiếng trên Internet",
+      "detail": "Hán-Việt: VÕNG LẠC HỒNG NHÂN • Phồn thể: 網絡紅人"
+    },
+    {
+      "title": "网虫",
+      "reading": "wǎng chóng",
+      "subtitle": "nghiện internet",
+      "detail": "Hán-Việt: VÕNG TRÙNG • Phồn thể: 網蟲"
+    },
+    {
+      "title": "网路作业系统",
+      "reading": "wǎng lù zuò yè xì tǒng",
+      "subtitle": "hệ điều hành mạng",
+      "detail": "Hán-Việt: VÕNG LỘ TÁC NGHIỆP HỆ THỐNG • Phồn thể: 網路作業系統"
+    },
+    {
+      "title": "网路特务",
+      "reading": "wǎng lù tè wu",
+      "subtitle": "nhà bình luận trên Internet được nhà nước tài trợ ẩn danh",
+      "detail": "Hán-Việt: VÕNG LỘ ĐẶC VỤ • Phồn thể: 網路特務"
+    },
+    {
+      "title": "网路节点介面",
+      "reading": "wǎng lù jié diǎn jiè miàn",
+      "subtitle": "giao diện nút mạng",
+      "detail": "Hán-Việt: VÕNG LỘ TIẾT ĐIỂM GIỚI DIỆN • Phồn thể: 網路節點介面"
+    },
+    {
+      "title": "网际协定",
+      "reading": "wǎng jì xié dìng",
+      "subtitle": "giao thức Internet; IP",
+      "detail": "Hán-Việt: VÕNG TẾ HIỆP ĐỊNH • Phồn thể: 網際協定"
+    },
+    {
+      "title": "脑补",
+      "reading": "nǎo bǔ",
+      "subtitle": "(tiếng lóng Internet) tưởng tượng; hình dung",
+      "detail": "Hán-Việt: NÃO BỔ • Phồn thể: 腦補"
+    },
+    {
+      "title": "计算机科学家",
+      "reading": "jì suàn jī kē xué jiā",
+      "subtitle": "nhà khoa học máy tính",
+      "detail": "Hán-Việt: KẾ TOÁN CƠ KHOA HỌC GIA • Phồn thể: 計算機科學家"
+    },
+    {
+      "title": "记忆器",
+      "reading": "jì yì qì",
+      "subtitle": "bộ nhớ kháng; memristor (transistor nhớ)",
+      "detail": "Hán-Việt: KÍ ỨC KHÍ • Phồn thể: 記憶器"
+    },
+    {
+      "title": "资料库",
+      "reading": "zī liào kù",
+      "subtitle": "cơ sở dữ liệu",
+      "detail": "Hán-Việt: TƯ LIỆU KHỐ • Phồn thể: 資料庫"
+    },
+    {
+      "title": "超算",
+      "reading": "chāo suàn",
+      "subtitle": "siêu máy tính (viết tắt của 超级计算 (chāo jí jì suàn)); máy tính siêu cấp (viết tắt của 超级计算机 (chāo jí jì suàn jī))",
+      "detail": "Hán-Việt: SIÊU TOÁN"
+    },
+    {
+      "title": "超级计算",
+      "reading": "chāo jí jì suàn",
+      "subtitle": "siêu máy tính",
+      "detail": "Hán-Việt: SIÊU CẤP KẾ TOÁN • Phồn thể: 超級計算"
+    },
+    {
+      "title": "超级计算机",
+      "reading": "chāo jí jì suàn jī",
+      "subtitle": "siêu máy tính",
+      "detail": "Hán-Việt: SIÊU CẤP KẾ TOÁN CƠ • Phồn thể: 超級計算機"
+    },
+    {
+      "title": "超级电脑",
+      "reading": "chāo jí diàn nǎo",
+      "subtitle": "(Đài Loan) siêu máy tính",
+      "detail": "Hán-Việt: SIÊU CẤP ĐIỆN NÃO • Phồn thể: 超級電腦"
+    },
+    {
+      "title": "蹭网",
+      "reading": "cèng wǎng",
+      "subtitle": "(thông tục) dùng kết nối Internet của người khác (có hoặc không có sự cho phép)",
+      "detail": "Hán-Việt: THẶNG VÕNG • Phồn thể: 蹭網"
+    },
+    {
+      "title": "软件企业",
+      "reading": "ruǎn jiàn qǐ yè",
+      "subtitle": "công ty phần mềm",
+      "detail": "Hán-Việt: NHUYỄN KIỆN XÍ NGHIỆP • Phồn thể: 軟件企業"
+    },
+    {
+      "title": "软件包",
+      "reading": "ruǎn jiàn bāo",
+      "subtitle": "gói phần mềm",
+      "detail": "Hán-Việt: NHUYỄN KIỆN BAO • Phồn thể: 軟件包"
+    },
+    {
+      "title": "软件即服务",
+      "reading": "ruǎn jiàn jí fú wù",
+      "subtitle": "phần mềm như một dịch vụ (SaaS)",
+      "detail": "Hán-Việt: NHUYỄN KIỆN TỨC PHỤC VỤ • Phồn thể: 軟件即服務"
+    },
+    {
+      "title": "软件平台",
+      "reading": "ruǎn jiàn píng tái",
+      "subtitle": "nền tảng phần mềm",
+      "detail": "Hán-Việt: NHUYỄN KIỆN BÌNH ĐÀI • Phồn thể: 軟件平臺"
+    },
+    {
+      "title": "软件技术",
+      "reading": "ruǎn jiàn jì shù",
+      "subtitle": "công nghệ phần mềm",
+      "detail": "Hán-Việt: NHUYỄN KIỆN KĨ THUẬT • Phồn thể: 軟件技術"
+    },
+    {
+      "title": "软件系统",
+      "reading": "ruǎn jiàn xì tǒng",
+      "subtitle": "hệ thống phần mềm",
+      "detail": "Hán-Việt: NHUYỄN KIỆN HỆ THỐNG • Phồn thể: 軟件系統"
+    },
+    {
+      "title": "软件开发",
+      "reading": "ruǎn jiàn kāi fā",
+      "subtitle": "phát triển phần mềm",
+      "detail": "Hán-Việt: NHUYỄN KIỆN KHAI PHÁT • Phồn thể: 軟件開發"
+    },
+    {
+      "title": "软妹币",
+      "reading": "ruǎn mèi bì",
+      "subtitle": "(Internet slang) Renminbi (pun on 人民币 (rén mín bì))",
+      "detail": "Hán-Việt: NHUYỄN MUỘI TỆ • Phồn thể: 軟妹幣"
+    },
+    {
+      "title": "软硬件",
+      "reading": "ruǎn yìng jiàn",
+      "subtitle": "phần mềm và phần cứng",
+      "detail": "Hán-Việt: NHUYỄN NGẠNH KIỆN • Phồn thể: 軟硬件"
+    },
+    {
+      "title": "软体",
+      "reading": "ruǎn tǐ",
+      "subtitle": "(của động vật) cơ thể mềm; (Đài Loan) phần mềm",
+      "detail": "Hán-Việt: NHUYỄN THỂ • Phồn thể: 軟體"
+    },
+    {
+      "title": "软体业",
+      "reading": "ruǎn tǐ yè",
+      "subtitle": "ngành công nghiệp phần mềm",
+      "detail": "Hán-Việt: NHUYỄN THỂ NGHIỆP • Phồn thể: 軟體業"
+    },
+    {
+      "title": "输入系统",
+      "reading": "shū rù xì tǒng",
+      "subtitle": "hệ thống nhập; hệ thống nhập dữ liệu",
+      "detail": "Hán-Việt: THÂU NHẬP HỆ THỐNG • Phồn thể: 輸入系統"
+    },
+    {
+      "title": "转存",
+      "reading": "zhuǎn cún",
+      "subtitle": "chuyển (tiền tiết kiệm, dữ liệu, v.v.) đi nơi khác để lưu trữ",
+      "detail": "Hán-Việt: CHUYỂN TỒN • Phồn thể: 轉存"
+    },
+    {
+      "title": "转发",
+      "reading": "zhuǎn fā",
+      "subtitle": "truyền đi; chuyển tiếp (thư, SMS, gói dữ liệu); chuyển lại; đăng lại (một bài từ ấn phẩm khác)",
+      "detail": "Hán-Việt: CHUYỂN PHÁT • Phồn thể: 轉發"
+    },
+    {
+      "title": "转码",
+      "reading": "zhuǎn mǎ",
+      "subtitle": "(máy tính) chuyển mã; chuyển đổi (từ một mã hóa sang mã hóa khác)",
+      "detail": "Hán-Việt: CHUYỂN MÃ • Phồn thể: 轉碼"
+    },
+    {
+      "title": "转义序列",
+      "reading": "zhuǎn yì xù liè",
+      "subtitle": "(máy tính) trình tự thoát",
+      "detail": "Hán-Việt: CHUYỂN NGHĨA TỰ LIỆT • Phồn thể: 轉義序列"
+    },
+    {
+      "title": "通用码",
+      "reading": "Tōng yòng mǎ",
+      "subtitle": "Mã trao đổi tiêu chuẩn cho chữ Hán thông dụng, một tiêu chuẩn mã hóa ký tự của Đài Loan 1986-1992, còn gọi là CNS 11643-",
+      "detail": "Hán-Việt: THÔNG DỤNG MÃ • Phồn thể: 通用碼"
+    },
+    {
+      "title": "进接",
+      "reading": "jìn jiē",
+      "subtitle": "(máy tính) truy cập (mạng)",
+      "detail": "Hán-Việt: TIẾN TIẾP • Phồn thể: 進接"
+    },
+    {
+      "title": "远端",
+      "reading": "yuǎn duān",
+      "subtitle": "đầu xa (của một vật); từ xa (tức là vận hành từ xa hoặc qua mạng máy tính); (giải phẫu) ngoại biên",
+      "detail": "Hán-Việt: VIỄN ĐOAN • Phồn thể: 遠端"
+    },
+    {
+      "title": "郑码",
+      "reading": "Zhèng mǎ",
+      "subtitle": "mã Trịnh; mã hóa ký tự Hán ban đầu dựa trên hình dạng thành phần, tạo bởi Trịnh Dịch Lý 郑易里 (Zhèng Yì lǐ), nền tảng cho",
+      "detail": "Hán-Việt: TRỊNH MÃ • Phồn thể: 鄭碼"
+    },
+    {
+      "title": "医密",
+      "reading": "yī mì",
+      "subtitle": "bảo mật bệnh nhân (y học)",
+      "detail": "Hán-Việt: Y MẬT • Phồn thể: 醫密"
+    },
+    {
+      "title": "重码",
+      "reading": "chóng mǎ",
+      "subtitle": "mã lặp; mã trùng hợp (tức là hai ký tự hoặc từ có cùng mã hóa)",
+      "detail": "Hán-Việt: TRÙNG MÃ • Phồn thể: 重碼"
+    },
+    {
+      "title": "闪存",
+      "reading": "shǎn cún",
+      "subtitle": "(tin học) bộ nhớ flash",
+      "detail": "Hán-Việt: THIỂM TỒN • Phồn thể: 閃存"
+    },
+    {
+      "title": "开口成脏",
+      "reading": "kāi kǒu chéng zāng",
+      "subtitle": "(tiếng lóng Internet) nói lời thô tục (chơi chữ với 出口成章 (chū kǒu chéng zhāng))",
+      "detail": "Hán-Việt: KHAI KHẨU THÀNH TẢNG • Phồn thể: 開口成髒"
+    },
+    {
+      "title": "开放源码",
+      "reading": "kāi fàng yuán mǎ",
+      "subtitle": "mã nguồn mở (tin học)",
+      "detail": "Hán-Việt: KHAI PHÓNG NGUYÊN MÃ • Phồn thể: 開放源碼"
+    },
+    {
+      "title": "开放源码软件",
+      "reading": "kāi fàng yuán mǎ ruǎn jiàn",
+      "subtitle": "phần mềm mã nguồn mở (OSS)",
+      "detail": "Hán-Việt: KHAI PHÓNG NGUYÊN MÃ NHUYỄN KIỆN • Phồn thể: 開放源碼軟件"
+    },
+    {
+      "title": "开服",
+      "reading": "kāi fú",
+      "subtitle": "mở máy chủ (cho trò chơi trực tuyến, thường sau khi hệ thống đã được bảo trì, nâng cấp, v.v.)",
+      "detail": "Hán-Việt: KHAI PHỤC • Phồn thể: 開服"
+    },
+    {
+      "title": "开源软件",
+      "reading": "kāi yuán ruǎn jiàn",
+      "subtitle": "phần mềm mã nguồn mở",
+      "detail": "Hán-Việt: KHAI NGUYÊN NHUYỄN KIỆN • Phồn thể: 開源軟件"
+    },
+    {
+      "title": "间谍软件",
+      "reading": "jiàn dié ruǎn jiàn",
+      "subtitle": "phần mềm gián điệp",
+      "detail": "Hán-Việt: GIÁN ĐIỆP NHUYỄN KIỆN • Phồn thể: 間諜軟件"
+    },
+    {
+      "title": "阅读器",
+      "reading": "yuè dú qì",
+      "subtitle": "trình đọc (phần mềm)",
+      "detail": "Hán-Việt: DUYỆT ĐỘC KHÍ • Phồn thể: 閱讀器"
+    },
+    {
+      "title": "防毒软件",
+      "reading": "fáng dú ruǎn jiàn",
+      "subtitle": "phần mềm diệt virus",
+      "detail": "Hán-Việt: PHÒNG ĐỘC NHUYỄN KIỆN • Phồn thể: 防毒軟件"
+    },
+    {
+      "title": "随机存取",
+      "reading": "suí jī cún qǔ",
+      "subtitle": "truy cập ngẫu nhiên (bộ nhớ)",
+      "detail": "Hán-Việt: TÙY CƠ TỒN THỦ • Phồn thể: 隨機存取"
+    },
+    {
+      "title": "零日漏洞",
+      "reading": "líng rì lòu dòng",
+      "subtitle": "lỗ hổng zero-day (máy tính)",
+      "detail": "Hán-Việt: LINH NHẬT LẬU ĐỖNG"
+    },
+    {
+      "title": "电动玩具",
+      "reading": "diàn dòng wán jù",
+      "subtitle": "đồ chơi chạy bằng pin; (Đài Loan) trò chơi điện tử; trò chơi máy tính",
+      "detail": "Hán-Việt: ĐIỆN ĐỘNG NGOẠN CỤ • Phồn thể: 電動玩具"
+    },
+    {
+      "title": "电子数据交换",
+      "reading": "diàn zǐ shù jù jiāo huàn",
+      "subtitle": "trao đổi dữ liệu điện tử",
+      "detail": "Hán-Việt: ĐIỆN TỬ SỐ CỨ GIAO HOÁN • Phồn thể: 電子數據交換"
+    },
+    {
+      "title": "电子计算机",
+      "reading": "diàn zǐ jì suàn jī",
+      "subtitle": "máy tính điện tử",
+      "detail": "Hán-Việt: ĐIỆN TỬ KẾ TOÁN CƠ • Phồn thể: 電子計算機"
+    },
+    {
+      "title": "电子游戏",
+      "reading": "diàn zǐ yóu xì",
+      "subtitle": "trò chơi điện tử và máy tính",
+      "detail": "Hán-Việt: ĐIỆN TỬ DU HÍ • Phồn thể: 電子遊戲"
+    },
+    {
+      "title": "电脑病毒",
+      "reading": "diàn nǎo bìng dú",
+      "subtitle": "virus máy tính",
+      "detail": "Hán-Việt: ĐIỆN NÃO BỆNH ĐỘC • Phồn thể: 電腦病毒"
+    },
+    {
+      "title": "电脑绘图",
+      "reading": "diàn nǎo huì tú",
+      "subtitle": "đồ họa máy tính",
+      "detail": "Hán-Việt: ĐIỆN NÃO HỘI ĐỒ • Phồn thể: 電腦繪圖"
+    },
+    {
+      "title": "电脑语言",
+      "reading": "diàn nǎo yǔ yán",
+      "subtitle": "ngôn ngữ lập trình; ngôn ngữ máy tính",
+      "detail": "Hán-Việt: ĐIỆN NÃO NGỮ NGÔN • Phồn thể: 電腦語言"
+    },
+    {
+      "title": "电脑软件",
+      "reading": "diàn nǎo ruǎn jiàn",
+      "subtitle": "phần mềm máy tính",
+      "detail": "Hán-Việt: ĐIỆN NÃO NHUYỄN KIỆN • Phồn thể: 電腦軟件"
+    },
+    {
+      "title": "电脑辅助工程",
+      "reading": "diàn nǎo fǔ zhù gōng chéng",
+      "subtitle": "kỹ thuật được máy tính hỗ trợ",
+      "detail": "Hán-Việt: ĐIỆN NÃO PHỤ TRỢ CÔNG TRÌNH • Phồn thể: 電腦輔助工程"
+    },
+    {
+      "title": "电脑辅助设计",
+      "reading": "diàn nǎo fǔ zhù shè jì",
+      "subtitle": "thiết kế có sự hỗ trợ của máy tính",
+      "detail": "Hán-Việt: ĐIỆN NÃO PHỤ TRỢ THIẾT KẾ • Phồn thể: 電腦輔助設計"
+    },
+    {
+      "title": "静态存储器",
+      "reading": "jìng tài cún chǔ qì",
+      "subtitle": "bộ nhớ tĩnh",
+      "detail": "Hán-Việt: TĨNH THÁI TỒN TRỮ KHÍ • Phồn thể: 靜態存儲器"
+    },
+    {
+      "title": "页框",
+      "reading": "yè kuàng",
+      "subtitle": "khung (máy tính)",
+      "detail": "Hán-Việt: HIỆT KHUÔNG • Phồn thể: 頁框"
+    },
+    {
+      "title": "显存",
+      "reading": "xiǎn cún",
+      "subtitle": "bộ nhớ đồ họa; bộ nhớ truy cập ngẫu nhiên video (VRAM)",
+      "detail": "Hán-Việt: HIỂN TỒN • Phồn thể: 顯存"
+    },
+    {
+      "title": "显示器",
+      "reading": "xiǎn shì qì",
+      "subtitle": "màn hình (máy tính)",
+      "detail": "Hán-Việt: HIỂN THỊ KHÍ • Phồn thể: 顯示器"
+    },
+    {
+      "title": "驼峰命名法",
+      "reading": "tuó fēng mìng míng fǎ",
+      "subtitle": "(máy tính) CamelCase",
+      "detail": "Hán-Việt: ĐÀ PHONG MỆNH DANH PHÁP • Phồn thể: 駝峰命名法"
+    },
+    {
+      "title": "驱动程序",
+      "reading": "qū dòng chéng xù",
+      "subtitle": "trình điều khiển thiết bị (phần mềm máy tính)",
+      "detail": "Hán-Việt: KHU ĐỘNG TRÌNH TỰ • Phồn thể: 驅動程序"
+    },
+    {
+      "title": "高速缓存",
+      "reading": "gāo sù huǎn cún",
+      "subtitle": "(tin học) bộ nhớ đệm",
+      "detail": "Hán-Việt: CAO TỐC HOÃN TỒN • Phồn thể: 高速緩存"
+    },
+    {
+      "title": "麦金塔电脑",
+      "reading": "Mài jīn tǎ diàn nǎo",
+      "subtitle": "Macintosh (thương hiệu máy tính của Apple); Mac",
+      "detail": "Hán-Việt: MẠCH KIM THÁP ĐIỆN NÃO • Phồn thể: 麥金塔電腦"
+    },
+    {
+      "title": "点对点加密",
+      "reading": "diǎn duì diǎn jiā mì",
+      "subtitle": "(Đài Loan) mã hóa đầu cuối",
+      "detail": "Hán-Việt: ĐIỂM ĐỐI ĐIỂM GIA MẬT • Phồn thể: 點對點加密"
+    },
+    {
+      "title": "鼠标器",
+      "reading": "shǔ biāo qì",
+      "subtitle": "chuột (máy tính)",
+      "detail": "Hán-Việt: THỬ TIÊU KHÍ • Phồn thể: 鼠標器"
+    },
+    {
+      "title": "3Q",
+      "reading": "sān Q",
+      "subtitle": "(tiếng lóng Internet) cảm ơn (từ vay mượn)",
+      "detail": ""
+    },
+    {
+      "title": "88",
+      "reading": "bā bā",
+      "subtitle": "(tiếng lóng Internet) tạm biệt (cách viết thay thế cho 拜拜 (bái bái))",
+      "detail": ""
+    },
+    {
+      "title": "CJB",
+      "reading": "C J B",
+      "subtitle": "(tiếng lóng Internet) không đáng với kỳ vọng",
+      "detail": ""
+    },
+    {
+      "title": "P图",
+      "reading": "P tú",
+      "subtitle": "(tiếng lóng Internet) chỉnh sửa ảnh bằng Photoshop; ảnh đã chỉnh sửa Photoshop",
+      "detail": "Hán-Việt: ĐỒ • Phồn thể: P圖"
     }
   ]
 }
